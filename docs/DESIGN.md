@@ -370,6 +370,15 @@ flowchart LR
    - Barra de cobertura do banco de questões (respondidas vs. restantes).
    - Configurações de Sync/Backup (Gist Privado / Branch `user-data` / Exportar e Importar `.json` / Resetar progresso).
 
+### 8.3. Responsividade e Experiência Mobile-First
+O aplicativo deve funcionar com excelente usabilidade tanto em **celulares** quanto em **tablets e desktops**:
+- **Layout mobile-first:** telas a partir de 360px de largura sem scroll horizontal indesejado; cards de perfil e filtros empilhados em coluna única no celular e em grade no desktop.
+- **Alvos de toque confortáveis:** botões de alternativas (`A–E` / `Certo–Errado`), "Responder" e "Próxima questão" com altura mínima de 44–48px e espaçamento adequado para uso com o polegar.
+- **Navegação compacta no celular:** barra de ações principal fixa/acessível na base da tela durante o quiz (responder/avançar) e painel de explicação expansível com rolagem suave automática após o envio da resposta.
+- **Fórmulas e blocos de código responsivos:** contêineres com `overflow-x: auto` para equações KaTeX e snippets de SQL/Python/Segurança, evitando quebra de layout em telas estreitas.
+- **Uso em movimento (PWA-friendly):** meta tags de viewport e suporte a instalação na tela inicial (*Add to Home Screen*) para experiência próxima a um app nativo no celular.
+
+
 ---
 
 ## 9. Stack Técnica e Infraestrutura (100% GitHub)
