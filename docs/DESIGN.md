@@ -39,13 +39,13 @@ Com base no **Edital nº 01/2026 (FGV)**, a prova objetiva de Auditor possui **9
 
 | Perfil | Disciplinas Específicas (Questões na Prova) | Meta MVP (Inéditas) |
 | :--- | :--- | :---: |
-| **Perfil 1 — Supervisão do Sistema Financeiro Nacional (SFN)** | Contabilidade de Instituições Financeiras (12), Supervisão do SFN e do SPB (12), Direito Administrativo, Comercial, Empresarial e Penal (20), Finanças (16) | 40 |
-| **Perfil 2 — Política Econômica** | Macroeconomia (20), Microeconomia (10), Finanças (10), Estatística e Econometria (20) | 40 |
-| **Perfil 3 — Inteligência de Dados** | Fundamentos, Arquitetura, Modelagem e Bancos de Dados (10), Programação e Eng. de Software aplicada a Dados (6), Engenharia, Integração e Processamento de Dados (8), Probabilidade, Estatística, Econometria e Inferência (10), Análise, BI e Visualização de Dados (6), Aprendizado de Máquina, Ciência de Dados e IA (8), Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável (6), Inteligência de Decisão, Setor Público e Contexto Institucional (6) | 40 |
-| **Perfil 4 — Segurança Cibernética** | Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos (8), Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes (8), Segurança de Aplicações, Desenvolvimento Seguro e IA (8), Segurança de Nuvem, Contêineres e Orquestração (8), Segurança de Redes, Identidades e Sistemas Operacionais (8), Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados (8), Arquitetura, Planejamento e Avaliação de Controles de Segurança (6), Governança, Normas e Maturidade em Privacidade e Segurança da Informação (6) | 40 |
+| **Perfil 1 — Supervisão do Sistema Financeiro Nacional (SFN)** | Contabilidade de Instituições Financeiras (12), Supervisão do SFN e do SPB (12), Direito Administrativo, Comercial, Empresarial e Penal (20), Finanças (16) | 25 |
+| **Perfil 2 — Política Econômica** | Macroeconomia (20), Microeconomia (10), Finanças (10), Estatística e Econometria (20) | 25 |
+| **Perfil 3 — Inteligência de Dados** *(Prioridade MVP)* | Fundamentos, Arquitetura, Modelagem e Bancos de Dados (10), Programação e Eng. de Software aplicada a Dados (6), Engenharia, Integração e Processamento de Dados (8), Probabilidade, Estatística, Econometria e Inferência (10), Análise, BI e Visualização de Dados (6), Aprendizado de Máquina, Ciência de Dados e IA (8), Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável (6), Inteligência de Decisão, Setor Público e Contexto Institucional (6) | **85** |
+| **Perfil 4 — Segurança Cibernética** | Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos (8), Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes (8), Segurança de Aplicações, Desenvolvimento Seguro e IA (8), Segurança de Nuvem, Contêineres e Orquestração (8), Segurança de Redes, Identidades e Sistemas Operacionais (8), Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados (8), Arquitetura, Planejamento e Avaliação de Controles de Segurança (6), Governança, Normas e Maturidade em Privacidade e Segurança da Informação (6) | 25 |
 | **Total Módulo II (4 Perfis)** | — | **160** |
 
-**Meta inicial de questões inéditas (MVP):** **200 questões inéditas verificadas** (40 Gerais + 40 × 4 Perfis), distribuídas proporcionalmente aos pesos das disciplinas dentro de cada perfil, somadas a todas as questões extraídas das provas objetivas anteriores disponíveis publicamente.
+**Meta inicial de questões inéditas (MVP):** **200 questões inéditas verificadas** (40 Gerais + **85 para o Perfil 3 — Inteligência de Dados** + 25 para cada um dos perfis 1, 2 e 4), distribuídas proporcionalmente aos pesos das disciplinas dentro de cada perfil, somadas a todas as questões extraídas das provas objetivas anteriores disponíveis publicamente.
 
 ### 2.3. Regra de Formatos: Concursos Anteriores vs. Questões Inéditas
 
@@ -405,7 +405,7 @@ O aplicativo deve funcionar com excelente usabilidade tanto em **celulares** qua
    - Popular o dataset com todas as questões anteriores extraídas e explicadas.
 3. **Fase 3 — Agente Especialista BACEN + Subagente Verificador (200 Questões Inéditas)**
    - Implementar o orquestrador compatível com Gemini API (`question_author` FGV A–E + `question_verifier` Blind Solve & Auditoria Cruzada).
-   - Gerar e validar o lote inicial de **200 questões inéditas verificadas** (40 Conhecimentos Gerais + 40 por perfil para cada um dos 4 perfis).
+   - Gerar e validar o lote inicial de **200 questões inéditas verificadas** (40 Conhecimentos Gerais + **85 para o Perfil 3 — Inteligência de Dados** + 25 para cada um dos perfis 1, 2 e 4).
 4. **Fase 4 — Aplicativo Web (BACEN Quiz) & Deploy**
    - Implementar seleção dos 4 perfis, modos de estudo (Treino Livre, Por Disciplina, Simulado 90q, Revisão de Erros), tela de quiz com **explicação obrigatória após toda resposta**, estatísticas e persistência em camadas (`localStorage` + Export/Import + Sync GitHub via Gist Privado e branch `user-data`).
    - Publicar a primeira versão funcional no GitHub Pages.
@@ -421,5 +421,6 @@ O aplicativo deve funcionar com excelente usabilidade tanto em **celulares** qua
 | :---: | :--- | :--- |
 | **1** | **Persistência no GitHub** | Suportar **ambos** os adapters de sincronização no GitHub (Gist Privado como padrão multi-usuário + arquivo por usuário na branch `user-data` do repositório), sobre a camada base `localStorage` + Export/Import `.json`, com envio em lote (*debounce*) e merge automático para máxima eficiência. |
 | **2** | **Formatos das Questões** | **Questões anteriores** mantêm o formato original da banca (Certo/Errado na Cebraspe; Múltipla Escolha A–E na Cesgranrio/FCC). **Todas as questões novas** seguem estritamente o formato atual da FGV (**Múltipla Escolha A–E**). |
-| **3** | **Volume Inicial (MVP)** | Todas as provas objetivas anteriores do BACEN disponíveis publicamente + **200 questões inéditas verificadas** (40 Conhecimentos Gerais + 40 específicas para cada um dos 4 perfis). |
+| **3** | **Volume Inicial (MVP) e Foco** | Todas as provas objetivas anteriores do BACEN disponíveis publicamente + **200 questões inéditas verificadas** com **prioridade no Perfil 3 (Inteligência de Dados)**: 40 Gerais + **85 Perfil 3** + 25 em cada um dos perfis 1, 2 e 4. |
 | **4** | **Pipeline de Agentes** | Scripts Python construídos de forma compatível com a **Gemini API** (`google-genai`) para reuso contínuo via CLI, podendo também ser executados durante as sessões de desenvolvimento para popular o dataset. |
+| **5** | **Responsividade** | Web app *mobile-first* totalmente responsivo para celular, tablet e desktop (Seção 8.3). |
