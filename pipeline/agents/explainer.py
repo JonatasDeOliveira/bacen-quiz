@@ -178,6 +178,7 @@ def merge_question_record(
         "topic": ai_output["topic"],
         "difficulty": ai_output["difficulty"],
         "context_text": item.get("context_text"),
+        "images": item.get("images") or [],
         "statement": item["statement"],
         "options": options,
         "correct_answer": item["correct_answer"],

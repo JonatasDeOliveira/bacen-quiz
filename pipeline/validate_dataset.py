@@ -58,6 +58,11 @@ def validate_question_semantics(q: dict[str, Any], rel_path: str, idx: int) -> l
     if q["source_type"] == "past_exam" and not q["exam_metadata"].get("source_url"):
         errors.append(f"{prefix}: questões past_exam devem informar exam_metadata.source_url")
 
+    for img in q.get("images") or []:
+        img_path = QUESTIONS_DIR / img["path"]
+        if not img_path.exists():
+            errors.append(f"{prefix}: imagem não encontrada em data/questions/{img['path']}")
+
     return errors
 
 

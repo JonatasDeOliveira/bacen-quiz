@@ -1,5 +1,131 @@
 [
   {
+    "id": "bcb-2024-ceb-cb1-0026",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 26,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Variáveis aleatórias discretas e medidas de posição (moda)",
+    "difficulty": "facil",
+    "context_text": "Considerando que $X$ representa uma variável aleatória com suporte $x \\in \\{-2, -1, 0, +1, +2\\}$, cuja função de distribuição de probabilidade é dada no quadro acima, na qual $c$ é uma constante real positiva, julgue os próximos itens.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_26_30_table.png",
+        "alt": "Tabela de distribuição de probabilidade de X: -2 com 5c, -1 com c, 0 com 2c, +1 com 3c e +2 com 4c.",
+        "caption": "Quadro original da prova BCB 2024 (Cebraspe) — Distribuição de probabilidade de X"
+      }
+    ],
+    "statement": "A moda de $X$ é igual a zero.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A moda de uma variável aleatória discreta é o valor de $x$ com maior probabilidade. Somando as probabilidades da tabela: $5c + c + 2c + 3c + 4c = 15c = 1 \\implies c = 1/15$. O maior peso ocorre em $x = -2$ ($P(X=-2) = 5c = 1/3$), e não em $x = 0$ ($2c = 2/15$).",
+      "option_analysis": {
+        "C": "Incorreta: em $x = 0$, a probabilidade é $2c = 2/15$, inferior às probabilidades de $x = -2$ ($5c$), $x = +2$ ($4c$) e $x = +1$ ($3c$).",
+        "E": "Correta: a moda é $-2$, pois concentra a maior probabilidade da distribuição ($5c = 5/15 = 1/3$)."
+      },
+      "references": [
+        "Bussab & Morettin — Estatística Básica, Cap. 6"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "moda",
+      "probabilidade",
+      "variavel-aleatoria-discreta"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0027",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 27,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Variáveis aleatórias discretas e distribuição de probabilidade",
+    "difficulty": "facil",
+    "context_text": "Considerando que $X$ representa uma variável aleatória com suporte $x \\in \\{-2, -1, 0, +1, +2\\}$, cuja função de distribuição de probabilidade é dada no quadro acima, na qual $c$ é uma constante real positiva, julgue os próximos itens.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_26_30_table.png",
+        "alt": "Tabela de distribuição de probabilidade de X: -2 com 5c, -1 com c, 0 com 2c, +1 com 3c e +2 com 4c.",
+        "caption": "Quadro original da prova BCB 2024 (Cebraspe) — Distribuição de probabilidade de X"
+      }
+    ],
+    "statement": "$P(X = 1) = 0,2$.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Como a soma das probabilidades de todo o suporte deve ser igual a 1, temos $5c + c + 2c + 3c + 4c = 15c = 1$, logo $c = 1/15$. Assim, $P(X = 1) = 3c = 3/15 = 1/5 = 0,2$.",
+      "option_analysis": {
+        "C": "Correta: $3c = 3 \\cdot (1/15) = 0,2$ exatos.",
+        "E": "Incorreta: a condição de normalização $\\sum P(X=x) = 1$ fixa $c = 1/15$, confirmando exatamente $0,2$ para $P(X=1)$."
+      },
+      "references": [
+        "Bussab & Morettin — Estatística Básica, Cap. 6"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "normalizacao",
+      "probabilidade",
+      "variavel-aleatoria-discreta"
+    ]
+  },
+  {
     "id": "bcb-2024-ceb-cb1-0028",
     "source_type": "past_exam",
     "exam_metadata": {
@@ -55,6 +181,76 @@
       "distribuicao-discreta",
       "estatistica",
       "variavel-aleatoria"
+    ],
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_26_30_table.png",
+        "alt": "Tabela de distribuição de probabilidade de X: -2 com 5c, -1 com c, 0 com 2c, +1 com 3c e +2 com 4c.",
+        "caption": "Quadro original da prova BCB 2024 (Cebraspe) — Distribuição de probabilidade de X"
+      }
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0029",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 29,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Esperança matemática (média) de variável aleatória discreta",
+    "difficulty": "facil",
+    "context_text": "Considerando que $X$ representa uma variável aleatória com suporte $x \\in \\{-2, -1, 0, +1, +2\\}$, cuja função de distribuição de probabilidade é dada no quadro acima, na qual $c$ é uma constante real positiva, julgue os próximos itens.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_26_30_table.png",
+        "alt": "Tabela de distribuição de probabilidade de X: -2 com 5c, -1 com c, 0 com 2c, +1 com 3c e +2 com 4c.",
+        "caption": "Quadro original da prova BCB 2024 (Cebraspe) — Distribuição de probabilidade de X"
+      }
+    ],
+    "statement": "A média de $X$ é igual a zero.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A média (valor esperado) é $E[X] = \\sum x \\cdot P(X=x) = (-2)(5c) + (-1)(c) + (0)(2c) + (1)(3c) + (2)(4c) = (-10 - 1 + 0 + 3 + 8)c = 0 \\cdot c = 0$, independentemente do valor positivo de $c$.",
+      "option_analysis": {
+        "C": "Correta: os termos negativos ($-11c$) anulam exatamente os termos positivos ($+11c$), resultando em $E[X] = 0$.",
+        "E": "Incorreta: apesar de a distribuição ser assimétrica, a soma ponderada dos valores pelas probabilidades é exatamente nula."
+      },
+      "references": [
+        "Bussab & Morettin — Estatística Básica, Cap. 6"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "esperanca-matematica",
+      "probabilidade",
+      "variavel-aleatoria-discreta"
     ]
   },
   {
@@ -114,6 +310,13 @@
       "estatistica",
       "mediana",
       "variavel-aleatoria-discreta"
+    ],
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_26_30_table.png",
+        "alt": "Tabela de distribuição de probabilidade de X: -2 com 5c, -1 com c, 0 com 2c, +1 com 3c e +2 com 4c.",
+        "caption": "Quadro original da prova BCB 2024 (Cebraspe) — Distribuição de probabilidade de X"
+      }
     ]
   },
   {

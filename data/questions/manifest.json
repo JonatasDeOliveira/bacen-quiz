@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "totals": {
-    "total": 171,
-    "past_exam": 171,
+    "total": 180,
+    "past_exam": 180,
     "ai_generated": 0
   },
   "general": {
@@ -128,8 +128,8 @@
       "short_name": "Perfil 2 — Política Econômica",
       "name": "Política Econômica",
       "counts": {
-        "total": 48,
-        "past_exam": 48,
+        "total": 54,
+        "past_exam": 54,
         "ai_generated": 0
       },
       "subjects": [
@@ -152,8 +152,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 4,
           "counts": {
-            "total": 8,
-            "past_exam": 8,
+            "total": 14,
+            "past_exam": 14,
             "ai_generated": 0
           }
         },
@@ -188,8 +188,8 @@
       "short_name": "Perfil 3 — Inteligência de Dados",
       "name": "Inteligência de Dados",
       "counts": {
-        "total": 37,
-        "past_exam": 37,
+        "total": 40,
+        "past_exam": 40,
         "ai_generated": 0
       },
       "subjects": [
@@ -236,8 +236,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 14,
           "counts": {
-            "total": 5,
-            "past_exam": 5,
+            "total": 8,
+            "past_exam": 8,
             "ai_generated": 0
           }
         },

@@ -114,6 +114,133 @@
     ]
   },
   {
+    "id": "bcb-2024-ceb-c1-0071",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 71,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Teoria dos jogos: equilíbrio de Nash em estratégias mistas",
+    "difficulty": "dificil",
+    "context_text": "Em um pequeno país, há dois bancos que ofertam serviço de crédito. Um deles, B1, é o líder. O outro, B2, é seguidor, tomando decisões sempre após B1 publicar as próprias decisões. Ao analisarem a possibilidade de reduzir a taxa de juros que cobram de seus clientes, B1 e B2 chegaram ao jogo sequencial representado a seguir, em que os pay-offs representam o ganho anual esperado, em milhões de unidades monetárias do país, após ambos tomarem suas decisões, sendo a primeira coordenada o ganho de B1, e a segunda coordenada, o ganho de B2.\n\nCom base na situação hipotética precedente, julgue os itens subsequentes.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/c1_71_72_game_tree.png",
+        "alt": "Árvore de jogo sequencial entre B1 (líder) e B2 (seguidor): se B1 mantém e B2 mantém (30, 20); se B1 mantém e B2 reduz (18, 30); se B1 reduz e B2 mantém (40, 8); se B1 reduz e B2 reduz (35, 25).",
+        "caption": "Árvore de jogo sequencial — Prova BCB 2024 (Cebraspe), itens 71 e 72"
+      }
+    ],
+    "statement": "Existe um equilíbrio de Nash em estratégias mistas no referido jogo.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Pelo Teorema de Nash, todo jogo finito (número finito de jogadores e de estratégias) possui ao menos um equilíbrio de Nash em estratégias mistas — considerando que estratégias puras são casos degenerados de estratégias mistas (com probabilidade 1 em uma ação e 0 nas demais). Na árvore do jogo, B2 sempre prefere 'reduz' (30 > 20 e 25 > 8); antecipando isso, B1 compara 18 (mantém) com 35 (reduz) e também escolhe 'reduz'. O equilíbrio perfeito em subjogos `(reduz; reduz/reduz)` é, portanto, um equilíbrio de Nash em estratégias mistas (degenerado).",
+      "option_analysis": {
+        "C": "Correta: conforme o Teorema de Existência de Nash (e justificativa oficial da banca), existe equilíbrio de Nash em estratégias mistas (toda estratégia pura é um caso particular de estratégia mista com probabilidade 1).",
+        "E": "Incorreta: mesmo havendo estratégia estritamente dominante para B2 (impedindo equilíbrio *completamente* misto não degenerado), o conjunto de equilíbrios em estratégias mistas inclui os equilíbrios puros como caso degenerado."
+      },
+      "references": [
+        "Mas-Colell, Whinston & Green — Microeconomic Theory, Cap. 8",
+        "Gibbons — Game Theory for Applied Economists",
+        "Justificativa oficial Cebraspe BCB 2024"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "equilibrio-de-nash",
+      "estrategias-mistas",
+      "teoria-dos-jogos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0072",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 72,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Teoria dos jogos: estratégia dominante",
+    "difficulty": "facil",
+    "context_text": "Em um pequeno país, há dois bancos que ofertam serviço de crédito. Um deles, B1, é o líder. O outro, B2, é seguidor, tomando decisões sempre após B1 publicar as próprias decisões. Ao analisarem a possibilidade de reduzir a taxa de juros que cobram de seus clientes, B1 e B2 chegaram ao jogo sequencial representado a seguir, em que os pay-offs representam o ganho anual esperado, em milhões de unidades monetárias do país, após ambos tomarem suas decisões, sendo a primeira coordenada o ganho de B1, e a segunda coordenada, o ganho de B2.\n\nCom base na situação hipotética precedente, julgue os itens subsequentes.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/c1_71_72_game_tree.png",
+        "alt": "Árvore de jogo sequencial entre B1 (líder) e B2 (seguidor): se B1 mantém e B2 mantém (30, 20); se B1 mantém e B2 reduz (18, 30); se B1 reduz e B2 mantém (40, 8); se B1 reduz e B2 reduz (35, 25).",
+        "caption": "Árvore de jogo sequencial — Prova BCB 2024 (Cebraspe), itens 71 e 72"
+      }
+    ],
+    "statement": "A redução da taxa de juros é uma estratégia dominante para B2.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Uma estratégia é dominante quando gera maior payoff independentemente da ação escolhida pelo rival. Analisando o segundo par de payoffs (ganho de B2) na árvore: se B1 'mantém', B2 ganha **30** reduzindo contra **20** mantendo ($30 > 20$); se B1 'reduz', B2 ganha **25** reduzindo contra **8** mantendo ($25 > 8$). Logo, reduzir a taxa de juros é estratégia estritamente dominante para B2.",
+      "option_analysis": {
+        "C": "Correta: em ambos os nós de decisão de B2, 'reduz' supera estritamente 'mantém' ($30 > 20$ e $25 > 8$).",
+        "E": "Incorreta: a melhor resposta de B2 não muda conforme a escolha de B1 — 'reduz' é sempre estritamente superior."
+      },
+      "references": [
+        "Gibbons — Game Theory for Applied Economists, Cap. 2",
+        "Varian — Microeconomia"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "estrategia-dominante",
+      "inducao-retroativa",
+      "teoria-dos-jogos"
+    ]
+  },
+  {
     "id": "bcb-2024-ceb-c1-0073",
     "source_type": "past_exam",
     "exam_metadata": {
@@ -453,6 +580,256 @@
       "efeito-da-certeza",
       "microeconomia",
       "teoria-do-prospecto"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0047",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 47,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Oferta, demanda e elasticidade-preço da oferta",
+    "difficulty": "medio",
+    "context_text": "Durante o período do milagre econômico brasileiro, de 1968 a 1973, teóricos estruturalistas afirmavam que a oferta agrícola, nos países com baixo nível de renda, não respondia aos estímulos de preço e, consequentemente, um aumento da demanda resultava em uma inflação crônica. Nesse período, a economia crescia a taxas muito elevadas, o que puxava o crescimento da demanda por alimentos.\n\nEm obra publicada em 1971, Pastore provou que a oferta agrícola não era inelástica e, em geral, reagia aos preços, assim como o agricultor se comportava de modo racional.\n\nEm 2022, Vieira Filho, em sua proposta de discussão da modernização da agricultura no Brasil, mostrou a importância da construção do sistema nacional de inovação, no contexto da criação, em 1973, da Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA), para aumentar a oferta de alimentos no país.\n\nConsiderando as informações precedentes e os fundamentos microeconômicos, julgue os itens que se seguem.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_47_graph.png",
+        "alt": "Gráfico de oferta e demanda com deslocamento da demanda de D1 para D2 maior que o deslocamento da oferta de S1 para S2, elevando o preço de p1 para p2 e a quantidade de q1 para q2.",
+        "caption": "Gráfico original da prova BCB 2024 (Cebraspe) — Item 47"
+      }
+    ],
+    "statement": "O gráfico a seguir apresenta a visão estruturalista da oferta e da demanda por alimentos no Brasil, uma vez que um crescimento da demanda (de $D_1$ para $D_2$) resultaria em um aumento dos preços (de $p_1$ para $p_2$).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada porque a visão estruturalista descrita no texto defendia que a oferta agrícola **não respondia aos estímulos de preço** (ou seja, seria perfeitamente inelástica, representada por uma curva **vertical**). No gráfico apresentado, a curva de oferta é positivamente inclinada e ainda se desloca para a direita (de $S_1$ para $S_2$), contradizendo a hipótese estruturalista.",
+      "option_analysis": {
+        "C": "Incorreta: embora o preço suba de $p_1$ para $p_2$, o gráfico mostra oferta elástica/inclinada e expansão de $S_1$ para $S_2$, o que não representa a rigidez estruturalista.",
+        "E": "Correta: na hipótese estruturalista, a oferta seria vertical (inelástica ao preço) e estagnada, de modo que o aumento da demanda pressionaria quase exclusivamente os preços."
+      },
+      "references": [
+        "Mankiw — Introdução à Economia",
+        "Pastore (1971) — A oferta de produtos agrícolas no Brasil"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "elasticidade",
+      "estruturalismo",
+      "oferta-e-demanda"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0048",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 48,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Deslocamentos simultâneos de oferta e demanda",
+    "difficulty": "facil",
+    "context_text": "Durante o período do milagre econômico brasileiro, de 1968 a 1973, teóricos estruturalistas afirmavam que a oferta agrícola, nos países com baixo nível de renda, não respondia aos estímulos de preço e, consequentemente, um aumento da demanda resultava em uma inflação crônica. Nesse período, a economia crescia a taxas muito elevadas, o que puxava o crescimento da demanda por alimentos.\n\nEm obra publicada em 1971, Pastore provou que a oferta agrícola não era inelástica e, em geral, reagia aos preços, assim como o agricultor se comportava de modo racional.\n\nEm 2022, Vieira Filho, em sua proposta de discussão da modernização da agricultura no Brasil, mostrou a importância da construção do sistema nacional de inovação, no contexto da criação, em 1973, da Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA), para aumentar a oferta de alimentos no país.\n\nConsiderando as informações precedentes e os fundamentos microeconômicos, julgue os itens que se seguem.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_48_graph.png",
+        "alt": "Gráfico de oferta e demanda com deslocamento da oferta de S1 para S2 maior que o deslocamento da demanda de D1 para D2, reduzindo o preço de p1 para p2 e aumentando a quantidade de q1 para q2.",
+        "caption": "Gráfico original da prova BCB 2024 (Cebraspe) — Item 48"
+      }
+    ],
+    "statement": "O gráfico que se segue representa a oferta e a demanda de alimentos no Brasil ao longo dos últimos 50 anos, observando-se, de um lado, um aumento da demanda (de $D_1$ para $D_2$), em razão do alto crescimento populacional, de 90 milhões de habitantes para 203 milhões de habitantes, entre 1970 e 2022; de outro lado, o investimento em pesquisa, em decorrência da criação da EMBRAPA e da construção do ambiente institucional inovador, deslocou a curva de oferta para a direita (de $S_1$ para $S_2$) mais do que o crescimento da demanda, o que resultou em uma queda dos preços de alimentos no tempo.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Quando tanto a demanda quanto a oferta se deslocam para a direita, a quantidade de equilíbrio aumenta inequivocamente ($q_1 \\to q_2$), e o efeito sobre o preço depende da magnitude relativa dos deslocamentos. Como o gráfico mostra um deslocamento da oferta ($S_1 \\to S_2$) maior que o da demanda ($D_1 \\to D_2$), o preço de equilíbrio cai ($p_1 \\to p_2$), exatamente como descrito no item.",
+      "option_analysis": {
+        "C": "Correta: o deslocamento dominante da oferta sobre a demanda reduz o preço ($p_2 < p_1$) e expande a quantidade ($q_2 > q_1$), refletindo os ganhos de produtividade agropecuária.",
+        "E": "Incorreta: a leitura do gráfico e do texto confirma queda de preço ($p_1 \\to p_2$) com expansão da quantidade ($q_1 \\to q_2$)."
+      },
+      "references": [
+        "Mankiw — Introdução à Economia",
+        "Vieira Filho (2022) — Modernização da Agricultura no Brasil"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "equilibrio-de-mercado",
+      "estatica-comparativa",
+      "oferta-e-demanda"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0049",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 49,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Fronteira de possibilidades de produção e custo de oportunidade",
+    "difficulty": "facil",
+    "context_text": "Com base na curva ou fronteira de possibilidades de produção em uma economia de dois produtos (alimento e vestuário), representada no gráfico precedente, julgue os próximos itens.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_49_50_fpp.png",
+        "alt": "Fronteira de possibilidades de produção (alimento no eixo vertical e vestuário no eixo horizontal) com ponto a fora da curva, pontos b e e sobre a curva, e pontos c e d internos à curva.",
+        "caption": "Fronteira de possibilidades de produção — Prova BCB 2024 (Cebraspe), itens 49 e 50"
+      }
+    ],
+    "statement": "O que explica o deslocamento do ponto $b$ para o ponto $e$ é o custo de oportunidade de se produzir mais vestuário em detrimento de alimentos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Os pontos $b$ e $e$ situam-se ambos sobre a Fronteira de Possibilidades de Produção (FPP), representando alocações eficientes com pleno emprego dos recursos. Deslocar-se ao longo da curva de $b = (x_1, y_1)$ para $e = (x_2, y_2)$ exige abdicar de $y_1 - y_2$ unidades de alimentos para produzir $x_2 - x_1$ unidades adicionais de vestuário — justamente a definição de custo de oportunidade.",
+      "option_analysis": {
+        "C": "Correta: movimentos ao longo da própria FPP refletem trade-offs produtivos (custo de oportunidade entre bens).",
+        "E": "Incorreta: como não há recursos ociosos em $b$ nem em $e$, ampliar vestuário obriga a reduzir alimentos."
+      },
+      "references": [
+        "Mankiw — Introdução à Economia, Cap. 2"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "custo-de-oportunidade",
+      "eficiencia-produtiva",
+      "fpp"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0050",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 50,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Fronteira de possibilidades de produção e eficiência",
+    "difficulty": "facil",
+    "context_text": "Com base na curva ou fronteira de possibilidades de produção em uma economia de dois produtos (alimento e vestuário), representada no gráfico precedente, julgue os próximos itens.",
+    "images": [
+      {
+        "path": "assets/bcb-2024/cb1_49_50_fpp.png",
+        "alt": "Fronteira de possibilidades de produção (alimento no eixo vertical e vestuário no eixo horizontal) com ponto a fora da curva, pontos b e e sobre a curva, e pontos c e d internos à curva.",
+        "caption": "Fronteira de possibilidades de produção — Prova BCB 2024 (Cebraspe), itens 49 e 50"
+      }
+    ],
+    "statement": "O deslocamento do ponto $c$ para o ponto $b$ é explicado pelo avanço tecnológico.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O ponto $c$ encontra-se no **interior** da FPP (ineficiência produtiva ou subutilização de recursos), enquanto $b$ está **sobre** a curva (uso eficiente da mesma tecnologia e dotação de fatores). Sair de $c$ para $b$ representa eliminação de ineficiência / redução de desemprego de recursos — e não avanço tecnológico, que deslocaria a própria FPP para fora (tornando alcançáveis pontos como $a$).",
+      "option_analysis": {
+        "C": "Incorreta: avanços tecnológicos expandem a própria fronteira de possibilidades de produção, não sendo necessários para atingir um ponto já viável como $b$.",
+        "E": "Correta: ir de um ponto interno ($c$) para a fronteira ($b$) decorre de melhor alocação ou pleno emprego dos fatores já disponíveis."
+      },
+      "references": [
+        "Mankiw — Introdução à Economia, Cap. 2"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24_visual",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:58:24Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "eficiencia-produtiva",
+      "fpp",
+      "tecnologia"
     ]
   }
 ]
