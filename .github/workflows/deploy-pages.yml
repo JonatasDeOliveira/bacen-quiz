@@ -21,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      exists: ${{ steps.check_app.outputs.exists }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -69,7 +71,8 @@ jobs:
 
   deploy:
     needs: build
-    if: needs.build.result == 'success' && hashFiles('apps/web/package.json') != ''
+    # hashFiles() não é permitido em `if` de job; usamos a saída do job de build.
+    if: needs.build.outputs.exists == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
