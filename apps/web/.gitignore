@@ -1,0 +1,18 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Dataset copiado por scripts/sync-data.mjs (o CI também copia)
+public/data/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

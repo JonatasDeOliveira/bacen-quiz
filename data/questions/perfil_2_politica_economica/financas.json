@@ -91,10 +91,10 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "O Tesouro IPCA+ (NTN-B ou NTN-B Principal) é um título híbrido cuja remuneração combina uma parcela pós-fixada, atrelada à variação do IPCA (índice oficial de inflação medido pelo IBGE), e uma taxa real prefixada definida no momento da compra. Na matemática financeira exata (equação de Fisher), a composição é multiplicativa: (1 + i) = (1 + r_real) × (1 + π_IPCA), mas em descrições conceituais e institucionais do Tesouro Direto costuma-se expressar que o rendimento corresponde à taxa prefixada somada à variação do IPCA (validando a assertiva como Certa segundo o gabarito definitivo).",
+      "summary": "O Tesouro IPCA+ (NTN-B ou NTN-B Principal) é um título híbrido cuja remuneração combina uma parcela pós-fixada, atrelada à variação do IPCA (índice oficial de inflação medido pelo IBGE), e uma taxa real prefixada definida no momento da compra. Na matemática financeira exata (equação de Fisher), a composição é multiplicativa: $(1 + i) = (1 + r_{\\text{real}}) \\times (1 + \\pi_{\\text{IPCA}})$, mas em descrições conceituais e institucionais do Tesouro Direto costuma-se expressar que o rendimento corresponde à taxa prefixada somada à variação do IPCA (validando a assertiva como Certa segundo o gabarito definitivo).",
       "option_analysis": {
         "C": "Correta. O Tesouro IPCA+ entrega remuneração composta por juros reais prefixados acrescidos da variação do IPCA no período (garantindo proteção do poder de compra quando mantido até o vencimento).",
-        "E": "Incorreta. Ainda que a composição matemática rigorosa seja multiplicativa pela fórmula de Fisher (1 + r)(1 + π) − 1, a banca adotou a formulação usual do Tesouro Direto (taxa prefixada + IPCA) para classificar o item como Certo."
+        "E": "Incorreta. Ainda que a composição matemática rigorosa seja multiplicativa pela fórmula de Fisher $(1 + r)(1 + \\pi) - 1$, a banca adotou a formulação usual do Tesouro Direto (taxa prefixada + IPCA) para classificar o item como Certo."
       },
       "references": [
         "Tesouro Nacional — Características do Tesouro IPCA+ (NTN-B e NTN-B Principal).",
@@ -207,7 +207,7 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "A assertiva atribui à APT a definição clássica do CAPM (Capital Asset Pricing Model). O CAPM é o modelo de fator único que estabelece uma relação linear entre o risco sistemático de um ativo (medido pelo beta β_i em relação à carteira de mercado) e seu retorno esperado: E[R_i] = R_f + β_i·(E[R_m] − R_f). Já a APT (Arbitrage Pricing Theory, proposta por Stephen Ross em 1976) fundamenta-se na ausência de arbitragem e descreve o retorno esperado como função linear de múltiplos fatores sistemáticos de risco: E[R_i] = R_f + Σ_k β_{ik}·λ_k, sem exigir o conceito único de carteira de mercado eficiente de média-variância.",
+      "summary": "A assertiva atribui à APT a definição clássica do CAPM (Capital Asset Pricing Model). O CAPM é o modelo de fator único que estabelece uma relação linear entre o risco sistemático de um ativo (medido pelo beta $\\beta_i$ em relação à carteira de mercado) e seu retorno esperado: $E[R_i] = R_f + \\beta_i (E[R_m] - R_f)$. Já a APT (Arbitrage Pricing Theory, proposta por Stephen Ross em 1976) fundamenta-se na ausência de arbitragem e descreve o retorno esperado como função linear de múltiplos fatores sistemáticos de risco: $E[R_i] = R_f + \\sum_k \\beta_{ik} \\lambda_k$, sem exigir o conceito único de carteira de mercado eficiente de média-variância.",
       "option_analysis": {
         "C": "Incorreta. A descrição apresentada refere-se ao CAPM (relação linear com um único risco sistemático de mercado), e não à estrutura multifatorial baseada em ausência de arbitragem da APT.",
         "E": "Correta. O enunciado troca o conceito de CAPM pelo de APT. Embora ambos usem linearidade em relação ao risco sistemático, a formulação singular ('o risco sistemático') típica de equilíbrio com carteira de mercado define o CAPM."
@@ -266,7 +266,7 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "Uma das principais vantagens da APT sobre o CAPM tradicional é sua estrutura multifatorial e menor rigidez de hipóteses. Enquanto o CAPM explica o retorno esperado exclusivamente pela sensibilidade ao retorno da carteira de mercado (β único), a APT admite k fatores de risco sistemáticos (tais como surpresas na inflação, variações nas taxas de juros, crescimento do PIB, risco de crédito e câmbio), cada um com seu próprio prêmio de risco (λ_k) e sensibilidade (β_{ik}), oferecendo maior flexibilidade analítica em mercados complexos.",
+      "summary": "Uma das principais vantagens da APT sobre o CAPM tradicional é sua estrutura multifatorial e menor rigidez de hipóteses. Enquanto o CAPM explica o retorno esperado exclusivamente pela sensibilidade ao retorno da carteira de mercado ($\\beta$ único), a APT admite $k$ fatores de risco sistemáticos (tais como surpresas na inflação, variações nas taxas de juros, crescimento do PIB, risco de crédito e câmbio), cada um com seu próprio prêmio de risco ($\\lambda_k$) e sensibilidade ($\\beta_{ik}$), oferecendo maior flexibilidade analítica em mercados complexos.",
       "option_analysis": {
         "C": "Correta. A APT é de fato mais flexível que o CAPM por permitir múltiplos fatores de risco e não depender de hipóteses tão restritivas quanto utilidade quadrática ou identificação da carteira de mercado teórica.",
         "E": "Incorreta. A assertiva descreve corretamente a principal vantagem conceitual da APT frente ao CAPM de fator único."
@@ -382,7 +382,7 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "A assertiva inverte a relação prevista pela Teoria das Expectativas puras para a Estrutura a Termo das Taxas de Juros (ETTJ). Segundo essa teoria, a taxa longa corresponde aproximadamente à média geométrica (ou aritmética) das taxas curtas atuais e esperadas para o futuro: (1 + y_n)^n = (1 + y_1)(1 + E[y_{1,t+1}])⋯(1 + E[y_{1,t+n−1}]). Portanto: se o mercado espera que as taxas de juros futuras AUMENTEM, as taxas longas superam as curtas e a curva é ASCENDENTE (inclinada positivamente); se espera que DIMINUAM, as taxas longas ficam abaixo das curtas e a curva é DESCENDENTE (invertida).",
+      "summary": "A assertiva inverte a relação prevista pela Teoria das Expectativas puras para a Estrutura a Termo das Taxas de Juros (ETTJ). Segundo essa teoria, a taxa longa corresponde aproximadamente à média geométrica (ou aritmética) das taxas curtas atuais e esperadas para o futuro: $(1 + y_n)^n = (1 + y_1)(1 + E[y_{1,t+1}]) \\cdots (1 + E[y_{1,t+n-1}])$. Portanto: se o mercado espera que as taxas de juros futuras AUMENTEM, as taxas longas superam as curtas e a curva é ASCENDENTE (inclinada positivamente); se espera que DIMINUAM, as taxas longas ficam abaixo das curtas e a curva é DESCENDENTE (invertida).",
       "option_analysis": {
         "C": "Incorreta. A expectativa de alta dos juros futuros gera curva ascendente (e não descendente), e a expectativa de queda gera curva descendente (e não ascendente).",
         "E": "Correta. O item inverteu diretamente a inclinação da curva prevista pela teoria das expectativas."

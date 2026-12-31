@@ -33,10 +33,10 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "Se X₁, …, Xₙ formam uma amostra aleatória simples de uma população normal padrão N(0, 1), temos μ = 0 e σ² = 1. A variância amostral Sₙ² = [1/(n−1)]·Σ(Xᵢ − X̄)² satisfaz (n−1)Sₙ² ~ χ²_{n−1}, que tem a mesma distribuição da soma de n−1 variáveis independentes Z₁², …, Z_{n−1}² com Zⱼ ~ N(0, 1) e E[Zⱼ²] = 1 (também podendo ser escrita como Sₙ² = [n/(n−1)]·([1/n]ΣXᵢ² − X̄²)). Pela Lei Fraca dos Grandes Números (LFGN), como E[Xᵢ²] = 1 e E[Xᵢ] = 0 são finitos, temos [1/n]ΣXᵢ² →ᵖ 1 e X̄ →ᵖ 0; logo, pelo teorema do mapeamento contínuo/Slutsky (e já que n/(n−1) → 1), Sₙ² converge em probabilidade para σ² = 1 quando n → +∞. (A conclusão vale igualmente se Sₙ² usar denominador n.)",
+      "summary": "Se $X_1, \\ldots, X_n$ formam uma amostra aleatória simples de uma população normal padrão N(0, 1), temos $\\mu = 0$ e $\\sigma^2 = 1$. A variância amostral $S_n^2 = \\frac{1}{n-1} \\sum (X_i - \\bar{X})^2$ satisfaz $(n-1) S_n^2 \\sim \\chi^2_{n-1}$, que tem a mesma distribuição da soma de $n-1$ variáveis independentes $Z_1^2, \\ldots, Z_{n-1}^2$ com $Z_j \\sim N(0, 1)$ e $E[Z_j^2] = 1$ (também podendo ser escrita como $S_n^2 = \\frac{n}{n-1} \\left( \\frac{1}{n} \\sum X_i^2 - \\bar{X}^2 \\right)$). Pela Lei Fraca dos Grandes Números (LFGN), como $E[X_i^2] = 1$ e $E[X_i] = 0$ são finitos, temos $\\frac{1}{n} \\sum X_i^2 \\xrightarrow{p} 1$ e $\\bar{X} \\xrightarrow{p} 0$; logo, pelo teorema do mapeamento contínuo/Slutsky (e já que $n/(n-1) \\to 1$), $S_n^2$ converge em probabilidade para $\\sigma^2 = 1$ quando $n \\to +\\infty$. (A conclusão vale igualmente se $S_n^2$ usar denominador $n$.)",
       "option_analysis": {
-        "C": "Correta. Pela LFGN (combinada à continuidade/Slutsky), Sₙ² é um estimador consistente de σ², convergindo em probabilidade para 1 na população N(0, 1) à medida que n → +∞.",
-        "E": "Incorreta. A variância amostral de uma população normal padrão efetivamente converge em probabilidade para a variância populacional σ² = 1."
+        "C": "Correta. Pela LFGN (combinada à continuidade/Slutsky), $S_n^2$ é um estimador consistente de $\\sigma^2$, convergindo em probabilidade para 1 na população N(0, 1) à medida que $n \\to +\\infty$.",
+        "E": "Incorreta. A variância amostral de uma população normal padrão efetivamente converge em probabilidade para a variância populacional $\\sigma^2 = 1$."
       },
       "references": [
         "Casella, G., Berger, R. L. Statistical Inference (Lei dos Grandes Números e propriedades de Sₙ²).",
@@ -672,7 +672,7 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "A característica definidora de uma cadeia de Markov (de primeira ordem) é a propriedade de falta de memória (propriedade de Markov): dado o estado presente, o estado futuro é condicionalmente independente de toda a trajetória passada. Formalmente: P(X_{t+1} = j | Xₜ = i, X_{t−1} = i_{t−1}, …, X₀ = i₀) = P(X_{t+1} = j | Xₜ = i). Portanto, a probabilidade de transição depende apenas do estado atual, e não da sequência completa de eventos anteriores.",
+      "summary": "A característica definidora de uma cadeia de Markov (de primeira ordem) é a propriedade de falta de memória (propriedade de Markov): dado o estado presente, o estado futuro é condicionalmente independente de toda a trajetória passada. Formalmente: $P(X_{t+1} = j \\mid X_t = i, X_{t-1} = i_{t-1}, \\ldots, X_0 = i_0) = P(X_{t+1} = j \\mid X_t = i)$. Portanto, a probabilidade de transição depende apenas do estado atual, e não da sequência completa de eventos anteriores.",
       "option_analysis": {
         "C": "Incorreta. Se a transição dependesse de toda a história anterior, o processo não satisfaria a propriedade markoviana de falta de memória.",
         "E": "Correta. Em uma cadeia de Markov, a transição para o próximo estado depende exclusivamente do estado presente, ignorando a sequência completa de estados passados."

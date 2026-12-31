@@ -892,9 +892,9 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "A assertiva está correta. A Renda Nacional (RN) equivale ao Produto Nacional Líquido a custo de fatores (PNL_cf). Partindo do PIB a preços de mercado ($ 250): (1) PNB_pm = PIB_pm + rendas recebidas do exterior − rendas enviadas ao exterior = 250 + 35 − 60 = $ 225; (2) PNL_pm = PNB_pm − depreciação = 225 − 30 = $ 195; (3) RN = PNL_cf = PNL_pm − impostos indiretos + subsídios = 195 − 80 + 20 = $ 135.",
+      "summary": "A assertiva está correta. A Renda Nacional (RN) equivale ao Produto Nacional Líquido a custo de fatores ($\\text{PNL}_{\\text{cf}}$). Partindo do PIB a preços de mercado (\\$ 250): (1) $\\text{PNB}_{\\text{pm}} = \\text{PIB}_{\\text{pm}}$ + rendas recebidas do exterior − rendas enviadas ao exterior = 250 + 35 − 60 = \\$ 225; (2) $\\text{PNL}_{\\text{pm}} = \\text{PNB}_{\\text{pm}}$ − depreciação = 225 − 30 = \\$ 195; (3) $\\text{RN} = \\text{PNL}_{\\text{cf}} = \\text{PNL}_{\\text{pm}}$ − impostos indiretos + subsídios = 195 − 80 + 20 = \\$ 135.",
       "option_analysis": {
-        "C": "Correto. O cálculo exato é: RN = 250 + 35 − 60 − 30 − 80 + 20 = $ 135.",
+        "C": "Correto. O cálculo exato é: RN = 250 + 35 − 60 − 30 − 80 + 20 = \\$ 135.",
         "E": "Incorreto. Qualquer valor divergente decorre de erro de sinal na renda líquida enviada ao exterior, na depreciação ou nos impostos indiretos líquidos de subsídios."
       },
       "references": [
@@ -950,10 +950,10 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "A assertiva está errada. O Produto Nacional Bruto a preços de mercado (PNB_pm) é obtido somando ao PIB_pm a renda recebida do exterior pelos residentes/firmas domésticas ($ 35) e subtraindo a renda enviada ao exterior pelos não residentes/firmas estrangeiras ($ 60). Assim: PNB_pm = 250 + 35 − 60 = $ 225, e não $ 190. O valor $ 190 corresponderia ao erro de subtrair apenas a renda enviada (250 − 60 = 190) ignorando a renda recebida do exterior.",
+      "summary": "A assertiva está errada. O Produto Nacional Bruto a preços de mercado ($\\text{PNB}_{\\text{pm}}$) é obtido somando ao $\\text{PIB}_{\\text{pm}}$ a renda recebida do exterior pelos residentes/firmas domésticas (\\$ 35) e subtraindo a renda enviada ao exterior pelos não residentes/firmas estrangeiras (\\$ 60). Assim: $\\text{PNB}_{\\text{pm}}$ = 250 + 35 − 60 = \\$ 225, e não \\$ 190. O valor \\$ 190 corresponderia ao erro de subtrair apenas a renda enviada (250 − 60 = 190) ignorando a renda recebida do exterior.",
       "option_analysis": {
-        "C": "Incorreto. Desconsiderar os $ 35 de rendas recebidas do exterior leva erroneamente a $ 190.",
-        "E": "Correto. Como Renda Líquida Recebida do Exterior = 35 − 60 = -$ 25, tem-se PNB_pm = 250 − 25 = $ 225."
+        "C": "Incorreto. Desconsiderar os \\$ 35 de rendas recebidas do exterior leva erroneamente a \\$ 190.",
+        "E": "Correto. Como Renda Líquida Recebida do Exterior = 35 − 60 = -\\$ 25, tem-se $\\text{PNB}_{\\text{pm}}$ = 250 − 25 = \\$ 225."
       },
       "references": [
         "Mankiw, N. G. Macroeconomia — PIB vs. PNB.",
@@ -1052,7 +1052,7 @@
     "subject": "Macroeconomia",
     "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
     "difficulty": "facil",
-    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = $1 | bens industriais = $3 | serviços = $10\n- 2022: alimentos = $2 | bens industriais = $6 | serviços = $20\n- 2023: alimentos = $3 | bens industriais = $6 | serviços = $25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
+    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = \\$1 | bens industriais = \\$3 | serviços = \\$10\n- 2022: alimentos = \\$2 | bens industriais = \\$6 | serviços = \\$20\n- 2023: alimentos = \\$3 | bens industriais = \\$6 | serviços = \\$25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
     "statement": "No país A, a taxa de inflação entre 2022 e 2023 foi de 25%.",
     "options": [
       {
@@ -1110,7 +1110,7 @@
     "subject": "Macroeconomia",
     "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
     "difficulty": "facil",
-    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = $1 | bens industriais = $3 | serviços = $10\n- 2022: alimentos = $2 | bens industriais = $6 | serviços = $20\n- 2023: alimentos = $3 | bens industriais = $6 | serviços = $25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
+    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = \\$1 | bens industriais = \\$3 | serviços = \\$10\n- 2022: alimentos = \\$2 | bens industriais = \\$6 | serviços = \\$20\n- 2023: alimentos = \\$3 | bens industriais = \\$6 | serviços = \\$25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
     "statement": "O índice percentual de preços de 2021, usando-se 2022 como base, seria igual a 50.",
     "options": [
       {

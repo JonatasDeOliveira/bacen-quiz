@@ -193,7 +193,7 @@ bacen-quiz/
 ├── docs/
 │   └── DESIGN.md                    # Este documento de design
 ├── apps/
-│   └── web/                         # SPA React + TypeScript + Vite + Tailwind
+│   └── web/                         # SPA React + TypeScript + Vite (CSS puro)
 │       ├── src/
 │       │   ├── components/          # QuizCard, ExplanationPanel, ProfileSelector, Stats...
 │       │   ├── hooks/               # useQuizSession, useProgressStorage, useGitHubSync
@@ -385,8 +385,8 @@ O aplicativo deve funcionar com excelente usabilidade tanto em **celulares** qua
 
 | Camada | Tecnologia Escolhida | Justificativa |
 | :--- | :--- | :--- |
-| **Frontend (SPA)** | React 19 + TypeScript + Vite + Tailwind CSS | Build estático rápido, tipagem estrita alinhada ao JSON Schema, UI responsiva (desktop e mobile). |
-| **Renderização Técnica** | `katex` (fórmulas) + syntax highlighting (código) + `lucide-react` | Suporte nativo a equações econômicas/estatísticas e snippets de SQL/Python/Segurança. |
+| **Frontend (SPA)** | React 19 + TypeScript + Vite + CSS puro (design tokens em variáveis CSS, tema claro/escuro automático) | Build estático rápido, tipagem estrita alinhada ao JSON Schema, UI responsiva mobile-first sem dependência de framework CSS. Roteamento por hash (compatível com GitHub Pages). |
+| **Renderização Técnica** | `react-markdown` + `remark-math`/`rehype-katex` (fórmulas) + `rehype-highlight` (código) + `lucide-react` | Suporte nativo a equações econômicas/estatísticas e snippets de SQL/Python/Segurança. |
 | **Pipeline de Scraping & IA** | Python 3.12 + `google-genai` (Gemini API) + `pymupdf` / `pdfplumber` + `pydantic` + `jsonschema` | Extração confiável de PDFs de bancas brasileiras, validação rigorosa de dados e pipeline de agentes reutilizável via Gemini API. |
 | **Hospedagem** | **GitHub Pages** | Gratuito, HTTPS nativo, alta disponibilidade e integração direta com o repositório. |
 | **CI/CD** | **GitHub Actions** | Valida automaticamente cada arquivo JSON contra `question.schema.json` (bloqueando gabarito inválido ou explicação ausente) e faz build/deploy automático no Pages. |
@@ -395,23 +395,23 @@ O aplicativo deve funcionar com excelente usabilidade tanto em **celulares** qua
 
 ## 10. Plano de Implementação em Fases (Roadmap)
 
-1. **Fase 1 — Fundação & Edital Verticalizado**
+1. **Fase 1 — Fundação & Edital Verticalizado** ✅ *concluída*
    - Estruturar repositório (`apps/web`, `data/`, `pipeline/`, `schemas/`).
    - Criar `schemas/question.schema.json` e o arquivo completo `data/edital/syllabus_2026.json` a partir do Edital nº 01/2026 (Módulo I + 4 perfis do Módulo II).
    - Configurar GitHub Actions para validação de schema e deploy no GitHub Pages.
-2. **Fase 2 — Scraping de Provas Anteriores + Agente Explicador**
+2. **Fase 2 — Scraping de Provas Anteriores + Agente Explicador** ✅ *concluída (BCB 2024; provas 2013 e 2009/2010 ficam para a Fase 5)*
    - Implementar scraper/parser para provas e gabaritos definitivos anteriores do BACEN (priorizando **BACEN 2024 Cebraspe**, **BACEN 2013 Cebraspe** e **BACEN 2009/2010 Cesgranrio**).
    - Executar o Agente Explicador + checagem de consistência com gabarito oficial.
    - Popular o dataset com todas as questões anteriores extraídas e explicadas.
-3. **Fase 3 — Agente Especialista BACEN + Subagente Verificador (200 Questões Inéditas)**
+3. **Fase 3 — Agente Especialista BACEN + Subagente Verificador (200 Questões Inéditas)** ✅ *concluída*
    - Implementar o orquestrador compatível com Gemini API (`question_author` FGV A–E + `question_verifier` Blind Solve & Auditoria Cruzada).
    - Gerar e validar o lote inicial de **200 questões inéditas verificadas** (40 Conhecimentos Gerais + **85 para o Perfil 3 — Inteligência de Dados** + 25 para cada um dos perfis 1, 2 e 4).
-4. **Fase 4 — Aplicativo Web (BACEN Quiz) & Deploy**
+4. **Fase 4 — Aplicativo Web (BACEN Quiz) & Deploy** ✅ *concluída — https://jonatasdeoliveira.github.io/bacen-quiz/*
    - Implementar seleção dos 4 perfis, modos de estudo (Treino Livre, Por Disciplina, Simulado 90q, Revisão de Erros), tela de quiz com **explicação obrigatória após toda resposta**, estatísticas e persistência em camadas (`localStorage` + Export/Import + Sync GitHub via Gist Privado e branch `user-data`).
    - Publicar a primeira versão funcional no GitHub Pages.
 5. **Fase 5 — Expansão e Refino**
    - Ampliar continuamente o dataset (novos lotes de questões inéditas verificadas).
-   - Melhorias futuras: repetição espaçada (SRS), modo escuro/claro, atalhos de teclado (1–5 / A–E / Enter) e treino para prova discursiva.
+   - Melhorias futuras: repetição espaçada (SRS), alternância manual de tema (o tema escuro automático e os atalhos A–E / Enter já existem desde a Fase 4) e treino para prova discursiva.
 
 ---
 

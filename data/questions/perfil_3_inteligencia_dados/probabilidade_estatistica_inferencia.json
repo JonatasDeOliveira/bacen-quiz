@@ -353,10 +353,10 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "A assertiva está errada. Conforme a prova oficial (p. 3), trata-se das variáveis contínuas independentes V e W. O coeficiente de variação é CV = σ / μ. Como μ_V = μ_W = 1, temos CV_V = σ_V e CV_W = σ_W. Se CV_V = 2 · CV_W, então σ_V = 2 · σ_W. Elevando ambos os lados ao quadrado para obter a variância (Var = σ²), encontra-se Var(V) = (2σ_W)² = 4 · σ_W² = 4 · Var(W). Logo, a variância de V é o quádruplo (4 vezes), e não o dobro, da variância de W.",
+      "summary": "A assertiva está errada. Conforme a prova oficial (p. 3), trata-se das variáveis contínuas independentes V e W. O coeficiente de variação é $\\text{CV} = \\sigma / \\mu$. Como $\\mu_V = \\mu_W = 1$, temos $\\text{CV}_V = \\sigma_V$ e $\\text{CV}_W = \\sigma_W$. Se $\\text{CV}_V = 2 \\cdot \\text{CV}_W$, então $\\sigma_V = 2 \\cdot \\sigma_W$. Elevando ambos os lados ao quadrado para obter a variância ($\\text{Var} = \\sigma^2$), encontra-se $\\text{Var}(V) = (2\\sigma_W)^2 = 4 \\cdot \\sigma_W^2 = 4 \\cdot \\text{Var}(W)$. Logo, a variância de V é o quádruplo (4 vezes), e não o dobro, da variância de W.",
       "option_analysis": {
-        "C": "Incorreto. O dobro aplica-se ao desvio padrão (σ_V = 2σ_W); ao elevar ao quadrado para obter a variância, o fator dobra novamente e vira 2² = 4.",
-        "E": "Correto. Com médias iguais a 1 e CV_V = 2 · CV_W, tem-se Var(V) = 4 · Var(W)."
+        "C": "Incorreto. O dobro aplica-se ao desvio padrão ($\\sigma_V = 2\\sigma_W$); ao elevar ao quadrado para obter a variância, o fator dobra novamente e vira $2^2 = 4$.",
+        "E": "Correto. Com médias iguais a 1 e $\\text{CV}_V = 2 \\cdot \\text{CV}_W$, tem-se $\\text{Var}(V) = 4 \\cdot \\text{Var}(W)$."
       },
       "references": [
         "Cebraspe BCB 2024 — Prova CB1, p. 3.",
@@ -412,10 +412,10 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V é uma variável aleatória contínua tal que P(V > 0) = 0,3. Pelo complementar, P(V ≤ 0) = 1 - P(V > 0) = 0,7. O primeiro quartil Q₁ é o valor tal que F_V(Q₁) = P(V ≤ Q₁) = 0,25. Como a função de distribuição acumulada F_V é não decrescente e F_V(Q₁) = 0,25 < 0,70 = F_V(0), conclui-se obrigatoriamente que Q₁ < 0.",
+      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V é uma variável aleatória contínua tal que $P(V > 0) = 0{,}3$. Pelo complementar, $P(V \\le 0) = 1 - P(V > 0) = 0{,}7$. O primeiro quartil $Q_1$ é o valor tal que $F_V(Q_1) = P(V \\le Q_1) = 0{,}25$. Como a função de distribuição acumulada $F_V$ é não decrescente e $F_V(Q_1) = 0{,}25 < 0{,}70 = F_V(0)$, conclui-se obrigatoriamente que $Q_1 < 0$.",
       "option_analysis": {
-        "C": "Correto. Como 70% da probabilidade de V está concentrada em valores menores ou iguais a zero, o ponto que acumula os primeiros 25% (Q₁) situa-se necessariamente abaixo de zero.",
-        "E": "Incorreto. Se Q₁ fosse ≥ 0, teríamos P(V ≤ 0) ≤ 0,25, contradizendo o dado de que P(V ≤ 0) = 0,70."
+        "C": "Correto. Como 70% da probabilidade de V está concentrada em valores menores ou iguais a zero, o ponto que acumula os primeiros 25% ($Q_1$) situa-se necessariamente abaixo de zero.",
+        "E": "Incorreto. Se $Q_1$ fosse $\\ge 0$, teríamos $P(V \\le 0) \\le 0{,}25$, contradizendo o dado de que $P(V \\le 0) = 0{,}70$."
       },
       "references": [
         "Cebraspe BCB 2024 — Prova CB1, p. 3.",
@@ -471,10 +471,10 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V e W são variáveis independentes, logo Cov(V, W) = 0. Para a diferença V − W, vale a propriedade Var(V − W) = Var(V) + (-1)² · Var(W) − 2 · Cov(V, W) = Var(V) + Var(W). Mesmo na subtração, as variâncias se somam! Com σ_V = 3 e σ_W = 4, temos Var(V − W) = 3² + 4² = 9 + 16 = 25. Extraindo a raiz quadrada, o desvio padrão de V − W é √25 = 5.",
+      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V e W são variáveis independentes, logo $\\text{Cov}(V, W) = 0$. Para a diferença $V - W$, vale a propriedade $\\text{Var}(V - W) = \\text{Var}(V) + (-1)^2 \\cdot \\text{Var}(W) - 2 \\cdot \\text{Cov}(V, W) = \\text{Var}(V) + \\text{Var}(W)$. Mesmo na subtração, as variâncias se somam! Com $\\sigma_V = 3$ e $\\sigma_W = 4$, temos $\\text{Var}(V - W) = 3^2 + 4^2 = 9 + 16 = 25$. Extraindo a raiz quadrada, o desvio padrão de $V - W$ é $\\sqrt{25} = 5$.",
       "option_analysis": {
-        "C": "Correto. Var(V − W) = 3² + 4² = 25, resultando em desvio padrão igual a √25 = 5 (triângulo pitagórico 3-4-5).",
-        "E": "Incorreto. Erro clássico seria subtrair variâncias ou desvios padrão; como (-1)² = +1 e Cov(V, W) = 0, as variâncias devem ser somadas."
+        "C": "Correto. $\\text{Var}(V - W) = 3^2 + 4^2 = 25$, resultando em desvio padrão igual a $\\sqrt{25} = 5$ (triângulo pitagórico 3-4-5).",
+        "E": "Incorreto. Erro clássico seria subtrair variâncias ou desvios padrão; como $(-1)^2 = +1$ e $\\text{Cov}(V, W) = 0$, as variâncias devem ser somadas."
       },
       "references": [
         "Cebraspe BCB 2024 — Prova CB1, p. 3.",
@@ -1309,7 +1309,7 @@
     "subject": "Probabilidade, Estatística, Econometria e Inferência",
     "topic": "Inferência causal: Regressão Descontínua (RDD) e Propensity Score Matching (PSM)",
     "difficulty": "medio",
-    "context_text": "Uma norma prudencial passa a exigir controles adicionais de liquidez apenas para instituições financeiras cujo ativo total ($R_i$, *running variable*) ultrapasse o limiar regulatório de $c = \\text{R\\$ } 10\\text{ bilhões}$. Uma equipe de avaliação de impacto avalia o uso de **Regressão Descontínua (RDD)** ao redor de $c$, contrastando-o com **Propensity Score Matching (PSM)**.",
+    "context_text": "Uma norma prudencial passa a exigir controles adicionais de liquidez apenas para instituições financeiras cujo ativo total ($R_i$, *running variable*) ultrapasse o limiar regulatório de $c =$ R\\$ 10 bilhões. Uma equipe de avaliação de impacto avalia o uso de **Regressão Descontínua (RDD)** ao redor de $c$, contrastando-o com **Propensity Score Matching (PSM)**.",
     "statement": "Acerca das hipóteses de identificação e da interpretação dos estimadores no RDD e no PSM, assinale a afirmativa correta.",
     "options": [
       {

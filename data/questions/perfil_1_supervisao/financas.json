@@ -323,7 +323,7 @@
     ],
     "correct_answer": "E",
     "explanation": {
-      "summary": "O enunciado inverte exatamente os conceitos de duration e convexidade. A duration (de Macaulay, expressa em anos, representa o prazo médio ponderado dos fluxos de caixa; e a duration modificada, D_mod = D_Mac / (1 + y), mede a sensibilidade linear de primeira ordem do preço do título às variações na taxa de juros: ΔP/P ≈ −D_mod·Δy). Já a convexidade é a medida de segunda ordem (curvatura) da relação preço-taxa: ela captura justamente como a própria duration (inclinação) se altera quando as taxas de juros variam, permitindo refinar a aproximação por série de Taylor: ΔP/P ≈ −D_mod·Δy + ½·Convexidade·(Δy)².",
+      "summary": "O enunciado inverte exatamente os conceitos de duration e convexidade. A duration (de Macaulay, expressa em anos, representa o prazo médio ponderado dos fluxos de caixa; e a duration modificada, $D_{\\text{mod}} = \\frac{D_{\\text{Mac}}}{1 + y}$, mede a sensibilidade linear de primeira ordem do preço do título às variações na taxa de juros: $\\Delta P/P \\approx -D_{\\text{mod}} \\cdot \\Delta y$). Já a convexidade é a medida de segunda ordem (curvatura) da relação preço-taxa: ela captura justamente como a própria duration (inclinação) se altera quando as taxas de juros variam, permitindo refinar a aproximação por série de Taylor: $\\Delta P/P \\approx -D_{\\text{mod}} \\cdot \\Delta y + \\frac{1}{2} \\cdot \\text{Convexidade} \\cdot (\\Delta y)^2$.",
       "option_analysis": {
         "C": "Incorreta. A convexidade não é expressa em anos nem substitui a duration na definição de prazo médio ponderado / sensibilidade de primeira ordem.",
         "E": "Correta. Houve inversão direta entre as definições de duration (1ª ordem / medida em anos na formulação de Macaulay) e convexidade (2ª ordem / variação da duration frente a mudanças nos juros)."
@@ -381,7 +381,7 @@
     ],
     "correct_answer": "C",
     "explanation": {
-      "summary": "O princípio fundamental de precificação de qualquer título de renda fixa consiste em trazer cada fluxo de caixa futuro (cupons periódicos e amortização/principal) a valor presente, descontando-o pela taxa de juros apropriada ao prazo e ao risco do emissor/instrumento — isto é, o custo de oportunidade do capital: P = Σ_{t=1}^T FC_t / (1 + r_t)^t. Quanto maior o risco percebido do título (crédito, liquidez etc.), maior a taxa de desconto exigida e menor o preço presente.",
+      "summary": "O princípio fundamental de precificação de qualquer título de renda fixa consiste em trazer cada fluxo de caixa futuro (cupons periódicos e amortização/principal) a valor presente, descontando-o pela taxa de juros apropriada ao prazo e ao risco do emissor/instrumento — isto é, o custo de oportunidade do capital: $P = \\sum_{t=1}^{T} \\frac{FC_t}{(1 + r_t)^t}$. Quanto maior o risco percebido do título (crédito, liquidez etc.), maior a taxa de desconto exigida e menor o preço presente.",
       "option_analysis": {
         "C": "Correta. O preço justo de um título corresponde exatamente ao valor presente de seus pagamentos futuros descontados ao custo de oportunidade ajustado ao risco.",
         "E": "Incorreta. Descontar os fluxos futuros pela taxa compatível com o risco é a regra basilar de apreçamento em finanças."
