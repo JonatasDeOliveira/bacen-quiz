@@ -495,5 +495,1035 @@
       "independencia",
       "variancia"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0001",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Teorema de Bayes e paradoxo da taxa base",
+    "difficulty": "medio",
+    "context_text": "Um sistema de monitoramento automatizado de fraudes em transações Pix avalia operações em tempo real. Sabe-se que a prevalência real de fraude nessa população é de $1\\%$ ($P(F) = 0{,}01$). O classificador apresenta sensibilidade de $99\\%$ ($P(+ \\mid F) = 0{,}99$) e especificidade de $91\\%$ ($P(- \\mid F^c) = 0{,}91$).",
+    "statement": "Se uma transação aleatória dispara um alerta positivo ($+$) nesse sistema, a probabilidade de que ela seja efetivamente fraudulenta, $P(F \\mid +)$, é igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$90\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$99\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$50\\%$"
+      },
+      {
+        "key": "E",
+        "text": "$19{,}8\\%$"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Pelo Teorema de Bayes:\n$$P(F \\mid +) = \\frac{P(+ \\mid F)P(F)}{P(+ \\mid F)P(F) + P(+ \\mid F^c)P(F^c)}$$\nComo a especificidade é $91\\%$, a taxa de falso positivo é $P(+ \\mid F^c) = 1 - 0{,}91 = 0{,}09$, e $P(F^c) = 0{,}99$. Logo:\n- Numerador: $0{,}99 \\times 0{,}01 = 0{,}0099$.\n- Denominador: $0{,}0099 + 0{,}09 \\times 0{,}99 = 0{,}0099 + 0{,}0891 = 0{,}0990$.\nPortanto, $P(F \\mid +) = \\frac{0{,}0099}{0{,}0990} = 0{,}10 = 10\\%$. Esse é um exemplo clássico da falácia da taxa base: em eventos raros, mesmo um detector de alta sensibilidade gera maioria de falsos positivos.",
+      "option_analysis": {
+        "A": "Correta. Aplicação exata do Teorema de Bayes: $0{,}0099 / (0{,}0099 + 0{,}0891) = 0{,}0099 / 0{,}0990 = 10\\%$.",
+        "B": "Incorreta. Ignora a taxa base e confunde $P(F \\mid +)$ com complemento próximo da taxa de falso positivo ($1 - 0{,}09 = 91\\%$) ou estimativa intuitiva incorreta.",
+        "C": "Incorreta. Confunde o valor preditivo positivo $P(F \\mid +)$ com a sensibilidade $P(+ \\mid F) = 99\\%$.",
+        "D": "Incorreta. Corresponderia ao caso em que a taxa de falso positivo fosse igual à taxa base de $1\\%$ ($0{,}0099/(0{,}0099+0{,}0099)=50\\%$).",
+        "E": "Incorreta. Resulta de erro aritmético ou de dobrar a probabilidade real; em 10.000 transações há 100 fraudes (99 detectadas) e 9.900 legítimas (891 falsos positivos), totalizando $99/990 = 10\\%$, e não $19{,}8\\%$."
+      },
+      "references": [
+        "Bussab, W. O.; Morettin, P. A. — Estatística Básica, 9ª ed. (Saraiva)",
+        "Ross, S. — Probabilidade: Um Curso Moderno com Aplicações (Bookman)"
+      ]
+    },
+    "tags": [
+      "teorema-de-bayes",
+      "probabilidade-condicional",
+      "taxa-base",
+      "deteccao-de-fraudes"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0002",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Distribuições discretas: distribuição Binomial",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de supervisão prudencial seleciona independentemente $n = 5$ cooperativas de crédito para inspeção extraordinária. Estudos históricos indicam que, de forma independente para cada cooperativa sorteada, a probabilidade de ocorrência de desenquadramento operacional relevante é $p = 0{,}20$.",
+    "statement": "Seja $X$ o número de cooperativas com desenquadramento relevante nessa amostra. A probabilidade de se observarem **pelo menos duas** cooperativas desenquadradas, $P(X \\ge 2)$, e a variância $\\mathrm{Var}(X)$ são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}73728$ e $0{,}80$"
+      },
+      {
+        "key": "B",
+        "text": "$0{,}32768$ e $0{,}80$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}20480$ e $1{,}00$"
+      },
+      {
+        "key": "D",
+        "text": "$0{,}26272$ e $0{,}80$"
+      },
+      {
+        "key": "E",
+        "text": "$0{,}40960$ e $1{,}00$"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Como os ensaios são independentes e com probabilidade constante de sucesso, $X \\sim \\mathrm{Binomial}(n=5, p=0{,}20)$. Pelo evento complementar:\n- $P(X = 0) = \\binom{5}{0}(0{,}2)^0(0{,}8)^5 = 0{,}32768$\n- $P(X = 1) = \\binom{5}{1}(0{,}2)^1(0{,}8)^4 = 5 \\times 0{,}2 \\times 0{,}4096 = 0{,}40960$\nLogo, $P(X \\ge 2) = 1 - (0{,}32768 + 0{,}40960) = 1 - 0{,}73728 = 0{,}26272$.\nA variância da Binomial é $\\mathrm{Var}(X) = np(1-p) = 5 \\times 0{,}20 \\times 0{,}80 = 0{,}80$ (enquanto $E[X] = np = 1{,}00$).",
+      "option_analysis": {
+        "A": "Incorreta. $0{,}73728 = P(X = 0) + P(X = 1) = P(X \\le 1)$, que é o complemento do evento solicitado.",
+        "B": "Incorreta. $0{,}32768$ corresponde a $P(X = 0)$ (nenhuma cooperativa desenquadrada), embora a variância esteja correta.",
+        "C": "Incorreta. $0{,}20480 = \\binom{5}{2}(0{,}2)^2(0{,}8)^3$ corresponde apenas a $P(X = 2)$, e $1{,}00$ é a esperança $E[X] = np$, não a variância.",
+        "D": "Correta. $P(X \\ge 2) = 1 - 0{,}32768 - 0{,}40960 = 0{,}26272$ e $\\mathrm{Var}(X) = 5 \\times 0{,}2 \\times 0{,}8 = 0{,}80$.",
+        "E": "Incorreta. $0{,}40960$ corresponde a $P(X = 1)$ (exatamente uma), e $1{,}00$ é $E[X]$ em vez de $\\mathrm{Var}(X)$."
+      },
+      "references": [
+        "Bussab, W. O.; Morettin, P. A. — Estatística Básica, 9ª ed. (Saraiva)",
+        "DeGroot, M. H.; Schervish, M. J. — Probability and Statistics (Pearson)"
+      ]
+    },
+    "tags": [
+      "distribuicao-binomial",
+      "probabilidade-discreta",
+      "variancia",
+      "evento-complementar"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0003",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Processos de Poisson, distribuição Exponencial e falta de memória",
+    "difficulty": "dificil",
+    "context_text": "Os alertas críticos de indisponibilidade reportados ao centro de operações de uma infraestrutura do mercado financeiro chegam segundo um processo homogêneo de Poisson com taxa média de $\\lambda = 4$ alertas por hora. Sabe-se que o último alerta ocorreu exatamente às 10h00 e que nenhum novo alerta foi registrado entre 10h00 e 10h15.",
+    "statement": "Condicionado a essa informação, qual é a probabilidade de que **nenhum** alerta crítico ocorra no intervalo entre 10h15 e 10h45?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2e^{-2}$"
+      },
+      {
+        "key": "B",
+        "text": "$e^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$1 - e^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$e^{-3}$"
+      },
+      {
+        "key": "E",
+        "text": "$e^{-2}$"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Em um processo de Poisson com taxa $\\lambda = 4$ alertas/hora, o tempo $T$ (em horas) entre alertas consecutivos segue distribuição $\\mathrm{Exponencial}(\\lambda = 4)$. Desejamos $P(T > 0{,}75 \\mid T > 0{,}25)$. Pela propriedade de falta de memória da distribuição Exponencial (equivalente à independência dos incrementos no processo de Poisson):\n$$P(T > 0{,}25 + 0{,}50 \\mid T > 0{,}25) = P(T > 0{,}50) = e^{-\\lambda \\cdot 0{,}50} = e^{-4 \\times 0{,}50} = e^{-2} \\approx 0{,}1353.$$",
+      "option_analysis": {
+        "A": "Incorreta. $2e^{-2} = \\frac{2^1 e^{-2}}{1!}$ é a probabilidade de ocorrer exatamente 1 alerta em 30 minutos, e não zero.",
+        "B": "Incorreta. $e^{-1} = e^{-4 \\times 0{,}25}$ corresponde à probabilidade de nenhum alerta em um intervalo de 15 minutos, não de 30 minutos.",
+        "C": "Incorreta. $1 - e^{-2}$ é a probabilidade complementar de ocorrer pelo menos 1 alerta entre 10h15 e 10h45.",
+        "D": "Incorreta. $e^{-3} = e^{-4 \\times 0{,}75}$ seria a probabilidade incondicional $P(T > 0{,}75)$ de nenhum alerta entre 10h00 e 10h45, desconsiderando a condicionalidade em $T > 0{,}25$.",
+        "E": "Correta. Pela falta de memória, $P(T > 0{,}75 \\mid T > 0{,}25) = P(T > 0{,}50) = e^{-2}$."
+      },
+      "references": [
+        "Ross, S. — Probabilidade: Um Curso Moderno com Aplicações (Bookman)",
+        "Magalhães, M. N. — Probabilidade e Variáveis Aleatórias (EDUSP)"
+      ]
+    },
+    "tags": [
+      "processo-de-poisson",
+      "distribuicao-exponencial",
+      "falta-de-memoria",
+      "probabilidade-condicional"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0004",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Distribuição Normal, padronização Z e distribuição da média amostral",
+    "difficulty": "medio",
+    "context_text": "O tempo de liquidação de determinado fluxo de mensagens interbancárias segue distribuição Normal com média $\\mu = 120\\text{ ms}$ e desvio padrão populacional $\\sigma = 20\\text{ ms}$. Uma rotina de auditoria coleta uma amostra aleatória simples (i.i.d.) de $n = 16$ mensagens e calcula a média amostral $\\bar{X}$. Considere os valores da função de distribuição acumulada da Normal padrão $\\Phi(z) = P(Z \\le z)$:\n$\\Phi(0{,}50) = 0{,}6915$; $\\Phi(1{,}00) = 0{,}8413$; $\\Phi(1{,}645) = 0{,}9500$; $\\Phi(2{,}00) = 0{,}9772$.",
+    "statement": "A probabilidade de que a média amostral supere $130\\text{ ms}$, ou seja, $P(\\bar{X} > 130)$, é aproximadamente igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4{,}56\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$15{,}87\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$2{,}28\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$30{,}85\\%$"
+      },
+      {
+        "key": "E",
+        "text": "$5{,}00\\%$"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Como as observações são i.i.d. com distribuição $N(\\mu, \\sigma^2)$, a média amostral segue exatamente:\n$$\\bar{X} \\sim N\\!\\left(\\mu,\\, \\frac{\\sigma^2}{n}\\right) = N\\!\\left(120,\\, \\frac{400}{16}\\right) = N(120,\\, 25).$$\nO erro padrão é $\\sigma_{\\bar{X}} = \\sigma / \\sqrt{n} = 20 / 4 = 5\\text{ ms}$. Padronizando:\n$$Z = \\frac{130 - 120}{5} = 2{,}00 \\implies P(\\bar{X} > 130) = 1 - \\Phi(2{,}00) = 1 - 0{,}9772 = 0{,}0228 = 2{,}28\\%.$$",
+      "option_analysis": {
+        "A": "Incorreta. $4{,}56\\% = 2 \\times 2{,}28\\%$ é a probabilidade bicaudal $P(|\\bar{X} - 120| > 10)$, e não a probabilidade unicaudal $P(\\bar{X} > 130)$.",
+        "B": "Incorreta. $15{,}87\\% = 1 - \\Phi(1{,}00)$ corresponderia a $Z = 1{,}00$, como se o erro padrão fosse $10\\text{ ms}$.",
+        "C": "Correta. $Z = (130 - 120)/(20/\\sqrt{16}) = 2{,}00$ e $P(Z > 2{,}00) = 1 - 0{,}9772 = 2{,}28\\%$.",
+        "D": "Incorreta. $30{,}85\\% = 1 - \\Phi(0{,}50)$ ocorre quando se esquece de dividir o desvio padrão por $\\sqrt{n}$, calculando $(130 - 120)/20 = 0{,}50$.",
+        "E": "Incorreta. $5{,}00\\% = 1 - \\Phi(1{,}645)$ corresponderia a um limite superior de $120 + 1{,}645 \\times 5 = 128{,}225\\text{ ms}$."
+      },
+      "references": [
+        "Bussab, W. O.; Morettin, P. A. — Estatística Básica, 9ª ed. (Saraiva)",
+        "Casella, G.; Berger, R. L. — Inferência Estatística (Cengage)"
+      ]
+    },
+    "tags": [
+      "distribuicao-normal",
+      "padronizacao-z",
+      "media-amostral",
+      "erro-padrao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0005",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Interpretação correta de p-valor e intervalos de confiança",
+    "difficulty": "facil",
+    "context_text": "Uma área de atendimento digital do BCB conduziu um experimento controlado randomizado para avaliar se uma nova interface reduz o tempo médio de resposta de protocolos em comparação à interface atual. Testou-se $H_0: \\mu_{\\text{atual}} - \\mu_{\\text{nova}} = 0$ contra a alternativa bilateral $H_1: \\mu_{\\text{atual}} - \\mu_{\\text{nova}} \\neq 0$, com nível de significância $\\alpha = 0{,}05$. Obteve-se p-valor $= 0{,}03$ e intervalo de confiança de $95\\%$ para a diferença de médias igual a $[0{,}8\\text{ h};\\ 4{,}2\\text{ h}]$.",
+    "statement": "Do ponto de vista da inferência estatística frequentista, assinale a única interpretação tecnicamente correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O intervalo $[0{,}8;\\ 4{,}2]$ significa que $95\\%$ das diferenças individuais entre protocolos da população estão necessariamente compreendidas entre $0{,}8$ e $4{,}2$ horas."
+      },
+      {
+        "key": "B",
+        "text": "O p-valor de $0{,}03$ indica que existe exatamente $3\\%$ de probabilidade de a hipótese nula $H_0$ ser verdadeira após a observação dos dados amostrais."
+      },
+      {
+        "key": "C",
+        "text": "Sob $H_0$ verdadeira, há $3\\%$ de probabilidade de obter estatística ao menos tão extrema; em repetições independentes, $95\\%$ dos intervalos construídos conteriam o parâmetro populacional fixo."
+      },
+      {
+        "key": "D",
+        "text": "Como o p-valor é $0{,}03$, a magnitude prática da redução de tempo é comprovadamente grande e suficiente, por si só, para justificar qualquer custo de implantação."
+      },
+      {
+        "key": "E",
+        "text": "Caso o experimento fosse repetido com novas amostras, o verdadeiro parâmetro populacional fixo oscilaria aleatoriamente, caindo dentro de $[0{,}8;\\ 4{,}2]$ em $95\\%$ das repetições."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na abordagem frequentista, o p-valor é uma probabilidade condicional à hipótese nula ($P(\\text{dados tão ou mais extremos} \\mid H_0)$), e não a probabilidade de $H_0$ ser verdadeira. Da mesma forma, o nível de confiança de $95\\%$ refere-se à taxa de cobertura de longo prazo do procedimento aleatório de construção dos intervalos, sendo o parâmetro populacional considerado uma constante fixa (desconhecida). A significância estatística (p-valor $< 0{,}05$ e zero fora do IC) também não se confunde automaticamente com relevância prática.",
+      "option_analysis": {
+        "A": "Incorreta. O IC é para a diferença de médias (parâmetro populacional), e não um intervalo preditivo ou de dispersão para observações individuais.",
+        "B": "Incorreta. Falácia clássica do p-valor: na estatística frequentista, $H_0$ não recebe probabilidade a posteriori ($P(H_0 \\mid \\text{dados}) \\neq \\text{p-valor}$).",
+        "C": "Correta. Define rigorosamente tanto o p-valor quanto a cobertura frequentista de um intervalo de confiança de $95\\%$.",
+        "D": "Incorreta. Confunde significância estatística com significância prática/econômica; p-valor baixo apenas indica incompatibilidade com $H_0$, não substituindo análise de custo-benefício.",
+        "E": "Incorreta. Na visão frequentista, o parâmetro populacional é fixo e os limites do intervalo amostral é que variam de amostra para amostra."
+      },
+      "references": [
+        "Wasserstein, R. L.; Lazar, N. A. — The ASA Statement on p-Values (The American Statistician, 2016)",
+        "Casella, G.; Berger, R. L. — Inferência Estatística (Cengage)"
+      ]
+    },
+    "tags": [
+      "p-valor",
+      "intervalo-de-confianca",
+      "inferencia-frequentista",
+      "teste-de-hipoteses"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0006",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Testes A/B: erros Tipo I e II, poder estatístico, MDE e peeking",
+    "difficulty": "dificil",
+    "context_text": "Uma equipe de ciência de dados planeja um teste A/B para avaliar um novo formato de alerta preventivo no aplicativo de educação financeira, com alocação equilibrada (50%/50%) entre controle e tratamento. O experimento foi inicialmente dimensionado com nível de significância $\\alpha = 0{,}05$ (bilateral), poder estatístico $1 - \\beta = 0{,}80$ e efeito mínimo detectável ($\\text{MDE} = \\delta$) na taxa de conversão, exigindo $n$ usuários por grupo. A gestão solicita reduzir o $\\text{MDE}$ pela metade ($\\delta/2$) mantendo $\\alpha$, poder e variância inalterados.",
+    "statement": "Considerando a aproximação assintótica usual para o tamanho amostral de testes A/B e as boas práticas de experimentação, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduzir o nível de significância de $\\alpha = 0{,}05$ para $\\alpha = 0{,}01$, mantendo $n$ e $\\delta$ fixos, reduz simultaneamente o erro Tipo I e o erro Tipo II ($\\beta$), elevando o poder estatístico do teste."
+      },
+      {
+        "key": "B",
+        "text": "Reduzir o MDE pela metade exige apenas dobrar o tamanho amostral por grupo ($2n$), e interromper o experimento assim que o p-valor cruzar $0{,}05$ pela primeira vez preserva exatamente a taxa nominal de falso positivo em $\\alpha = 0{,}05$."
+      },
+      {
+        "key": "C",
+        "text": "Se cinco testes A/B independentes forem conduzidos simultaneamente com $\\alpha = 0{,}05$ sob $H_0$ verdadeira em todos eles, a probabilidade de ocorrer ao menos um falso positivo permanece igual a $5\\%$ (em vez de $1 - 0{,}95^5 \\approx 22{,}62\\%$)."
+      },
+      {
+        "key": "D",
+        "text": "Para reduzir o MDE pela metade mantendo $\\alpha$, poder e variância fixos, é necessário aproximadamente **quadruplicar** o tamanho amostral por grupo ($4n$); ademais, realizar verificações interinas repetidas (*peeking*) sem correção sequencial infla a probabilidade real de erro Tipo I acima de $5\\%$."
+      },
+      {
+        "key": "E",
+        "text": "O poder estatístico ($1 - \\beta$) corresponde à probabilidade de não rejeitar $H_0$ quando ela é verdadeira, sendo numericamente independente da variância dos dados e do tamanho real do efeito."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Na fórmula assintótica de dimensionamento para comparação de duas médias/proporções:\n$$n \\approx \\frac{2\\sigma^2(z_{1-\\alpha/2} + z_{1-\\beta})^2}{\\delta^2}.$$\nComo $n$ é inversamente proporcional a $\\delta^2$, dividir $\\delta$ por $2$ multiplica $n$ por $2^2 = 4$. Além disso, olhar o p-valor repetidamente durante a coleta para parar cedo (peeking) sem métodos sequenciais (como *alpha spending*) aumenta fortemente a taxa efetiva de erro Tipo I.",
+      "option_analysis": {
+        "A": "Incorreta. Mantidos $n$, $\\sigma^2$ e $\\delta$ fixos, tornar $\\alpha$ mais rígido (de $0{,}05$ para $0{,}01$) reduz o erro Tipo I, porém **aumenta** o erro Tipo II ($\\beta$) e **reduz** o poder ($1 - \\beta$).",
+        "B": "Incorreta. A relação é quadrática ($4n$), não linear ($2n$), e o *optional stopping* (peeking ingênuo) viola a calibração de $\\alpha = 0{,}05$.",
+        "C": "Incorreta. A probabilidade de pelo menos um falso positivo em 5 testes independentes sob $H_0$ é exatamente $1 - (1 - 0{,}05)^5 = 1 - 0{,}95^5 \\approx 22{,}62\\%$ (problema de comparações múltiplas).",
+        "D": "Correta. Demonstra a relação quadrática $n \\propto 1/\\delta^2$ ($\\delta/2 \\implies 4n$) e o efeito clássico do *peeking* sobre a inflação do erro Tipo I.",
+        "E": "Incorreta. $1 - \\beta$ é a probabilidade de **rejeitar** $H_0$ quando ela é falsa (sob $H_1$), e depende diretamente de $\\delta$, $\\sigma^2$, $n$ e $\\alpha$."
+      },
+      "references": [
+        "Kohavi, R.; Tang, D.; Xu, Y. — Trustworthy Online Controlled Experiments (Cambridge, 2020)",
+        "Montgomery, D. C. — Design and Analysis of Experiments (Wiley)"
+      ]
+    },
+    "tags": [
+      "teste-ab",
+      "poder-estatistico",
+      "erro-tipo-1",
+      "erro-tipo-2",
+      "tamanho-amostral"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0007",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Regressão linear múltipla (MQO) e viés de variável omitida",
+    "difficulty": "dificil",
+    "context_text": "Um pesquisador investiga os determinantes da taxa de inadimplência ($Y$) de operações de crédito pessoa jurídica estimando por MQO o modelo verdadeiro $Y = \\beta_0 + \\beta_1 X_1 + \\beta_2 X_2 + u$, em que $X_1$ é a taxa de juros contratada e $X_2$ é um indicador de risco idiossincrático do tomador (com $\\mathbb{E}[u \\mid X_1, X_2] = 0$). Por indisponibilidade de dados, estima-se apenas o modelo restrito $Y = \\tilde{\\beta}_0 + \\tilde{\\beta}_1 X_1 + v$, omitindo $X_2$. Sabe-se que $\\beta_2 > 0$ (maior risco aumenta a inadimplência) e que $\\mathrm{Cov}(X_1, X_2) > 0$ (bancos cobram juros maiores de tomadores mais arriscados).",
+    "statement": "De acordo com a fórmula do viés de variável omitida (*omitted variable bias*) sob o estimador de MQO, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O viés de $\\tilde{\\beta}_1$ é negativo ($\\tilde{\\beta}_1$ subestima $\\beta_1$ em média), pois $\\mathrm{Cov}(X_1, X_2) > 0$ compensa o efeito direto de $X_2$ sobre $Y$."
+      },
+      {
+        "key": "B",
+        "text": "O estimador $\\tilde{\\beta}_1$ apresenta viés positivo dado por $\\beta_2 \\cdot \\frac{\\mathrm{Cov}(X_1, X_2)}{\\mathrm{Var}(X_1)} > 0$, tendendo a superestimar o efeito causal próprio da taxa de juros sobre a inadimplência."
+      },
+      {
+        "key": "C",
+        "text": "Como o coeficiente de determinação $R^2$ nunca aumenta ao se incluir $X_2$ no modelo, a inclusão de $X_2$ reduziria necessariamente o $R^2$ ajustado independentemente de sua significância."
+      },
+      {
+        "key": "D",
+        "text": "O estimador $\\tilde{\\beta}_1$ permanece não viesado, pois a omissão de $X_2$ afeta apenas o intercepto $\\tilde{\\beta}_0$ e a variância assintótica dos resíduos."
+      },
+      {
+        "key": "E",
+        "text": "Aumentar o tamanho da amostra ($n \\to \\infty$) elimina completamente o viés de variável omitida, tornando $\\tilde{\\beta}_1$ consistente para $\\beta_1$."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Quando a regressão auxiliar é $X_2 = \\delta_0 + \\delta_1 X_1 + r$, o viés de variável omitida do estimador MQO no modelo curto satisfaz:\n$$\\mathbb{E}[\\tilde{\\beta}_1] - \\beta_1 = \\beta_2 \\delta_1 = \\beta_2 \\frac{\\mathrm{Cov}(X_1, X_2)}{\\mathrm{Var}(X_1)}.$$\nComo $\\beta_2 > 0$, $\\mathrm{Cov}(X_1, X_2) > 0$ e $\\mathrm{Var}(X_1) > 0$, o produto é estritamente positivo: $\\tilde{\\beta}_1$ absorve parte do efeito do risco omitido e superestima $\\beta_1$.",
+      "option_analysis": {
+        "A": "Incorreta. Sinais positivos em $\\beta_2$ e em $\\mathrm{Cov}(X_1, X_2)$ geram viés positivo (para cima), não negativo.",
+        "B": "Correta. Reproduz exatamente a fórmula do viés de variável omitida e conclui o sinal positivo corretamente.",
+        "C": "Incorreta. O $R^2$ ordinário nunca *diminui* ao adicionar um regressor (tende a aumentar ou ficar igual), e o $R^2$ ajustado aumenta quando a nova variável traz poder explicativo suficiente (em geral $|t| > 1$).",
+        "D": "Incorreta. $\\tilde{\\beta}_1$ só permaneceria não viesado se $\\beta_2 = 0$ ou $\\mathrm{Cov}(X_1, X_2) = 0$.",
+        "E": "Incorreta. O viés de variável omitida gera inconsistência assintótica: aumentar $n$ faz $\\tilde{\\beta}_1$ convergir para $\\beta_1 + \\beta_2 \\delta_1$, e não para $\\beta_1$."
+      },
+      "references": [
+        "Wooldridge, J. M. — Introdução à Econometria: Uma Abordagem Moderna (Cengage)",
+        "Angrist, J. D.; Pischke, J.-S. — Mostly Harmless Econometrics (Princeton, 2009)"
+      ]
+    },
+    "tags": [
+      "regressao-linear",
+      "mqo",
+      "vies-variavel-omitida",
+      "endogeneidade",
+      "econometria"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0008",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Regressão logística: log-odds, razão de chances e probabilidade",
+    "difficulty": "medio",
+    "context_text": "Um modelo de regressão logística estimado para prever a probabilidade $p$ de um evento de estresse de liquidez em instituições financeiras apresentou a seguinte especificação para o *log-odds* (*logit*):\n$$\\ln\\!\\left(\\frac{p}{1 - p}\\right) = -1{,}2 + 0{,}4 X_1 - 0{,}8 X_2,$$\nem que $X_1$ é um índice de alavancagem e $X_2$ é um índice de liquidez de curto prazo. Adote $e^{0{,}4} \\approx 1{,}49$, $e^{-0{,}8} \\approx 0{,}45$ e $e^{0{,}8} \\approx 2{,}23$.",
+    "statement": "Para uma instituição com $(X_1 = 5,\\ X_2 = 1)$, a probabilidade predita $\\hat{p}$ de estresse e o efeito aproximado de um aumento unitário em $X_1$ (mantido $X_2$ constante) sobre a **chance** (*odds*, $p/(1-p)$) são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\hat{p} = 0{,}50$ e multiplicação da chance por $1{,}49$."
+      },
+      {
+        "key": "B",
+        "text": "$\\hat{p} = 0{,}50$ e aumento de $40$ pontos percentuais na probabilidade."
+      },
+      {
+        "key": "C",
+        "text": "$\\hat{p} = 0{,}25$ e multiplicação da chance por $2{,}23$."
+      },
+      {
+        "key": "D",
+        "text": "$\\hat{p} = 0{,}62$ e multiplicação da chance por $0{,}45$."
+      },
+      {
+        "key": "E",
+        "text": "$\\hat{p} = 0{,}00$ e redução de $49\\%$ nas chances."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Substituindo $(X_1 = 5, X_2 = 1)$ no preditor linear:\n$$z = -1{,}2 + 0{,}4(5) - 0{,}8(1) = -1{,}2 + 2{,}0 - 0{,}8 = 0{,}0.$$\nAplicando a função sigmoide logística:\n$$\\hat{p} = \\frac{1}{1 + e^{-z}} = \\frac{1}{1 + e^0} = \\frac{1}{2} = 0{,}50.$$\nPara um aumento unitário em $X_1$ ($\\Delta X_1 = 1$), ceteris paribus, o *log-odds* sobe $0{,}4$, logo a razão de chances (*odds ratio*) é $e^{0{,}4} \\approx 1{,}49$ (cerca de $+49\\%$ nas chances, e **não** $+40$ p.p. na probabilidade).",
+      "option_analysis": {
+        "A": "Correta. $z = 0 \\implies \\hat{p} = 0{,}50$ e $\\text{OR}_{X_1} = e^{0{,}4} \\approx 1{,}49$.",
+        "B": "Incorreta. A probabilidade está correta ($0{,}50$), mas o coeficiente $0{,}4$ atua linearmente sobre o *log-odds*, não como variação linear em pontos percentuais na probabilidade.",
+        "C": "Incorreta. $e^{0{,}8} \\approx 2{,}23$ corresponderia a um aumento de **duas** unidades em $X_1$, e $\\hat{p} = 0{,}50$, não $0{,}25$.",
+        "D": "Incorreta. O preditor linear zera ($z = 0 \\implies \\hat{p} = 0{,}50$), e $e^{-0{,}8} \\approx 0{,}45$ é a razão de chances associada a $X_2$, não a $X_1$.",
+        "E": "Incorreta. Confunde o valor do *logit* ($z = 0$) com a probabilidade ($\\hat{p} = 0{,}50$) e inverte o sinal da variação nas chances."
+      },
+      "references": [
+        "Hosmer, D. W.; Lemeshow, S.; Sturdivant, R. X. — Applied Logistic Regression (Wiley)",
+        "James, G. et al. — An Introduction to Statistical Learning (Springer)"
+      ]
+    },
+    "tags": [
+      "regressao-logistica",
+      "odds-ratio",
+      "log-odds",
+      "sigmoide",
+      "credit-scoring"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0009",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Regularização em regressão: Ridge (L2) vs. Lasso (L1)",
+    "difficulty": "medio",
+    "context_text": "Na previsão de inadimplência agregada a partir de $p = 150$ indicadores macroeconômicos e setoriais altamente correlacionados (com apenas $n = 120$ trimestres disponíveis), um analista compara os modelos de regressão penalizada **Ridge** ($L_2$: $\\lambda \\sum_{j=1}^p \\beta_j^2$) e **Lasso** ($L_1$: $\\lambda \\sum_{j=1}^p |\\beta_j|$), ambos com hiperparâmetro $\\lambda > 0$.",
+    "statement": "Considerando as propriedades geométricas, estatísticas e operacionais desses dois métodos de regularização, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quando há grupos de preditores fortemente correlacionados, o Lasso tende a repartir o peso de forma semelhante entre todas as variáveis do grupo, enquanto o Ridge costuma escolher arbitrariamente apenas uma delas e zerar as demais."
+      },
+      {
+        "key": "B",
+        "text": "O intercepto $\\beta_0$ deve obrigatoriamente ser incluído no termo de penalização de ambos os modelos para garantir que a média das predições coincida com a média observada da variável resposta."
+      },
+      {
+        "key": "C",
+        "text": "Como as penalizações $L_1$ e $L_2$ são invariantes à escala das variáveis, não é necessário padronizar os preditores antes de ajustar modelos Ridge ou Lasso."
+      },
+      {
+        "key": "D",
+        "text": "Tanto o Ridge quanto o Lasso produzem soluções esparsas zerando exatamente coeficientes irrelevantes, sendo o Ridge preferível quando se deseja selecionar apenas um subconjunto mínimo de preditores."
+      },
+      {
+        "key": "E",
+        "text": "Os vértices da restrição $L_1$ (Lasso) sobre os eixos permitem zerar coeficientes (seleção esparsa); já a bola suave $L_2$ (Ridge) encolhe pesos sem anulá-los e admite solução fechada na regressão linear."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na regressão Ridge ($L_2$), a região de restrição $\\sum \\beta_j^2 \\le t$ é uma bola suave sem quinas; o contato com as curvas de nível elípticas do erro quadrático encolhe os coeficientes de modo contínuo (e divide peso entre variáveis correlacionadas), mantendo solução fechada $\\hat{\\beta}_{\\text{ridge}} = (X^\\top X + \\lambda I)^{-1} X^\\top y$. No Lasso ($L_1$), o politopo $\\sum |\\beta_j| \\le t$ tem vértices sobre os eixos, favorecendo soluções esparsas com coeficientes exatamente nulos (seleção automática de variáveis). Em ambos os métodos deve-se padronizar os preditores e não penalizar o intercepto $\\beta_0$.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte o comportamento: diante de colinearidade severa, o Ridge tende a dividir o peso entre as variáveis correlacionadas, enquanto o Lasso tende a reter uma delas e zerar as demais (razão pela qual se usa Elastic Net para combinar ambos).",
+        "B": "Incorreta. Por convenção e correção estatística, o intercepto $\\beta_0$ **não** é penalizado, de modo que o encolhimento atinja apenas os coeficientes angulares.",
+        "C": "Incorreta. Nem Ridge nem Lasso são invariantes à escala; variáveis em escalas numéricas muito diferentes seriam penalizadas de modo desigual, exigindo padronização prévia.",
+        "D": "Incorreta. Apenas o Lasso promove esparsidade (zera coeficientes exatamente); o Ridge apenas encolhe os coeficientes sem anulá-los.",
+        "E": "Correta. Resume corretamente geometria, esparsidade, trade-off viés-variância e existência de solução fechada para o Ridge."
+      },
+      "references": [
+        "Hastie, T.; Tibshirani, R.; Friedman, J. — The Elements of Statistical Learning (Springer)",
+        "James, G. et al. — An Introduction to Statistical Learning (Springer)"
+      ]
+    },
+    "tags": [
+      "regularizacao",
+      "ridge",
+      "lasso",
+      "multicolinearidade",
+      "selecao-de-variaveis"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0010",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Inferência causal: Diferenças-em-Diferenças (DiD) e tendências paralelas",
+    "difficulty": "dificil",
+    "context_text": "Para avaliar o efeito causal de uma nova exigência de divulgação de risco sobre a taxa média de inadimplência de crédito, pesquisadores compararam um grupo de instituições submetidas à norma (grupo **tratado**) e um grupo comparável não submetido (grupo **controle**) antes ($t = 0$) e depois ($t = 1$) da vigência:\n- Grupo Tratado: $\\bar{Y}_{T,0} = 4{,}2\\%$ e $\\bar{Y}_{T,1} = 3{,}0\\%$.\n- Grupo Controle: $\\bar{Y}_{C,0} = 3{,}8\\%$ e $\\bar{Y}_{C,1} = 3{,}3\\%$.",
+    "statement": "Assinale a alternativa que apresenta corretamente a estimativa de **Diferenças-em-Diferenças (DiD)** do efeito da norma sobre o grupo tratado e a hipótese identificadora fundamental necessária para interpretá-la causalmente.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1{,}2$ p.p., exigindo apenas que a média de inadimplência dos dois grupos fosse idêntica no período pré-tratamento ($\\bar{Y}_{T,0} = \\bar{Y}_{C,0}$)."
+      },
+      {
+        "key": "B",
+        "text": "$-0{,}7$ p.p., sob a hipótese de **tendências paralelas** (na ausência do tratamento, o grupo tratado teria evoluído em média com a mesma variação temporal observada no grupo controle)."
+      },
+      {
+        "key": "C",
+        "text": "$-0{,}5$ p.p., sob a hipótese de que o grupo controle também sofreu integralmente os efeitos da nova exigência regulatória."
+      },
+      {
+        "key": "D",
+        "text": "$+0{,}7$ p.p., pois a norma elevou relativamente a inadimplência do grupo tratado em comparação ao cenário contrafactual."
+      },
+      {
+        "key": "E",
+        "text": "$-0{,}3$ p.p., sob a hipótese de ausência de qualquer diferença de nível entre os grupos após a entrada em vigor da norma."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O estimador canônico de Diferenças-em-Diferenças (2x2) é:\n$$\\hat{\\delta}_{\\text{DiD}} = (\\bar{Y}_{T,1} - \\bar{Y}_{T,0}) - (\\bar{Y}_{C,1} - \\bar{Y}_{C,0}) = (3{,}0 - 4{,}2) - (3{,}3 - 3{,}8) = (-1{,}2) - (-0{,}5) = -0{,}7\\text{ p.p.}$$\nEquivalentemente, $(\\bar{Y}_{T,1} - \\bar{Y}_{C,1}) - (\\bar{Y}_{T,0} - \\bar{Y}_{C,0}) = (-0{,}3) - (+0{,}4) = -0{,}7\\text{ p.p.}$ O método permite diferenças de nível constantes entre grupos; sua hipótese central é a de tendências paralelas (contrafactual não diretamente testável, frequentemente avaliada de modo sugestivo por pré-tendências).",
+      "option_analysis": {
+        "A": "Incorreta. $-1{,}2$ p.p. é apenas a diferença simples antes/depois do grupo tratado (ignora a queda macroeconômica de $-0{,}5$ p.p. vista no controle). Além disso, o DiD **não** exige níveis iguais no período inicial.",
+        "B": "Correta. Calcula exatamente $-0{,}7$ p.p. e enuncia corretamente a hipótese de tendências paralelas.",
+        "C": "Incorreta. $-0{,}5$ p.p. é apenas a variação temporal do grupo controle; se o controle também fosse tratado, haveria violação de SUTVA/spillover e não serviria como contrafactual.",
+        "D": "Incorreta. Inverte o sinal da subtração; a queda no grupo tratado ($-1{,}2$ p.p.) foi **maior** em magnitude do que a do controle ($-0{,}5$ p.p.), resultando em $-0{,}7$ p.p.",
+        "E": "Incorreta. $-0{,}3$ p.p. é apenas a diferença transversal pós-tratamento ($3{,}0 - 3{,}3$), ignorando que o grupo tratado já partia $0{,}4$ p.p. acima."
+      },
+      "references": [
+        "Angrist, J. D.; Pischke, J.-S. — Mostly Harmless Econometrics (Princeton, 2009)",
+        "Cunningham, S. — Causal Inference: The Mixtape (Yale University Press, 2021)"
+      ]
+    },
+    "tags": [
+      "inferencia-causal",
+      "diferencas-em-diferencas",
+      "tendencias-paralelas",
+      "avaliacao-politicas-publicas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0011",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Inferência causal: variáveis instrumentais (IV / MQ2E) e estimador de Wald",
+    "difficulty": "dificil",
+    "context_text": "Para estimar o efeito causal da expansão de crédito local ($X$, em p.p.) sobre o crescimento do emprego formal ($Y$, em p.p.) na presença de causalidade reversa, um economista do BCB propõe um instrumento binário $Z \\in \\{0, 1\\}$ associado a um choque externo de funding. Os dados revelam as seguintes médias condicionais:\n- Primeiro estágio: $\\bar{X}_{Z=1} = 12{,}0$ e $\\bar{X}_{Z=0} = 8{,}0$.\n- Forma reduzida: $\\bar{Y}_{Z=1} = 5{,}4$ e $\\bar{Y}_{Z=0} = 4{,}2$.",
+    "statement": "Assinale a alternativa que indica corretamente a estimativa pontual de variável instrumental (estimador de Wald) e as duas condições essenciais para a validade causal de $Z$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\hat{\\beta}_{IV} = 3{,}33$; exige apenas que $Z$ seja correlacionado com o erro estrutural $u$ e não correlacionado com $X$."
+      },
+      {
+        "key": "B",
+        "text": "$\\hat{\\beta}_{IV} = 1{,}20$; exige que a estatística $F$ do primeiro estágio seja inferior a $10$ para evitar sobreajuste da variável endógena."
+      },
+      {
+        "key": "C",
+        "text": "$\\hat{\\beta}_{IV} = 0{,}45$; ambas as condições — relevância e restrição de exclusão — podem ser integralmente comprovadas por testes estatísticos no modelo exatamente identificado."
+      },
+      {
+        "key": "D",
+        "text": "$\\hat{\\beta}_{IV} = 0{,}30$; exige **relevância** ($\\mathrm{Cov}(Z, X) \\neq 0$, evitando instrumentos fracos) e **exogeneidade / restrição de exclusão** ($\\mathrm{Cov}(Z, u) = 0$, isto é, $Z$ afeta $Y$ apenas via $X$)."
+      },
+      {
+        "key": "E",
+        "text": "$\\hat{\\beta}_{IV} = 0{,}30$; exige apenas a restrição de exclusão, pois mesmo quando $\\mathrm{Cov}(Z, X) = 0$ o estimador MQ2E permanece consistente e com menor variância do que o MQO."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Para um instrumento binário $Z$, o estimador de Wald (caso particular de IV/MQ2E) é a razão entre o efeito da forma reduzida e o efeito do primeiro estágio:\n$$\\hat{\\beta}_{IV} = \\frac{\\bar{Y}_{Z=1} - \\bar{Y}_{Z=0}}{\\bar{X}_{Z=1} - \\bar{X}_{Z=0}} = \\frac{5{,}4 - 4{,}2}{12{,}0 - 8{,}0} = \\frac{1{,}2}{4{,}0} = 0{,}30.$$\nAs duas condições fundamentais são: (1) **relevância** ($\\mathrm{Cov}(Z, X) \\neq 0$, testável no 1º estágio, buscando-se empiricamente $F > 10$ segundo regra de bolso clássica para evitar instrumentos fracos) e (2) **exogeneidade / restrição de exclusão** ($\\mathrm{Cov}(Z, u) = 0$, não testável diretamente no modelo exatamente identificado, exigindo justificativa teórica/institucional).",
+      "option_analysis": {
+        "A": "Incorreta. $4{,}0 / 1{,}2 \\approx 3{,}33$ inverte numerador e denominador; além disso, inverte completamente as condições de validade do instrumento.",
+        "B": "Incorreta. $1{,}20$ é apenas o efeito da forma reduzida (sem dividir pelo 1º estágio); além disso, $F < 10$ indica **instrumento fraco**, não bom ajuste.",
+        "C": "Incorreta. $5{,}4 / 12{,}0 = 0{,}45$ não é o estimador de Wald; e a restrição de exclusão **não** é diretamente testável no caso exatamente identificado.",
+        "D": "Correta. Calcula exatamente $\\hat{\\beta}_{IV} = 1{,}2 / 4{,}0 = 0{,}30$ e enuncia corretamente relevância e restrição de exclusão.",
+        "E": "Incorreta. Embora o cálculo numérico esteja certo, se $\\mathrm{Cov}(Z, X) = 0$ o instrumento é inválido (denominador nulo); e o MQ2E costuma ter variância **maior** do que o MQO, não menor."
+      },
+      "references": [
+        "Wooldridge, J. M. — Introdução à Econometria: Uma Abordagem Moderna (Cengage)",
+        "Staiger, D.; Stock, J. H. — Instrumental Variables Regression with Weak Instruments (Econometrica, 1997)"
+      ]
+    },
+    "tags": [
+      "variaveis-instrumentais",
+      "mq2e",
+      "estimador-de-wald",
+      "inferencia-causal",
+      "endogeneidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0012",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Inferência causal: Regressão Descontínua (RDD) e Propensity Score Matching (PSM)",
+    "difficulty": "medio",
+    "context_text": "Uma norma prudencial passa a exigir controles adicionais de liquidez apenas para instituições financeiras cujo ativo total ($R_i$, *running variable*) ultrapasse o limiar regulatório de $c = \\text{R\\$ } 10\\text{ bilhões}$. Uma equipe de avaliação de impacto avalia o uso de **Regressão Descontínua (RDD)** ao redor de $c$, contrastando-o com **Propensity Score Matching (PSM)**.",
+    "statement": "Acerca das hipóteses de identificação e da interpretação dos estimadores no RDD e no PSM, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O PSM elimina automaticamente o viés causado por variáveis confundidoras **não observáveis**, dispensando a hipótese de ignorabilidade condicional quando o modelo logístico do escore de propensão apresenta bom AUC."
+      },
+      {
+        "key": "B",
+        "text": "O RDD estima diretamente o efeito médio global (ATE) para toda a população de bancos, inclusive os muito distantes do limiar de 10 bilhões de reais, sendo imune à manipulação estratégica do ativo total pelos bancos."
+      },
+      {
+        "key": "C",
+        "text": "Quando o limiar de 10 bilhões de reais altera apenas a *probabilidade* de tratamento (e não de 0% para 100%), aplica-se o RDD *sharp* tradicional sem necessidade de usar a descontinuidade como instrumento."
+      },
+      {
+        "key": "D",
+        "text": "Em análises de PSM, deve-se preferir maximizar a separação entre tratados e controles buscando escores de propensão iguais a $0$ ou $1$, pois a ausência de suporte comum melhora a precisão do pareamento."
+      },
+      {
+        "key": "E",
+        "text": "O RDD *sharp* exige continuidade no corte $c$ sem manipulação de $R_i$ (teste de McCrary) e estima efeito local; o PSM exige independência condicional em observáveis e suporte comum (*overlap*)."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No RDD sharp, o tratamento muda deterministicamente de 0 para 1 no cutoff $c$; sua validade exige que nada mais mude abruptamente em $c$ (continuidade dos resultados potenciais) e que os agentes não consigam manipular com precisão a running variable para cair de um lado preferido (avaliado pelo teste de densidade de McCrary / Cattaneo-Jansson-Ma). O efeito estimado é estritamente local em torno de $c$. Já o PSM ajusta apenas confundidores observáveis — exigindo ignorabilidade condicional (CIA) e suporte comum ($0 < e(X) < 1$).",
+      "option_analysis": {
+        "A": "Incorreta. O PSM **não** controla confundidores não observáveis; ele depende crucialmente da hipótese de seleção em observáveis.",
+        "B": "Incorreta. O efeito do RDD tem validade interna forte perto de $c$, porém validade externa limitada (efeito local, não ATE global), e a manipulação precisa do limiar invalida a identificação.",
+        "C": "Incorreta. Quando o corte altera apenas a probabilidade de tratamento ($0 < \\Delta P < 1$), o desenho é RDD *fuzzy*, estimado via razão/variável instrumental (análogo ao LATE).",
+        "D": "Incorreta. Escores iguais a $0$ ou $1$ violam a hipótese de suporte comum (*overlap*), inviabilizando o pareamento adequado (e AUC alto demais no propensity score sinaliza possível falta de overlap).",
+        "E": "Correta. Sintetiza com rigor as hipóteses centrais, testes diagnósticos e escopo causal de ambos os métodos."
+      },
+      "references": [
+        "Cattaneo, M. D.; Idrobo, N.; Titiunik, R. — A Practical Introduction to Regression Discontinuity Designs (Cambridge, 2020)",
+        "Rosenbaum, P. R.; Rubin, D. B. — The Central Role of the Propensity Score (Biometrika, 1983)"
+      ]
+    },
+    "tags": [
+      "inferencia-causal",
+      "rdd",
+      "propensity-score-matching",
+      "mccrary",
+      "suporte-comum"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0013",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Séries temporais: estacionariedade fraca, teste ADF e identificação ACF/PACF",
+    "difficulty": "dificil",
+    "context_text": "Um economista analisa uma série mensal estacionária de variação do índice de preços (após eventual diferenciação) e examina as funções de autocorrelação (**FAC / ACF**) e autocorrelação parcial (**FACP / PACF**) amostrais para selecionar a ordem de um modelo da família Box-Jenkins.",
+    "statement": "Considerando a definição de estacionariedade em covariância (fraca), o teste Augmented Dickey-Fuller (ADF) e os padrões teóricos da ACF e da PACF, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Um passeio aleatório puro $Y_t = Y_{t-1} + \\varepsilon_t$ (com $\\varepsilon_t$ ruído branco de variância $\\sigma^2$) é estacionário em covariância porque sua esperança incondicional permanece constante ao longo do tempo."
+      },
+      {
+        "key": "B",
+        "text": "Em um processo $\\mathrm{ARMA}(p, q)$ misto estacionário e invertível (com $p \\ge 1$ e $q \\ge 1$), tanto a **ACF** quanto a **PACF** zeram exatamente a partir da defasagem $\\max(p, q)$."
+      },
+      {
+        "key": "C",
+        "text": "Um $\\mathrm{AR}(p)$ estacionário tem decaimento na **ACF** e corte abrupto após o lag $p$ na **PACF**; já um $\\mathrm{MA}(q)$ puro tem corte abrupto após o lag $q$ na **ACF** e decaimento na **PACF**."
+      },
+      {
+        "key": "D",
+        "text": "Uma série é fracamente estacionária quando apresenta média constante e variância crescente linearmente com o tempo, podendo a autocovariância depender do instante $t$ absoluto."
+      },
+      {
+        "key": "E",
+        "text": "No teste ADF, a hipótese nula $H_0$ é de que a série é estacionária; portanto, um p-valor igual a $0{,}001$ indica presença de raiz unitária e necessidade de diferenciação adicional."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na metodologia Box-Jenkins, os padrões teóricos de identificação são duais:\n- **AR($p$) estacionário**: ACF decai exponencialmente ou de forma senoidal amortecida; PACF corta abruptamente após a defasagem $p$ (lags $> p$ iguais a zero).\n- **MA($q$)**: ACF corta abruptamente após a defasagem $q$; PACF decai exponencial ou senoidalmente.\n- **ARMA($p, q$) com $p,q \\ge 1$**: tanto ACF quanto PACF decaem (sem corte exato).\nQuanto ao teste ADF, $H_0$ é a presença de raiz unitária (não estacionariedade); p-valor muito baixo rejeita $H_0$ em favor de estacionariedade.",
+      "option_analysis": {
+        "A": "Incorreta. No passeio aleatório $Y_t = Y_0 + \\sum_{i=1}^t \\varepsilon_i$, a variância é $t\\sigma^2$, que cresce com o tempo e viola a estacionariedade.",
+        "B": "Incorreta. Em modelos $\\mathrm{ARMA}(p, q)$ mistos ($p,q \\ge 1$), ambas as funções (ACF e PACF) apresentam decaimento assintótico após um pequeno número de defasagens iniciais, sem corte abrupto em $\\max(p, q)$.",
+        "C": "Correta. Apresenta com precisão o comportamento clássico da ACF e PACF para $\\mathrm{AR}(p)$ e $\\mathrm{MA}(q)$ puros.",
+        "D": "Incorreta. Estacionariedade fraca exige média constante, variância constante e finita, e autocovariância $\\gamma(h)$ dependente **apenas** da defasagem $h$, e não de $t$.",
+        "E": "Incorreta. No teste ADF (diferentemente do KPSS), a hipótese nula é de **raiz unitária / não estacionariedade**; p-valor $= 0{,}001$ leva à rejeição de $H_0$, evidenciando estacionariedade."
+      },
+      "references": [
+        "Morettin, P. A.; Toloi, C. M. C. — Análise de Séries Temporais (Blucher)",
+        "Hyndman, R. J.; Athanasopoulos, G. — Forecasting: Principles and Practice, 3rd ed."
+      ]
+    },
+    "tags": [
+      "series-temporais",
+      "estacionariedade",
+      "acf-pacf",
+      "teste-adf",
+      "box-jenkins"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prob-0014",
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Séries temporais: especificação e previsão com modelo ARIMA(p,d,q)",
+    "difficulty": "dificil",
+    "context_text": "A evolução trimestral de um índice de volume de pagamentos ($Y_t$) foi modelada por um processo $\\mathrm{ARIMA}(1,1,0)$ escrito com o operador de defasagem $L$ ($L Y_t = Y_{t-1}$):\n$$(1 - 0{,}5 L)(1 - L) Y_t = 0{,}2 + \\varepsilon_t,$$\nem que $\\varepsilon_t$ é um ruído branco de média zero. Os dois últimos valores observados no instante $t$ são $Y_{t-1} = 100{,}0$ e $Y_t = 102{,}0$.",
+    "statement": "As previsões ótimas em erro quadrático médio (esperanças condicionais) para um e dois passos à frente, $\\hat{Y}_{t+1\\mid t}$ e $\\hat{Y}_{t+2\\mid t}$, são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$102{,}2$ e $102{,}4$"
+      },
+      {
+        "key": "B",
+        "text": "$103{,}2$ e $104{,}0$"
+      },
+      {
+        "key": "C",
+        "text": "$103{,}0$ e $103{,}5$"
+      },
+      {
+        "key": "D",
+        "text": "$101{,}2$ e $102{,}0$"
+      },
+      {
+        "key": "E",
+        "text": "$103{,}2$ e $104{,}4$"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Definindo a primeira diferença $\\Delta Y_t = (1 - L) Y_t = Y_t - Y_{t-1}$, o modelo escreve-se como um $\\mathrm{AR}(1)$ estacionário em $\\Delta Y_t$:\n$$\\Delta Y_t = 0{,}2 + 0{,}5 \\Delta Y_{t-1} + \\varepsilon_t.$$\nNo instante $t$, temos $\\Delta Y_t = 102{,}0 - 100{,}0 = 2{,}0$. Usando $\\mathbb{E}_t[\\varepsilon_{t+h}] = 0$ para $h \\ge 1$:\n- **1 passo à frente**: $\\widehat{\\Delta Y}_{t+1\\mid t} = 0{,}2 + 0{,}5(2{,}0) = 1{,}2 \\implies \\hat{Y}_{t+1\\mid t} = Y_t + 1{,}2 = 102{,}0 + 1{,}2 = 103{,}2$.\n- **2 passos à frente**: $\\widehat{\\Delta Y}_{t+2\\mid t} = 0{,}2 + 0{,}5(1{,}2) = 0{,}8 \\implies \\hat{Y}_{t+2\\mid t} = \\hat{Y}_{t+1\\mid t} + 0{,}8 = 103{,}2 + 0{,}8 = 104{,}0$.\n(Verificação direta expandindo $(1 - 1{,}5L + 0{,}5L^2)Y_t = 0{,}2 + \\varepsilon_t$: $\\hat{Y}_{t+1\\mid t} = 0{,}2 + 1{,}5(102{,}0) - 0{,}5(100{,}0) = 103{,}2$ e $\\hat{Y}_{t+2\\mid t} = 0{,}2 + 1{,}5(103{,}2) - 0{,}5(102{,}0) = 104{,}0$.)",
+      "option_analysis": {
+        "A": "Incorreta. Trata o modelo como passeio aleatório com drift ($\\phi = 0$), somando apenas $0{,}2$ por período ($102{,}2$ e $102{,}4$).",
+        "B": "Correta. Obtém $\\hat{Y}_{t+1\\mid t} = 103{,}2$ e $\\hat{Y}_{t+2\\mid t} = 104{,}0$, confirmado tanto em diferenças quanto na forma expandida em níveis.",
+        "C": "Incorreta. Resulta de omitir a constante $c = 0{,}2$: $102{,}0 + 0{,}5(2{,}0) = 103{,}0$ e $103{,}0 + 0{,}5(1{,}0) = 103{,}5$.",
+        "D": "Incorreta. Soma $\\widehat{\\Delta Y}_{t+1\\mid t} = 1{,}2$ sobre $Y_{t-1} = 100{,}0$ em vez de $Y_t = 102{,}0$.",
+        "E": "Incorreta. Acerta o primeiro passo ($103{,}2$), mas repete erroneamente $\\widehat{\\Delta Y}_{t+2} = 1{,}2$ em vez de aplicar o termo autorregressivo $0{,}2 + 0{,}5(1{,}2) = 0{,}8$."
+      },
+      "references": [
+        "Hamilton, J. D. — Time Series Analysis (Princeton University Press)",
+        "Hyndman, R. J.; Athanasopoulos, G. — Forecasting: Principles and Practice, 3rd ed."
+      ]
+    },
+    "tags": [
+      "series-temporais",
+      "arima",
+      "operador-de-defasagem",
+      "previsao",
+      "box-jenkins"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

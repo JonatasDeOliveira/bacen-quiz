@@ -856,5 +856,666 @@
       "kanban",
       "scrum"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0001",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "NumPy: views vs. cópias, fancy indexing, broadcasting e eixos",
+    "difficulty": "dificil",
+    "context_text": "Considere o trecho Python abaixo, utilizado em uma análise exploratória de indicadores de duas instituições financeiras em três trimestres:\n\n```python\nimport numpy as np\n\na = np.array([[10, 20, 30],\n              [40, 50, 60]])\nv = a[:, 1:]\nc = a[[0, 1], [1, 2]]\nv[0, 0] += 5\nc[0] += 100\nnorm = a - a.mean(axis=0, keepdims=True)\n```",
+    "statement": "Após a execução do código, os valores de `a[0, 1]`, `c[0]` e `norm[0, 1]` são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "`25`, `120` e `-12.5`."
+      },
+      {
+        "key": "B",
+        "text": "`125`, `120` e `37.5`."
+      },
+      {
+        "key": "C",
+        "text": "`20`, `120` e `-15.0`."
+      },
+      {
+        "key": "D",
+        "text": "`25`, `125` e `-12.5`."
+      },
+      {
+        "key": "E",
+        "text": "`120`, `120` e `35.0`."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No NumPy:\n1. **Fatiamento básico** (`v = a[:, 1:]`) retorna uma ***view*** que compartilha memória com `a` (`v.base is a` é `True`). Portanto, `v[0, 0] += 5` altera `a[0, 1]` de `20` para `25`.\n2. **Indexação avançada (*fancy indexing*)** (`c = a[[0, 1], [1, 2]]`) sempre retorna uma ***cópia*** independente (`c.base is a` é `False`), obtida **antes** da mutação de `v`, isto é, `c = array([20, 60])`. Logo, `c[0] += 100` resulta em `c[0] = 120` sem alterar `a`.\n3. Após as mutações, `a` vale `[[10, 25, 30], [40, 50, 60]]`. Com `axis=0, keepdims=True`, `a.mean(axis=0, keepdims=True)` calcula a média de cada coluna (`[[25.0, 37.5, 45.0]]`, shape `(1, 3)`). Por *broadcasting*, `norm[0, 1] = 25 - 37.5 = -12.5`.",
+      "option_analysis": {
+        "A": "Correto. `v` é uma *view* (`a[0, 1]` vira `25`), `c` é uma cópia criada antes (`c[0]` vira `120`), e `norm[0, 1] = 25 - (25 + 50)/2 = -12.5`.",
+        "B": "Incorreto. Assume erroneamente que *fancy indexing* (`c`) retorna uma *view* e altera `a[0, 1]` para `125`.",
+        "C": "Incorreto. Assume erroneamente que o fatiamento básico (`v`) gera uma cópia sem modificar `a[0, 1]`.",
+        "D": "Incorreto. `c` é uma cópia feita antes de `v[0, 0] += 5`, portanto `c[0]` parte de `20` (e não de `25`), resultando em `120`.",
+        "E": "Incorreto. Mistura os efeitos de *view* e *copy* e erra o cálculo da média por coluna (`axis=0`)."
+      },
+      "references": [
+        "NumPy Documentation — Copies and Views / Indexing on ndarrays / Broadcasting."
+      ]
+    },
+    "tags": [
+      "python",
+      "numpy",
+      "views-vs-copies",
+      "broadcasting",
+      "fancy-indexing"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0002",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Python para dados: pandas vs. Polars (eager vs. lazy e Apache Arrow)",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de engenharia e ciência de dados do BCB avalia migrar um pipeline em máquina única que lê múltiplos arquivos Parquet somando 40 GB, filtra apenas transações do mês corrente, seleciona 5 dentre 90 colunas e executa agregações por instituição financeira.",
+    "statement": "Ao comparar **pandas** (fluxo padrão com `DataFrame`) e **Polars** (fluxo com `LazyFrame`), é correto afirmar que a API *lazy* do Polars apresenta vantagem estrutural nesse cenário porque:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Substitui o formato Apache Arrow por listas Python puras, reduzindo o consumo de memória ao exigir que o usuário mantenha índices explícitos de linha em cada etapa."
+      },
+      {
+        "key": "B",
+        "text": "Executa cada filtro e projeção imediatamente (*eager*) conforme escrito, impedindo o otimizador de reordenar operações, mas acelerando o código por meio do GIL do CPython."
+      },
+      {
+        "key": "C",
+        "text": "Constrói um plano lógico antes de materializar os dados, aplicando *predicate pushdown* e *projection pushdown* na leitura dos arquivos Parquet, além de executar em paralelo (Rust) sobre memória colunar Apache Arrow."
+      },
+      {
+        "key": "D",
+        "text": "Permite alterar valores em memória de forma *in-place* via índice hierárquico (`MultiIndex`), funcionalidade central que não existe no pandas."
+      },
+      {
+        "key": "E",
+        "text": "Obriga o carregamento integral de todas as 90 colunas e de todos os meses em RAM antes de aplicar qualquer filtro, garantindo determinismo nas agregações."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Enquanto o **pandas** tradicional opera de forma *eager* (executando imediatamente cada passo) e mantém índice explícito de linhas, o **Polars** é implementado em **Rust** sobre o formato colunar **Apache Arrow**, sem índice de linha explícito e com execução nativa *multithread* (fora do GIL do Python). Sua API `LazyFrame` (ex.: `pl.scan_parquet(...)`) adia a execução até `.collect()`, permitindo ao otimizador de consultas aplicar ***predicate pushdown*** (filtrar blocos/linhas já na leitura do Parquet) e ***projection pushdown*** (ler apenas as 5 colunas necessárias).",
+      "option_analysis": {
+        "A": "Incorreto. O Polars **utiliza** Apache Arrow (não listas Python puras) e justamente dispensa índices explícitos de linha.",
+        "B": "Incorreto. Descreve execução *eager* (não *lazy*), e o GIL do CPython restringe concorrência de threads Python — não acelera; o Polars ganha paralelismo justamente executando em Rust fora do GIL.",
+        "C": "Correto. O otimizador lógico de `LazyFrame` aplica *predicate* e *projection pushdown* e processa em paralelo sobre memória colunar Arrow em Rust.",
+        "D": "Incorreto. É o **pandas** que possui `MultiIndex` e operações *in-place* tradicionais; o Polars adota design funcional/imutável sem índice explícito.",
+        "E": "Incorreto. Carregar todas as colunas e linhas antes de filtrar é exatamente o desperdício que *projection/predicate pushdown* e *streaming* do Polars evitam."
+      },
+      "references": [
+        "Polars User Guide — Lazy API, Query Optimization & Apache Arrow.",
+        "McKinney, W. Python for Data Analysis — 3ª ed. (pandas & Apache Arrow)."
+      ]
+    },
+    "tags": [
+      "python",
+      "pandas",
+      "polars",
+      "lazy-evaluation",
+      "apache-arrow"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0003",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Python: argumentos padrão mutáveis e cópia rasa (shallow copy)",
+    "difficulty": "dificil",
+    "context_text": "Um script de processamento de alertas de supervisão em Python contém o seguinte código:\n\n```python\ndef registrar(alerta, lote=[]):\n    lote.append(alerta)\n    return lote\n\nr1 = registrar(\"A1\")\nr2 = registrar(\"A2\", [])\nr3 = registrar(\"A3\")\n\nbase = {\"if\": \"B1\", \"limites\": [10, 20]}\ncopia = base.copy()\ncopia[\"if\"] = \"B2\"\ncopia[\"limites\"].append(30)\n```",
+    "statement": "Ao término da execução, os valores de `r1`, `r1 is r3` e `base` são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "`['A1']`, `False` e `{'if': 'B1', 'limites': [10, 20]}`."
+      },
+      {
+        "key": "B",
+        "text": "`['A1', 'A2', 'A3']`, `True` e `{'if': 'B2', 'limites': [10, 20, 30]}`."
+      },
+      {
+        "key": "C",
+        "text": "`['A1', 'A3']`, `False` e `{'if': 'B1', 'limites': [10, 20]}`."
+      },
+      {
+        "key": "D",
+        "text": "`['A1', 'A3']`, `True` e `{'if': 'B1', 'limites': [10, 20, 30]}`."
+      },
+      {
+        "key": "E",
+        "text": "`['A1']`, `True` e `{'if': 'B1', 'limites': [10, 20, 30]}`."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O trecho evidencia duas armadilhas clássicas de mutabilidade em Python:\n1. **Argumento padrão mutável**: o objeto `[]` de `lote=[]` é avaliado **uma única vez** na definição da função (`def`), sendo compartilhado entre todas as chamadas que omitem `lote`. Assim, `r1` e `r3` apontam para a **mesma** lista (`r1 is r3` é `True`), ambos contendo `['A1', 'A3']` (`r2` recebeu uma nova lista explícita `[]`, ficando `['A2']`). A correção idiomática é usar `lote=None` e inicializar `if lote is None: lote = []`.\n2. **Cópia rasa (*shallow copy*)**: `base.copy()` cria um novo dicionário no nível externo (por isso `copia['if'] = 'B2'` não altera `base['if']`, que permanece `'B1'`), mas mantém a referência compartilhada para o objeto interno mutável `limites`. Logo, `append(30)` também aparece em `base['limites']` (`[10, 20, 30]`).",
+      "option_analysis": {
+        "A": "Incorreto. Ignora tanto o compartilhamento do argumento padrão mutável quanto a referência compartilhada da lista interna na cópia rasa.",
+        "B": "Incorreto. `r2` recebeu uma lista nova explícita (`[]`), logo `'A2'` não entra em `r1`; além disso, `base['if']` permanece `'B1'`.",
+        "C": "Incorreto. `r1` e `r3` referenciam exatamente o mesmo objeto em memória (`r1 is r3` é `True`), e `base['limites']` foi mutado para `[10, 20, 30]`.",
+        "D": "Correto. Reflete exatamente o compartilhamento do `lote=[]` entre `r1` e `r3` e o comportamento de cópia rasa de `dict.copy()`.",
+        "E": "Incorreto. Se `r1 is r3` é `True`, ambos precisam refletir o `append('A3')`, logo `r1` não pode ser apenas `['A1']`."
+      },
+      "references": [
+        "Python Official Documentation — Defining Functions (Default Argument Values) & copy module."
+      ]
+    },
+    "tags": [
+      "python",
+      "mutabilidade",
+      "argumento-padrao-mutavel",
+      "shallow-copy"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0004",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Estruturas de dados, algoritmos e complexidade computacional (Big-O)",
+    "difficulty": "medio",
+    "context_text": "Um serviço de prevenção a fraudes no BCB recebe diariamente um lote com $n$ chaves Pix não ordenadas e precisa verificar quais delas constam em uma lista de bloqueio estática contendo $m$ chaves, assumindo $n$ e $m$ na ordem de dezenas de milhões.",
+    "statement": "Comparando abordagens em Python para responder à pertinência de todas as $n$ chaves do lote na lista de bloqueio (de tamanho $m$), a alternativa que descreve corretamente a complexidade de tempo (caso médio) e espaço auxiliar é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Manter a lista de bloqueio em `list` não ordenada e executar `chave in lista` para cada item resulta em tempo $O(n + m)$ e espaço auxiliar $O(1)$."
+      },
+      {
+        "key": "B",
+        "text": "Converter previamente a lista de bloqueio em `set` (tabela hash) e consultar `chave in conjunto` resulta em tempo médio $O(n + m)$ e espaço auxiliar $O(m)$."
+      },
+      {
+        "key": "C",
+        "text": "Ordenar a lista de bloqueio (se ainda não estiver ordenada) e executar busca binária (`bisect`) para cada uma das $n$ chaves resulta em tempo $O(n + m)$."
+      },
+      {
+        "key": "D",
+        "text": "Usar um `set` em Python garante tempo $O(1)$ no **pior caso teórico** para cada inserção e busca, independentemente de colisões de hash ou redimensionamentos."
+      },
+      {
+        "key": "E",
+        "text": "Usar um dicionário `dict` com chaves inteiras em vez de `set` reduz assintoticamente o tempo de busca de $O(m)$ para $O(\\log m)$ no caso médio."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Construir um `set` em Python a partir de $m$ elementos custa $O(m)$ no tempo médio e $O(m)$ de memória auxiliar. Cada consulta `chave in conjunto` custa $O(1)$ no caso médio (amortizado sobre uma tabela hash bem distribuída). Executando $n$ consultas, o custo total médio é $O(m + n)$. Já a busca linear em `list` custa $O(n \\cdot m)$, e ordenar + buscar binariamente custa $O(m \\log m + n \\log m)$.",
+      "option_analysis": {
+        "A": "Incorreto. O operador `in` em `list` faz varredura linear $O(m)$ por consulta; para $n$ itens, o tempo é $O(n \\cdot m)$ (quadrático quando $n \\approx m$).",
+        "B": "Correto. Construção do `set` em $O(m)$ tempo/espaço mais $n$ buscas em $O(1)$ médio totaliza $O(n + m)$ de tempo médio e $O(m)$ de espaço.",
+        "C": "Incorreto. Ordenar $m$ itens custa $O(m \\log m)$ e realizar $n$ buscas binárias custa $O(n \\log m)$, totalizando $O((n + m) \\log m)$.",
+        "D": "Incorreto. O tempo $O(1)$ em tabelas hash é no **caso médio**; no pior caso teórico (múltiplas colisões), uma operação pode degenerar para $O(m)$.",
+        "E": "Incorreto. Tanto `set` quanto `dict` em Python são implementados sobre tabelas hash com busca média $O(1)$, não $O(\\log m)$."
+      },
+      "references": [
+        "Cormen, T. H. et al. Algoritmos: Teoria e Prática — Cap. 3 (Notação Assintótica) e Cap. 11 (Tabelas Hash).",
+        "Python Wiki — TimeComplexity."
+      ]
+    },
+    "tags": [
+      "big-o",
+      "complexidade-algoritmos",
+      "hash-table",
+      "estruturas-dados",
+      "python"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0005",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Algoritmos com heap binário (`heapq`): problema Top-k",
+    "difficulty": "dificil",
+    "context_text": "Para identificar os $k = 3$ maiores valores de um fluxo de transações sem ordenar todo o conjunto de tamanho $n$, um engenheiro escreveu o seguinte código Python:\n\n```python\nimport heapq\n\nvalores = [18, 45, 7, 32, 91, 26, 60, 15]\nk = 3\nh = []\nfor v in valores:\n    if len(h) < k:\n        heapq.heappush(h, v)\n    elif v > h[0]:\n        heapq.heapreplace(h, v)\n```",
+    "statement": "Ao final do laço, o valor da raiz `h[0]`, a soma `sum(h)` e a complexidade assintótica geral (tempo e espaço auxiliar) para $n$ elementos e parâmetro $k$ são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "`91`, `196`, tempo $O(n \\log n)$ e espaço $O(n)$."
+      },
+      {
+        "key": "B",
+        "text": "`45`, `196`, tempo $O(n \\cdot k)$ e espaço $O(k)$."
+      },
+      {
+        "key": "C",
+        "text": "`7`, `30`, tempo $O(n \\log k)$ e espaço $O(k)$."
+      },
+      {
+        "key": "D",
+        "text": "`60`, `196`, tempo $O(k \\log n)$ e espaço $O(n)$."
+      },
+      {
+        "key": "E",
+        "text": "`45`, `196`, tempo $O(n \\log k)$ e espaço $O(k)$."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O módulo `heapq` implementa um ***min-heap*** (o menor elemento fica sempre em `h[0]`). Mantendo um *min-heap* de tamanho máximo `k = 3` e substituindo a raiz sempre que chega um valor maior (`v > h[0]`), retemos ao final exatamente os 3 maiores valores do fluxo. Passo a passo:\n- `[18, 45, 7]` → raiz `7`;\n- `32 > 7` → `[18, 32, 45]` (raiz `18`);\n- `91 > 18` → `[32, 45, 91]` (raiz `32`);\n- `26 > 32` (falso) → mantém;\n- `60 > 32` → `[45, 60, 91]` (raiz `45`);\n- `15 > 45` (falso) → mantém.\nLogo, `h[0] = 45` e `sum(h) = 45 + 60 + 91 = 196`. Como cada inserção/substituição no heap de tamanho $k$ custa $O(\\log k)$, o algoritmo executa em tempo $O(n \\log k)$ e espaço auxiliar $O(k)$.",
+      "option_analysis": {
+        "A": "Incorreto. `heapq` é um *min-heap* (a raiz é o menor dos 3 maiores, `45`, e não `91`), além de o custo não ser $O(n \\log n)$ em tempo nem $O(n)$ em espaço.",
+        "B": "Incorreto. Os valores numéricos estão corretos, porém a operação em heap binário é logarítmica ($O(\\log k)$), resultando em $O(n \\log k)$ e não $O(n \\cdot k)$.",
+        "C": "Incorreto. Trata o algoritmo como se retivesse os 3 menores valores (`[7, 15, 18]`), ignorando a condição `elif v > h[0]:`.",
+        "D": "Incorreto. A raiz do *min-heap* final `[45, 60, 91]` é `45`, não `60`, e a complexidade está invertida/incorreta.",
+        "E": "Correto. O *min-heap* mantém os 3 maiores valores com raiz `45`, soma `196`, tempo $O(n \\log k)$ e espaço auxiliar $O(k)$."
+      },
+      "references": [
+        "Python Official Documentation — heapq (Heap queue algorithm).",
+        "Cormen, T. H. et al. Algoritmos: Teoria e Prática — Cap. 6 (Heapsort e Filas de Prioridade)."
+      ]
+    },
+    "tags": [
+      "python",
+      "heapq",
+      "min-heap",
+      "top-k",
+      "big-o"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0006",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Versionamento Git em pipelines de dados compartilhados",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de engenharia de dados utiliza Git em fluxo colaborativo sobre uma branch principal protegida (`main`). Após um *merge*, identificou-se que um commit já publicado no repositório remoto (`abc1234`) introduziu uma regressão grave no cálculo de um indicador de liquidez, e diversos outros commits válidos já foram empilhados sobre ele na `main`.",
+    "statement": "Para desfazer o efeito do commit `abc1234` na `main` preservando a auditabilidade e **sem reescrever o histórico compartilhado**, o comando Git recomendado é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "`git revert abc1234`, criando um novo commit com as alterações inversas e mantendo íntegros os hashes dos commits subsequentes."
+      },
+      {
+        "key": "B",
+        "text": "`git reset --hard abc1234~1`, seguido de `git push --force`, removendo o commit defeituoso e todos os commits posteriores válidos da branch `main`."
+      },
+      {
+        "key": "C",
+        "text": "`git rebase -i abc1234~1` diretamente na branch `main` compartilhada, apagando `abc1234` e reescrevendo os hashes de todos os commits mais recentes."
+      },
+      {
+        "key": "D",
+        "text": "`git stash push` seguido de `git stash drop`, descartando permanentemente apenas o commit remoto `abc1234` do histórico do servidor."
+      },
+      {
+        "key": "E",
+        "text": "`git cherry-pick abc1234` na branch `main`, pois o comando reaplica automaticamente o inverso de qualquer commit já existente na mesma branch."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Em branches compartilhadas e protegidas (especialmente em ambientes regulados que exigem trilha de auditoria), nunca se deve reescrever o histórico publicado. O comando `git revert <commit>` cria um **novo commit** que aplica o patch inverso do commit apontado, preservando todo o histórico anterior e os commits subsequentes válidos.",
+      "option_analysis": {
+        "A": "Correto. `git revert` desfaz logicamente `abc1234` por meio de um novo commit rastreável, sem alterar hashes anteriores nem perder commits subsequentes.",
+        "B": "Incorreto. `git reset --hard` seguido de `push --force` reescreve histórico público (normalmente bloqueado em branches protegidas) e descarta commits válidos posteriores.",
+        "C": "Incorreto. `git rebase -i` em branch pública reescreve o histórico compartilhado e gera divergências para todos os demais colaboradores.",
+        "D": "Incorreto. `git stash` atua apenas sobre alterações locais não comitadas no diretório de trabalho/index, não afetando commits remotos.",
+        "E": "Incorreto. `git cherry-pick` reaplica as mudanças do commit informado (no mesmo sentido, não inverso)."
+      },
+      "references": [
+        "Chacon, S.; Straub, B. Pro Git — 2ª ed., Cap. 2 e Cap. 3 (Undoing Things & Rebasing).",
+        "Git Official Documentation — git-revert(1)."
+      ]
+    },
+    "tags": [
+      "git",
+      "versionamento",
+      "git-revert",
+      "ci-cd",
+      "boas-praticas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0007",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "APIs REST: idempotência de métodos HTTP, códigos de status e paginação",
+    "difficulty": "medio",
+    "context_text": "Uma API RESTful do BCB expõe recursos de consulta e envio de remessas regulatórias para instituições supervisionadas. Devido a oscilações de rede, clientes HTTP realizam retentativas automáticas (*retries*) e consomem listas com milhões de registros históricos.",
+    "statement": "Considerando a semântica oficial do protocolo HTTP (RFC 9110) e boas práticas de projeto de APIs REST para engenharia de dados, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O método `POST` é idempotente por definição na RFC 9110, de modo que reenviar exatamente a mesma requisição `POST` nunca pode criar recursos duplicados no servidor."
+      },
+      {
+        "key": "B",
+        "text": "Os métodos `PUT` e `DELETE` são idempotentes quanto ao efeito pretendido no servidor; para coleções muito extensas e dinâmicas, paginação por cursor (*keyset*) evita inconsistências e degradação típica de `OFFSET` elevado."
+      },
+      {
+        "key": "C",
+        "text": "O código HTTP `429 Too Many Requests` indica falha definitiva de autenticação por credenciais inválidas, devendo o cliente abortar definitivamente sem aplicar *backoff*."
+      },
+      {
+        "key": "D",
+        "text": "Um `GET` com filtros na *query string* deve alterar o estado da remessa no servidor antes de retornar o corpo, pois `GET` é apenas idempotente e não seguro (*safe*)."
+      },
+      {
+        "key": "E",
+        "text": "O código HTTP `201 Created` deve ser utilizado para indicar conflito de versão ou duplicidade de chave de negócio, enquanto `409 Conflict` indica criação bem-sucedida com corpo vazio."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Segundo a **RFC 9110** (HTTP Semantics), `GET`, `HEAD`, `OPTIONS`, `PUT` e `DELETE` são métodos **idempotentes** (múltiplas requisições idênticas têm o mesmo efeito pretendido no estado do servidor que uma única requisição — ainda que o código de status retornado em um segundo `DELETE` possa ser `404`). Já `POST` **não** é idempotente (a menos que se implemente uma chave explícita de idempotência). Para grandes conjuntos paginados sob inserções contínuas, **paginação por cursor (*keyset*)** evita duplicatas/omissões e evita que o banco descarte milhões de linhas como ocorre com `OFFSET` alto.",
+      "option_analysis": {
+        "A": "Incorreto. `POST` não é idempotente por definição; sem `Idempotency-Key` explícita, retentativas podem duplicar recursos.",
+        "B": "Correto. Reflete exatamente a idempotência de `PUT`/`DELETE` na RFC 9110 e as vantagens da paginação por cursor em coleções volumosas e mutáveis.",
+        "C": "Incorreto. `429 Too Many Requests` indica limitação de taxa (*rate limiting*), e o cliente deve respeitar `Retry-After` / *exponential backoff*. Falha de autenticação é `401 Unauthorized`.",
+        "D": "Incorreto. `GET` é classificado como método **seguro (*safe*)** na RFC 9110: não deve provocar efeitos colaterais de alteração de estado.",
+        "E": "Incorreto. Inverte os códigos: `201 Created` indica sucesso com criação de recurso; `409 Conflict` indica conflito com o estado atual do recurso."
+      },
+      "references": [
+        "RFC 9110 — HTTP Semantics (Section 9: Methods — Safe & Idempotent; Section 15: Status Codes)."
+      ]
+    },
+    "tags": [
+      "rest-api",
+      "http",
+      "idempotencia",
+      "rfc-9110",
+      "paginacao-cursor"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0008",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Serialização de dados: Apache Avro, Apache Parquet e JSON",
+    "difficulty": "medio",
+    "context_text": "Na arquitetura de dados do BCB, precisam ser padronizados os formatos de serialização para três finalidades:\n\n- **Fluxo 1**: transporte contínuo de eventos linha a linha em tópicos Apache Kafka, com forte compressão binária e evolução controlada de esquema via *Schema Registry*;\n- **Fluxo 2**: armazenamento histórico em Data Lake para consultas analíticas (OLAP) que tipicamente selecionam 4 de 120 colunas em bilhões de linhas;\n- **Fluxo 3**: respostas de API pública de transparência voltadas à leitura humana e interoperabilidade direta com navegadores web.",
+    "statement": "Os formatos mais adequados para os Fluxos 1, 2 e 3 são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "JSON, Avro e Parquet."
+      },
+      {
+        "key": "B",
+        "text": "Parquet, Avro e JSON."
+      },
+      {
+        "key": "C",
+        "text": "Avro, Parquet e JSON."
+      },
+      {
+        "key": "D",
+        "text": "Avro, JSON e Parquet."
+      },
+      {
+        "key": "E",
+        "text": "Parquet, JSON e Avro."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "- **Apache Avro**: formato binário **orientado a linhas**, compacto e sem repetir nomes de campo a cada registro (o esquema fica separado, como no *Schema Registry* do Kafka, ou no cabeçalho do arquivo). Excelente para *streaming*, escritas rápidas e evolução de esquema (compatibilidade *backward*, *forward* e *full*).\n- **Apache Parquet**: formato binário **orientado a colunas**, com alta taxa de compressão por coluna, *dictionary encoding*, *projection pushdown* (lê apenas as 4 colunas pedidas) e *predicate pushdown* via estatísticas min/max em *row groups*. Ideal para OLAP.\n- **JSON**: formato textual, autodescritivo e amplamente suportado por clientes web e leitura humana.",
+      "option_analysis": {
+        "A": "Incorreto. JSON é verboso para streaming de alto volume, e Parquet (colunar) não é a escolha natural para respostas web de leitura humana.",
+        "B": "Incorreto. Inverte Avro e Parquet: Parquet é ruim para eventos individuais linha a linha em Kafka, enquanto Avro não oferece *projection pushdown* colunar para OLAP.",
+        "C": "Correto. Avro para streaming/Kafka (linha + Schema Registry), Parquet para Data Lake/OLAP (colunar) e JSON para API pública web.",
+        "D": "Incorreto. JSON tem desempenho muito inferior ao Parquet para consultas OLAP sobre bilhões de linhas.",
+        "E": "Incorreto. Troca os três formatos em relação às suas características ideais de leitura, escrita e legibilidade."
+      },
+      "references": [
+        "Kleppmann, M. Designing Data-Intensive Applications — Cap. 4 (Encoding and Evolution).",
+        "Apache Parquet & Apache Avro Official Specifications."
+      ]
+    },
+    "tags": [
+      "serializacao",
+      "parquet",
+      "avro",
+      "json",
+      "schema-registry"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-prog-0009",
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Conteinerização (Docker) para pipelines de dados e ML",
+    "difficulty": "dificil",
+    "context_text": "Um time de Ciência de Dados empacota um serviço Python de inferência em Docker. O `Dockerfile` inicial realiza `COPY . .` logo após `FROM python:3.12`, executa `pip install -r requirements.txt` (incluindo compilação de bibliotecas nativas com `gcc`), roda como `root` e grava relatórios persistentes no diretório `/app/saidas` dentro da camada gravável do contêiner.",
+    "statement": "Assinale a alternativa que apresenta um conjunto consistente de **melhorias corretas** para otimizar tempo de *build*, tamanho/segurança da imagem e persistência de dados.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Manter `COPY . .` antes de `pip install` para maximizar o reaproveitamento do cache de camadas e gravar os relatórios apenas na camada efêmera gravável do contêiner."
+      },
+      {
+        "key": "B",
+        "text": "Substituir o `USER` não privilegiado por `root` para acelerar o *build* e desativar o uso de `.dockerignore`, garantindo que caches locais e segredos entrem na imagem."
+      },
+      {
+        "key": "C",
+        "text": "Instalar todas as ferramentas de compilação (`gcc`, `build-essential`) em um único estágio final sem removê-las, pois imagens *single-stage* são sempre menores que *multi-stage builds*."
+      },
+      {
+        "key": "D",
+        "text": "Executar `docker commit` automaticamente ao final de cada inferência para salvar relatórios em vez de montar volumes, pois *bind mounts* e *volumes* não persistem após a remoção do contêiner."
+      },
+      {
+        "key": "E",
+        "text": "Copiar e instalar `requirements.txt` antes de `COPY . .` (aproveitando cache de camadas), usar *multi-stage build* para excluir `gcc` da imagem final, definir `USER` não-root e montar *volume*/*bind mount* para `/app/saidas`."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "As boas práticas de engenharia com Docker envolvem:\n1. **Ordem de cache de camadas**: copiar primeiro `requirements.txt` e instalar dependências antes de `COPY . .`, evitando reinstalar todos os pacotes a cada mudança no código-fonte;\n2. ***Multi-stage build***: compilar dependências em estágio `builder` com `gcc` e copiar apenas os artefatos necessários para uma imagem final enxuta (*slim*), reduzindo tamanho e superfície de ataque;\n3. **Princípio do menor privilégio**: executar o processo com `USER` não-root;\n4. **Persistência desacoplada**: gravar saídas em *volumes* gerenciados ou *bind mounts* (pois a camada gravável do contêiner é efêmera e perdida ao remover o contêiner).",
+      "option_analysis": {
+        "A": "Incorreto. `COPY . .` antes de `pip install` invalida o cache das dependências sempre que qualquer arquivo do repositório muda, e a camada gravável do contêiner é efêmera.",
+        "B": "Incorreto. Rodar como `root` aumenta a superfície de ataque, e incluir segredos/caches na imagem (sem `.dockerignore`) é falha grave de segurança e infla o tamanho da imagem.",
+        "C": "Incorreto. *Multi-stage builds* geram imagens finais significativamente **menores** e mais seguras ao descartar compiladores e caches do estágio de *build*.",
+        "D": "Incorreto. É exatamente o oposto: *volumes* e *bind mounts* persistem independentemente do ciclo de vida do contêiner, enquanto `docker commit` não é mecanismo adequado para persistência operacional de dados.",
+        "E": "Correto. Reúne corretamente otimização de cache de camadas, *multi-stage build*, execução não-root e persistência via *volume*/*bind mount*."
+      },
+      "references": [
+        "Docker Documentation — Best practices for writing Dockerfiles, Multi-stage builds & Volumes."
+      ]
+    },
+    "tags": [
+      "docker",
+      "conteinerizacao",
+      "multi-stage-build",
+      "dockerfile",
+      "volumes"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

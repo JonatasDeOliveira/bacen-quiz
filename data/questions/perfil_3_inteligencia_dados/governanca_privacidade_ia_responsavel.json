@@ -110,5 +110,662 @@
       "estrategia-dados",
       "governanca-dados"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0001",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Governança de Dados (DAMA-DMBOK 2) — Papéis e Data Stewardship",
+    "difficulty": "facil",
+    "context_text": "No âmbito da implantação do programa corporativo de governança de dados em uma autarquia reguladora do Sistema Financeiro Nacional, uma equipe elaborou a matriz de responsabilidades (RACI) tomando como referência o DAMA-DMBOK (2ª edição). Durante a revisão, discutiu-se como distinguir a atuação operacional junto às áreas finalísticas da gestão técnica da infraestrutura de bancos de dados.",
+    "statement": "De acordo com o DAMA-DMBOK 2, constitui atribuição típica do papel de data steward de negócio:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Definir isoladamente o orçamento institucional de tecnologia da informação e aprovar a contratação de provedores de computação em nuvem para toda a autarquia."
+      },
+      {
+        "key": "B",
+        "text": "Desenvolver e publicar em produção os modelos preditivos de risco sistêmico, assumindo a manutenção do código-fonte de engenharia de aprendizado de máquina."
+      },
+      {
+        "key": "C",
+        "text": "Substituir integralmente o comitê executivo de governança na revogação de leis setoriais e na homologação de acordos internacionais de compartilhamento bancário."
+      },
+      {
+        "key": "D",
+        "text": "Administrar diretamente backups físicos, partições de disco e planos de execução das consultas SQL nos servidores de produção, assegurando disponibilidade da infraestrutura."
+      },
+      {
+        "key": "E",
+        "text": "Zelar pela definição semântica de termos no glossário de negócios, acompanhar métricas de qualidade dos dados sob sua alçada e mediar regras entre áreas usuárias."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No DAMA-DMBOK 2, o data steward de negócio atua como representante das áreas finalísticas responsável por operacionalizar a governança no dia a dia: padronizar definições de negócio (glossário), especificar e monitorar regras de qualidade de dados e articular soluções de inconsistências entre produtores e consumidores da informação. Ele não se confunde com o administrador de banco de dados (DBA/custodiante técnico), nem com órgãos deliberativos superiores.",
+      "option_analysis": {
+        "A": "Incorreta. Aprovação de orçamento global de TI e contratação de nuvem competem à alta administração (CIO, diretoria executiva ou comitê estratégico de TI), extrapolando o escopo de stewardship.",
+        "B": "Incorreta. Desenvolver, versionar e manter modelos de aprendizado de máquina em produção são tarefas típicas de cientistas de dados e engenheiros de ML/MLOps.",
+        "C": "Incorreta. Revogar leis setoriais ou homologar tratados internacionais escapa completamente ao papel operacional de governança de dados e à competência de um comitê interno.",
+        "D": "Incorreta. Administração de backups físicos, armazenamento e tuning de consultas SQL são atribuições técnicas do DBA / data custodian (custodiante de dados), e não do data steward de negócio.",
+        "E": "Correta. O data steward de negócio é o guardião funcional do significado e da qualidade dos ativos de dados de seu domínio, atuando em glossários, metadados de negócio, regras de validação e resolução de problemas de dados."
+      },
+      "references": [
+        "DAMA International. DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., 2017) — Cap. 3 (Data Governance)",
+        "DAMA-DMBOK 2 — Seção 3.2.5 (Operating Framework: Data Stewardship Types)"
+      ]
+    },
+    "tags": [
+      "dama-dmbok",
+      "data-stewardship",
+      "governanca-de-dados",
+      "papeis-governanca"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0002",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Qualidade de Dados (DAMA-DMBOK 2) — Dimensões de Qualidade",
+    "difficulty": "medio",
+    "context_text": "Uma auditoria de qualidade de dados avaliou uma base cadastral de correspondentes bancários utilizada por uma equipe de supervisão. Os registros apresentavam preenchimento obrigatório sem nulos, CNPJs sintaticamente válidos segundo o dígito verificador e ausência de chaves duplicadas. Contudo, ao confrontar a base com o sistema oficial da Receita Federal e com uma segunda base interna de liquidação, verificou-se que 14% dos endereços indicavam municípios onde as empresas já haviam encerrado atividades dois anos antes e que a razão social diferia entre os dois sistemas internos.",
+    "statement": "Considerando as dimensões clássicas de qualidade de dados previstas no DAMA-DMBOK 2, os dois problemas identificados na auditoria evidenciam falhas prioritariamente nas dimensões de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Completude por ausência de preenchimento obrigatório e unicidade por multiplicidade de chaves primárias na tabela cadastral."
+      },
+      {
+        "key": "B",
+        "text": "Validade sintática dos identificadores fiscais e integridade referencial das chaves estrangeiras perante o catálogo corporativo."
+      },
+      {
+        "key": "C",
+        "text": "Acurácia (e atualidade) face à realidade externa e consistência entre as bases mantidas nos sistemas internos."
+      },
+      {
+        "key": "D",
+        "text": "Completude temporal dos logs de auditoria e precisão numérica das casas decimais armazenadas nos campos de endereço postal."
+      },
+      {
+        "key": "E",
+        "text": "Unicidade quanto à duplicidade de razões sociais e validade formal dos dígitos verificadores nos registros cadastrais."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Segundo o DAMA-DMBOK 2, acurácia (accuracy) mede o grau em que o dado representa corretamente o objeto ou evento do mundo real (combinada com atualidade/currency quando envolve fatos que mudaram ao longo do tempo, como o encerramento de atividades em um município). Já a consistência (consistency) verifica se representações do mesmo dado coincidem entre diferentes tabelas, sistemas ou bases internas.",
+      "option_analysis": {
+        "A": "Incorreta. O enunciado afirma expressamente que não havia valores nulos (completude atendida) nem chaves duplicadas (unicidade atendida).",
+        "B": "Incorreta. Os CNPJs passaram na verificação do dígito verificador (validade sintática preservada), e o enunciado não aponta quebra de chaves estrangeiras.",
+        "C": "Correta. Endereços defasados que não refletem mais a situação real das empresas comprometem a acurácia/atualidade, enquanto razões sociais divergentes entre dois sistemas internos violam a dimensão de consistência.",
+        "D": "Incorreta. Não há menção a logs de auditoria ausentes nem a precisão numérica de casas decimais em campos de endereço.",
+        "E": "Incorreta. O problema descrito entre os dois sistemas é divergência de razão social (inconsistência), e não duplicidade de registros ou erro de formato do CNPJ."
+      },
+      "references": [
+        "DAMA International. DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., 2017) — Cap. 13 (Data Quality)",
+        "ISO/IEC 25012 — Software Engineering: Data Quality Model"
+      ]
+    },
+    "tags": [
+      "dama-dmbok",
+      "dimensoes-qualidade",
+      "qualidade-de-dados",
+      "acuracia-consistencia"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0003",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Catálogo de Metadados e Linhagem de Dados (Data Lineage)",
+    "difficulty": "dificil",
+    "context_text": "Antes de alterar o cálculo de uma coluna de provisão de crédito em uma tabela da camada Silver de um Data Lakehouse regulatório, a equipe de engenharia precisa identificar previamente todos os painéis executivos, APIs de reporte prudencial e pipelines de treinamento de modelos que dependem direta ou indiretamente desse atributo.",
+    "statement": "Sob a perspectiva da gestão de metadados e da linhagem de dados (data lineage) no DAMA-DMBOK 2, a necessidade descrita corresponde diretamente à prática de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catalogação exclusiva de metadados operacionais de tempo de execução, sendo dispensável mapear dependências estruturais entre as camadas de transformação."
+      },
+      {
+        "key": "B",
+        "text": "Análise de impacto prospectiva (forward lineage), apoiada em metadados técnicos de transformação e dependências em nível de coluna até os artefatos consumidores."
+      },
+      {
+        "key": "C",
+        "text": "Desnormalização da camada Silver para eliminar relacionamentos lógicos, impedindo que alterações em colunas afetem artefatos consumidores a jusante."
+      },
+      {
+        "key": "D",
+        "text": "Mascaramento estático dos metadados técnicos no catálogo corporativo, com o objetivo de restringir a visibilidade das transformações às equipes de negócio."
+      },
+      {
+        "key": "E",
+        "text": "Análise de causa raiz retrospectiva (backward lineage), pois exige percorrer exclusivamente as tabelas brutas de origem (Bronze) que alimentam a coluna."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A linhagem de dados (data lineage) descreve o ciclo de vida e o fluxo de transformação dos dados desde a origem até o destino final. Quando o objetivo é prever quais sistemas, relatórios ou modelos serão afetados por uma mudança planejada em uma tabela ou coluna intermediária, emprega-se a linhagem prospectiva (forward/downstream lineage), denominada análise de impacto (impact analysis). Essa prática exige granularidade em nível de coluna e integração de metadados técnicos das transformações (ETL/ELT, SQL, notebooks).",
+      "option_analysis": {
+        "A": "Incorreta. Metadados operacionais registram execuções (duração, volume processado, status de jobs), mas a análise de impacto exige metadados técnicos/estruturais e lógica de transformação.",
+        "B": "Correta. Mapear previamente painéis, APIs e modelos que consomem uma coluna alterada é a definição exata de análise de impacto via forward lineage (a jusante / downstream).",
+        "C": "Incorreta. Desnormalizar uma tabela não elimina dependências semânticas ou de leitura dos consumidores que já referenciam a coluna a ser alterada.",
+        "D": "Incorreta. Ocultar metadados técnicos prejudica a governança, a transparência e a própria avaliação de impacto das mudanças.",
+        "E": "Incorreta. Backward lineage (linhagem reversa ou a montante/upstream) é usada para análise de causa raiz (root cause analysis), rastreando de onde veio um dado incorreto até a fonte."
+      },
+      "references": [
+        "DAMA International. DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., 2017) — Cap. 12 (Metadata Management)",
+        "DAMA-DMBOK 2 — Seção 12.1.3 (Data Lineage and Impact Analysis)"
+      ]
+    },
+    "tags": [
+      "catalogo-metadados",
+      "data-lineage",
+      "analise-de-impacto",
+      "governanca-de-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0004",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "LGPD (Lei nº 13.709/2018) — Dados Anonimizados vs. Pseudonimizados",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de ciência de dados planeja disponibilizar a pesquisadores externos um conjunto de microdados de transações financeiras de pessoas físicas. Para proteger a privacidade, propôs substituir o CPF de cada cliente por um código alfanumérico gerado por função criptográfica determinística com chave secreta mantida apenas no servidor interno do órgão, preservando data de nascimento, município, renda mensal e padrão horário das transações.",
+    "statement": "À luz da Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) e das técnicas de privacidade de dados, assinale a avaliação juridicamente correta sobre o procedimento proposto:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O uso de função determinística impede qualquer risco de reidentificação por ligação com bases externas, dispensando avaliação de esforços razoáveis prevista no art. 12 da LGPD."
+      },
+      {
+        "key": "B",
+        "text": "Somente o número do CPF configura dado pessoal na LGPD, de modo que data de nascimento, município e perfil transacional não contribuem para a identificabilidade da pessoa natural."
+      },
+      {
+        "key": "C",
+        "text": "A LGPD equipara expressamente dado pseudonimizado a dado anonimizado quando o tratamento possui finalidade estatística, mesmo que mantida a tabela de correlação interna."
+      },
+      {
+        "key": "D",
+        "text": "Os dados gerados tornam-se definitivamente anonimizados e fora do escopo da LGPD, pois o CPF em texto claro foi removido antes do envio aos pesquisadores."
+      },
+      {
+        "key": "E",
+        "text": "Trata-se de pseudonimização, mantendo os dados sob incidência da LGPD por permitirem associação indireta ao titular via chave adicional ou combinação de quase-identificadores."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Pelo art. 13, § 4º, da LGPD, pseudonimização é o tratamento por meio do qual um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo, senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro. Dados pseudonimizados continuam sendo dados pessoais e sujeitos à LGPD. Além disso, atributos como data de nascimento, município e padrão transacional atuam como quase-identificadores que elevam o risco de reidentificação por cruzamento de bases (linkage attack), contrariando a anonimização do art. 5º, XI, e art. 12.",
+      "option_analysis": {
+        "A": "Incorreta. A substituição determinística mantém padrões de vínculo entre registros, e o art. 12, § 1º, exige considerar fatores objetivos (custo, tempo e tecnologias disponíveis) para aferir a reversibilidade da anonimização.",
+        "B": "Incorreta. O art. 5º, I, adota conceito amplo de dado pessoal (pessoa natural identificada ou identificável), abrangendo combinações de atributos que permitam identificar alguém indiretamente.",
+        "C": "Incorreta. A LGPD distingue claramente anonimização (art. 5º, XI; art. 12) de pseudonimização (art. 13, § 4º), sem equipará-las nem mesmo para fins de pesquisa em saúde pública ou estatística.",
+        "D": "Incorreta. A simples remoção ou substituição do CPF por token reversível/chaveada não configura anonimização definitiva nem retira a aplicação da LGPD.",
+        "E": "Correta. Como o controlador retém a chave secreta capaz de reassociação e permanecem quase-identificadores que viabilizam identificação indireta, trata-se de pseudonimização, permanecendo os dados regidos pela LGPD."
+      },
+      "references": [
+        "Brasil — Lei nº 13.709/2018 (LGPD), art. 5º, I, III e XI; art. 12 e § 1º; art. 13, § 4º",
+        "ANPD — Guia Orientativo: Tratamento de Dados Pessoais pelo Poder Público (2023)"
+      ]
+    },
+    "tags": [
+      "lgpd",
+      "anonimizacao",
+      "pseudonimizacao",
+      "reidentificacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0005",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "LGPD — Bases Legais e Tratamento pelo Poder Público",
+    "difficulty": "dificil",
+    "context_text": "Uma autarquia federal competente para regular e supervisionar o mercado de pagamentos precisa coletar dados pessoais não sensíveis de representantes e usuários diretamente junto a entidades reguladas para executar atribuições de fiscalização e prevenir fraudes previstas em lei e em resoluções próprias. Posteriormente, uma empresa privada de consultoria comercial solicitou o acesso à mesma base identificável para enriquecer seus produtos de marketing.",
+    "statement": "Considerando o regime específico do tratamento e do uso compartilhado de dados pessoais pelo Poder Público na LGPD (Lei nº 13.709/2018), é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A autarquia deve obter consentimento individual prévio de cada usuário antes de coletar os dados necessários ao cumprimento de suas competências legais de fiscalização."
+      },
+      {
+        "key": "B",
+        "text": "A base legal do legítimo interesse do controlador aplica-se prioritariamente às atividades típicas de fiscalização estatal em substituição à política pública."
+      },
+      {
+        "key": "C",
+        "text": "É livre a transferência de bases pessoais do Poder Público a consultorias privadas mediante assinatura de termo de confidencialidade, independentemente das exceções do art. 26."
+      },
+      {
+        "key": "D",
+        "text": "O tratamento fiscalizatório dispensa consentimento por base legal pública, vedando-se transferir a base identificável para fins comerciais privados."
+      },
+      {
+        "key": "E",
+        "text": "A LGPD dispensa o Poder Público de indicar encarregado de dados e de dar publicidade às hipóteses legais em que realiza o tratamento."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Nos termos dos arts. 7º, III, e 23 da LGPD, a Administração Pública pode tratar dados pessoais necessários à execução de políticas públicas previstas em leis e regulamentos, ou ao exercício de suas competências legais, sem necessidade de consentimento do titular, desde que observadas a finalidade pública e a transparência (art. 23, I). Quanto ao compartilhamento com entidades privadas, o art. 26, § 1º, veda a transferência de dados pessoais de bases públicas a entidades privadas, salvo em hipóteses estritas (como execução descentralizada de atividade pública, dados publicamente acessíveis, previsão legal/contratos ou prevenção à fraude/irregularidades), o que afasta o uso comercial para marketing.",
+      "option_analysis": {
+        "A": "Incorreta. A coleta vinculada a competências legais de fiscalização e execução de políticas públicas previstas em lei ou regulamento dispensa consentimento (arts. 7º, II e III, e 23 da LGPD).",
+        "B": "Incorreta. Conforme entendimento consolidado e o próprio texto da LGPD (art. 7º, IX vs. III; art. 23), o legítimo interesse não substitui as bases legais típicas do Poder Público para atividades de poder de polícia ou fiscalização.",
+        "C": "Incorreta. Um simples termo de confidencialidade não afasta a vedação legal do art. 26, § 1º, da LGPD nem supre base legal legítima para compartilhamento comercial.",
+        "D": "Correta. O tratamento fiscalizatório é lícito sem consentimento (execução de política pública / obrigação legal), e a regra geral do art. 26, § 1º, veda transferir dados pessoais a entidades privadas para finalidade comercial estranha às exceções legais.",
+        "E": "Incorreta. O art. 23, III, exige expressamente a indicação de encarregado (DPO) pelos órgãos públicos, e o art. 23, I, impõe informar as hipóteses de tratamento com informações claras e atualizadas."
+      },
+      "references": [
+        "Brasil — Lei nº 13.709/2018 (LGPD), arts. 7º, II e III; 23, I e III; e 26, § 1º",
+        "ANPD — Guia Orientativo: Tratamento de Dados Pessoais pelo Poder Público (2023)"
+      ]
+    },
+    "tags": [
+      "lgpd",
+      "bases-legais",
+      "setor-publico",
+      "compartilhamento-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0006",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "LGPD — Revisão de Decisões Automatizadas (Art. 20), RIPD e ANPD",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira utiliza um modelo proprietário de aprendizado de máquina para aprovar ou negar, de forma totalmente automatizada, pedidos de concessão de crédito pessoal. Um cliente teve o pedido negado e solicitou a revisão da decisão, bem como esclarecimentos sobre os critérios utilizados. A instituição recusou-se a fornecer qualquer informação alegando segredo comercial e afirmou que a revisão por pessoa natural não é obrigatória em lei.",
+    "statement": "De acordo com a redação vigente do art. 20 da LGPD (Lei nº 13.709/2018, com as alterações da Lei nº 13.853/2019), é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A elaboração prévia do Relatório de Impacto à Proteção de Dados Pessoais (RIPD) substitui e extingue o dever do controlador de atender pedidos individuais do art. 20."
+      },
+      {
+        "key": "B",
+        "text": "O direito de revisão previsto no art. 20 restringe-se a decisões tomadas no setor público, não alcançando perfis de consumo e de crédito mantidos por bancos privados."
+      },
+      {
+        "key": "C",
+        "text": "O controlador deve informar critérios e procedimentos com clareza, ressalvados segredos comerciais; na negativa, a ANPD pode auditar eventual discriminação."
+      },
+      {
+        "key": "D",
+        "text": "A invocação de segredo comercial e industrial autoriza o controlador a silenciar integralmente sobre critérios e procedimentos, afastando inclusive a fiscalização da ANPD."
+      },
+      {
+        "key": "E",
+        "text": "O titular tem direito à revisão obrigatoriamente realizada por pessoa natural, sendo nula qualquer reavaliação que envolva nova etapa automatizada de verificação."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na redação vigente do art. 20 da LGPD (alterada pela Lei nº 13.853/2019), foi retirada a exigência de que a revisão de decisão exclusivamente automatizada seja obrigatoriamente realizada 'por pessoa natural'. Contudo, permanece o direito do titular de solicitar a revisão de decisões automatizadas que afetem seus interesses (inclusive perfil de crédito). Pelo § 1º, o controlador deve fornecer informações claras e adequadas sobre os critérios e procedimentos, observados os segredos comercial e industrial; e pelo § 2º, caso não o faça com base em segredo comercial/industrial, a ANPD poderá realizar auditoria para verificar aspectos discriminatórios no tratamento automatizado.",
+      "option_analysis": {
+        "A": "Incorreta. O RIPD (arts. 5º, XVII, e 38) é instrumento de avaliação e mitigação de riscos de governança e não substitui nem afasta os direitos individuais do titular previstos no art. 20.",
+        "B": "Incorreta. O art. 20 caput menciona expressamente decisões destinadas a definir 'perfil pessoal, profissional, de consumo e de crédito', aplicando-se plenamente a instituições financeiras privadas.",
+        "C": "Correta. Reproduz com exatidão os §§ 1º e 2º do art. 20 da LGPD, equilibrando transparência ao titular, proteção ao segredo comercial/industrial e poder de auditoria antidiscriminatória da ANPD.",
+        "D": "Incorreta. O segredo comercial/industrial protege o código ou parâmetros proprietários, mas não autoriza opacidade absoluta nem impede a auditoria da ANPD prevista no § 2º do art. 20.",
+        "E": "Incorreta. A Lei nº 13.853/2019 suprimiu a expressão 'por pessoa natural' do caput do art. 20; o texto vigente garante o direito de solicitar revisão, sem impor exclusivamente revisor humano."
+      },
+      "references": [
+        "Brasil — Lei nº 13.709/2018 (LGPD), art. 20, caput, §§ 1º e 2º (redação dada pela Lei nº 13.853/2019)",
+        "Brasil — Lei nº 13.709/2018 (LGPD), art. 5º, XVII, e art. 38 (RIPD)"
+      ]
+    },
+    "tags": [
+      "lgpd",
+      "decisoes-automatizadas",
+      "art-20-lgpd",
+      "ripd-anpd"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0007",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Explicabilidade em IA (XAI) — SHAP vs. LIME",
+    "difficulty": "dificil",
+    "context_text": "Uma equipe de supervisão de modelos de risco de crédito utiliza um modelo XGBoost (caixa-preta) e precisa justificar, perante auditores e áreas técnicas, a contribuição de cada variável na predição individual de inadimplência. Ao comparar as bibliotecas SHAP e LIME, os analistas debatem suas garantias teóricas e limitações práticas de explicabilidade local.",
+    "statement": "Em relação às propriedades conceituais e técnicas de SHAP e LIME, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O método LIME fornece exclusivamente explicações globais sobre toda a carteira de crédito, sendo incapaz de decompor ou interpretar a pontuação atribuída a um único tomador."
+      },
+      {
+        "key": "B",
+        "text": "O LIME garante aditividade exata e unicidade matemática independentemente da semente aleatória, ao passo que o SHAP adota regressão linear local sem base axiomática."
+      },
+      {
+        "key": "C",
+        "text": "Tanto o SHAP quanto o LIME exigem acesso a gradientes diferenciáveis, sendo inaplicáveis a árvores de decisão e ensembles."
+      },
+      {
+        "key": "D",
+        "text": "O SHAP baseia-se nos valores de Shapley (acurácia local e consistência), enquanto o LIME ajusta um modelo substituto interpretável na vizinhança."
+      },
+      {
+        "key": "E",
+        "text": "A atribuição de um valor SHAP positivo elevado a uma variável comprova relação causal direta no mundo real, permitindo dispensar estudos econométricos ou contrafactuais."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "SHAP (SHapley Additive exPlanations) baseia-se nos valores de Shapley da teoria dos jogos cooperativos e é o único método de atribuição aditiva de atributos que satisfaz simultaneamente acurácia local (eficiência), ausência (missingness) e consistência (monotonicidade), contando inclusive com o algoritmo exato e eficiente TreeSHAP para modelos baseados em árvores. Já o LIME (Local Interpretable Model-agnostic Explanations) gera amostras sintéticas perturbadas em torno da instância e ajusta um modelo substituto simples (ex.: regressão linear esparsa) ponderado pela proximidade; por envolver amostragem aleatória e escolha de kernel, pode apresentar instabilidade e não assegura consistência nem eficiência axiomática.",
+      "option_analysis": {
+        "A": "Incorreta. O LIME foi concebido primordialmente para explicações locais de instâncias individuais (embora agregações como SP-LIME auxiliem na visão global).",
+        "B": "Incorreta. Os papéis estão invertidos: é o SHAP que possui propriedades axiomáticas de aditividade/unicidade sob as premissas de Shapley, enquanto o LIME pode variar entre execuções pela amostragem aleatória e largura do kernel.",
+        "C": "Incorreta. Ambos são métodos agnósticos ao modelo em suas formulações gerais (KernelSHAP e LIME), e para XGBoost existe ainda o TreeSHAP, que independe de gradientes.",
+        "D": "Correta. Descreve com rigor a base teórica e a diferença central entre SHAP (valores de Shapley com axiomas de acurácia local e consistência) e LIME (modelo substituto local sobre perturbações).",
+        "E": "Incorreta. Valores SHAP explicam a contribuição associativa das features para a saída do modelo treinado (associação estatística), não estabelecendo causalidade no mundo real."
+      },
+      "references": [
+        "Lundberg, S. M., & Lee, S.-I. (2017). A Unified Approach to Interpreting Model Predictions (SHAP), NeurIPS",
+        "Ribeiro, M. T., Singh, S., & Guestrin, C. (2016). 'Why Should I Trust You?': Explaining the Predictions of Any Classifier (LIME), KDD"
+      ]
+    },
+    "tags": [
+      "explicabilidade-ia",
+      "shap",
+      "lime",
+      "xai"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0008",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Viés Algorítmico e Métricas de Justiça (Fairness)",
+    "difficulty": "dificil",
+    "context_text": "Ao auditar um classificador binário de concessão de crédito ($\\hat{Y}=1$: aprovado; $Y=1$: bom pagador) em dois grupos demográficos de mesmo tamanho (200 solicitantes cada), obtiveram-se as seguintes matrizes de confusão:\n\n- **Grupo X:** $TP=80$, $FN=20$, $FP=20$, $TN=80$\n- **Grupo Y:** $TP=48$, $FN=12$, $FP=28$, $TN=112$",
+    "statement": "Com base exclusivamente nos dados apresentados, quanto às métricas clássicas de justiça algorítmica (fairness), é correto concluir que o modelo:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Satisfaz a paridade demográfica e a paridade preditiva, mas viola equalized odds em razão da diferença na taxa de verdadeiros positivos entre os grupos X e Y."
+      },
+      {
+        "key": "B",
+        "text": "Viola equal opportunity (igualdade de oportunidade), pois o grupo Y obteve menos aprovações corretas em números absolutos (48) do que o grupo X (80)."
+      },
+      {
+        "key": "C",
+        "text": "Satisfaz simultaneamente paridade demográfica, equalized odds e paridade preditiva, pois ambos os grupos possuem exatamente 200 solicitantes avaliados."
+      },
+      {
+        "key": "D",
+        "text": "Satisfaz equalized odds (mesmas TPR e FPR de 80% e 20%), mas viola paridade demográfica (50% vs. 38%) e paridade preditiva (80% vs. ~63,2%)."
+      },
+      {
+        "key": "E",
+        "text": "Satisfaz a paridade preditiva (PPV igual nos dois grupos), porém viola equalized odds porque a taxa de falsos positivos diverge entre X e Y."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Calculando as taxas condicionais para cada grupo:\n- **Grupo X** (taxa-base $P(Y=1)=100/200=50\\%$): $\\text{TPR}_X = 80/100 = 80\\%$; $\\text{FPR}_X = 20/100 = 20\\%$; aprovação $P(\\hat{Y}=1) = 100/200 = 50\\%$; precisão $\\text{PPV}_X = 80/100 = 80\\%$.\n- **Grupo Y** (taxa-base $P(Y=1)=60/200=30\\%$): $\\text{TPR}_Y = 48/60 = 80\\%$; $\\text{FPR}_Y = 28/140 = 20\\%$; aprovação $P(\\hat{Y}=1) = 76/200 = 38\\%$; precisão $\\text{PPV}_Y = 48/76 \\approx 63{,}2\\%$.\nLogo, **Equalized Odds** (e Equal Opportunity) é satisfeita, enquanto **Paridade Demográfica** e **Paridade Preditiva** são violadas — reflexo direto do teorema da impossibilidade de Chouldechova/Kleinberg diante de taxas-base diferentes.",
+      "option_analysis": {
+        "A": "Incorreta. A TPR é exatamente igual nos dois grupos (80%), enquanto a paridade demográfica e a paridade preditiva não são atendidas.",
+        "B": "Incorreta. Equal opportunity compara a taxa de verdadeiros positivos (proporção TPR = TP/(TP+FN)), e não contagens absolutas. Em ambos os grupos, TPR = 80%.",
+        "C": "Incorreta. O mesmo tamanho amostral não garante igualdade de taxas; as taxas de aprovação (50% vs. 38%) e de precisão preditiva (80% vs. ~63,2%) divergem.",
+        "D": "Correta. Apresenta os valores exatos que comprovam satisfação de equalized odds (TPR=80%, FPR=20% em ambos) e violação simultânea da paridade demográfica (50% vs. 38%) e da paridade preditiva (80% vs. ~63,2%).",
+        "E": "Incorreta. A FPR também é igual nos dois grupos (20/100 = 20% e 28/140 = 20%), e a PPV difere significativamente (80% vs. 63,2%)."
+      },
+      "references": [
+        "Chouldechova, A. (2017). Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments. Big Data",
+        "Barocas, S., Hardt, M., & Narayanan, A. (2023). Fairness and Machine Learning: Limitations and Opportunities (MIT Press)"
+      ]
+    },
+    "tags": [
+      "fairness",
+      "vies-algoritmico",
+      "equalized-odds",
+      "paridade-demografica"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-gov-0009",
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Segurança e Controle de Acesso em Plataformas de Dados",
+    "difficulty": "medio",
+    "context_text": "Em um Data Lakehouse corporativo do setor financeiro, uma única tabela analítica `operacoes_credito` concentra registros de todas as regiões do país, incluindo colunas com dados pessoais identificáveis (CPF e nome do tomador). A política interna determina que: (i) analistas consultem apenas registros da região vinculada ao seu atributo de lotação, fora de horários restritos quando em acesso remoto; e (ii) analistas comuns visualizem o CPF mascarado (ex.: `***.123.456-**`), sem alterar o valor real armazenado no banco.",
+    "statement": "Para atender simultaneamente a esses requisitos sem duplicar tabelas por região ou perfil de usuário, a arquitetura de segurança mais adequada combina:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Controle de acesso discricionário (DAC) por compartilhamento de senhas departamentais associado à remoção definitiva dos últimos dígitos do CPF no processo ETL."
+      },
+      {
+        "key": "B",
+        "text": "Controle de acesso estritamente baseado em papel (RBAC) sem políticas granulares, concedendo privilégio de leitura integral para posterior filtro no painel de visualização."
+      },
+      {
+        "key": "C",
+        "text": "Tokenização irreversível aplicada somente aos registros históricos, combinada à replicação física completa da tabela em esquemas isolados para cada equipe regional."
+      },
+      {
+        "key": "D",
+        "text": "Controle de acesso baseado em atributos (ABAC) com Row-Level Security (RLS) para filtragem regional e mascaramento dinâmico de dados (DDM) na coluna sensível."
+      },
+      {
+        "key": "E",
+        "text": "Criptografia em trânsito (TLS) e criptografia transparente em repouso (TDE), pois ambas restringem nativamente quais linhas e colunas cada usuário autenticado visualiza."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O controle de acesso baseado em atributos (ABAC) permite avaliar dinamicamente atributos do sujeito (lotação regional), do recurso e do contexto ambiental (horário e origem remota do acesso). Em plataformas SQL/Lakehouse, a filtragem transparente de registros sem duplicar tabelas é implementada por Row-Level Security (RLS), enquanto a exibição parcial de colunas sensíveis sem alterar o dado persistido utiliza mascaramento dinâmico de dados (Dynamic Data Masking — DDM).",
+      "option_analysis": {
+        "A": "Incorreta. Compartilhar senhas viola rastreabilidade e menor privilégio; além disso, truncar o CPF no ETL altera permanentemente o dado armazenado, contrariando o requisito do enunciado.",
+        "B": "Incorreta. Depender de filtros no painel de BI expõe o dado completo a quem consultar a tabela diretamente e viola o princípio do menor privilégio na camada de dados; além disso, RBAC puro não expressa facilmente restrições contextuais de horário/local.",
+        "C": "Incorreta. Replicar fisicamente tabelas por região contraria o requisito explícito de evitar duplicação, e tokenização apenas em dados históricos deixaria os atuais expostos.",
+        "D": "Correta. ABAC trata atributos contextuais (lotação, horário, rede), RLS filtra linhas por política sem duplicar tabelas e DDM mascara a coluna apenas em tempo de consulta.",
+        "E": "Incorreta. TLS protege os dados em trânsito e TDE protege arquivos em repouso contra acesso físico/vazamento de mídia, mas não aplicam filtragem granular de linhas ou colunas a usuários já autenticados."
+      },
+      "references": [
+        "NIST SP 800-162 — Guide to Attribute Based Access Control (ABAC) Definition and Considerations",
+        "DAMA International. DAMA-DMBOK (2nd ed., 2017) — Cap. 7 (Data Security)"
+      ]
+    },
+    "tags": [
+      "controle-de-acesso",
+      "abac-rbac",
+      "row-level-security",
+      "mascaramento-dinamico"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

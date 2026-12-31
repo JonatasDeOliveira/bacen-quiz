@@ -500,5 +500,894 @@
       "reprodutibilidade",
       "versionamento"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0001",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado supervisionado e não supervisionado (árvores, ensemble, clustering, PCA)",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de ciência de dados do Banco Central desenvolve um classificador tabular para triagem de alertas de operações atípicas no SFN, avaliando duas famílias de *ensembles* baseados em árvores de decisão: **Random Forest** (*bagging*) e **XGBoost** (*gradient boosting* regularizado). O conjunto de treino contém milhões de registros, interações não lineares e presença moderada de ruído nos rótulos históricos.",
+    "statement": "Comparando corretamente os fundamentos algorítmicos de Random Forest e XGBoost nesse cenário, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A Random Forest treina árvores sequencialmente sobre os resíduos do gradiente anterior para reduzir viés, enquanto o XGBoost treina árvores independentes em paralelo para reduzir variância."
+      },
+      {
+        "key": "B",
+        "text": "O aumento indefinido do número de árvores no XGBoost nunca provoca sobreajuste (*overfitting*), ao passo que na Random Forest o aumento do número de árvores sempre eleva a variância do ensemble."
+      },
+      {
+        "key": "C",
+        "text": "A Random Forest reduz variância com árvores profundas em paralelo via *bootstrap*, enquanto o XGBoost reduz viés ajustando resíduos em sequência com regularização L1/L2."
+      },
+      {
+        "key": "D",
+        "text": "Por ajustar sucessivamente resíduos de exemplos mal classificados, o XGBoost é estruturalmente imune a ruído nos rótulos, enquanto a Random Forest apresenta alta sensibilidade a rótulos ruidosos."
+      },
+      {
+        "key": "E",
+        "text": "Ambos os algoritmos exigem padronização prévia (z-score) das variáveis numéricas para que as partições ortogonais dos nós funcionem corretamente, sob pena de viés de escala."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "**Random Forest** (*bagging* + subespaço aleatório de features por divisão) constrói árvores profundas e pouco correlacionadas **em paralelo** via *bootstrap*, visando primariamente **reduzir a variância**. **XGBoost** (*gradient boosting*) constrói árvores tipicamente mais rasas **em sequência**, cada nova árvore corrigindo os gradientes negativos (resíduos generalizados) da perda atual, reduzindo primariamente o **viés** e usando *shrinkage* (*learning rate*), complexidade de folha ($\\gamma$) e regularização L1/L2 ($\\alpha$, $\\lambda$) para conter o *overfitting*.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte exatamente os paradigmas: Random Forest é paralela (*bagging*, foco em variância); XGBoost é sequencial (*boosting*, foco em viés).",
+        "B": "Incorreta. No *gradient boosting* (XGBoost), excesso de iterações/árvores pode levar ao *overfitting* (especialmente com *learning rate* alto ou sem *early stopping*); na Random Forest, aumentar o número de árvores estabiliza e não eleva a variância.",
+        "C": "Correta. Sintetiza com rigor o mecanismo de redução de variância na Random Forest e de redução de viés regularizada no XGBoost.",
+        "D": "Incorreta. Ocorrem justamente os efeitos opostos: métodos de *boosting* atribuem maior peso/gradiente a observações mal ajustadas, tornando-se mais sensíveis a ruído nos rótulos e outliers do que *bagging* (Random Forest).",
+        "E": "Incorreta. Árvores de decisão realizam cortes por limiares monotônicos em cada atributo isoladamente, sendo invariantes a transformações monotônicas de escala (não exigem z-score)."
+      },
+      "references": [
+        "Hastie, T.; Tibshirani, R.; Friedman, J. The Elements of Statistical Learning — Caps. 10 e 15",
+        "Chen, T.; Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System (KDD)"
+      ]
+    },
+    "tags": [
+      "random-forest",
+      "xgboost",
+      "gradient-boosting",
+      "bagging",
+      "ensemble"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0002",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado supervisionado e não supervisionado (árvores, ensemble, clustering, PCA)",
+    "difficulty": "medio",
+    "context_text": "Durante o treinamento de uma árvore de decisão CART para classificação binária de fraudes no Pix, um nó pai possui $100$ operações: $40$ fraudes e $60$ legítimas. O algoritmo avalia uma divisão candidata em uma variável de horário que produz dois nós filhos:\n\n- **Nó esquerdo** ($50$ operações): $35$ fraudes e $15$ legítimas.\n- **Nó direito** ($50$ operações): $5$ fraudes e $45$ legítimas.\n\nLembre-se de que a impureza de Gini de um nó é dada por $G = 1 - \\sum_{k} p_k^2$.",
+    "statement": "A impureza de Gini do nó pai, a impureza de Gini ponderada dos nós filhos e a redução de impureza (ganho de Gini) proporcionada por essa divisão valem, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,48; 0,60; e 0,12."
+      },
+      {
+        "key": "B",
+        "text": "0,48; 0,18; e 0,30."
+      },
+      {
+        "key": "C",
+        "text": "0,52; 0,30; e 0,22."
+      },
+      {
+        "key": "D",
+        "text": "0,48; 0,30; e 0,18."
+      },
+      {
+        "key": "E",
+        "text": "0,40; 0,30; e 0,10."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Calculando passo a passo pela fórmula $G = 1 - \\sum p_k^2$:\n- **Nó pai** ($p_1 = 0,4$, $p_2 = 0,6$): $G_{\\text{pai}} = 1 - (0,4^2 + 0,6^2) = 1 - (0,16 + 0,36) = 0,48$.\n- **Nó esquerdo** ($p_1 = 35/50 = 0,7$, $p_2 = 15/50 = 0,3$): $G_{\\text{esq}} = 1 - (0,7^2 + 0,3^2) = 1 - (0,49 + 0,09) = 0,42$.\n- **Nó direito** ($p_1 = 5/50 = 0,1$, $p_2 = 45/50 = 0,9$): $G_{\\text{dir}} = 1 - (0,1^2 + 0,9^2) = 1 - (0,01 + 0,81) = 0,18$.\n- **Gini ponderado dos filhos**: $0,5 \\times 0,42 + 0,5 \\times 0,18 = 0,30$.\n- **Redução (ganho) de Gini**: $0,48 - 0,30 = 0,18$.",
+      "option_analysis": {
+        "A": "Incorreta. Soma incorretamente as impurezas dos filhos ($0,42 + 0,18 = 0,60$) em vez de calcular a média ponderada ($0,30$).",
+        "B": "Incorreta. Inverte o Gini ponderado dos filhos (0,30) com a redução de impureza (0,18).",
+        "C": "Incorreta. Usa a soma dos quadrados $\\sum p_k^2 = 0,52$ em vez de $1 - \\sum p_k^2 = 0,48$ para o nó pai.",
+        "D": "Correta. $G_{\\text{pai}} = 0,48$, $G_{\\text{filhos,pond}} = 0,30$ e redução de impureza $= 0,18$.",
+        "E": "Incorreta. Confunde a impureza de Gini do nó pai (0,48) com a proporção da classe minoritária (0,40), distorcendo o ganho."
+      },
+      "references": [
+        "Breiman, L. et al. Classification and Regression Trees (CART) — Gini Impurity",
+        "Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow — Cap. 6"
+      ]
+    },
+    "tags": [
+      "arvore-de-decisao",
+      "cart",
+      "impureza-gini",
+      "ganho-informacao",
+      "aprendizado-supervisionado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0003",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado supervisionado e não supervisionado (árvores, ensemble, clustering, PCA)",
+    "difficulty": "medio",
+    "context_text": "Na investigação não supervisionada de tipologias de lavagem de dinheiro (PLD/FT), analistas projetam atributos padronizados de redes de contas em um espaço bidimensional. Os dados exibem agrupamentos em formatos curvos e alongados (não convexos), quantidade desconhecida a priori de agrupamentos e um conjunto esparso de pontos isolados altamente suspeitos que não pertencem a nenhum grupo denso.",
+    "statement": "Comparando o algoritmo **k-means** ao **DBSCAN** para essa tarefa exploratória, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "o DBSCAN dispensa qualquer hiperparâmetro e é invariante à maldição da dimensionalidade, motivo pelo qual substitui integralmente métodos de redução de dimensionalidade em espaços com centenas de variáveis."
+      },
+      {
+        "key": "B",
+        "text": "o DBSCAN identifica clusters de forma arbitrária sem exigir $k$ prévio e rotula pontos isolados como ruído, mas sofre quando os clusters têm densidades muito distintas."
+      },
+      {
+        "key": "C",
+        "text": "pontos de borda no DBSCAN são necessariamente descartados como ruído quando possuem menos de `min_samples` vizinhos dentro do raio `eps`, mesmo que estejam alcançáveis a partir de um ponto núcleo (*core point*)."
+      },
+      {
+        "key": "D",
+        "text": "o k-means determina automaticamente o número ótimo de clusters $k$ durante o treinamento e utiliza a distância de densidade entre vizinhos para evitar sensibilidade à posição inicial dos centroides."
+      },
+      {
+        "key": "E",
+        "text": "o k-means supera o DBSCAN em agrupamentos não convexos porque minimiza a soma de quadrados intracluster (WCSS), criando fronteiras curvas arbitrárias e isolando outliers automaticamente em um cluster de ruído."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O **DBSCAN** (*Density-Based Spatial Clustering of Applications with Noise*) forma clusters conectando regiões de alta densidade definidas pelos hiperparâmetros `eps` ($\\varepsilon$) e `min_samples`. Ele detecta formas arbitrárias (não convexas), não exige especificar $k$ previamente e classifica pontos isolados como ruído (`-1`). Sua fraqueza clássica ocorre em conjuntos com **densidades muito heterogêneas** (pois `eps` é global) e em alta dimensionalidade. Já o **k-means** exige $k$ prévio, produz partições de Voronoi (convexas/aprox. esféricas), atribui todo outlier a algum centroide e sofre influência da inicialização (mitigada pelo *k-means++*).",
+      "option_analysis": {
+        "A": "Incorreta. O DBSCAN exige `eps` e `min_samples` e *sofre* com a maldição da dimensionalidade, pois distâncias perdem poder discriminativo em espaços muito altos.",
+        "B": "Correta. Descreve com precisão as forças (formas arbitrárias, sem $k$ prévio, detecção de ruído) e uma limitação real (clusters de densidades variadas) do DBSCAN.",
+        "C": "Incorreta. No DBSCAN, um ponto de borda (*border point*) tem menos de `min_samples` vizinhos em `eps`, mas **pertence ao cluster** se estiver dentro da vizinhança `eps` de um ponto núcleo (*core point*).",
+        "D": "Incorreta. O k-means exige $k$ definido externamente (escolhido via método do cotovelo, silhueta etc.) e é sensível à inicialização dos centroides.",
+        "E": "Incorreta. Minimizar a WCSS com distância euclidiana gera fronteiras lineares (células de Voronoi convexas), não isola ruído automaticamente e distorce centroides na presença de outliers."
+      },
+      "references": [
+        "Ester, M. et al. (1996). A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise (KDD)",
+        "Géron, A. Hands-On Machine Learning — Cap. 9 (Unsupervised Learning Techniques)"
+      ]
+    },
+    "tags": [
+      "clustering",
+      "k-means",
+      "dbscan",
+      "pld-ft",
+      "aprendizado-nao-supervisionado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0004",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado supervisionado e não supervisionado (árvores, ensemble, clustering, PCA)",
+    "difficulty": "dificil",
+    "context_text": "Para reduzir a dimensionalidade de uma base de indicadores bancários com escalas muito distintas — como ativo total (na ordem de $10^{11}$ reais) e índice de alavancagem (entre $0$ e $1$) — antes de alimentar um modelo de classificação de estresse financeiro, um analista aplicou Análise de Componentes Principais (PCA) diretamente sobre os dados brutos (apenas centralizados na média) e reteve as duas primeiras componentes principais.",
+    "statement": "A respeito dos fundamentos matemáticos do PCA e da decisão tomada pelo analista, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A fração da variância total explicada pelas $m$ primeiras componentes é dada pela razão entre o menor autovalor retido e a soma dos autovalores descartados."
+      },
+      {
+        "key": "B",
+        "text": "O PCA captura automaticamente relações não lineares complexas entre indicadores contábeis, pois maximiza a informação mútua em vez da variância projetada ao longo de eixos lineares."
+      },
+      {
+        "key": "C",
+        "text": "As componentes principais correspondem aos autovetores da matriz de covariância e maximizam a correlação com a variável-alvo supervisionada; portanto, descartar as componentes de menor autovalor garante que nenhum sinal preditivo relevante seja perdido."
+      },
+      {
+        "key": "D",
+        "text": "Sem padronização (z-score), o ativo total domina a covariância; sendo não supervisionado e linear, eixos de baixa variância podem discriminar o alvo."
+      },
+      {
+        "key": "E",
+        "text": "Os autovetores extraídos pelo PCA são correlacionados entre si quando os atributos originais exibem multicolinearidade, sendo necessária uma regressão Lasso subsequente para torná-los ortogonais."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O **PCA** é uma técnica **linear e não supervisionada** que projeta os dados centralizados nos **autovetores ortogonais** da matriz de covariância (ou de correlação, se padronizados), ordenados pelos respectivos autovalores $\\lambda_1 \\ge \\lambda_2 \\ge \\dots \\ge \\lambda_p$. A proporção de variância explicada pelas $m$ primeiras componentes é $\\frac{\\sum_{i=1}^m \\lambda_i}{\\sum_{j=1}^p \\lambda_j}$. Sem padronização prévia (*z-score*), atributos com variância numérica gigantesca (como ativo total em reais) dominam integralmente o primeiro componente principal. Além disso, maximizar variância de $X$ não garante maximizar poder preditivo para $y$.",
+      "option_analysis": {
+        "A": "Incorreta. A variância explicada acumulada é a soma dos $m$ maiores autovalores dividida pela soma de **todos** os $p$ autovalores.",
+        "B": "Incorreta. O PCA padrão é estritamente linear e maximiza variância (erro quadrático mínimo de reconstrução). Relações não lineares exigiriam Kernel PCA, autoencoders, t-SNE ou UMAP.",
+        "C": "Incorreta. O PCA é não supervisionado e ignora o rótulo $y$; direções de baixa variância em $X$ podem ser exatamente as mais discriminativas para a classe-alvo.",
+        "D": "Correta. Aponta tanto o efeito catastrófico da falta de padronização na matriz de covariância quanto a limitação intrínseca (linear e não supervisionada) de descartar componentes apenas pela variância.",
+        "E": "Incorreta. Por se tratar de uma matriz real simétrica (covariância/correlação), os autovetores associados a autovalores distintos são **ortogonais** entre si por construção (teorema espectral), gerando componentes descorrelacionadas mesmo havendo multicolinearidade original."
+      },
+      "references": [
+        "James, G. et al. An Introduction to Statistical Learning (2nd ed.) — Cap. 12 (Principal Components Analysis)",
+        "Jolliffe, I. T. Principal Component Analysis (2nd ed.)"
+      ]
+    },
+    "tags": [
+      "pca",
+      "reducao-dimensionalidade",
+      "autovetores",
+      "padronizacao",
+      "aprendizado-nao-supervisionado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0005",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de modelos: matriz de confusão, ROC-AUC, F1, bias-variance e validação cruzada",
+    "difficulty": "medio",
+    "context_text": "Um modelo de detecção de transações suspeitas em PLD/FT foi avaliado em um conjunto de teste contendo $10.000$ operações, das quais apenas $200$ ($2\\%$) são efetivamente suspeitas (classe positiva) e $9.800$ ($98\\%$) são legítimas (classe negativa). O modelo apresentou a seguinte matriz de confusão:\n\n- Verdadeiros Positivos ($TP$): $150$\n- Falsos Negativos ($FN$): $50$\n- Falsos Positivos ($FP$): $350$\n- Verdadeiros Negativos ($TN$): $9.450$",
+    "statement": "Com base exclusivamente nesses valores, a **acurácia**, a **precisão**, a **revocação (*recall*)** e o **F1-score** do modelo são, respectivamente (com arredondamento para uma casa decimal):",
+    "options": [
+      {
+        "key": "A",
+        "text": "94,5%; 30,0%; 75,0%; e 42,9%."
+      },
+      {
+        "key": "B",
+        "text": "96,0%; 30,0%; 96,4%; e 45,7%."
+      },
+      {
+        "key": "C",
+        "text": "96,0%; 30,0%; 75,0%; e 42,9%."
+      },
+      {
+        "key": "D",
+        "text": "96,0%; 30,0%; 75,0%; e 52,5%."
+      },
+      {
+        "key": "E",
+        "text": "96,0%; 75,0%; 30,0%; e 52,5%."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A partir da matriz ($TP=150$, $FN=50$, $FP=350$, $TN=9450$, Total $=10.000$):\n- **Acurácia** $= \\frac{TP + TN}{\\text{Total}} = \\frac{150 + 9.450}{10.000} = \\frac{9.600}{10.000} = 96,0\\%$.\n- **Precisão** $= \\frac{TP}{TP + FP} = \\frac{150}{150 + 350} = \\frac{150}{500} = 30,0\\%$.\n- **Recall (Sensibilidade)** $= \\frac{TP}{TP + FN} = \\frac{150}{150 + 50} = \\frac{150}{200} = 75,0\\%$.\n- **F1-score** $= \\frac{2 \\cdot P \\cdot R}{P + R} = \\frac{2 \\cdot 0,30 \\cdot 0,75}{0,30 + 0,75} = \\frac{0,45}{1,05} = \\frac{3}{7} \\approx 42,9\\%$. (De modo equivalente, $\\frac{2TP}{2TP+FP+FN} = \\frac{300}{700} \\approx 42,9\\%$.)",
+      "option_analysis": {
+        "A": "Incorreta. Usa apenas $TN/\\text{Total} = 94,5\\%$ como acurácia, esquecendo de somar os $TP$ ($150$) no numerador.",
+        "B": "Incorreta. Substitui recall ($75,0\\%$) pela especificidade ($TN/(TN+FP) = 9450/9800 \\approx 96,4\\%$), alterando também o F1 resultante.",
+        "C": "Correta. Apresenta exatamente acurácia = 96,0%, precisão = 30,0%, recall = 75,0% e F1-score = 42,9%, ilustrando por que a acurácia sozinha engana em bases desbalanceadas (um classificador trivial que previsse sempre 'legítima' teria 98,0% de acurácia).",
+        "D": "Incorreta. Acerta acurácia, precisão e recall, mas usa média aritmética simples ($\\frac{30+75}{2}=52,5\\%$) no lugar do F1-score (média harmônica, que penaliza fortemente o desequilíbrio entre precisão e recall).",
+        "E": "Incorreta. Inverte precisão (30,0%) com recall (75,0%) e calcula média aritmética simples ($52,5\\%$) em vez da média harmônica ($42,9\\%$)."
+      },
+      "references": [
+        "Saito, T.; Rehmsmeier, M. (2015). The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE",
+        "Documentação do scikit-learn — Classification Metrics"
+      ]
+    },
+    "tags": [
+      "matriz-de-confusao",
+      "precisao",
+      "recall",
+      "f1-score",
+      "classes-desbalanceadas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0006",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de modelos: matriz de confusão, ROC-AUC, F1, bias-variance e validação cruzada",
+    "difficulty": "dificil",
+    "context_text": "Em um problema extremamente desbalanceado de detecção de fraude financeira (prevalência da classe positiva igual a $0,5\\%$, isto é, $50$ fraudes a cada $10.000$ transações), dois modelos candidatos foram comparados. O Modelo X atingiu ROC-AUC de $0,96$, mas gerou grande volume de falsos alarmes na fila diária de analistas. Um auditor recomendou complementar a avaliação com a curva *Precision-Recall* e a métrica PR-AUC (*Average Precision*).",
+    "statement": "Assinale a afirmativa que explica corretamente a vantagem técnica da curva Precision-Recall (PR-AUC) sobre a curva ROC (ROC-AUC) nesse contexto:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Um modelo com ROC-AUC igual a 0,96 possui obrigatoriamente PR-AUC maior ou igual a 0,96, pois a área sob a curva PR constitui um limite superior matemático da área sob a curva ROC."
+      },
+      {
+        "key": "B",
+        "text": "Enquanto a linha de base de um classificador aleatório na curva ROC depende da prevalência da classe positiva, a linha de base na curva Precision-Recall é sempre fixa em 0,50."
+      },
+      {
+        "key": "C",
+        "text": "A ROC-AUC ignora os verdadeiros positivos ($TP$) em sua formulação, ao passo que a PR-AUC avalia exclusivamente a razão entre verdadeiros negativos e falsos positivos."
+      },
+      {
+        "key": "D",
+        "text": "O alto volume de $TN$ amortece $\\text{FPR} = FP/(FP+TN)$ na ROC e mascara falsos positivos, expostos pela precisão na PR (baseline aleatória = 0,005)."
+      },
+      {
+        "key": "E",
+        "text": "A curva PR permanece rigorosamente invariante a mudanças na proporção entre classes positivas e negativas no conjunto de teste, enquanto a curva ROC varia drasticamente com a prevalência."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Em cenários com severo desbalanceamento de classes, $TN$ é massivo em comparação a $P = TP + FN$. Na curva ROC, o eixo horizontal é $\\text{FPR} = \\frac{FP}{FP + TN}$: centenas de falsos positivos podem gerar um FPR aparentemente pequeno (ex.: $2\\%$ ou $5\\%$) e uma ROC-AUC alta ($0,95+$). Na curva PR, a precisão $\\frac{TP}{TP + FP}$ **não inclui $TN$**, expondo imediatamente a inundação de falsos alarmes. Além disso, a linha de base aleatória da ROC-AUC é fixa em $0,50$, enquanto na PR-AUC corresponde à prevalência $p$ ($0,005$).",
+      "option_analysis": {
+        "A": "Incorreta. Não existe tal desigualdade; pelo contrário, em bases raras é muito comum um classificador exibir ROC-AUC de 0,96 e PR-AUC muito inferior (ex.: 0,25 a 0,50).",
+        "B": "Incorreta. Inverte exatamente as linhas de base: ROC-AUC aleatória é fixa em 0,50 (independente da prevalência); PR-AUC aleatória equivale à prevalência da classe positiva (0,005).",
+        "C": "Incorreta. A curva ROC usa TPR ($TP/(TP+FN)$) e FPR ($FP/(FP+TN)$); já a curva PR usa Precisão ($TP/(TP+FP)$) e Recall ($TP/(TP+FN)$), ignorando $TN$.",
+        "D": "Correta. Explica com rigor o efeito amortecedor de $TN$ sobre o FPR, a sensibilidade da precisão a $FP$ e o valor correto da baseline aleatória da PR-AUC ($0,005$).",
+        "E": "Incorreta. Inverte a propriedade teórica: a curva ROC é invariante à prevalência (pois condiciona em $P$ e $N$ separadamente), enquanto a curva PR depende diretamente da prevalência."
+      },
+      "references": [
+        "Saito, T.; Rehmsmeier, M. (2015). The Precision-Recall Plot Is More Informative than the ROC Plot. PLOS ONE",
+        "Davis, J.; Goadrich, M. (2006). The Relationship Between Precision-Recall and ROC Curves (ICML)"
+      ]
+    },
+    "tags": [
+      "roc-auc",
+      "pr-auc",
+      "classes-desbalanceadas",
+      "avaliacao-modelos",
+      "falsos-positivos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0007",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de modelos: matriz de confusão, ROC-AUC, F1, bias-variance e validação cruzada",
+    "difficulty": "medio",
+    "context_text": "Na decomposição do erro quadrático esperado fora da amostra (*expected test MSE*) em um ponto $x_0$, vale a relação clássica:\n\n$$E\\left[(y_0 - \\hat{f}(x_0))^2\\right] = \\left[\\text{Bias}(\\hat{f}(x_0))\\right]^2 + \\text{Var}(\\hat{f}(x_0)) + \\text{Var}(\\varepsilon)$$\n\nAo treinar um modelo de previsão de liquidez bancária, um cientista observa erro quadrático médio (RMSE) de $0,4$ no conjunto de treinamento e RMSE de $4,8$ no conjunto de validação (ambos muito acima do ruído esperado da série).",
+    "statement": "O diagnóstico mais coerente com esse comportamento e o conjunto adequado de medidas corretivas são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "alto viés (*underfitting*); reduzir a regularização, adicionar termos polinomiais e aumentar a profundidade máxima das árvores."
+      },
+      {
+        "key": "B",
+        "text": "erro irredutível dominante ($\\text{Var}(\\varepsilon)$); apenas aumentar a complexidade do modelo até zerar o RMSE de treinamento."
+      },
+      {
+        "key": "C",
+        "text": "alta variância (*overfitting*); diminuir o conjunto de dados de treinamento e remover qualquer penalização L1/L2 para permitir ajuste exato aos resíduos."
+      },
+      {
+        "key": "D",
+        "text": "alta variância (*overfitting*); ampliar a amostra de treinamento, aplicar regularização/poda, reduzir a complexidade do modelo ou empregar técnicas de *bagging*."
+      },
+      {
+        "key": "E",
+        "text": "alto viés (*underfitting*); substituir o modelo por uma regressão linear sem regularização e aumentar o número de épocas de treinamento."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A grande lacuna (*gap*) entre um erro de treinamento muito baixo ($0,4$) e um erro de validação muito elevado ($4,8$) é a assinatura típica de **alta variância (*overfitting*)**: o modelo memorizou ruídos específicos do treino e perdeu capacidade de generalização. As contramedidas corretas reduzem a complexidade efetiva ou estabilizam a estimativa: mais dados de treino, regularização (Ridge/Lasso/L2 em folhas), poda/restrição de profundidade, seleção de features ou *bagging* (ex.: Random Forest).",
+      "option_analysis": {
+        "A": "Incorreta. Alto viés (*underfitting*) manifesta-se com erros **altos e próximos** tanto no treino quanto na validação; as medidas citadas agravariam ainda mais o overfitting.",
+        "B": "Incorreta. O erro irredutível afeta tanto o treino quanto a validação e não pode ser eliminado aumentando a complexidade do modelo (que apenas memoriza o ruído $\\varepsilon$).",
+        "C": "Incorreta. Embora acerte o diagnóstico (alta variância), sugere medidas inversas — diminuir dados de treino e remover penalização pioram drasticamente a variância.",
+        "D": "Correta. Diagnostica corretamente alta variância (*overfitting*) e enumera medidas eficazes para mitigar o problema.",
+        "E": "Incorreta. O diagnóstico não é *underfitting*; o erro de treinamento de 0,4 evidencia forte ajuste à amostra observada."
+      },
+      "references": [
+        "James, G. et al. An Introduction to Statistical Learning (2nd ed.) — Cap. 2 (The Bias-Variance Trade-Off)",
+        "Hastie, T.; Tibshirani, R.; Friedman, J. The Elements of Statistical Learning — Cap. 7"
+      ]
+    },
+    "tags": [
+      "bias-variance",
+      "overfitting",
+      "underfitting",
+      "regularizacao",
+      "generalizacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0008",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de modelos: matriz de confusão, ROC-AUC, F1, bias-variance e validação cruzada",
+    "difficulty": "dificil",
+    "context_text": "Uma equipe modela a probabilidade de inadimplência nos próximos 12 meses usando um painel mensal de empresas (cada CNPJ aparece em até 36 meses consecutivos entre 2021 e 2025). No pipeline atual, os analistas:\n1. Aplicaram `StandardScaler`, *target encoding* e reamostragem sintética (SMOTE) sobre **todo** o conjunto de dados.\n2. Executaram `StratifiedKFold(n_splits=5, shuffle=True)` embaralhando meses e CNPJs aleatoriamente.\n3. Incluíram a coluna `flag_renegociacao_pos_atraso` (atualizada após a empresa entrar em default).",
+    "statement": "Em relação a vazamento de dados (*data leakage*) e à estratégia correta de validação cruzada para estimar o desempenho real em produção, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O *target encoding* e o SMOTE devem ser aplicados no conjunto de teste final antes da avaliação, enquanto `StandardScaler` deve ser ajustado apenas no primeiro *fold* e reutilizado sem atualização."
+      },
+      {
+        "key": "B",
+        "text": "Substituir `StratifiedKFold` por *leave-one-out* (LOOCV) sobre as linhas individuais elimina integralmente o vazamento temporal e de entidade, dispensando a remoção de `flag_renegociacao_pos_atraso`."
+      },
+      {
+        "key": "C",
+        "text": "As três etapas vazam dados (global/SMOTE, *look-ahead*/CNPJ e variável pós-evento); deve-se ajustar tudo no *fold* de treino, remover a coluna e validar no tempo/por CNPJ."
+      },
+      {
+        "key": "D",
+        "text": "A etapa 2 é metodologicamente ideal para séries temporais em painel, pois o embaralhamento aleatório (`shuffle=True`) preserva a autocorrelação temporal e garante que meses futuros nunca treinem o modelo para prever o passado."
+      },
+      {
+        "key": "E",
+        "text": "Apenas a etapa 3 causa *data leakage*; ajustar `StandardScaler` e SMOTE antes do `StratifiedKFold` é prática recomendada para garantir que todos os *folds* compartilhem a mesma distribuição estatística e evitar viés de partição."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O pipeline contém três fontes graves de **data leakage**, que inflam artificialmente as métricas offline e provocam queda severa em produção:\n1. **Pré-processamento global / SMOTE**: estatísticas (média, desvio, média do alvo) e amostras sintéticas criadas com dados de validação vazam informação do *holdout* para o treino.\n2. **Estratégia de validação**: embaralhar aleatoriamente linhas de um painel mensal com CNPJs repetidos gera *look-ahead bias* (treinar no futuro para prever o passado) e vazamento por entidade (mesmo CNPJ no treino e na validação). A validação correta respeita o tempo (ex.: janela expansiva/deslizante `TimeSeriesSplit`) e, quando aplicável para generalização entre clientes novos, agrupamento (`GroupKFold`).\n3. **Feature pós-evento**: `flag_renegociacao_pos_atraso` só existe *após* o desfecho e não está disponível no momento da predição.",
+      "option_analysis": {
+        "A": "Incorreta. Nunca se aplica SMOTE ao conjunto de teste (que deve refletir a distribuição real de produção); o *target encoding* também nunca deve usar o teste.",
+        "B": "Incorreta. LOOCV piora o vazamento temporal (usa praticamente todo o futuro para prever um único mês) e não resolve features pós-evento.",
+        "C": "Correta. Diagnostica com exatidão as três fontes de vazamento e prescreve as correções canônicas em MLOps/Ciência de Dados.",
+        "D": "Incorreta. Embaralhar séries temporais (`shuffle=True`) faz justamente o oposto: permite que meses futuros entrem no treino para prever meses passados (*look-ahead bias*).",
+        "E": "Incorreta. Ajustar `StandardScaler`, *target encoding* e, especialmente, SMOTE antes da divisão é um dos erros clássicos mais graves de *data leakage* (SMOTE gera exemplos sintéticos interpolando pontos que podem cair na validação)."
+      },
+      "references": [
+        "Kaufman, S. et al. (2012). Leakage in Data Mining: Formulation, Detection, and Avoidance (ACM TKDD)",
+        "Documentação do scikit-learn — Common Pitfalls (Data Leakage) e TimeSeriesSplit / GroupKFold"
+      ]
+    },
+    "tags": [
+      "data-leakage",
+      "validacao-cruzada",
+      "timeseries-split",
+      "smote",
+      "group-kfold"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0009",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Deep Learning, NLP, LLMs e RAG (Retrieval-Augmented Generation)",
+    "difficulty": "medio",
+    "context_text": "Modelos de linguagem de grande porte (LLMs) modernos baseiam-se na arquitetura **Transformer** (Vaswani et al., 2017), cujo núcleo é o mecanismo de autoatenção por produto escalar escalonado (*Scaled Dot-Product Attention*):\n\n$$\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{QK^\\top}{\\sqrt{d_k}}\\right)V$$",
+    "statement": "Considerando as propriedades estruturais e computacionais desse mecanismo em comparação com redes recorrentes (RNN/LSTM), assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O mecanismo de autoatenção preserva nativamente a ordem sequencial das palavras sem necessidade de *positional encoding*, pois a multiplicação $QK^\\top$ depende estritamente da recorrência temporal passo a passo."
+      },
+      {
+        "key": "B",
+        "text": "O custo da autoatenção completa é linear $O(n)$ em relação ao número de tokens $n$, enquanto a dependência quadrática ocorre apenas na camada final de projeção do vocabulário."
+      },
+      {
+        "key": "C",
+        "text": "Cada vetor de *embedding* contextual gerado por um Transformer é estático e idêntico para uma mesma palavra (como 'banco' em 'banco central' e 'banco de praça'), variando apenas na camada de tokenização."
+      },
+      {
+        "key": "D",
+        "text": "A divisão por $\\sqrt{d_k}$ evita que produtos escalares elevados saturem a *softmax* (gradientes mínimos), enquanto o custo da atenção cresce como $O(n^2)$ com o comprimento $n$."
+      },
+      {
+        "key": "E",
+        "text": "Em decodificadores autorregressivos (como modelos GPT), dispensa-se qualquer mascaramento causal (*causal mask*) porque a codificação posicional impede matematicamente que um token atenda a tokens futuros."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Na autoatenção escalonada, para vetores $Q$ e $K$ de dimensão $d_k$ com média $0$ e variância $1$, a variância do produto escalar $q \\cdot k$ cresce como $d_k$. Sem o fator $1/\\sqrt{d_k}$, valores extremos levam a *softmax* a regiões saturadas (quase 0 ou 1) com **gradientes próximos de zero** (*vanishing gradient*). Como todos os $n$ tokens atendem a todos os $n$ tokens, a matriz $QK^\\top$ tem dimensão $n \\times n$, impondo complexidade **quadrática $O(n^2)$**. Além disso, a autoatenção é equivariante a permutações, exigindo codificação posicional (sinusoidal, aprendida ou RoPE).",
+      "option_analysis": {
+        "A": "Incorreta. A autoatenção não é recorrente e não distingue ordem sozinha; sem *positional encoding* (ou RoPE/ALiBi), embaralhar os tokens produziria os mesmos vetores de atenção permutados.",
+        "B": "Incorreta. A complexidade da autoatenção padrão é $O(n^2 \\cdot d)$, pois compara pares de tokens na matriz $n \\times n$ (não é linear).",
+        "C": "Incorreta. *Embeddings* estáticos caracterizam Word2Vec/GloVe; Transformers produzem representações **contextuais**, gerando vetores distintos para 'banco' conforme o contexto.",
+        "D": "Correta. Explica corretamente o papel estabilizador de $\\sqrt{d_k}$ nos gradientes da *softmax* e a complexidade $O(n^2)$ da matriz de atenção em função do comprimento da sequência.",
+        "E": "Incorreta. Modelos autorregressivos exigem *causal mask* (triangular superior preenchida com $-\\infty$ antes da *softmax*) para bloquear atenção a tokens futuros durante o treino paralelo."
+      },
+      "references": [
+        "Vaswani, A. et al. (2017). Attention Is All You Need (NeurIPS)",
+        "Jurafsky, D.; Martin, J. H. Speech and Language Processing (3rd ed.) — Transformers and Large Language Models"
+      ]
+    },
+    "tags": [
+      "transformers",
+      "self-attention",
+      "embeddings",
+      "llm",
+      "deep-learning"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0010",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Deep Learning, NLP, LLMs e RAG (Retrieval-Augmented Generation)",
+    "difficulty": "dificil",
+    "context_text": "O Banco Central planeja implantar um assistente baseado em LLM para responder consultas internas sobre normas regulatórias frequentemente atualizadas (Resoluções CMN/BCB, Circulares e Notas Técnicas), exigindo citação exata da norma, busca precisa por códigos numéricos (ex.: 'Resolução CMN nº 4.966/2021') e segregação de acesso por perfil do servidor.",
+    "statement": "Avaliando a arquitetura **RAG (*Retrieval-Augmented Generation*)** frente ao *fine-tuning* puro para esse caso de uso, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O *fine-tuning* puro é superior para corpora dinâmicos e sigilosos porque atualiza instantaneamente normas revogadas sem custo de reindexação e garante controle de acesso granular por usuário em cada resposta."
+      },
+      {
+        "key": "B",
+        "text": "A busca exclusivamente vetorial densa (similaridade de cosseno em embeddings) supera sempre a busca híbrida na localização exata de identificadores alfanuméricos como '4.966/2021', dispensando BM25 ou *reranking*."
+      },
+      {
+        "key": "C",
+        "text": "Segmentar documentos normativos em *chunks* extremamente pequenos (como palavras isoladas sem sobreposição) maximiza a preservação do contexto jurídico e melhora simultaneamente a precisão e a revocação da recuperação."
+      },
+      {
+        "key": "D",
+        "text": "Uma vez implementado o RAG com banco vetorial e temperatura zero, a ocorrência de alucinações torna-se matematicamente nula, dispensando métricas de avaliação como *faithfulness* e *context recall*."
+      },
+      {
+        "key": "E",
+        "text": "O RAG permite atualizar normas e aplicar ACLs sem retreinar o LLM, beneficia-se de busca híbrida (BM25 + vetorial com *reranking*) e reduz alucinações, sem eliminá-las."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O **RAG** desacopla o conhecimento institucional (armazenado em índice externo atualizável e sujeito a ACLs) da capacidade de raciocínio/síntese do LLM. Para textos normativos que misturam semântica jurídica e códigos exatos, a **busca híbrida** (lexical **BM25** + vetorial densa via embeddings, frequentemente combinadas por *Reciprocal Rank Fusion* e seguidas de *reranker* cross-encoder) é o estado da arte. Contudo, o RAG **mitiga, mas não zera** alucinações: falhas de recuperação (*context recall*), seleção ruidosa ou extrapolação pelo gerador (*faithfulness*) ainda podem ocorrer, exigindo avaliação contínua.",
+      "option_analysis": {
+        "A": "Incorreta. *Fine-tuning* armazena conhecimento nos pesos paramétricos: é caro para atualizar em tempo real, propenso a esquecimento/desatualização e não oferece controle de acesso granular nativo por documento/usuário.",
+        "B": "Incorreta. Embeddings densos capturam bem sinonímia e significado semântico, mas frequentemente falham em correspondência exata de números de norma, siglas e códigos raros — onde o BM25 se destaca.",
+        "C": "Incorreta. *Chunks* minúsculos destroem relações entre artigos, incisos e exceções jurídicas; estratégias eficazes usam *chunking* semântico/hierárquico respeitando a estrutura normativa e com alguma sobreposição (*overlap*).",
+        "D": "Incorreta. Mesmo com RAG e temperatura zero, o modelo ainda pode contradizer ou extrapolar o contexto recuperado, sofrer com documentos ausentes/conflitantes ou *prompt injection* indireto; por isso *faithfulness* e *context recall* continuam essenciais.",
+        "E": "Correta. Destaca as vantagens arquiteturais do RAG (atualização dinâmica, ACLs, citações), a recomendação de busca híbrida + *reranking* e o fato realista de que alucinações são reduzidas, mas não eliminadas."
+      },
+      "references": [
+        "Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (NeurIPS)",
+        "Es, S. et al. (2024). RAGAs: Automated Evaluation of Retrieval Augmented Generation"
+      ]
+    },
+    "tags": [
+      "rag",
+      "llm",
+      "busca-hibrida",
+      "alucinacao",
+      "nlp"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0011",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "MLOps: drift de dados/conceito, registro e monitoramento de modelos em produção",
+    "difficulty": "medio",
+    "context_text": "Em produção, um modelo supervisionado estima a probabilidade de fraude ($y = 1$) dado um vetor de características transacionais ($X$). Seis meses após a implantação, logo após a publicação de uma nova regra de limite noturno no Pix e a expansão da base para novos municípios, o time de MLOps investiga possíveis tipos de degradação distributiva:\n\n- **Cenário 1**: A distribuição das variáveis de entrada $P(X)$ mudou significativamente, mas a relação condicional $P(y \\mid X)$ permaneceu estável.\n- **Cenário 2**: Mesmo para transações com o exato mesmo vetor de atributos $X$, fraudadores adaptaram suas táticas e a probabilidade condicional $P(y \\mid X)$ se alterou.\n- **Cenário 3**: A taxa global de fraude $P(y)$ subiu devido a um evento macroeconômico, mas o perfil típico de cada classe $P(X \\mid y)$ permaneceu inalterado.",
+    "statement": "De acordo com a taxonomia formal de *dataset shift* em MLOps, os Cenários 1, 2 e 3 correspondem, respectivamente, a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "concept drift, covariate shift e label shift."
+      },
+      {
+        "key": "B",
+        "text": "covariate shift, label shift e concept drift."
+      },
+      {
+        "key": "C",
+        "text": "label shift, concept drift e covariate shift."
+      },
+      {
+        "key": "D",
+        "text": "overfitting, data leakage e underfitting."
+      },
+      {
+        "key": "E",
+        "text": "covariate shift, concept drift e label shift."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na literatura formal de mudança distributiva (*dataset shift*):\n- **Covariate shift (data drift)**: $P_{\\text{prod}}(X) \\neq P_{\\text{treino}}(X)$, mantendo $P(y \\mid X)$ estável — detectável *antes* da chegada dos rótulos reais.\n- **Concept drift**: $P_{\\text{prod}}(y \\mid X) \\neq P_{\\text{treino}}(y \\mid X)$ — a definição estatística do conceito mudou, exigindo rótulos (*ground truth*) ou *proxies* atrasados para detecção direta e retreino.\n- **Prior probability shift (label shift)**: $P_{\\text{prod}}(y) \\neq P_{\\text{treino}}(y)$, mantendo $P(X \\mid y)$ estável — tipicamente afeta a calibração de probabilidades a posteriori.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte concept drift ($P(y\\mid X)$) com covariate shift ($P(X)$).",
+        "B": "Incorreta. Inverte label shift e concept drift entre os cenários 2 e 3.",
+        "C": "Incorreta. Troca label shift ($P(y)$) e covariate shift ($P(X)$) entre os cenários 1 e 3.",
+        "D": "Incorreta. Overfitting, data leakage e underfitting são falhas do processo de modelagem/validação, não a taxonomia de *dataset shift* em produção.",
+        "E": "Correta. Mapeia com precisão formal: Cenário 1 = covariate shift ($P(X)$ muda), Cenário 2 = concept drift ($P(y\\mid X)$ muda) e Cenário 3 = prior probability/label shift ($P(y)$ muda com $P(X\\mid y)$ fixo)."
+      },
+      "references": [
+        "Moreno-Torres, J. G. et al. (2012). A Unifying View on Dataset Shift in Classification. Pattern Recognition",
+        "Huyen, C. Designing Machine Learning Systems — Cap. 8 (Data Distribution Shifts and Monitoring)"
+      ]
+    },
+    "tags": [
+      "mlops",
+      "data-drift",
+      "concept-drift",
+      "label-shift",
+      "monitoramento"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-ml-0012",
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "MLOps: drift de dados/conceito, registro e monitoramento de modelos em produção",
+    "difficulty": "dificil",
+    "context_text": "No monitoramento mensal de um modelo de risco de crédito em produção, a equipe de MLOps calcula o **PSI (*Population Stability Index*)** sobre a distribuição da pontuação (*score*) em 4 faixas, usando:\n\n$$\\text{PSI} = \\sum_{i=1}^{4} (A_i - R_i) \\cdot \\ln\\left(\\frac{A_i}{R_i}\\right)$$\n\n| Faixa de score | Referência ($R_i$) | Atual ($A_i$) |\n|---|---:|---:|\n| Baixo risco | 0,40 | 0,20 |\n| Moderado-baixo | 0,30 | 0,20 |\n| Moderado-alto | 0,20 | 0,30 |\n| Alto risco | 0,10 | 0,30 |\n\nDados aproximados: $\\ln(2) \\approx 0,693$; $\\ln(1,5) \\approx 0,405$; $\\ln(3) \\approx 1,099$. Adote os limiares usuais de mercado: $\\text{PSI} < 0,10$ (estável), $0,10 \\le \\text{PSI} < 0,25$ (mudança moderada / alerta) e $\\text{PSI} \\ge 0,25$ (mudança significativa / investigação e provável retreino).",
+    "statement": "Assinale a alternativa que indica corretamente o valor do PSI calculado, a classificação do *drift* e a prática de governança associada ao **Model Registry** em caso de substituição do modelo:",
+    "options": [
+      {
+        "key": "A",
+        "text": "PSI ≈ 0,44 (significativo); investigar e retreinar, versionando no Model Registry artefatos, métricas e linhagem para *rollback* auditável."
+      },
+      {
+        "key": "B",
+        "text": "PSI ≈ 0,16 (mudança moderada); monitorar com o teste de Kolmogorov-Smirnov (KS), que mede a diferença média quadrática entre duas densidades discretas."
+      },
+      {
+        "key": "C",
+        "text": "PSI ≈ 0,08 (estável); manter o modelo atual em produção e substituir os logs no Model Registry para economizar armazenamento."
+      },
+      {
+        "key": "D",
+        "text": "PSI ≈ 0,22 (mudança moderada); como o PSI não ultrapassou 0,25, promove-se diretamente o novo modelo para produção sem registro de linhagem."
+      },
+      {
+        "key": "E",
+        "text": "PSI ≈ 0,60 (mudança significativa); acionar *rollback* imediato e excluir permanentemente a versão anterior do Model Registry para impedir auditorias retroativas."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Calculando cada faixa de $\\text{PSI} = \\sum (A_i - R_i) \\ln(A_i / R_i)$:\n- Faixa 1: $(0,20 - 0,40) \\cdot \\ln(0,5) = (-0,20)(-0,693) = 0,1386$.\n- Faixa 2: $(0,20 - 0,30) \\cdot \\ln(2/3) = (-0,10)(-0,405) = 0,0405$.\n- Faixa 3: $(0,30 - 0,20) \\cdot \\ln(1,5) = (+0,10)(+0,405) = 0,0405$.\n- Faixa 4: $(0,30 - 0,10) \\cdot \\ln(3) = (+0,20)(+1,099) = 0,2198$.\n- **Total**: $0,1386 + 0,0405 + 0,0405 + 0,2198 = 0,4394 \\approx 0,44$.\n\nComo $0,44 \\ge 0,25$, há **mudança significativa**, exigindo investigação de causa-raiz (ex.: falha de pipeline, *data drift*, *concept drift*) e eventual retreinamento. Na governança de MLOps, o **Model Registry** mantém versionamento imutável, metadados, métricas, linhagem (*lineage*) e fluxo de promoção de estágios (*staging → production*), assegurando auditabilidade e *rollback* seguro.",
+      "option_analysis": {
+        "A": "Correta. Calcula PSI ≈ 0,44 (mudança significativa ≥ 0,25) e descreve adequadamente o papel do Model Registry em governança e *rollback* auditável.",
+        "B": "Incorreta. Subestima o PSI (0,16 em vez de 0,44) e define erroneamente o teste KS: a estatística KS mede a **maior distância vertical absoluta** entre duas funções de distribuição acumulada empíricas (ECDFs), não a diferença média quadrática.",
+        "C": "Incorreta. O PSI real é ≈ 0,44 (não 0,08), e sobrescrever/descartar logs destrói a auditabilidade exigida na supervisão/governança.",
+        "D": "Incorreta. O PSI é ≈ 0,44 (acima de 0,25), e promover modelos sem linhagem e validação viola controles de MLOps.",
+        "E": "Incorreta. Soma simplesmente $\\sum |A_i - R_i| = 0,60$ esquecendo o fator logarítmico; além disso, excluir versões anteriores do Model Registry inviabiliza *rollback* e auditoria regulatória."
+      },
+      "references": [
+        "Siddiqi, N. Intelligent Credit Scoring (2nd ed.) — Population Stability Index (PSI)",
+        "MLflow Documentation — Model Registry & Lifecycle Governance",
+        "Huyen, C. Designing Machine Learning Systems — Cap. 8 (Monitoring and Drift)"
+      ]
+    },
+    "tags": [
+      "mlops",
+      "psi",
+      "teste-ks",
+      "model-registry",
+      "governanca-modelos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

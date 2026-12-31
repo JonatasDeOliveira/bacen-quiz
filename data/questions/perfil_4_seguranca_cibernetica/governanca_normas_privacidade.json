@@ -54,5 +54,226 @@
       "itil-v4",
       "sla"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-gov-0001",
+    "subject": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+    "topic": "Família ISO/IEC 27001, 27002, 27701 (SGSI e gestão de privacidade)",
+    "difficulty": "medio",
+    "context_text": "Uma instituição de pagamento certificada na ISO/IEC 27001:2013 precisa atualizar seu Sistema de Gestão de Segurança da Informação (SGSI) para a edição de 2022 e, adicionalmente, implementar um Sistema de Gestão de Privacidade da Informação (SGPI/PIMS) alinhado à ISO/IEC 27701 para demonstrar governança tanto no papel de controladora quanto no de operadora de dados pessoais (PII).",
+    "statement": "Em relação às mudanças da ISO/IEC 27001:2022 e 27002:2022 e ao escopo da ISO/IEC 27701, assinale a alternativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A edição de 2022 da ISO/IEC 27001 excluiu controles de segurança em nuvem, inteligência de ameaças e codificação segura por considerar esses temas externos ao escopo técnico do Anexo A do SGSI."
+      },
+      {
+        "key": "B",
+        "text": "A ISO/IEC 27002:2022 ampliou o total de controles de 114 para 142, organizados em 14 novos domínios obrigatórios que extinguiram a exigência formal da Declaração de Aplicabilidade (SoA) nas auditorias."
+      },
+      {
+        "key": "C",
+        "text": "A Declaração de Aplicabilidade (SoA) deixou de exigir justificativa para exclusão de controles do Anexo A, passando a ISO/IEC 27002 a ser a norma certificável que substitui integralmente a ISO/IEC 27001."
+      },
+      {
+        "key": "D",
+        "text": "A ISO/IEC 27002:2022 (Anexo A da 27001:2022) consolidou 93 controles em 4 temas (incluindo Threat Intelligence, Cloud e Secure Coding); e a ISO/IEC 27701 abrange Controladores e Operadores de dados."
+      },
+      {
+        "key": "E",
+        "text": "A ISO/IEC 27701 restringe-se exclusivamente a controladores de dados pessoais pertencentes ao setor público, não prevendo requisitos nem diretrizes de privacidade voltados a operadores (PII Processors)."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A revisão 2022 da ISO/IEC 27002 e do Anexo A da ISO/IEC 27001 reduziu e reorganizou os antigos 114 controles (14 domínios) em **93 controles agrupados em 4 temas**: Organizacionais (37), Pessoas (8), Físicos (14) e Tecnológicos (34). Foram introduzidos 11 novos controles (como Threat Intelligence, Information Security for Use of Cloud Services, Data Masking, Data Leakage Prevention, Configuration Management e Secure Coding). Já a ISO/IEC 27701 estabelece o PIMS/SGPI, especificando requisitos e diretrizes tanto para Controladores (PII Controllers) quanto para Operadores (PII Processors).",
+      "option_analysis": {
+        "A": "Incorreto. Ocorre exatamente o contrário: inteligência de ameaças (5.7), serviços em nuvem (5.23) e codificação segura (8.28) estão entre os 11 novos controles introduzidos em 2022.",
+        "B": "Incorreto. O total diminuiu para 93 controles em 4 temas (não aumentou para 142 em 14 domínios), e a Declaração de Aplicabilidade (SoA) permanece obrigatória.",
+        "C": "Incorreto. A SoA continua exigindo justificativa para inclusão e exclusão de controles; e a norma certificável do SGSI continua sendo a ISO/IEC 27001 (enquanto a 27002 é um guia de controles).",
+        "D": "Correto. Retrata com exatidão os 93 controles nos 4 temas da ISO/IEC 27001/27002:2022, os novos controles e o escopo dual (Controlador e Operador) da ISO/IEC 27701.",
+        "E": "Incorreto. A ISO/IEC 27701 abrange tanto setores público e privado quanto os papéis de Controlador e Operador de dados pessoais."
+      },
+      "references": [
+        "ABNT NBR ISO/IEC 27001:2022 — Requisitos do SGSI",
+        "ABNT NBR ISO/IEC 27002:2022 — Controles de segurança da informação",
+        "ISO/IEC 27701 — Privacy Information Management System (PIMS)"
+      ]
+    },
+    "tags": [
+      "iso-27001-2022",
+      "iso-27002-2022",
+      "iso-27701",
+      "pims",
+      "sgsi"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-gov-0002",
+    "subject": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+    "topic": "Regulação cibernética do BCB/CMN (Resolução CMN nº 4.893/2021 e Resolução BCB nº 85/2021)",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira autorizada a funcionar pelo Banco Central do Brasil está estruturando sua governança para cumprir integralmente a Resolução CMN nº 4.893/2021 (norma análoga à Resolução BCB nº 85/2021 aplicável às instituições de pagamento), especialmente no tocante à política de segurança cibernética, ao relatório anual de acompanhamento e à contratação de serviços relevantes de computação em nuvem.",
+    "statement": "Nos termos da Resolução CMN nº 4.893/2021 (e suas disposições correlatas na Resolução BCB nº 85/2021), assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A guarda da documentação comprobatória (política, relatório anual, contratos de nuvem e atas de aprovação) à disposição do BCB limita-se ao prazo máximo de um ano após o encerramento de cada exercício fiscal."
+      },
+      {
+        "key": "B",
+        "text": "Deve-se comunicar ao BCB a contratação de serviços relevantes em nuvem até dez dias após assiná-la, revisar a política no mínimo anualmente e submeter o relatório anual (data-base 31/12) à alta administração até 31/03."
+      },
+      {
+        "key": "C",
+        "text": "Ao terceirizar o processamento crítico em nuvem para provedor de grande porte, a instituição financeira transfere ao contratado a responsabilidade regulatória pelo cumprimento da segurança cibernética perante o BCB."
+      },
+      {
+        "key": "D",
+        "text": "A política de segurança cibernética e o plano de resposta a incidentes são documentos estritamente sigilosos de uso interno da área de TI, sendo vedada a divulgação pública inclusive de um resumo sintético da política."
+      },
+      {
+        "key": "E",
+        "text": "A contratação de serviços relevantes de computação em nuvem no Brasil exige autorização prévia formal do Banco Central do Brasil com antecedência mínima de 60 dias antes da assinatura do contrato com o provedor."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A Resolução CMN nº 4.893/2021 (atualizada posteriormente pela Res. CMN nº 5.274/2025) e a Resolução BCB nº 85/2021 estabelecem os pilares de cibersegurança e nuvem do SFN/SPB: aprovação pelo conselho de administração (ou diretoria), revisão no mínimo anual, divulgação pública de resumo da política, relatório anual de implementação com data-base 31/12 apresentado até 31/03, comunicação ao BCB em até **10 dias após** a contratação de serviços relevantes de processamento/armazenamento/nuvem (sem exigir autorização prévia de 60 dias!), responsabilidade intransferível da instituição regulada e guarda documental por **5 anos**.",
+      "option_analysis": {
+        "A": "Incorreto. Conforme o art. 23, os documentos, atas, relatórios e contratos devem ficar à disposição do BCB pelo prazo de **cinco anos**, não um ano.",
+        "B": "Correto. Consolida exatamente os prazos e deveres vigentes na Res. CMN nº 4.893/2021 (comunicação em até 10 dias após contratação, revisão anual e relatório anual data-base 31/12 apresentado até 31/03).",
+        "C": "Incorreto. A instituição contratante permanece integralmente responsável perante o BCB pela adequação, governança, continuidade e segurança dos serviços terceirizados.",
+        "D": "Incorreto. O art. 5º exige expressamente a divulgação ao público de um resumo da política de segurança cibernética (com linguagem acessível).",
+        "E": "Incorreto. Esse prazo prévio de 60 dias pertencia à redação original da revogada Res. CMN nº 4.658/2018 (alterada em 2019). Na Res. CMN nº 4.893/2021 e na Res. BCB nº 85/2021, exige-se comunicação ao BCB em até dez dias *após* a contratação."
+      },
+      "references": [
+        "Resolução CMN nº 4.893, de 26 de fevereiro de 2021 (e atualizações da Res. CMN nº 5.274/2025)",
+        "Resolução BCB nº 85, de 8 de abril de 2021"
+      ]
+    },
+    "tags": [
+      "computacao-em-nuvem",
+      "governanca-sfn",
+      "resolucao-bcb-85",
+      "resolucao-cmn-4893"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-gov-0003",
+    "subject": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+    "topic": "LGPD aplicada à segurança da informação e notificação de incidentes",
+    "difficulty": "medio",
+    "context_text": "Na terça-feira pela manhã, o encarregado (DPO) e a equipe de resposta a incidentes de uma instituição controladora confirmaram um acesso não autorizado a um banco de dados contendo CPF, nome, endereço e histórico financeiro de milhares de clientes pessoas naturais, em circunstâncias capazes de acarretar risco ou dano relevante aos titulares. A empresa também avaliou quais dados seriam necessários incluir na comunicação e o que fazer caso ainda não dispusesse da investigação forense completa.",
+    "statement": "Nos termos do art. 48 da LGPD (Lei nº 13.709/2018) e do Regulamento de Comunicação de Incidente de Segurança aprovado pela Resolução CD/ANPD nº 15/2024, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O controlador deve comunicar o incidente à ANPD e aos titulares em até três dias úteis contados do conhecimento de que o incidente afetou dados pessoais; não havendo todas as informações inicialmente, admite-se complementação fundamentada em até vinte dias úteis a partir da comunicação inicial."
+      },
+      {
+        "key": "B",
+        "text": "A mera descoberta de uma vulnerabilidade técnica ainda não explorada obriga a notificação pública aos titulares, mas dispensa o registro interno dos incidentes de segurança que não forem comunicados à ANPD."
+      },
+      {
+        "key": "C",
+        "text": "A obrigação de comunicar incidentes à ANPD recai diretamente sobre o operador de dados pessoais, ficando o controlador isento caso o vazamento tenha ocorrido em ambiente de nuvem contratado."
+      },
+      {
+        "key": "D",
+        "text": "Incidentes que afetem exclusivamente dados devidamente anonimizados ou que apenas envolvam perda de disponibilidade (como ransomware sem exfiltração) devem sempre ser notificados em até 24 horas corridas."
+      },
+      {
+        "key": "E",
+        "text": "A comunicação deve ser realizada apenas após a conclusão integral do laudo forense definitivo, não havendo prazo máximo definido em dias úteis para a notificação inicial à ANPD."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O art. 48 da LGPD obriga o **controlador** a comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante. A Resolução CD/ANPD nº 15/2024 regulamentou o prazo: **3 dias úteis** contados da ciência pelo controlador de que o incidente afetou dados pessoais (art. 6º), permitindo **complementação fundamentada em até 20 dias úteis** a contar da data da comunicação caso alguma informação ainda não esteja disponível inicialmente. O controlador também deve manter registro de *todos* os incidentes envolvendo dados pessoais, mesmo os não notificados.",
+      "option_analysis": {
+        "A": "Correto. Reflete exatamente os prazos regulamentados pela Resolução CD/ANPD nº 15/2024 (3 dias úteis para comunicação inicial à ANPD e aos titulares, e até 20 dias úteis para complementação fundamentada).",
+        "B": "Incorreto. Vulnerabilidade não explorada não configura incidente de segurança comunicável; por outro lado, o controlador é obrigado a manter registro interno de todos os incidentes com dados pessoais, mesmo os que não atinjam o limiar de comunicação.",
+        "C": "Incorreto. O dever legal de comunicação à ANPD e aos titulares é do **controlador** (o operador tem o dever contratual/colaborativo de avisar o controlador tempestivamente).",
+        "D": "Incorreto. Dados efetivamente anonimizados não são dados pessoais (art. 12 da LGPD) e não geram dever de comunicação à ANPD. Por outro lado, o prazo da ANPD é de 3 dias úteis (não 24 horas corridas), e ransomware que comprometa a disponibilidade de dados pessoais pode sim exigir comunicação se gerar risco ou dano relevante.",
+        "E": "Incorreto. A Resolução CD/ANPD nº 15/2024 fixou expressamente o prazo objetivo de 3 dias úteis (não se aguarda indefinidamente o laudo forense definitivo — usa-se comunicação preliminar seguida de complementação)."
+      },
+      "references": [
+        "Lei nº 13.709/2018 (LGPD), arts. 46 a 48",
+        "Resolução CD/ANPD nº 15, de 24 de abril de 2024 — Regulamento de Comunicação de Incidente de Segurança"
+      ]
+    },
+    "tags": [
+      "anpd-resolucao-15",
+      "lgpd",
+      "notificacao-de-incidentes",
+      "privacidade-de-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

@@ -463,5 +463,377 @@
       "expectativas-de-inflacao",
       "politica-monetaria"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p2-fin-0001",
+    "subject": "Finanças",
+    "topic": "Estrutura a termo da taxa de juros e precificação de títulos públicos",
+    "difficulty": "medio",
+    "context_text": "Em um mercado de títulos públicos prefixados zero-cupom livres de risco de crédito, as taxas de juros à vista (*spot*) efetivas anuais observadas na estrutura a termo (ETTJ) para os vértices de 1, 2 e 3 anos são:\n\n- $s_1 = 10{,}00\\%$ a.a.\n- $s_2 = 12{,}00\\%$ a.a.\n- $s_3 = 11{,}00\\%$ a.a.",
+    "statement": "As taxas a termo (*forward*) implícitas de 1 ano para o 2º ano ($f_{1,2}$) e para o 3º ano ($f_{2,3}$), bem como a expectativa de mercado para a taxa curta no 2º ano caso exista um prêmio de liquidez de $0{,}80$ p.p. embutido em $f_{1,2}$ (teoria da preferência pela liquidez), são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f_{1,2} \\approx 14{,}04\\%$; $f_{2,3} \\approx 9{,}03\\%$; $\\mathbb{E}[r_2] \\approx 13{,}24\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$f_{1,2} = 14{,}00\\%$; $f_{2,3} = 10{,}00\\%$; $\\mathbb{E}[r_2] = 13{,}20\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$f_{1,2} \\approx 14{,}04\\%$; $f_{2,3} \\approx 11{,}00\\%$; $\\mathbb{E}[r_2] \\approx 13{,}24\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$f_{1,2} \\approx 12{,}00\\%$; $f_{2,3} \\approx 10{,}00\\%$; $\\mathbb{E}[r_2] \\approx 11{,}20\\%$."
+      },
+      {
+        "key": "E",
+        "text": "$f_{1,2} \\approx 14{,}04\\%$; $f_{2,3} \\approx 9{,}03\\%$; $\\mathbb{E}[r_2] \\approx 14{,}84\\%$."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Pela condição de ausência de arbitragem na capitalização composta anual:\n\n$$(1 + s_t)^t = (1 + s_{t-1})^{t-1}(1 + f_{t-1,t})$$\n\n1. Para $f_{1,2}$:\n$$f_{1,2} = \\frac{(1{,}12)^2}{1{,}10} - 1 = \\frac{1{,}2544}{1{,}10} - 1 \\approx 0{,}14036 \\approx 14{,}04\\%\\text{ a.a.}$$\n\n2. Para $f_{2,3}$:\n$$f_{2,3} = \\frac{(1{,}11)^3}{(1{,}12)^2} - 1 = \\frac{1{,}367631}{1{,}2544} - 1 \\approx 0{,}09027 \\approx 9{,}03\\%\\text{ a.a.}$$\n\n3. Pela teoria da preferência pela liquidez (Hicks), a taxa *forward* excede a expectativa da taxa *spot* futura pelo prêmio de liquidez/termo: $f_{1,2} = \\mathbb{E}[r_2] + L_2$. Logo, $\\mathbb{E}[r_2] = 14{,}04\\% - 0{,}80\\% = 13{,}24\\%$ a.a. Essa curva corcovada sinaliza expectativa de aperto de juros no 2º ano seguido de alívio no 3º ano.",
+      "option_analysis": {
+        "A": "Correta. Os três valores ($f_{1,2} \\approx 14{,}04\\%$, $f_{2,3} \\approx 9{,}03\\%$ e $\\mathbb{E}[r_2] \\approx 13{,}24\\%$) resultam exatamente da capitalização composta e da relação $f_{1,2} = \\mathbb{E}[r_2] + L_2$.",
+        "B": "Incorreta. Utiliza aproximação linear simples ($2s_2 - s_1 = 14{,}00\\%$ e $3s_3 - 2s_2 = 9{,}00\\%$ — errando inclusive $f_{2,3}$ como $10{,}00\\%$), desconsiderando os juros compostos.",
+        "C": "Incorreta. Repete indevidamente $s_3 = 11{,}00\\%$ como se fosse a taxa a termo $f_{2,3}$, quando na verdade $f_{2,3} < s_3$ em função da inversão do trecho de 2 a 3 anos.",
+        "D": "Incorreta. Confunde a própria taxa *spot* $s_2$ com a taxa *forward* $f_{1,2}$ e usa média simples entre vértices.",
+        "E": "Incorreta. Soma o prêmio de liquidez em vez de subtraí-lo da taxa a termo; se os investidores exigem prêmio para alongar o prazo, a taxa *forward* superestima (e não subestima) a expectativa de juro futuro."
+      },
+      "references": [
+        "Bodie, Z.; Kane, A.; Marcus, A. J. Investments — capítulo sobre estrutura a termo das taxas de juros.",
+        "Fabozzi, F. J. Bond Markets, Analysis, and Strategies."
+      ]
+    },
+    "tags": [
+      "ettj",
+      "taxa-a-termo",
+      "hipotese-das-expectativas",
+      "premio-de-liquidez",
+      "renda-fixa"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-fin-0002",
+    "subject": "Finanças",
+    "topic": "Estrutura a termo da taxa de juros e precificação de títulos públicos",
+    "difficulty": "dificil",
+    "context_text": "Considere um título público prefixado com valor de face de $1.000{,}00$ reais, prazo de vencimento de $3$ anos, cupons anuais pagos à taxa de $10{,}00\\%$ a.a. ($100{,}00$ reais nos anos $1$, $2$ e $3$, além do principal no ano $3$) e rendimento até o vencimento (*YTM*) de $10{,}00\\%$ a.a. (título negociado ao par).",
+    "statement": "Com base na *duration* de Macaulay ($D_{\\text{Mac}}$) e na *duration* modificada ($D_{\\text{Mod}}$), diante de um deslocamento paralelo instantâneo na taxa de juros de $\\Delta y = +100$ bps ($+1{,}00$ p.p., passando de $10\\%$ para $11\\%$ a.a.), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$D_{\\text{Mac}} \\approx 2{,}74$ anos; $D_{\\text{Mod}} \\approx 2{,}49$ anos; queda linear de $\\approx 24{,}87$ reais, mas queda efetiva maior pela convexidade positiva."
+      },
+      {
+        "key": "B",
+        "text": "$D_{\\text{Mac}} \\approx 2{,}74$ anos; $D_{\\text{Mod}} \\approx 2{,}26$ anos; queda estimada de $\\approx 22{,}61$ reais, pois divide-se $D_{\\text{Mac}}$ por $(1 + y)^2$."
+      },
+      {
+        "key": "C",
+        "text": "$D_{\\text{Mac}} \\approx 2{,}74$ anos; $D_{\\text{Mod}} \\approx 2{,}49$ anos; queda linear de $\\approx 24{,}87$ reais, mas queda efetiva menor ($\\approx 24{,}44$ reais)."
+      },
+      {
+        "key": "D",
+        "text": "$D_{\\text{Mac}} \\approx 2{,}49$ anos; $D_{\\text{Mod}} \\approx 2{,}74$ anos; queda estimada de $\\approx 27{,}36$ reais, pois $D_{\\text{Mod}} = D_{\\text{Mac}}(1 + y)$."
+      },
+      {
+        "key": "E",
+        "text": "$D_{\\text{Mac}} = 3{,}00$ anos; $D_{\\text{Mod}} = 2{,}73$ anos; queda estimada de $\\approx 27{,}27$ reais, pois o vencimento define o prazo médio ponderado."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Como o cupom iguala o *YTM*, o preço do título é $P = 1.000{,}00$ reais. Os valores presentes dos fluxos são:\n- $t=1$: $100/1{,}10 = 90{,}91$\n- $t=2$: $100/1{,}10^2 = 82{,}64$\n- $t=3$: $1.100/1{,}10^3 = 826{,}45$\n\n1. **Duration de Macaulay**:\n$$D_{\\text{Mac}} = \\frac{1(90{,}91) + 2(82{,}64) + 3(826{,}45)}{1.000} = \\frac{2.735{,}54}{1.000} \\approx 2{,}74\\text{ anos}$$\n(Atalho para título ao par: $\\frac{1+y}{y}[1 - (1+y)^{-T}] = 11\\,[1 - 1/1{,}331] \\approx 2{,}7355$ anos.)\n\n2. **Duration modificada**:\n$$D_{\\text{Mod}} = \\frac{D_{\\text{Mac}}}{1 + y} = \\frac{2{,}7355}{1{,}10} \\approx 2{,}4869 \\approx 2{,}49\\text{ anos}$$\n\n3. **Choque de $+100$ bps ($\\Delta y = +0{,}01$)**:\n$$\\Delta P \\approx -D_{\\text{Mod}}\\cdot \\Delta y \\cdot P = -2{,}4869 \\times 0{,}01 \\times 1.000 \\approx -24{,}87\\text{ reais}\\;(-2{,}49\\%)$$\nComo a relação preço–*yield* é convexa (segunda derivada positiva), a aproximação linear pela tangente sempre **superestima a perda** em altas de juros (queda efetiva em $y = 11\\%$ é $-24{,}44$ reais) e **subestima o ganho** em quedas de juros.",
+      "option_analysis": {
+        "A": "Incorreta. Acerta os valores de $D_{\\text{Mac}}$, $D_{\\text{Mod}}$ e $\\Delta P_{\\text{dur}}$, mas inverte o efeito da convexidade positiva: ela **amortece** a queda de preço (menor em módulo que $24{,}87$), não a amplifica.",
+        "B": "Incorreta. Divide por $(1+y)^2$ em vez de $(1+y)$ (o fator $(1+y)^2$ aparece no denominador da **convexidade**, não da *duration* modificada).",
+        "C": "Correta. Apresenta com exatidão $D_{\\text{Mac}} \\approx 2{,}74$, $D_{\\text{Mod}} \\approx 2{,}49$, $\\Delta P_{\\text{dur}} \\approx -24{,}87$ e o efeito corretivo da convexidade positiva ($\\Delta P_{\\text{efetivo}} \\approx -24{,}44$).",
+        "D": "Incorreta. Multiplica em vez de dividir por $(1 + y)$, invertendo a fórmula da *duration* modificada ($D_{\\text{Mod}} = D_{\\text{Mac}} / (1 + y)$).",
+        "E": "Incorreta. $D_{\\text{Mac}} = T = 3{,}00$ anos vale apenas para títulos **zero-cupom**; como há cupons intermediários em $t=1$ e $t=2$, $D_{\\text{Mac}} < 3{,}00$."
+      },
+      "references": [
+        "Hull, J. C. Options, Futures, and Other Derivatives — capítulo sobre taxas de juros e duration.",
+        "Bodie, Z.; Kane, A.; Marcus, A. J. Investments — capítulo sobre preços e rendimentos de títulos."
+      ]
+    },
+    "tags": [
+      "precificacao-titulos",
+      "duration-macaulay",
+      "duration-modificada",
+      "convexidade",
+      "renda-fixa"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-fin-0003",
+    "subject": "Finanças",
+    "topic": "Derivativos financeiros e arbitragem livre de risco",
+    "difficulty": "medio",
+    "context_text": "No mercado cambial, a taxa de câmbio à vista (*spot*) é $S = 5{,}00$ reais por dólar. As taxas de juros livres de risco para o prazo de $1$ ano são $i_{\\text{BR}} = 11{,}30\\%$ a.a. (em reais) e $i_{\\text{US}} = 5{,}00\\%$ a.a. (em dólares), sem custos de transação ou tributação.",
+    "statement": "Pela condição de **paridade coberta de juros (CIP)**, qual deve ser a taxa de câmbio a termo (*forward*) de $1$ ano sem arbitragem ($F_{\\text{CIP}}$)? Caso o mercado esteja cotando $F_{\\text{mkt}} = 5{,}20$ reais por dólar, qual estratégia gera lucro de arbitragem livre de risco?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$F_{\\text{CIP}} = 5{,}300$; pela paridade descoberta de juros, o câmbio à vista em $1$ ano coincidirá necessariamente com $5{,}300$ reais."
+      },
+      {
+        "key": "B",
+        "text": "$F_{\\text{CIP}} = 5{,}300$; captar $1$ dólar a $5\\%$, aplicar em reais a $11{,}30\\%$ e comprar $1{,}05$ dólar a termo a $5{,}20$ (lucro de $0{,}105$ real)."
+      },
+      {
+        "key": "C",
+        "text": "$F_{\\text{CIP}} = 5{,}300$; captar $5{,}00$ reais a $11{,}30\\%$, aplicar em dólar a $5\\%$ e vender $1{,}05$ dólar a termo a $5{,}20$ (lucro de $0{,}105$ real)."
+      },
+      {
+        "key": "D",
+        "text": "$F_{\\text{CIP}} = 4{,}717$; não há arbitragem viável, pois a cotação a termo ($5{,}20$) supera o valor teórico de equilíbrio sem risco."
+      },
+      {
+        "key": "E",
+        "text": "$F_{\\text{CIP}} = 5{,}315$; captar em reais a $11{,}30\\%$, converter em dólares, aplicar a $5\\%$ e vender dólares a termo em $5{,}20$."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A condição exata da **paridade coberta de juros (CIP)** é:\n\n$$F_{\\text{CIP}} = S\\,\\frac{1 + i_{\\text{BR}}}{1 + i_{\\text{US}}} = 5{,}00 \\times \\frac{1{,}113}{1{,}05} = 5{,}300\\text{ reais por dólar}$$\n\nComo $F_{\\text{mkt}} = 5{,}20 < 5{,}300$, o dólar a termo está **subprecificado** (o cupom cambial implícito em reais no mercado local, $\\frac{5{,}00 \\times 1{,}113}{5{,}20} - 1 \\approx 7{,}02\\%$ a.a., supera $i_{\\text{US}} = 5{,}00\\%$). A arbitragem consiste em:\n1. Tomar $1{,}00$ dólar emprestado a $5\\%$ (dívida final: $1{,}05$ dólar);\n2. Converter à vista por $5{,}00$ reais e aplicar a $11{,}30\\%$ (montante: $5{,}565$ reais);\n3. Travar a compra futura de $1{,}05$ dólar a $F_{\\text{mkt}} = 5{,}20$ (custo: $1{,}05 \\times 5{,}20 = 5{,}460$ reais).\nLucro líquido livre de risco: $5{,}565 - 5{,}460 = 0{,}105$ real por dólar captado (equivalente a $2{,}10\\%$ sobre o nocional em reais).",
+      "option_analysis": {
+        "A": "Incorreta. A paridade **descoberta** de juros (UIP) envolve expectativa sujeita a risco cambial e prêmio de risco ($\\mathbb{E}[S_{t+1}]$); ela **não** garante que o câmbio *spot* realizado coincidirá com $F_{\\text{CIP}}$.",
+        "B": "Correta. Encontra exatamente $F_{\\text{CIP}} = 5{,}300$ e descreve corretamente o *cash-and-carry* reverso (captar em dólar, aplicar em real e comprar dólar a termo), com lucro de $0{,}105$ real por dólar.",
+        "C": "Incorreta. Acerta $F_{\\text{CIP}}$, mas a operação descrita paga $5{,}565$ reais de dívida e recebe apenas $1{,}05 \\times 5{,}20 = 5{,}460$ reais — gerando **prejuízo** de $0{,}105$ real, não lucro.",
+        "D": "Incorreta. Inverte a razão das taxas de juros ($5{,}00 \\times 1{,}05 / 1{,}113 = 4{,}717$), erro típico que sugere apreciação a termo da moeda de juro mais alto.",
+        "E": "Incorreta. Utiliza a aproximação linear $S(1 + i_{\\text{BR}} - i_{\\text{US}}) = 5{,}315$ em vez da fórmula exata, além de inverter a direção da arbitragem (vender dólar barato a termo geraria prejuízo de $0{,}105$)."
+      },
+      "references": [
+        "Krugman, P. R.; Obstfeld, M.; Melitz, M. J. Economia Internacional — paridade coberta e descoberta de juros.",
+        "Hull, J. C. Options, Futures, and Other Derivatives — contratos a termo de moedas."
+      ]
+    },
+    "tags": [
+      "paridade-coberta-de-juros",
+      "paridade-descoberta",
+      "arbitragem",
+      "cambio-a-termo",
+      "cupom-cambial"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-fin-0004",
+    "subject": "Finanças",
+    "topic": "Modelos de precificação de ativos (CAPM, APT) e hipótese de mercados eficientes",
+    "difficulty": "facil",
+    "context_text": "No arcabouço da *Arbitrage Pricing Theory* (APT), considere uma economia com dois fatores macroeconômicos sistemáticos precificados: surpresa de inflação (prêmio de risco $RP_1 = 4{,}0\\%$ a.a.) e surpresa de atividade econômica (prêmio de risco $RP_2 = 3{,}0\\%$ a.a.), sendo a taxa livre de risco $R_f = 6{,}0\\%$ a.a. Um fundo bem diversificado apresenta sensibilidades $\\beta_1 = 1{,}2$ e $\\beta_2 = -0{,}5$, e está oferecendo retorno esperado de mercado de $10{,}5\\%$ a.a.",
+    "statement": "À luz da APT e da Hipótese de Mercados Eficientes (HME), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O retorno APT é $9{,}3\\%$ a.a. (alfa de $+1{,}2$ p.p.); na forma semiforte da HME, informações públicas não geram ganhos anormais persistentes."
+      },
+      {
+        "key": "B",
+        "text": "Com $\\beta_2 < 0$, o fundo retém risco idiossincrático elevado e não pode ser precificado pela APT, mesmo estando plenamente diversificado."
+      },
+      {
+        "key": "C",
+        "text": "A APT exige, tal como o CAPM, normalidade dos retornos de todos os ativos e uma carteira de mercado observável e média-variância eficiente."
+      },
+      {
+        "key": "D",
+        "text": "O retorno APT é $9{,}3\\%$ a.a., mas o fundo apresenta alfa negativo de $-1{,}2$ p.p., justificando venda a descoberto imediata por arbitragem."
+      },
+      {
+        "key": "E",
+        "text": "O retorno APT é $12{,}3\\%$ a.a. (fundo sobreprecificado); na forma fraca da HME, informações privadas (*insiders*) já se refletem nos preços."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Pela equação multifatorial de equilíbrio sem arbitragem da APT:\n\n$$\\mathbb{E}[R_i] = R_f + \\beta_1 RP_1 + \\beta_2 RP_2 = 6{,}0 + 1{,}2(4{,}0) + (-0{,}5)(3{,}0) = 6{,}0 + 4{,}8 - 1{,}5 = 9{,}3\\%\\text{ a.a.}$$\n\nComo o retorno oferecido ($10{,}5\\%$) excede o exigido ($9{,}3\\%$), há alfa positivo de $\\alpha = 10{,}5\\% - 9{,}3\\% = +1{,}2$ p.p. (ativo subprecificado). Na **Hipótese de Mercados Eficientes** (Fama, 1970):\n- Forma **fraca**: preços refletem o histórico passado de preços/volumes;\n- Forma **semiforte**: preços refletem todas as informações **publicamente disponíveis**;\n- Forma **forte**: preços refletem todas as informações, inclusive privadas (*insiders*).",
+      "option_analysis": {
+        "A": "Correta. Calcula exatamente $\\mathbb{E}[R_i] = 9{,}3\\%$, identifica corretamente o alfa positivo ($+1{,}2$ p.p.) e define com precisão a forma semiforte da HME.",
+        "B": "Incorreta. Betas fatoriais negativos são perfeitamente admissíveis na APT e representam proteção (*hedge*) contra o risco do fator correspondente (reduzindo o retorno exigido).",
+        "C": "Incorreta. Essa é justamente uma das principais vantagens da APT (Ross, 1976) sobre o CAPM: ela **não** exige normalidade dos retornos nem a identificação da carteira de mercado eficiente (apenas estrutura fatorial linear e ausência de arbitragem em carteiras bem diversificadas).",
+        "D": "Incorreta. Inverte o sinal do alfa: um retorno esperado acima do exigido pelo risco ($10{,}5\\% > 9{,}3\\%$) representa ativo **barato** (subprecificado, alfa positivo), motivando **compra**, não venda a descoberto.",
+        "E": "Incorreta. Soma $+1{,}5$ em vez de subtrair $-1{,}5$ ($6{,}0 + 4{,}8 + 1{,}5 = 12{,}3\\%$) e atribui erroneamente à forma fraca a característica da forma **forte** da HME."
+      },
+      "references": [
+        "Ross, S. A. (1976). The Arbitrage Theory of Capital Asset Pricing. Journal of Economic Theory.",
+        "Fama, E. F. (1970). Efficient Capital Markets: A Review of Theory and Empirical Work. Journal of Finance.",
+        "Bodie, Z.; Kane, A.; Marcus, A. J. Investments."
+      ]
+    },
+    "tags": [
+      "apt",
+      "capm",
+      "hipotese-mercados-eficientes",
+      "alfa",
+      "precificacao-de-ativos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-fin-0005",
+    "subject": "Finanças",
+    "topic": "Finanças internacionais e gestão de reservas internacionais",
+    "difficulty": "dificil",
+    "context_text": "Na gestão estratégica de reservas internacionais por um banco central, busca-se otimizar a alocação de ativos soberanos estrangeiros sob objetivos hierárquicos e coordenar eventuais intervenções no mercado cambial com a condução da política monetária doméstica.",
+    "statement": "A respeito da alocação de reservas internacionais, da hierarquia de objetivos recomendada por organismos internacionais e dos impactos monetário-fiscais de uma **compra esterilizada** de dólares no mercado à vista, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segurança e liquidez precedem rentabilidade; a compra esterilizada neutraliza a base monetária, eleva a DBGG e gera custo se a Selic superar o retorno em reais."
+      },
+      {
+        "key": "B",
+        "text": "Na hierarquia clássica de gestão de reservas, a rentabilidade tem prioridade sobre liquidez e segurança, permitindo alocar a parcela principal em ações e dívida corporativa de alto rendimento."
+      },
+      {
+        "key": "C",
+        "text": "No Brasil, o uso de *swaps* cambiais tradicionais (em que o BCB fica vendido em dólar e comprado em Selic) provoca perda imediata de reservas internacionais no mesmo instante da contratação."
+      },
+      {
+        "key": "D",
+        "text": "Para imunizar integralmente o balanço do banco central contra o risco cambial, a totalidade das reservas deve ser convertida em moeda doméstica e aplicada em títulos do próprio Tesouro Nacional."
+      },
+      {
+        "key": "E",
+        "text": "Uma compra de reservas esterilizada por operações compromissadas expande permanentemente a base monetária, reduz a dívida bruta do governo geral (DBGG) e é sempre fiscalmente lucrativa quando a Selic supera os juros externos."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Segundo as diretrizes do FMI (*Guidelines for Foreign Exchange Reserve Management*) e a prática do BCB, os objetivos seguem a hierarquia estrita: **(1) segurança**, **(2) liquidez** e **(3) rentabilidade** (subordinada às duas primeiras, privilegiando títulos soberanos de alta qualidade como *Treasuries*). Na **compra esterilizada de divisas**:\n1. O BCB compra dólares e injeta reais (expande a base monetária);\n2. Simultaneamente, vende títulos com compromisso de recompra (operações compromissadas) para enxugar o excesso de liquidez, preservando a meta da taxa Selic (base monetária inalterada);\n3. Como as compromissadas compõem a **Dívida Bruta do Governo Geral (DBGG)**, esta **sobe**; já na **Dívida Líquida do Setor Público (DLSP)**, o aumento do ativo externo (reservas) compensa o passivo em compromissadas no instante inicial;\n4. Ao longo do tempo, o resultado fiscal (*carry*) é negativo sempre que a taxa Selic paga sobre as compromissadas superar a rentabilidade em moeda estrangeira das reservas ajustada pela variação cambial.",
+      "option_analysis": {
+        "A": "Correta. Sintetiza rigorosamente a hierarquia prudencial, o mecanismo de esterilização via compromissadas, a distinção DBGG vs. DLSP e o custo de carregamento (*carry cost*).",
+        "B": "Incorreta. Inverte a ordem prudencial: segurança e liquidez têm prioridade absoluta sobre a rentabilidade, concentrando a carteira em ativos soberanos líquidos e de baixíssimo risco de crédito.",
+        "C": "Incorreta. Os *swaps* cambiais tradicionais ofertados pelo BCB são liquidados em **reais** (diferencial entre variação cambial + cupom cambial e Selic), provendo *hedge* ao mercado **sem** reduzir fisicamente o estoque de reservas internacionais.",
+        "D": "Incorreta. Ativos em moeda doméstica não são reservas internacionais (não atendem à definição de ativos externos líquidos do BPM6) e não servem para intervenção cambial nem cobertura de choques externos.",
+        "E": "Incorreta. A esterilização existe exatamente para **impedir** a expansão da base monetária; ademais, as compromissadas **elevam** a DBGG e o carregamento é **custoso** (não lucrativo) quando a Selic supera o retorno das reservas em reais."
+      },
+      "references": [
+        "FMI. Revised Guidelines for Foreign Exchange Reserve Management (2013).",
+        "Banco Central do Brasil. Relatório de Gestão das Reservas Internacionais.",
+        "Banco Central do Brasil. Manual de Estatísticas Fiscais (conceitos de DBGG e DLSP)."
+      ]
+    },
+    "tags": [
+      "reservas-internacionais",
+      "esterilizacao",
+      "operacoes-compromissadas",
+      "dbgg-dlsp",
+      "swap-cambial"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

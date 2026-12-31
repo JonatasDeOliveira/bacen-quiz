@@ -521,5 +521,523 @@
       "governanca",
       "riscos-socioambientais"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0001",
+    "subject": "Finanças",
+    "topic": "Estrutura a termo das taxas de juros (ETTJ) e taxa a termo implícita",
+    "difficulty": "medio",
+    "context_text": "Na análise da Estrutura a Termo das Taxas de Juros (ETTJ) livre de risco em regime de capitalização composta anual (títulos prefixados zero-cupom), a área de política monetária observou que a taxa à vista (spot) para o vértice de 1 ano é $s_1 = 10{,}00\\%$ a.a. e a taxa à vista para o vértice de 2 anos é $s_2 = 15{,}00\\%$ a.a.",
+    "statement": "Sob a hipótese de ausência de arbitragem, a taxa a termo (forward) implícita para o período entre o final do 1º ano e o final do 2º ano, $f_{1,2}$, expressa em base anual composta, é mais próxima de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "20,00% a.a."
+      },
+      {
+        "key": "B",
+        "text": "25,00% a.a."
+      },
+      {
+        "key": "C",
+        "text": "20,23% a.a."
+      },
+      {
+        "key": "D",
+        "text": "12,50% a.a."
+      },
+      {
+        "key": "E",
+        "text": "21,00% a.a."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Pela condição de não arbitragem na ETTJ sob capitalização composta anual, investir por 2 anos à taxa spot $s_2$ deve equivaler a investir por 1 ano à taxa spot $s_1$ e reaplicar no segundo ano à taxa a termo implícita $f_{1,2}$: $(1 + s_2)^2 = (1 + s_1)(1 + f_{1,2})$. Substituindo $s_1 = 0{,}10$ e $s_2 = 0{,}15$: $1 + f_{1,2} = \\frac{1{,}15^2}{1{,}10} = \\frac{1{,}3225}{1{,}10} \\approx 1{,}202273$, logo $f_{1,2} \\approx 20{,}23\\%$ a.a. Note que a inclinação positiva da curva ($s_2 > s_1$) pode refletir tanto expectativa de elevação dos juros futuros (teoria das expectativas puras) quanto prêmio de liquidez positivo exigido pelos investidores (teoria do prêmio de liquidez).",
+      "option_analysis": {
+        "A": "Incorreta. Resulta da aproximação linear ingênua $2 \\times 15\\% - 10\\% = 20{,}00\\%$, que ignora o efeito de juros compostos ($0{,}23$ p.p. de diferença).",
+        "B": "Incorreta. Corresponde à soma simples das taxas ($10\\% + 15\\%$), sem fundamento financeiro.",
+        "C": "Correta. Cálculo exato: $f_{1,2} = \\frac{(1{,}15)^2}{1{,}10} - 1 = \\frac{1{,}3225}{1{,}10} - 1 = 0{,}202273 \\approx 20{,}23\\%$ a.a.",
+        "D": "Incorreta. Obtida por média aritmética simples entre $10\\%$ e $15\\%$ ($12{,}50\\%$), o que viola a relação de composição intertemporal da ETTJ.",
+        "E": "Incorreta. Não decorre da relação de não arbitragem; corresponde a um arredondamento excessivo ou erro na exponenciação."
+      },
+      "references": [
+        "Bodie, Kane & Marcus — Investments (capítulo sobre Estrutura a Termo de Taxas de Juros).",
+        "Hull, J. — Options, Futures, and Other Derivatives (taxas zero-cupom e forward)."
+      ]
+    },
+    "tags": [
+      "ettj",
+      "taxa-forward",
+      "nao-arbitragem",
+      "renda-fixa",
+      "juros-compostos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0002",
+    "subject": "Finanças",
+    "topic": "Avaliação de ativos de renda fixa: duration modificada e convexidade",
+    "difficulty": "dificil",
+    "context_text": "A tesouraria de um banco detém um título público prefixado com valor de mercado atual de R$ 1.000,00. O modelo de gestão de risco de mercado (ALM) estima que o título possui Duration Modificada igual a 5,0 anos e Convexidade igual a 40,0 (em base anual compatível com variações decimais da taxa de juros). Suponha um choque paralelo **negativo** de 200 pontos-base (Δy = −2,00 p.p. = −0,02) na curva de juros.",
+    "statement": "Utilizando a aproximação de segunda ordem de Taylor (Duration Modificada + Convexidade), o preço estimado do título após o choque de juros será de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "R$ 1.092,00"
+      },
+      {
+        "key": "B",
+        "text": "R$ 908,00"
+      },
+      {
+        "key": "C",
+        "text": "R$ 1.108,00"
+      },
+      {
+        "key": "D",
+        "text": "R$ 1.100,00"
+      },
+      {
+        "key": "E",
+        "text": "R$ 1.116,00"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A variação percentual aproximada do preço pela expansão de Taylor até segunda ordem é dada por: $\\Delta P / P \\approx -D_{\\text{mod}} \\cdot \\Delta y + \\frac{1}{2} C \\cdot (\\Delta y)^2$. Com $\\Delta y = -0{,}02$: (1) Efeito Duration $= -5{,}0 \\times (-0{,}02) = +0{,}10 = +10{,}0\\%$; (2) Efeito Convexidade $= \\frac{1}{2} \\times 40{,}0 \\times (-0{,}02)^2 = 20 \\times 0{,}0004 = +0{,}008 = +0{,}8\\%$. A convexidade positiva sempre atua a favor do detentor de títulos tradicionais sem opções embutidas (aumenta mais o preço na queda dos juros e reduz menos na alta). Somando os dois termos: $+10{,}8\\%$, levando o preço estimado de R$ 1.000,00 para **R$ 1.108,00**.",
+      "option_analysis": {
+        "A": "Incorreta. Subtrai indevidamente o termo de convexidade ($+10{,}0\\% - 0{,}8\\% = +9{,}2\\%$), esquecendo que $(-0{,}02)^2$ é positivo.",
+        "B": "Incorreta. Inverte o sinal do efeito da queda de juros sobre o preço do título ($-10{,}0\\% + 0{,}8\\% = -9{,}2\\%$).",
+        "C": "Correta. Efeito Duration ($+10{,}0\\%$) + Efeito Convexidade ($+0{,}8\\%$) $= +10{,}8\\%$, resultando em $1.000 \\times 1{,}108 = 1.108{,}00$ (R$ 1.108,00).",
+        "D": "Incorreta. Considera apenas a aproximação linear da Duration Modificada ($+10{,}0\\%$), ignorando o ajuste de segunda ordem da convexidade.",
+        "E": "Incorreta. Esquece o fator $\\frac{1}{2}$ na fórmula da convexidade ($40 \\times 0{,}0004 = +1{,}6\\%$, gerando $+11{,}6\\%$)."
+      },
+      "references": [
+        "Fabozzi, F. — Fixed Income Analysis (Duration Modificada e Convexidade).",
+        "Bodie, Kane & Marcus — Investments (gestão de carteiras de títulos)."
+      ]
+    },
+    "tags": [
+      "duration-modificada",
+      "convexidade",
+      "renda-fixa",
+      "taylor",
+      "risco-de-mercado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0003",
+    "subject": "Finanças",
+    "topic": "Teoria de portfólio, CAPM e avaliação de desempenho (Alfa de Jensen)",
+    "difficulty": "medio",
+    "context_text": "Um fundo multimercado geriu uma carteira composta por 60% de alocação no ativo X ($\\beta_X = 1{,}50$) e 40% de alocação no ativo Y ($\\beta_Y = 0{,}50$). No último exercício, a taxa livre de risco foi $R_f = 10{,}0\\%$ a.a., o retorno realizado da carteira de mercado foi $R_m = 16{,}0\\%$ a.a. e o retorno efetivamente entregue pela carteira do fundo foi $R_p = 18{,}0\\%$ a.a.",
+    "statement": "De acordo com o modelo CAPM (Capital Asset Pricing Model), o beta da carteira, o retorno requerido pelo modelo e o Alfa de Jensen ($\\alpha_J$) do gestor correspondem, respectivamente, a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "1,10; 17,60%; +0,40%"
+      },
+      {
+        "key": "B",
+        "text": "1,10; 16,60%; -1,40%"
+      },
+      {
+        "key": "C",
+        "text": "0,90; 15,40%; +2,60%"
+      },
+      {
+        "key": "D",
+        "text": "1,00; 16,00%; +2,00%"
+      },
+      {
+        "key": "E",
+        "text": "1,10; 16,60%; +1,40%"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Primeiro, calcula-se o beta da carteira como média ponderada dos betas individuais: $\\beta_p = 0{,}60 \\times 1{,}50 + 0{,}40 \\times 0{,}50 = 0{,}90 + 0{,}20 = 1{,}10$. Em seguida, aplica-se a equação do CAPM: $E[R_p] = R_f + \\beta_p (R_m - R_f) = 10{,}0\\% + 1{,}10 \\times (16{,}0\\% - 10{,}0\\%) = 10{,}0\\% + 6{,}60\\% = 16{,}60\\%$. Por fim, o Alfa de Jensen mede o excesso de retorno sobre o benchmark ajustado ao risco sistemático: $\\alpha_J = R_p - E[R_p] = 18{,}00\\% - 16{,}60\\% = +1{,}40\\%$, indicando criação de valor (desempenho superior ao previsto pelo CAPM).",
+      "option_analysis": {
+        "A": "Incorreta. Erro na multiplicação do prêmio de risco ($1{,}10 \\times 6\\% = 6{,}6\\%$, não $7{,}6\\%$).",
+        "B": "Incorreta. Calcula corretamente beta e retorno esperado, mas inverte o sinal do Alfa de Jensen ($E[R_p] - R_p$ em vez de $R_p - E[R_p]$).",
+        "C": "Incorreta. Inverte os pesos na carteira ($0{,}40 \\times 1{,}50 + 0{,}60 \\times 0{,}50 = 0{,}90$).",
+        "D": "Incorreta. Utiliza média simples dos betas ($\\frac{1{,}5 + 0{,}5}{2} = 1{,}00$), ignorando os pesos de 60% e 40% na carteira.",
+        "E": "Correta. Beta $= 1{,}10$, retorno CAPM $= 16{,}60\\%$ e Alfa de Jensen $= +1{,}40\\%$."
+      },
+      "references": [
+        "Sharpe, W. F. (1964) — Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk.",
+        "Jensen, M. C. (1968) — The Performance of Mutual Funds in the Period 1945–1964."
+      ]
+    },
+    "tags": [
+      "capm",
+      "alfa-de-jensen",
+      "beta-carteira",
+      "risco-sistematico",
+      "teoria-de-portfolio"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0004",
+    "subject": "Finanças",
+    "topic": "Derivativos: liquidação líquida de contrato de swap DI × Prefixado",
+    "difficulty": "dificil",
+    "context_text": "Para realizar o hedge de um ativo prefixado, um banco contratou um swap DI × Prefixado com valor nocional de R$ 100.000.000,00 e prazo exato de 126 dias úteis (equivalente a 0,5 ano na convenção brasileira de 252 dias úteis). No contrato, o banco ficou **ativo** na ponta prefixada à taxa efetiva de 12,36% a.a. (base 252 dias úteis) e **passivo** em 100% da variação acumulada do CDI no período. Ao vencimento, verificou-se que a taxa efetiva acumulada do CDI nesses 126 dias úteis foi exatamente 6,80%.",
+    "statement": "Desconsiderando tributos e custos de transação, qual foi o resultado financeiro líquido da liquidação do swap para o banco no vencimento?",
+    "options": [
+      {
+        "key": "A",
+        "text": "O banco pagou ajuste líquido de R$ 620.000,00 à contraparte."
+      },
+      {
+        "key": "B",
+        "text": "O banco pagou ajuste líquido de R$ 800.000,00 à contraparte."
+      },
+      {
+        "key": "C",
+        "text": "O banco recebeu ajuste líquido de R$ 800.000,00 da contraparte."
+      },
+      {
+        "key": "D",
+        "text": "O banco recebeu ajuste líquido de R$ 620.000,00 da contraparte."
+      },
+      {
+        "key": "E",
+        "text": "O banco pagou ajuste líquido de R$ 5.560.000,00 à contraparte."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Em um swap DI × Prefixado na convenção brasileira (base 252 dias úteis), o fator da ponta prefixada para 126 dias úteis é $(1 + 0{,}1236)^{126/252} = \\sqrt{1{,}1236} = 1{,}0600$, o que equivale a uma rentabilidade exata de **6,00%** no período. Já a ponta passiva (CDI efetivo acumulado no período) apresentou fator $1{,}0680$ (**6,80%**). Aplicando o diferencial ao nocional de R$ 100.000.000,00 (ponta ativa menos ponta passiva): $100.000.000 \\times (1{,}0600 - 1{,}0680) = -800.000{,}00$. Como o resultado é negativo, o banco **paga** R$ 800.000,00 à contraparte na liquidação por diferença.",
+      "option_analysis": {
+        "A": "Incorreta. Usa divisão simples da taxa anual ($12{,}36\\% / 2 = 6{,}18\\%$) em vez de capitalização composta ($\\sqrt{1{,}1236} - 1 = 6{,}00\\%$), gerando $6{,}18\\% - 6{,}80\\% = -0{,}62\\%$.",
+        "B": "Correta. Fator ativo $= 1{,}0600$ (R$ 106,0 milhões) menos fator passivo $= 1{,}0680$ (R$ 106,8 milhões) resulta em pagamento líquido de R$ 800.000,00 pelo banco.",
+        "C": "Incorreta. Inverte a posição ativa/passiva do banco (confundindo pagar CDI e receber prefixado com receber CDI e pagar prefixado).",
+        "D": "Incorreta. Além de usar divisão simples linear ($6{,}18\\%$), inverte o sinal do fluxo (recebimento em vez de pagamento).",
+        "E": "Incorreta. Subtrai erroneamente a taxa anual prefixada (12,36%) da taxa semestral efetiva do CDI (6,80%), sem compatibilizar os prazos."
+      },
+      "references": [
+        "Hull, J. — Options, Futures, and Other Derivatives (avaliação e liquidação de swaps de taxa de juros).",
+        "B3 — Manual de Procedimentos Operacionais (Swap DI × Prefixado, base 252 dias úteis)."
+      ]
+    },
+    "tags": [
+      "swap",
+      "derivativos",
+      "di-x-prefixado",
+      "base-252",
+      "liquidacao-financeira"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0005",
+    "subject": "Finanças",
+    "topic": "Derivativos: paridade Put-Call e precificação por arbitragem",
+    "difficulty": "medio",
+    "context_text": "Uma ação que não distribui dividendos é negociada no mercado à vista por S₀ = R$ 52,00. Sobre essa ação existem duas opções **europeias** com vencimento em exatamente 1 ano (T = 1) e preço de exercício K = R$ 55,00. A taxa de juros livre de risco efetiva é r = 10,0% a.a. (capitalização composta anual). No mercado, a opção de compra (call) é negociada por C₀ = R$ 5,50.",
+    "statement": "De acordo com a relação de paridade Put-Call em ausência de arbitragem (desconsiderando custos de transação), o preço justo teórico da opção de venda (put) europeia com mesmos parâmetros é igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "R$ 4,50"
+      },
+      {
+        "key": "B",
+        "text": "R$ 2,50"
+      },
+      {
+        "key": "C",
+        "text": "R$ 8,50"
+      },
+      {
+        "key": "D",
+        "text": "R$ 3,50"
+      },
+      {
+        "key": "E",
+        "text": "R$ 7,50"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A paridade Put-Call para opções europeias sobre ativo sem dividendos estabelece que $C_0 + K/(1+r)^T = P_0 + S_0$. Isolando $P_0$: $P_0 = C_0 - S_0 + K/(1+r)^T$. O valor presente do preço de exercício é $55{,}00 / 1{,}10 = 50{,}00$ (em reais). Substituindo na equação: $P_0 = 5{,}50 - 52{,}00 + 50{,}00 = 3{,}50$, isto é, **R$ 3,50**. Caso o mercado negociasse essa put por preço superior (ex.: R$ 4,50), haveria arbitragem vendendo a put superavaliada, comprando a call, vendendo a ação a descoberto e aplicando R$ 50,00 à taxa livre de risco.",
+      "option_analysis": {
+        "A": "Incorreta. Resulta de erro aritmético no desconto ou soma indevida de prêmio.",
+        "B": "Incorreta. Ignora a diferença correta entre $S_0$ e $VP(K)$ ou aplica desconto excessivo sobre o strike.",
+        "C": "Incorreta. Esquece de trazer o preço de exercício a valor presente ($5{,}50 - 52{,}00 + 55{,}00 = 8{,}50$), erro muito comum em provas da FGV.",
+        "D": "Correta. Aplicação exata da paridade Put-Call: $P_0 = 5{,}50 - 52{,}00 + 55{,}00/1{,}10 = 5{,}50 - 52{,}00 + 50{,}00 = 3{,}50$ (R$ 3,50).",
+        "E": "Incorreta. Inverte o sinal entre $S_0$ e $VP(K)$ ($5{,}50 + 52{,}00 - 50{,}00 = 7{,}50$)."
+      },
+      "references": [
+        "Hull, J. — Options, Futures, and Other Derivatives (Paridade Put-Call para opções europeias).",
+        "Stoll, H. R. (1969) — The Relationship Between Put and Call Option Prices."
+      ]
+    },
+    "tags": [
+      "opcoes-europeias",
+      "paridade-put-call",
+      "derivativos",
+      "arbitragem",
+      "precificacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0006",
+    "subject": "Finanças",
+    "topic": "Mensuração de riscos financeiros: Value at Risk (VaR) versus Expected Shortfall (ES)",
+    "difficulty": "dificil",
+    "context_text": "Na revisão de modelos de risco de mercado segundo o arcabouço de Basileia III (Fundamental Review of the Trading Book — FRTB), a equipe de supervisão analisou a distribuição discreta de perdas diárias L de uma carteira de tesouraria: P(L = 0) = 90%; P(L = R$ 4 mi) = 5%; P(L = R$ 10 mi) = 3%; P(L = R$ 20 mi) = 1%; e P(L = R$ 30 mi) = 1%.",
+    "statement": "Considerando o nível de confiança de 95% (cauda de 5% das piores perdas) e as propriedades teóricas de medidas coerentes de risco, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "VaR 95% de R$ 10 milhões e ES 95% de R$ 16 milhões; ambas satisfazem o axioma da subaditividade para quaisquer distribuições de perdas."
+      },
+      {
+        "key": "B",
+        "text": "VaR 95% de R$ 4 milhões e ES 95% de R$ 16 milhões; o ES é medida coerente (subaditiva) e captura adequadamente a severidade da cauda."
+      },
+      {
+        "key": "C",
+        "text": "VaR 95% de R$ 4 milhões e ES 95% de R$ 20 milhões; o VaR supera o ES por mensurar diretamente o pior cenário extremo da distribuição."
+      },
+      {
+        "key": "D",
+        "text": "VaR 95% de R$ 16 milhões e ES 95% de R$ 4 milhões; a diversificação sempre reduz o VaR em quaisquer distribuições discretas ou assimétricas."
+      },
+      {
+        "key": "E",
+        "text": "VaR 95% de R$ 4 milhões e ES 95% de R$ 12 milhões; o ES substituiu o VaR no FRTB por permitir backtesting binário simples de exceções."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A função de distribuição acumulada de perdas é: $P(L \\le 0) = 0{,}90$ e $P(L \\le 4) = 0{,}95$. Logo, o VaR a 95% é igual a **R$ 4 milhões** ($\\inf\\{x : P(L \\le x) \\ge 0{,}95\\} = 4$). A cauda dos 5% piores cenários (exatamente $L > 4$) reúne as probabilidades $3\\%$ (10 mi), $1\\%$ (20 mi) e $1\\%$ (30 mi), somando $5\\%$. Assim, tanto pela esperança condicional quanto pela integral quantílica: $\\text{ES}_{95\\%} = (0{,}03 \\times 10 + 0{,}01 \\times 20 + 0{,}01 \\times 30) / 0{,}05 = 0{,}80 / 0{,}05 = 16$ (**R$ 16 milhões**). Teoricamente (Artzner et al., 1999), o **ES é medida coerente de risco** (cumpre monotonicidade, invariância à translação, homogeneidade positiva e **subaditividade**), enquanto o **VaR pode violar a subaditividade** e ignora a severidade das perdas além do limiar.",
+      "option_analysis": {
+        "A": "Incorreta. O VaR a 95% é R$ 4 milhões (não R$ 10 milhões), e o VaR **não** satisfaz universalmente o axioma da subaditividade.",
+        "B": "Correta. Valores exatos (VaR 95% de R$ 4 milhões e ES 95% de R$ 16 milhões) e propriedades teóricas corretas (coerência/subaditividade e captura do risco de cauda).",
+        "C": "Incorreta. A média ponderada da cauda é R$ 16 milhões (e não média simples de 10, 20 e 30 = 20 milhões); além disso, o ES é sempre $\\ge$ VaR.",
+        "D": "Incorreta. Inverte VaR e ES, além de afirmar falsamente que a diversificação sempre reduz o VaR.",
+        "E": "Incorreta. O cálculo da cauda dá R$ 16 milhões (não R$ 12 milhões), e o backtesting do ES é reconhecidamente mais complexo (não é binário como o de exceções do VaR)."
+      },
+      "references": [
+        "Artzner, P., Delbaen, F., Eber, J. M., & Heath, D. (1999) — Coherent Measures of Risk.",
+        "BCBS (2019) — Minimum Capital Requirements for Market Risk (FRTB)."
+      ]
+    },
+    "tags": [
+      "var",
+      "expected-shortfall",
+      "cvar",
+      "medida-coerente",
+      "subaditividade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-fin-0007",
+    "subject": "Finanças",
+    "topic": "Finanças corporativas: Custo Médio Ponderado de Capital (WACC) e benefício fiscal da dívida",
+    "difficulty": "medio",
+    "context_text": "Uma companhia aberta não financeira apresenta valor contábil de patrimônio líquido de R$ 500 milhões e valor contábil de dívida onerosa de R$ 500 milhões. Entretanto, em termos de **valores de mercado**, suas ações totalizam R$ 600 milhões e sua dívida negociada totaliza R$ 400 milhões. O custo do capital próprio ($K_e$) estimado via CAPM é de 15,0% a.a., o custo bruto da dívida antes dos impostos ($K_d$) é de 10,0% a.a. e a alíquota marginal combinada de IRPJ e CSLL é de 34%.",
+    "statement": "De acordo com a teoria moderna de finanças corporativas, o Custo Médio Ponderado de Capital (WACC) dessa companhia é igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "12,50% a.a."
+      },
+      {
+        "key": "B",
+        "text": "11,64% a.a."
+      },
+      {
+        "key": "C",
+        "text": "9,96% a.a."
+      },
+      {
+        "key": "D",
+        "text": "13,00% a.a."
+      },
+      {
+        "key": "E",
+        "text": "10,80% a.a."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O cálculo do WACC deve sempre utilizar os **pesos a valores de mercado** (e não valores contábeis históricos) e considerar o **benefício fiscal dos juros** (dedutibilidade na apuração do lucro real): $\\text{WACC} = \\frac{E}{E+D} K_e + \\frac{D}{E+D} K_d (1 - T)$. Com $E = 600$, $D = 400$ ($V = E+D = 1.000$), temos os pesos $w_e = 60\\%$ e $w_d = 40\\%$. Assim: $\\text{WACC} = 0{,}60 \\times 15{,}0\\% + 0{,}40 \\times 10{,}0\\% \\times (1 - 0{,}34) = 9{,}00\\% + 4{,}00\\% \\times 0{,}66 = 9{,}00\\% + 2{,}64\\% = \\mathbf{11{,}64\\%}$ a.a.",
+      "option_analysis": {
+        "A": "Incorreta. Utiliza simultaneamente pesos contábeis (50%/50%) e ausência de benefício fiscal ($7{,}50\\% + 5{,}00\\% = 12{,}50\\%$).",
+        "B": "Correta. Pesos de mercado (60% PL e 40% dívida) e custo da dívida líquido de IRPJ/CSLL ($6{,}60\\%$): $9{,}00\\% + 2{,}64\\% = 11{,}64\\%$ a.a.",
+        "C": "Incorreta. Inverte os pesos de mercado (adotando 40% PL e 60% dívida com benefício fiscal): $0{,}40 \\times 15\\% + 0{,}60 \\times 10\\% \\times 0{,}66 = 6{,}00\\% + 3{,}96\\% = 9{,}96\\%$.",
+        "D": "Incorreta. Ignora o benefício fiscal da dívida ($1 - T$): $0{,}60 \\times 15\\% + 0{,}40 \\times 10\\% = 13{,}00\\%$.",
+        "E": "Incorreta. Utiliza os pesos contábeis (50%/50%) em vez dos valores de mercado (60%/40%): $0{,}50 \\times 15\\% + 0{,}50 \\times 10\\% \\times 0{,}66 = 7{,}50\\% + 3{,}30\\% = 10{,}80\\%$."
+      },
+      "references": [
+        "Damodaran, A. — Investment Valuation (pesos a valores de mercado e custo de capital).",
+        "Modigliani, F. & Miller, M. (1963) — Corporate Income Taxes and the Cost of Capital: A Correction."
+      ]
+    },
+    "tags": [
+      "wacc",
+      "custo-de-capital",
+      "beneficio-fiscal",
+      "estrutura-de-capital",
+      "financas-corporativas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

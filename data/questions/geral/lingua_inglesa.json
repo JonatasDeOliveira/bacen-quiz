@@ -1,1 +1,759 @@
-[]
+[
+  {
+    "id": "bcb-2026-ai-g-en-0001",
+    "subject": "Língua Inglesa",
+    "topic": "Compreensão e interpretação de textos econômicos, financeiros e institucionais",
+    "difficulty": "facil",
+    "context_text": "Over the past year, several emerging-market central banks maintained restrictive monetary policy stances even after headline inflation began to recede. Policymakers emphasized that cutting rates prematurely could jeopardize hard-won credibility, particularly while services inflation remained elevated and labor markets showed signs of tightness. Consequently, central banks signaled that future easing cycles would remain strictly data-dependent rather than calendar-based.",
+    "statement": "According to the passage, the main reason several emerging-market central banks kept monetary policy restrictive was that",
+    "options": [
+      {
+        "key": "A",
+        "text": "headline inflation had risen sharply above the peaks observed during the previous decade."
+      },
+      {
+        "key": "B",
+        "text": "early rate cuts could undermine central bank credibility amid persistent services inflation and tight labor markets."
+      },
+      {
+        "key": "C",
+        "text": "policymakers had already committed to a rigid calendar of interest-rate cuts regardless of incoming data."
+      },
+      {
+        "key": "D",
+        "text": "international investors formally prohibited emerging markets from lowering policy rates during the year."
+      },
+      {
+        "key": "E",
+        "text": "domestic labor markets had collapsed, forcing authorities to hold nominal interest rates unchanged."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O texto afirma explicitamente que os formuladores de política monetária destacaram que cortes prematuros de juros poderiam comprometer a credibilidade conquistada a duras penas ('cutting rates prematurely could jeopardize hard-won credibility'), em especial diante da inflação de serviços ainda elevada e do mercado de trabalho aquecido.",
+      "option_analysis": {
+        "A": "Incorreta. O texto diz o oposto: a inflação cheia ('headline inflation') havia começado a recuar ('began to recede').",
+        "B": "Correta. Paráfrase fiel de 'cutting rates prematurely could jeopardize hard-won credibility, particularly while services inflation remained elevated and labor markets showed signs of tightness'.",
+        "C": "Incorreta. O texto afirma que o afrouxamento seria dependente de dados ('data-dependent rather than calendar-based'), e não baseado em calendário rígido.",
+        "D": "Incorreta. Não há nenhuma menção a proibição imposta por investidores internacionais.",
+        "E": "Incorreta. 'Showed signs of tightness' indica mercado de trabalho apertado/aquecido, não colapsado."
+      },
+      "references": [
+        "FGV — Reading comprehension of central-banking texts.",
+        "Bank for International Settlements (BIS) terminology: headline vs. services inflation."
+      ]
+    },
+    "tags": [
+      "reading-comprehension",
+      "monetary-policy",
+      "inflation",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0002",
+    "subject": "Língua Inglesa",
+    "topic": "Estratégias de leitura: ideia principal, inferência e referência pronominal",
+    "difficulty": "medio",
+    "context_text": "Forward guidance has become a cornerstone of modern central banking, allowing monetary authorities to shape longer-term borrowing costs without immediately altering the overnight policy rate. Yet its effectiveness rests heavily on a delicate bargain: markets must view the guidance as conditional on evolving economic fundamentals rather than as an unconditional promise. When investors mistake conditional projections for ironclad commitments, abrupt shifts in data can trigger heightened bond-market volatility.",
+    "statement": "Based on the passage, it can be inferred that forward guidance tends to lose effectiveness or backfire when",
+    "options": [
+      {
+        "key": "A",
+        "text": "central banks refuse to adjust overnight policy rates during severe financial recessions."
+      },
+      {
+        "key": "B",
+        "text": "bond-market participants accurately recognize that guidance evolves alongside macroeconomic data."
+      },
+      {
+        "key": "C",
+        "text": "long-term borrowing costs respond smoothly to gradual revisions in the inflation outlook."
+      },
+      {
+        "key": "D",
+        "text": "market participants interpret conditional policy projections as inflexible guarantees."
+      },
+      {
+        "key": "E",
+        "text": "monetary authorities publish transparent updates after unexpected shifts in economic indicators."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A inferência correta decorre diretamente da frase final: 'When investors mistake conditional projections for ironclad commitments, abrupt shifts in data can trigger heightened bond-market volatility.' 'Ironclad commitments' corresponde a 'inflexible guarantees'.",
+      "option_analysis": {
+        "A": "Incorreta. O texto menciona influenciar custos de empréstimo sem alterar imediatamente a taxa overnight, mas não trata de recusa em cortar juros durante recessões severas.",
+        "B": "Incorreta. Ao contrário: reconhecer a condicionalidade é justamente a condição para que o instrumento funcione ('markets must view the guidance as conditional').",
+        "C": "Incorreta. Não há nada no texto indicando que reações suaves prejudiquem o instrumento.",
+        "D": "Correta. Equivale diretamente à advertência de que confundir projeções condicionais com compromissos rígidos ('ironclad commitments') eleva a volatilidade no mercado de títulos.",
+        "E": "Incorreta. O texto não atribui perda de eficácia à publicação transparente de atualizações."
+      },
+      "references": [
+        "FGV — Inference and paraphrase in institutional English.",
+        "BIS/IMF communications glossary: forward guidance."
+      ]
+    },
+    "tags": [
+      "inference",
+      "forward-guidance",
+      "monetary-policy",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0003",
+    "subject": "Língua Inglesa",
+    "topic": "Vocabulário técnico de bancos centrais, política monetária e finanças",
+    "difficulty": "medio",
+    "context_text": "Although energy and food prices moderated sharply after the supply shock subsided, core inflation proved unusually sticky. Economists cautioned that second-round effects—such as firms passing higher wage costs through to consumers—could keep inflation expectations unanchored if the central bank adopted an overly dovish posture too soon.",
+    "statement": "In the context of the passage, the underlined-equivalent terms 'sticky' and 'dovish' most closely mean, respectively:",
+    "options": [
+      {
+        "key": "A",
+        "text": "persistent and inclined toward looser monetary policy."
+      },
+      {
+        "key": "B",
+        "text": "volatile and committed to aggressive interest-rate hikes."
+      },
+      {
+        "key": "C",
+        "text": "declining and indifferent to exchange-rate depreciation."
+      },
+      {
+        "key": "D",
+        "text": "temporary and focused on fiscal austerity measures."
+      },
+      {
+        "key": "E",
+        "text": "negligible and strictly opposed to credit expansion."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No jargão de bancos centrais, 'sticky inflation' (inflação rígida/persistente) designa preços que demoram a cair; já 'dovish' caracteriza postura inclinada ao afrouxamento monetário (juros mais baixos), em oposição a 'hawkish' (mais contracionista).",
+      "option_analysis": {
+        "A": "Correta. 'Sticky' = resistente à queda/persistente; 'dovish' = propenso a uma política monetária mais frouxa/acomodatícia.",
+        "B": "Incorreta. 'Aggressive interest-rate hikes' define uma postura 'hawkish', o oposto exato de 'dovish'.",
+        "C": "Incorreta. 'Sticky' opõe-se à ideia de queda rápida ('declining'), e o texto não trata de indiferença ao câmbio.",
+        "D": "Incorreta. 'Sticky' indica persistência (não temporariedade), e 'dovish' refere-se à política monetária, não à austeridade fiscal.",
+        "E": "Incorreta. Inverte ambos os termos técnicos."
+      },
+      "references": [
+        "Federal Reserve / ECB / BCB monetary policy lexicon ('sticky inflation', 'dovish' vs. 'hawkish')."
+      ]
+    },
+    "tags": [
+      "technical-vocabulary",
+      "inflation",
+      "central-banking",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0004",
+    "subject": "Língua Inglesa",
+    "topic": "Compreensão e interpretação de textos econômicos, financeiros e institucionais",
+    "difficulty": "dificil",
+    "context_text": "Brazil's Drex initiative exemplifies a broader global shift toward wholesale central bank digital currencies (wCBDCs) integrated with tokenized commercial-bank deposits. By embedding programmable settlement directly onto distributed ledger infrastructure, the platform aims to reduce counterparty risk and lower transaction costs for complex assets. However, pilots have underscored a formidable design trade-off: achieving cryptographic privacy comparable to banking secrecy laws while preserving regulators' ability to audit transactions for anti-money laundering (AML) compliance remains technically demanding.",
+    "statement": "Which of the following statements is fully supported by the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Drex is designed to replace commercial-bank deposits entirely with unbacked retail cryptocurrencies."
+      },
+      {
+        "key": "B",
+        "text": "Initial pilot tests demonstrated that distributed ledger technology eliminates all AML monitoring requirements."
+      },
+      {
+        "key": "C",
+        "text": "Programmable settlement was abandoned because it increased counterparty risk across tokenized assets."
+      },
+      {
+        "key": "D",
+        "text": "Cryptographic privacy guarantees automatically satisfy existing banking secrecy laws without technical adjustments."
+      },
+      {
+        "key": "E",
+        "text": "Reconciling strong transaction privacy with effective AML oversight poses a substantial technical challenge for Drex pilots."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A alternativa E traduz com precisão o dilema destacado no período final: 'achieving cryptographic privacy comparable to banking secrecy laws while preserving regulators' ability to audit transactions for anti-money laundering (AML) compliance remains technically demanding.'",
+      "option_analysis": {
+        "A": "Incorreta. O texto diz que o Drex é integrado a depósitos tokenizados de bancos comerciais ('integrated with tokenized commercial-bank deposits'), não um substituto baseado em criptoativos sem lastro.",
+        "B": "Incorreta. Os pilotos ressaltaram a necessidade de preservar a capacidade de auditoria para PLD/AML, nunca sua eliminação.",
+        "C": "Incorreta. O texto afirma que a liquidação programável busca reduzir ('aims to reduce') o risco de contraparte, não que foi abandonada.",
+        "D": "Incorreta. O texto qualifica essa conciliação como 'technically demanding' e um 'formidable design trade-off', negando que seja automática.",
+        "E": "Correta. Captura com exatidão o equilíbrio entre privacidade criptográfica e supervisão contra lavagem de dinheiro apontado pelos testes piloto."
+      },
+      "references": [
+        "FGV — Critical reading of fintech/CBDC institutional reports.",
+        "BCB — Drex (Real Digital) public documentation."
+      ]
+    },
+    "tags": [
+      "reading-comprehension",
+      "cbdc-drex",
+      "privacy-aml",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0005",
+    "subject": "Língua Inglesa",
+    "topic": "Estratégias de leitura: ideia principal, inferência e referência pronominal",
+    "difficulty": "facil",
+    "context_text": "Under the Basel III framework, globally active banks are required to hold countercyclical capital buffers alongside minimum liquidity ratios. These instruments serve a dual purpose: they absorb losses during economic downturns and discourage excessive leverage during credit booms. Regulators review their calibration periodically so that the banking system can continue lending even when external funding markets tighten.",
+    "statement": "In the passage, the noun phrase 'These instruments' and the possessive pronoun 'their' refer, respectively, to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "economic downturns and credit booms; external funding markets."
+      },
+      {
+        "key": "B",
+        "text": "globally active banks and regulators; minimum liquidity ratios."
+      },
+      {
+        "key": "C",
+        "text": "countercyclical capital buffers and minimum liquidity ratios; these instruments."
+      },
+      {
+        "key": "D",
+        "text": "excessive leverage and credit booms; globally active commercial banks."
+      },
+      {
+        "key": "E",
+        "text": "external funding markets and downturns; minimum liquidity ratios only."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "'These instruments' retoma diretamente os dois instrumentos prudenciais citados na frase anterior ('countercyclical capital buffers' e 'minimum liquidity ratios'). Na frase seguinte, 'their calibration' refere-se à calibragem desses mesmos instrumentos ('these instruments').",
+      "option_analysis": {
+        "A": "Incorreta. 'Economic downturns' e 'credit booms' não são instrumentos regulatórios calibrados pelo regulador, nem 'external funding markets' corresponde a 'their'.",
+        "B": "Incorreta. Bancos e reguladores não são 'instruments', e 'their calibration' não se restringe apenas aos índices mínimos de liquidez.",
+        "C": "Correta. Cadeia anafórica inequívoca: 'countercyclical capital buffers alongside minimum liquidity ratios' -> 'These instruments' -> 'their calibration'.",
+        "D": "Incorreta. 'Excessive leverage' e 'credit booms' são riscos/ciclos econômicos, não instrumentos que absorvem perdas.",
+        "E": "Incorreta. Além de errar os referentes de 'These instruments', restringe indevidamente 'their' apenas aos índices de liquidez."
+      },
+      "references": [
+        "FGV — Anaphoric reference and textual cohesion in English."
+      ]
+    },
+    "tags": [
+      "pronoun-reference",
+      "financial-stability",
+      "basel-iii",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0006",
+    "subject": "Língua Inglesa",
+    "topic": "Estruturas gramaticais e conectores discursivos em inglês",
+    "difficulty": "medio",
+    "context_text": "Supervisory agencies are increasingly deploying artificial intelligence models to detect anomalous trading patterns and evaluate credit-risk disclosures in real time. __________, officials insist that algorithmic alerts cannot substitute human judgment in enforcement actions, __________ opaque 'black-box' models may produce false positives that lack legal defensibility.",
+    "statement": "Choose the option containing the connectors that correctly and coherently fill in the blanks, preserving the logical relationship of the passage.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nevertheless — since"
+      },
+      {
+        "key": "B",
+        "text": "Therefore — although"
+      },
+      {
+        "key": "C",
+        "text": "Moreover — unless"
+      },
+      {
+        "key": "D",
+        "text": "Consequently — whereas"
+      },
+      {
+        "key": "E",
+        "text": "Likewise — despite"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A primeira lacuna expressa contraste entre a crescente adoção de IA na supervisão e a ressalva de que ela não substitui o julgamento humano ('Nevertheless'). A segunda lacuna introduz a causa ou justificativa dessa limitação, exigindo conjunção causal seguida de oração finita ('since').",
+      "option_analysis": {
+        "A": "Correta. 'Nevertheless' (contudo/no entanto) estabelece o contraste adequado; 'since' (uma vez que/já que) introduz adequadamente a oração causal 'opaque black-box models may produce...'.",
+        "B": "Incorreta. 'Therefore' expressa conclusão (não contraste), e 'although' expressa concessão (não causa).",
+        "C": "Incorreta. 'Moreover' indica adição (e não ressalva contrastiva), e 'unless' indica condição negativa, distorcendo o motivo apresentado.",
+        "D": "Incorreta. 'Consequently' é conclusivo e 'whereas' indica contraste/comparação, inadequados às relações de contraste e causa do texto.",
+        "E": "Incorreta. 'Likewise' indica semelhança; além disso, 'despite' é preposição e não pode anteceder diretamente uma oração finita completa ('models may produce...')."
+      },
+      "references": [
+        "Swan, M. Practical English Usage (discourse markers and conjunctions).",
+        "FGV — Discourse connectors in SupTech texts."
+      ]
+    },
+    "tags": [
+      "discourse-connectors",
+      "suptech",
+      "artificial-intelligence",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0007",
+    "subject": "Língua Inglesa",
+    "topic": "Falsos cognatos, expressões idiomáticas e phrasal verbs em contexto formal",
+    "difficulty": "dificil",
+    "context_text": "During the annual review of AI governance frameworks, inspectors noted that a bank's automated compliance tool appeared to be comprehensive at first glance. Eventually, however, a targeted audit revealed that legacy data pipelines could actually compromise model accuracy—and the institution did not intend to pretend the flaw was immaterial once supervisors requested remediation.",
+    "statement": "Considering standard English usage and common false cognates for Portuguese speakers, the words 'comprehensive', 'Eventually', 'actually', and 'pretend' correspond in Portuguese, respectively, to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "compreensiva — eventualmente — atualmente — pretender."
+      },
+      {
+        "key": "B",
+        "text": "abrangente — ocasionalmente — atualmente — simular."
+      },
+      {
+        "key": "C",
+        "text": "abrangente — por fim — na verdade — fingir."
+      },
+      {
+        "key": "D",
+        "text": "compreensível — finalmente — efetivamente — almejar."
+      },
+      {
+        "key": "E",
+        "text": "detalhada — possivelmente — de fato — pretender."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Os quatro vocábulos são clássicos falsos cognatos para falantes de português: 'comprehensive' significa abrangente/completo (e não compreensivo); 'eventually' = por fim/no final das contas (e não eventualmente); 'actually' = na verdade/de fato (e não atualmente); 'pretend' = fingir (e não pretender).",
+      "option_analysis": {
+        "A": "Incorreta. Reproduz exatamente as quatro armadilhas de falsos cognatos em português.",
+        "B": "Incorreta. Erra 'eventually' (não é ocasionalmente) e 'actually' (não é atualmente).",
+        "C": "Correta. Todas as equivalências semânticas no contexto formal de auditoria de IA estão precisas: abrangente — por fim — na verdade — fingir.",
+        "D": "Incorreta. Confunde 'comprehensive' com 'understandable/comprehensible' (compreensível) e 'pretend' com 'intend' (almejar/pretender).",
+        "E": "Incorreta. Erra 'eventually' ('possivelmente') e 'pretend' ('pretender')."
+      },
+      "references": [
+        "Cambridge Dictionary — English-Portuguese false friends.",
+        "FGV — Falsos cognatos em provas de língua inglesa."
+      ]
+    },
+    "tags": [
+      "false-cognates",
+      "ai-governance",
+      "banking-supervision",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0008",
+    "subject": "Língua Inglesa",
+    "topic": "Estruturas gramaticais e conectores discursivos em inglês",
+    "difficulty": "dificil",
+    "context_text": "Following a sudden liquidity squeeze at mid-sized regional lenders, the financial stability report examined how prompt central bank facilities prevented contagion. Analysts concluded: 'Had the emergency lending window not been activated within 48 hours, systemic panic would have spread across otherwise solvent institutions.'",
+    "statement": "Which option accurately paraphrases the quoted conditional sentence using standard English grammar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If the emergency lending window is not activated within 48 hours, systemic panic will spread across otherwise solvent institutions."
+      },
+      {
+        "key": "B",
+        "text": "Unless the emergency lending window had not been activated within 48 hours, systemic panic would spread across otherwise solvent institutions."
+      },
+      {
+        "key": "C",
+        "text": "If the emergency lending window would not have been activated within 48 hours, systemic panic had spread across otherwise solvent institutions."
+      },
+      {
+        "key": "D",
+        "text": "If the emergency lending window had not been activated within 48 hours, systemic panic would have spread across otherwise solvent institutions."
+      },
+      {
+        "key": "E",
+        "text": "Because the emergency lending window was not activated within 48 hours, systemic panic had spread across otherwise solvent institutions."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A frase 'Had the emergency lending window not been activated...' apresenta inversão sintática da terceira condicional (Third Conditional) com omissão de 'if'. Sua forma canônica equivalente é 'If the emergency lending window had not been activated within 48 hours, systemic panic would have spread...'.",
+      "option_analysis": {
+        "A": "Incorreta. Converte uma hipótese contrafactual no passado (3ª condicional) em hipótese provável no futuro (1ª condicional).",
+        "B": "Incorreta. Além da dupla negação lógica incorreta ('unless... had not been'), mistura tempos de forma agramatical ('would spread' em vez de 'would have spread').",
+        "C": "Incorreta. Erro gramatical clássico: não se usa 'would have' na cláusula introduzida por 'if' na terceira condicional padrão, e o tempo da oração principal está invertido.",
+        "D": "Correta. Desfaz com perfeição a inversão formal ('Had + sujeito + particípio' = 'If + sujeito + had + particípio') preservando exatamente o sentido contrafactual passado.",
+        "E": "Incorreta. Contradiz os fatos do texto ao afirmar que a linha emergencial NÃO foi ativada e que o pânico sistêmico ocorreu."
+      },
+      "references": [
+        "Murphy, R. English Grammar in Use (Third Conditional & inversion).",
+        "Swan, M. Practical English Usage (omission of 'if')."
+      ]
+    },
+    "tags": [
+      "grammar",
+      "conditional-inversion",
+      "financial-stability",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0009",
+    "subject": "Língua Inglesa",
+    "topic": "Falsos cognatos, expressões idiomáticas e phrasal verbs em contexto formal",
+    "difficulty": "facil",
+    "context_text": "In response to persistent inflationary pressures and external shocks, the Ministry of Finance and the central bank coordinated measures to shore up market confidence. Authorities pledged to phase out distortionary credit subsidies over the medium term while clamping down on illegal foreign-exchange platforms.",
+    "statement": "In the context of the passage, the phrasal verbs 'shore up', 'phase out', and 'clamping down on' mean, respectively:",
+    "options": [
+      {
+        "key": "A",
+        "text": "weaken — expand — encouraging."
+      },
+      {
+        "key": "B",
+        "text": "postpone — suspend temporarily — ignoring."
+      },
+      {
+        "key": "C",
+        "text": "measure — introduce gradually — auditing."
+      },
+      {
+        "key": "D",
+        "text": "replace — abolish abruptly — privatizing."
+      },
+      {
+        "key": "E",
+        "text": "reinforce — gradually discontinue — cracking down on."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Em textos econômicos e regulatórios formais: 'shore up' significa sustentar/reforçar (confiança, reservas, balanços); 'phase out' significa extinguir/descontinuar gradualmente; e 'clamp down on' significa reprimir rigorosamente (sinônimo de 'crack down on').",
+      "option_analysis": {
+        "A": "Incorreta. Os três significados estão invertidos em relação ao contexto.",
+        "B": "Incorreta. Nenhum dos termos corresponde a adiar, suspender temporariamente ou ignorar.",
+        "C": "Incorreta. 'Phase out' é encerrar gradualmente, não introduzir; 'shore up' é reforçar, não medir.",
+        "D": "Incorreta. 'Phase out' denota descontinuidade gradual (não abrupta), e 'clamp down on' não significa privatizar.",
+        "E": "Correta. Equivalências precisas em inglês formal: 'shore up' = reinforce/bolster; 'phase out' = gradually discontinue; 'clamping down on' = cracking down on."
+      },
+      "references": [
+        "Oxford Phrasal Verbs Dictionary for Learners of English.",
+        "The Economist / BIS economic style usage."
+      ]
+    },
+    "tags": [
+      "phrasal-verbs",
+      "economic-english",
+      "regulation",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-en-0010",
+    "subject": "Língua Inglesa",
+    "topic": "Vocabulário técnico de bancos centrais, política monetária e finanças",
+    "difficulty": "medio",
+    "context_text": "Central banks evaluating retail CBDCs frequently warn about bank disintermediation risks. If households migrated a substantial share of their deposits into risk-free central bank accounts during periods of stress, commercial lenders could face sudden funding shortfalls, forcing them to curtail credit supply or rely more heavily on volatile wholesale funding.",
+    "statement": "Based on the passage, the term 'bank disintermediation' refers to the risk that",
+    "options": [
+      {
+        "key": "A",
+        "text": "central banks will stop regulating commercial lenders and exit the national payment system."
+      },
+      {
+        "key": "B",
+        "text": "depositors shift funds away from commercial banks directly toward risk-free central bank holdings, weakening banks' funding base."
+      },
+      {
+        "key": "C",
+        "text": "households borrow excessively from retail fintechs using unsecured foreign-currency lines."
+      },
+      {
+        "key": "D",
+        "text": "commercial lenders merge into a single state-owned institution to monopolize wholesale funding."
+      },
+      {
+        "key": "E",
+        "text": "payment fees drop so steeply that central banks are forced to eliminate interest-bearing reserves."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O texto define operacionalmente 'bank disintermediation': caso as famílias transfiram parcela relevante de seus depósitos de bancos comerciais diretamente para contas livres de risco no banco central ('migrated a substantial share of their deposits into risk-free central bank accounts'), os bancos comerciais sofreriam queda abrupta de captação ('funding shortfalls').",
+      "option_analysis": {
+        "A": "Incorreta. Não há menção a fim da regulação bancária ou saída do banco central do sistema de pagamentos.",
+        "B": "Correta. Descreve exatamente o mecanismo de desintermediação bancária explicado no período seguinte.",
+        "C": "Incorreta. O texto não aborda endividamento em moeda estrangeira nem empréstimos junto a fintechs.",
+        "D": "Incorreta. Fusão em instituição estatal monopolista é invenção alheia ao trecho.",
+        "E": "Incorreta. Queda de tarifas e extinção de reservas remuneradas não são mencionadas no texto."
+      },
+      "references": [
+        "BIS Annual Economic Report — Retail CBDC and disintermediation risks."
+      ]
+    },
+    "tags": [
+      "technical-vocabulary",
+      "cbdc",
+      "financial-stability",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  }
+]

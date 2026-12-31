@@ -114,5 +114,593 @@
       "indisponibilidade",
       "principios"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0001",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Processo administrativo federal (Lei nº 9.784/1999): decadência, delegação e motivação",
+    "difficulty": "medio",
+    "context_text": "No âmbito de processo administrativo federal de revisão de ato de autorização praticado pelo Banco Central do Brasil há 7 anos, constatou-se vício de forma sanável em ato que produziu efeitos favoráveis a um administrado de boa-fé. Além disso, o chefe de departamento pretende delegar a um subordinado a competência para decidir recurso administrativo hierárquico interposto pelo interessado.",
+    "statement": "À luz da Lei nº 9.784/1999, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O ato favorável pode ser anulado a qualquer tempo por força da autotutela administrativa, mesmo após 7 anos e comprovada a boa-fé objetiva do administrado."
+      },
+      {
+        "key": "B",
+        "text": "A decisão de recurso administrativo dispensa motivação quando mantém o ato recorrido, vedando-se expressamente a motivação aliunde por remissão a pareceres anteriores."
+      },
+      {
+        "key": "C",
+        "text": "A delegação da decisão de recurso administrativo é admitida pela Lei nº 9.784/1999, desde que publicada no diário oficial com especificação das matérias transferidas."
+      },
+      {
+        "key": "D",
+        "text": "Em regra, decaiu em 5 anos o direito de anular ato favorável salvo comprovada má-fé (art. 54), sendo vedado delegar a decisão de recursos administrativos (art. 13)."
+      },
+      {
+        "key": "E",
+        "text": "A edição de atos de caráter normativo pode ser delegada em casos de matéria técnica urgente, embora a decisão de recursos administrativos seja sempre indelegável."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A Lei nº 9.784/1999 disciplina dois limites clássicos frequentemente cobrados pela FGV: (1) o art. 54 fixa prazo **decadencial de 5 anos** para a Administração anular atos administrativos de que decorram efeitos favoráveis para os destinatários, salvo comprovada má-fé; e (2) o art. 13 proíbe expressamente a delegação de três competências: (I) edição de atos de caráter normativo; (II) **decisão de recursos administrativos**; e (III) matérias de competência exclusiva do órgão ou autoridade.",
+      "option_analysis": {
+        "A": "Incorreta. A autotutela (Súmula 473/STF) é mitigada pela segurança jurídica e pela boa-fé: passados 5 anos da prática do ato favorável sem comprovada má-fé, opera-se a decadência (art. 54).",
+        "B": "Incorreta. Decisões que decidem recursos administrativos exigem motivação explícita (art. 50, V), sendo expressamente **permitida** a motivação *aliunde* (por declaração de concordância com fundamentos de pareceres, informações, decisões ou propostas anteriores — art. 50, § 1º).",
+        "C": "Incorreta. O art. 13, II, da Lei nº 9.784/1999 veda expressamente a delegação da decisão de recursos administrativos.",
+        "D": "Correta. Consolida exatamente o art. 54 (decadência quinquenal salvo má-fé) e o art. 13, II (vedação à delegação da decisão de recursos administrativos).",
+        "E": "Incorreta. A edição de atos de caráter normativo também é **indelegável** (art. 13, I), mesmo em matéria técnica ou urgente."
+      },
+      "references": [
+        "Lei nº 9.784/1999, arts. 13, 50 (§ 1º) e 54 (vedações à delegação, motivação aliunde e decadência administrativa)."
+      ]
+    },
+    "tags": [
+      "lei-9784",
+      "processo-administrativo",
+      "decadencia-administrativa",
+      "delegacao",
+      "motivacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0002",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Processo administrativo sancionador no BCB (Lei nº 13.506/2017): penalidades e Termo de Compromisso",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira é alvo de apuração pelo Banco Central do Brasil por falhas em controles internos e descumprimento de normas prudenciais. Interessada em encerrar consensualmente a controvérsia administrativa, a instituição apresenta proposta de celebração de Termo de Compromisso (TC), nos termos da Lei nº 13.506/2017.",
+    "statement": "Considerando o regime jurídico das penalidades e do Termo de Compromisso previstos na Lei nº 13.506/2017, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Em caso de falência ou liquidação extrajudicial, os créditos de multa do BCB gozam de preferência legal absoluta sobre os créditos do Fundo Garantidor de Créditos."
+      },
+      {
+        "key": "B",
+        "text": "A penalidade de inabilitação para atuar como administrador de instituição financeira pode ser aplicada em caráter perpétuo nas infrações graves, sem limite legal."
+      },
+      {
+        "key": "C",
+        "text": "O TC não importa confissão nem reconhecimento de ilicitude, e a mera apresentação de sua proposta não suspende o andamento do processo administrativo sancionador."
+      },
+      {
+        "key": "D",
+        "text": "A multa máxima aplicável pelo BCB limita-se a R$ 250 milhões ou 0,1% do patrimônio líquido, dispensando reexame por órgão colegiado interno em qualquer patamar."
+      },
+      {
+        "key": "E",
+        "text": "A celebração do TC vincula o Ministério Público Federal e extingue automaticamente a punibilidade de crimes contra o Sistema Financeiro Nacional conexos aos fatos."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Lei nº 13.506/2017 modernizou o PAS do BCB elevando o teto da multa (maior valor entre **0,5% da receita de serviços e produtos financeiros** ou **R$ 2 bilhões**, art. 7º), submetendo multas acima de R$ 50 milhões a reexame colegiado automático (art. 7º, § 6º) e limitando a inabilitação/proibição a **20 anos** (art. 9º, § 1º). Quanto ao **Termo de Compromisso (TC)** (arts. 11–15), trata-se de instrumento de solução consensual que **não importa confissão nem reconhecimento de ilicitude**, cuja simples proposta **não suspende o andamento do processo** e que não afasta a esfera penal nem impede a comunicação de indícios de crime ao Ministério Público.",
+      "option_analysis": {
+        "A": "Incorreta. Pelo art. 7º, §§ 4º e 5º, os créditos do FGC e de condenações em ação civil pública **preferem** às multas, e na falência/liquidação extrajudicial os créditos de multa do BCB são **subordinados**.",
+        "B": "Incorreta. Conforme o art. 9º, § 1º, o prazo das penalidades de proibição e de inabilitação **não excederá 20 anos** (sendo limitado a 10 anos quando fundamentado exclusivamente na Lei nº 9.613/1998).",
+        "C": "Correta. Reflete com exatidão os atributos centrais do Termo de Compromisso na Lei nº 13.506/2017 (ausência de confissão/reconhecimento de ilicitude e não suspensão do PAS pela mera apresentação da proposta).",
+        "D": "Incorreta. O limite legal da multa é o maior entre 0,5% da receita de serviços e produtos financeiros ou **R$ 2.000.000.000,00** (dois bilhões de reais), e multas superiores a R$ 50 milhões são automaticamente submetidas a reexame por órgão colegiado interno (art. 7º, § 6º).",
+        "E": "Incorreta. Há independência das instâncias: o TC no âmbito administrativo do BCB não vincula o Ministério Público nem extingue a punibilidade penal."
+      },
+      "references": [
+        "Lei nº 13.506/2017, arts. 5º, 7º (§§ 4º a 6º), 9º (§ 1º) e 11 a 15 (penalidades e Termo de Compromisso).",
+        "Resolução BCB nº 131/2021 (regulamento do PAS, do TC e do APS no âmbito do BCB)."
+      ]
+    },
+    "tags": [
+      "lei-13506",
+      "pas-bcb",
+      "termo-de-compromisso",
+      "inabilitacao",
+      "multa-regulatoria"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0003",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Processo administrativo sancionador no BCB (Lei nº 13.506/2017): Acordo Administrativo em Processo de Supervisão (APS)",
+    "difficulty": "dificil",
+    "context_text": "Duas instituições financeiras e determinados diretores envolveram-se em esquema oculto de manipulação de taxas de referência no mercado interbancário, até então desconhecido pelo Banco Central do Brasil. Arrependido, o banco Alfa — primeiro a procurar a autarquia — propõe celebrar um Acordo Administrativo em Processo de Supervisão (APS), instituto análogo ao acordo de leniência previsto na Lei nº 13.506/2017.",
+    "statement": "Em relação aos requisitos, aos efeitos e à publicidade do Acordo Administrativo em Processo de Supervisão (APS) previstos nos arts. 30 a 32 da Lei nº 13.506/2017, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A proposta de APS rejeitada pelo BCB deve ser publicada em até 5 dias no sítio eletrônico oficial, valendo como confissão extrajudicial para futura condenação."
+      },
+      {
+        "key": "B",
+        "text": "O APS dispensa confissão da prática da infração, bastando ao proponente recolher contribuição pecuniária equivalente a 50% do dano econômico estimado pelo regulador."
+      },
+      {
+        "key": "C",
+        "text": "O APS celebrado permanece sob sigilo perpétuo mesmo após assinatura, sendo vedada a divulgação de suas cláusulas no sítio eletrônico do Banco Central do Brasil."
+      },
+      {
+        "key": "D",
+        "text": "Cumprido o APS, extingue-se a ação punitiva ou reduz-se a pena; se descumprido, impede-se novo APS por 3 anos contados do conhecimento do descumprimento."
+      },
+      {
+        "key": "E",
+        "text": "O APS pode ser firmado exclusivamente com pessoas jurídicas reguladas, ficando vedada a sua celebração com pessoas físicas que confessem participação na infração."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O **Acordo Administrativo em Processo de Supervisão (APS)**, disciplinado nos arts. 30 a 32 da Lei nº 13.506/2017, distingue-se nitidamente do Termo de Compromisso: no APS, o proponente (pessoa física ou jurídica) **confessa a prática de infração** e colabora efetivamente com a apuração. Uma vez assinado, deve ser publicado no sítio eletrônico do BCB em **5 dias** (art. 31); já a **proposta rejeitada não importa confissão nem reconhecimento de ilicitude e não é divulgada** (art. 31, § 1º). A declaração de cumprimento exige avaliação cumulativa do atendimento das condições, efetividade da cooperação e boa-fé, resultando em **extinção da ação administrativa punitiva ou aplicação de fator de redução de pena** (art. 32, § 1º). O descumprimento acarreta impedimento de celebrar novo APS por **3 anos** contados do conhecimento do descumprimento pelo BCB (art. 32, § 2º).",
+      "option_analysis": {
+        "A": "Incorreta. Pelo art. 31, § 1º, a proposta de APS **rejeitada** não importa em confissão nem em reconhecimento de ilicitude e **não será objeto de qualquer divulgação**.",
+        "B": "Incorreta. É exatamente o oposto: o **Termo de Compromisso** não exige confissão, enquanto o **APS** exige expressamente que o proponente confesse a prática da infração (art. 30).",
+        "C": "Incorreta. O art. 31 determina expressamente a publicação do APS assinado, de forma clara e suficiente para compreensão de suas cláusulas, no sítio eletrônico do BCB no prazo de 5 dias contados da assinatura.",
+        "D": "Correta. Reproduz literalmente os requisitos cumulativos, efeitos (extinção da ação punitiva ou redução de pena) e o impedimento trienal em caso de descumprimento previstos no art. 32, §§ 1º e 2º, da Lei nº 13.506/2017.",
+        "E": "Incorreta. O art. 30 prevê expressamente que o BCB pode celebrar APS tanto com **pessoas físicas quanto com pessoas jurídicas**."
+      },
+      "references": [
+        "Lei nº 13.506/2017, arts. 30, 31 e 32 (Acordo Administrativo em Processo de Supervisão)."
+      ]
+    },
+    "tags": [
+      "acordo-de-supervisao",
+      "aps",
+      "leniencia-bcb",
+      "lei-13506",
+      "pas-bcb"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0004",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Licitações e contratos administrativos (Lei nº 14.133/2021): modalidades e alterações contratuais",
+    "difficulty": "medio",
+    "context_text": "O Banco Central do Brasil pretende contratar uma solução tecnológica altamente inovadora de supervisão baseada em dados (SupTech) para a qual inexiste especificação prévia consolidada no mercado, demandando interações sucessivas com potenciais licitantes para desenvolver alternativas técnicas capazes de satisfazer sua necessidade institucional. Em paralelo, em outro contrato contínuo já celebrado para reforma de edifício-sede, surge necessidade superveniente de acréscimo qualitativo de serviços.",
+    "statement": "Nos termos da Lei nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A inexigibilidade de licitação aplica-se às hipóteses em que há competição viável, porém o valor estimado encontra-se abaixo dos pisos legais de dispensa."
+      },
+      {
+        "key": "B",
+        "text": "Para a inovação, cabe diálogo competitivo (comissão com ao menos 3 servidores efetivos); na reforma de edifício, acréscimos unilaterais podem ir até 50%."
+      },
+      {
+        "key": "C",
+        "text": "O diálogo competitivo admite exclusivamente o critério de julgamento de menor preço, sendo vedada a adoção de técnica e preço ou maior retorno econômico."
+      },
+      {
+        "key": "D",
+        "text": "Para a solução inovadora, cabe convite ou tomada de preços, modalidades preservadas pela Lei nº 14.133/2021 para contratações públicas de alta complexidade técnica."
+      },
+      {
+        "key": "E",
+        "text": "No contrato de reforma do edifício-sede, a contratada é obrigada a aceitar acréscimos unilaterais somente até 25% do valor inicial atualizado, vedado percentual maior."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A Lei nº 14.133/2021 extinguiu as antigas modalidades convite e tomada de preços e introduziu o **diálogo competitivo** (art. 32), voltado exatamente a inovações tecnológicas ou soluções complexas sem especificação prévia consolidada no mercado — conduzido por comissão de contratação composta de pelo menos 3 servidores efetivos ou empregados públicos dos quadros permanentes da Administração (art. 32, § 1º, XI). Quanto às alterações contratuais unilaterais (art. 125), o contratado é obrigado a aceitar acréscimos ou supressões de até 25% em obras, serviços ou compras, **elevando-se o limite para 50% no caso específico de acréscimos em reforma de edifício ou de equipamento**.",
+      "option_analysis": {
+        "A": "Incorreta. Confunde inexigibilidade com dispensa em razão do valor: a **inexigibilidade** (art. 74) ocorre quando há **inviabilidade de competição** (rol exemplificativo), e não competição viável abaixo de limite de valor (hipótese de dispensa, art. 75).",
+        "B": "Correta. Descreve com rigor o cabimento e a composição da comissão do diálogo competitivo (art. 32, § 1º, XI) e o teto especial de 50% para acréscimos em reformas de edifícios (art. 125).",
+        "C": "Incorreta. O art. 32 admite múltiplos critérios no diálogo competitivo (como melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico etc.), conforme a natureza da contratação.",
+        "D": "Incorreta. As modalidades convite e tomada de preços foram **extintas** pela Lei nº 14.133/2021 (art. 28 prevê apenas pregão, concorrência, concurso, leilão e diálogo competitivo).",
+        "E": "Incorreta. Embora o limite geral de acréscimos e supressões seja 25%, para **reforma de edifício ou de equipamento** o art. 125 eleva o limite de acréscimos para **50%** do valor inicial atualizado."
+      },
+      "references": [
+        "Lei nº 14.133/2021, arts. 28, 32 (§ 1º, XI), 74, 75 e 125."
+      ]
+    },
+    "tags": [
+      "lei-14133",
+      "dialogo-competitivo",
+      "alteracao-contratual",
+      "licitacoes",
+      "suptech"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0005",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Direito Societário — Lei das S.A. (Lei nº 6.404/1976): ações, governança e responsabilidade dos administradores",
+    "difficulty": "medio",
+    "context_text": "Uma instituição financeira constituída como sociedade anônima de capital aberto enfrenta questionamento de acionistas minoritários a respeito de uma decisão de investimento adotada pelo conselho de administração, que, embora devidamente instruída por pareceres técnicos e tomada sem conflito de interesses, acabou gerando prejuízo em razão de choque macroeconômico imprevisto. Paralelamente, discute-se a emissão de novas ações preferenciais sem direito a voto.",
+    "statement": "À luz da Lei nº 6.404/1976 (com suas alterações vigentes em 2026), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Os administradores respondem pessoal e objetivamente por qualquer prejuízo de decisões negociais malsucedidas, mesmo quando agiram de boa-fé e no interesse social."
+      },
+      {
+        "key": "B",
+        "text": "As ações preferenciais sem voto nunca adquirem direito de voto, mesmo se a companhia deixar de pagar dividendos fixos ou mínimos por três exercícios consecutivos."
+      },
+      {
+        "key": "C",
+        "text": "As preferenciais sem voto limitam-se a 50% do total emitido; e o juiz pode excluir a responsabilidade do administrador que agiu de boa-fé no interesse social."
+      },
+      {
+        "key": "D",
+        "text": "A Lei das S.A. proíbe voto plural para ações ordinárias em companhias abertas, autorizando-o apenas para ações preferenciais sem direito a dividendo prioritário."
+      },
+      {
+        "key": "E",
+        "text": "O administrador responde pessoalmente pelas obrigações contraídas em nome da companhia em ato regular de gestão, de forma solidária com o acionista controlador."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Lei nº 6.404/1976 fixa no **art. 15, § 2º** que o número de ações preferenciais sem direito a voto (ou com restrição) não pode ultrapassar **50% do total das ações emitidas** (limite reduzido de 2/3 pela reforma da Lei nº 10.303/2001). Quanto à responsabilidade dos administradores, o art. 158 exclui responsabilidade pessoal por atos regulares de gestão, e o **art. 159, § 6º** consagra positivação próxima à *business judgment rule*: o juiz pode reconhecer a exclusão de responsabilidade se convencido de que o administrador agiu **de boa-fé e visando ao interesse da companhia**.",
+      "option_analysis": {
+        "A": "Incorreta. A responsabilidade dos administradores exige culpa/dolo ou violação da lei/estatuto (art. 158), não havendo responsabilidade objetiva por mero risco negocial.",
+        "B": "Incorreta. Pelo art. 111, § 1º, as ações preferenciais sem voto adquirem o exercício do voto se a companhia deixar de pagar, pelo prazo previsto no estatuto (não superior a 3 exercícios consecutivos), os dividendos fixos ou mínimos a que fizerem jus.",
+        "C": "Correta. Consagra fielmente o teto de 50% para ações preferenciais sem voto/restritas (art. 15, § 2º) e a cláusula de exclusão de responsabilidade do administrador que atuou de boa-fé e no interesse social (art. 159, § 6º).",
+        "D": "Incorreta. Desde a Lei nº 14.195/2021 (art. 110-A), é permitido o voto plural em **uma ou mais classes de ações ordinárias** (não preferenciais), observado o limite de 10 votos por ação e demais restrições legais.",
+        "E": "Incorreta. O caput do art. 158 é expresso: o administrador **não é pessoalmente responsável** pelas obrigações que contrair em nome da sociedade e em virtude de ato regular de gestão."
+      },
+      "references": [
+        "Lei nº 6.404/1976, arts. 15 (§ 2º), 110-A, 111 (§ 1º), 158 e 159 (§ 6º)."
+      ]
+    },
+    "tags": [
+      "lei-das-sa",
+      "lei-6404",
+      "acoes-preferenciais",
+      "business-judgment-rule",
+      "responsabilidade-administradores"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0006",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Lei das S.A. (Lei nº 6.404/1976): reorganização societária, direito de recesso e debêntures",
+    "difficulty": "dificil",
+    "context_text": "No processo de consolidação do setor financeiro, dois bancos constituídos sob a forma de sociedades anônimas abertas submetem às respectivas assembleias gerais proposta de fusão societária, bem como plano paralelo de emissão de debêntures não conversíveis em ações para reforço de funding de longo prazo.",
+    "statement": "Considerando as regras da Lei nº 6.404/1976 aplicáveis às operações de reorganização societária, ao direito de retirada (recesso) e às debêntures, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "As debêntures de espécie subordinada conferem preferência legal sobre os créditos quirografários e trabalhistas em eventual liquidação da companhia emissora."
+      },
+      {
+        "key": "B",
+        "text": "A emissão de debêntures não conversíveis em ações é competência indelegável da assembleia geral em companhias abertas, sendo nula deliberação do conselho."
+      },
+      {
+        "key": "C",
+        "text": "Na fusão surge sociedade nova; em companhias abertas, o CA pode emitir debêntures não conversíveis, e o recesso cai com liquidez e dispersão acima de 50%."
+      },
+      {
+        "key": "D",
+        "text": "Na incorporação todas as sociedades são extintas para criar pessoa jurídica nova, transferindo-se o patrimônio a título de comodato até a quitação fiscal."
+      },
+      {
+        "key": "E",
+        "text": "Na cisão parcial com extinção da cindida, a sociedade cindida subsiste normalmente como holding, transferindo apenas os passivos contingentes à receptora."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Lei nº 6.404/1976 define **fusão** como a operação pela qual se unem duas ou mais sociedades para formar **sociedade nova**, que lhes sucederá em todos os direitos e obrigações (art. 228). No art. 137, II, embora a fusão seja hipótese de direito de retirada (recesso), as alíneas 'a' e 'b' excepcionam esse direito quando a ação possuir **liquidez** (integrar índice geral de ações) **e dispersão** (acionista controlador/pessoas vinculadas detiverem menos da metade da espécie ou classe — isto é, mais de 50% em circulação no mercado). Quanto às debêntures, o **art. 59, § 1º** autoriza que, nas companhias abertas, o **conselho de administração** delibere sobre a emissão de debêntures **não conversíveis em ações** (e, se autorizado pelo estatuto, também conversíveis dentro do capital autorizado).",
+      "option_analysis": {
+        "A": "Incorreta. Debêntures subordinadas (art. 58, § 4º) só têm preferência sobre os **acionistas** no ativo remanescente, ficando **abaixo** dos credores quirografários e trabalhistas.",
+        "B": "Incorreta. O art. 59, § 1º confere expressamente ao Conselho de Administração das companhias abertas competência para deliberar sobre debêntures não conversíveis em ações.",
+        "C": "Correta. Reúne com precisão os arts. 228 (fusão), 59, § 1º (competência do CA para debêntures não conversíveis em companhia aberta) e 137, II (requisitos cumulativos de liquidez e dispersão que afastam o recesso).",
+        "D": "Incorreta. A descrição de extinção de todas as sociedades para criação de nova pessoa jurídica refere-se à **fusão**; na incorporação (art. 227), uma ou mais sociedades são absorvidas por outra, que permanece existente e sucede em todos os direitos e obrigações.",
+        "E": "Incorreta. Na cisão com extinção da companhia cindida trata-se de **cisão total** (art. 229), não parcial — e não há sobrevivência da cindida."
+      },
+      "references": [
+        "Lei nº 6.404/1976, arts. 58 (§ 4º), 59 (§ 1º), 137 (II), 227, 228 e 229."
+      ]
+    },
+    "tags": [
+      "lei-6404",
+      "fusao-societaria",
+      "direito-de-recesso",
+      "debentures",
+      "reorganizacao-societaria"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0007",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Crimes contra o Sistema Financeiro Nacional (Lei nº 7.492/1986)",
+    "difficulty": "dificil",
+    "context_text": "No bojo de fiscalização conjunta com o Ministério Público Federal, foram identificados dois núcleos de condutas: (1) ex-diretores estatutários de um banco privado realizaram, de modo habitual e reiterado ao longo de dois anos, concessões temerárias de crédito a empresas ligadas sem garantias ou análise de capacidade de pagamento, expondo a solvência da instituição a risco extremo; e (2) terceiros promoveram operações de câmbio paralelas do tipo 'dólar-cabo' (entrega de reais no Brasil com disponibilização equivalente em conta no exterior sem trânsito oficial).",
+    "statement": "De acordo com a Lei nº 7.492/1986 e a jurisprudência consolidada dos tribunais superiores (STF e STJ), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Os crimes da Lei nº 7.492/1986 vão à Justiça Estadual quando envolvem banco privado, cabendo à Justiça Federal apenas se houver lesão direta a banco público."
+      },
+      {
+        "key": "B",
+        "text": "O delito de gestão temerária (art. 4º, parágrafo único) prescinde de habitualidade, consumando-se com um único ato isolado decorrente de risco normal de mercado."
+      },
+      {
+        "key": "C",
+        "text": "O crime de obtenção fraudulenta de financiamento (art. 19) exige recursos públicos federais, sendo atípico quando a fraude ocorre perante instituição privada."
+      },
+      {
+        "key": "D",
+        "text": "A gestão temerária (2 a 8 anos) é crime próprio que exige habitualidade; o 'dólar-cabo' tipifica evasão de divisas, ambos julgados pela Justiça Federal."
+      },
+      {
+        "key": "E",
+        "text": "A operação 'dólar-cabo' é atípica perante a Lei nº 7.492/1986 quando não ocorre saída física de cédulas de moeda estrangeira através das fronteiras nacionais."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A Lei nº 7.492/1986 protege a higidez e a confiança no SFN e estabelece, em seu **art. 26**, a competência da **Justiça Federal** para processar e julgar todos os crimes nela tipificados (seja instituição pública ou privada). Segundo o STJ, a **gestão temerária** (art. 4º, parágrafo único — reclusão de 2 a 8 anos e multa, distinta da gestão fraudulenta do *caput*, de 3 a 12 anos) é crime próprio e exige **habitualidade** (sequência reiterada de atos que extrapolem o risco normal da atividade bancária). Já o **'dólar-cabo'** configura o crime de **evasão de divisas** (art. 22, parágrafo único, 1ª parte), pois dispensa saída física de papel-moeda do território nacional (STF, HC 157.604/RJ).",
+      "option_analysis": {
+        "A": "Incorreta. O art. 26 da Lei nº 7.492/1986 fixa a competência da **Justiça Federal** independentemente de a instituição financeira ser pública ou privada (a distinção pública/privada atua como causa de aumento em tipos como o art. 19, parágrafo único).",
+        "B": "Incorreta. A jurisprudência consolidada do STJ exige **habitualidade** (não bastando ato isolado) e afasta o tipo quando se trata apenas dos riscos inerentes à atividade financeira.",
+        "C": "Incorreta. O art. 19 pune a obtenção fraudulenta de financiamento em qualquer instituição financeira (pública ou privada); se for oficial/com recursos públicos, incide causa de aumento de pena de um terço.",
+        "D": "Correta. Integra com exatidão os elementos típicos e penas da gestão temerária, o entendimento sobre o dólar-cabo e a regra de competência federal do art. 26.",
+        "E": "Incorreta. O STF firmou entendimento de que a ausência de saída física da moeda não afasta o delito de evasão de divisas na modalidade 'dólar-cabo' (art. 22, parágrafo único)."
+      },
+      "references": [
+        "Lei nº 7.492/1986, arts. 4º (caput e parágrafo único), 19, 22 (parágrafo único), 25 e 26.",
+        "STJ — HC 97.357/GO (habitualidade na gestão temerária) e REsp 706.871/RS (art. 19 em banco privado).",
+        "STF — HC 157.604/RJ (dólar-cabo como evasão de divisas)."
+      ]
+    },
+    "tags": [
+      "lei-7492",
+      "crimes-sfn",
+      "gestao-temeraria",
+      "evasao-de-divisas",
+      "dolar-cabo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-dir-0008",
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Recuperação judicial, falência (Lei nº 11.101/2005) e regime jurídico das instituições financeiras",
+    "difficulty": "medio",
+    "context_text": "Diante de severa crise de liquidez e insolvência, os controladores de um banco comercial privado cogitam ajuizar pedido de recuperação judicial diretamente no juízo empresarial comum para obter o período de suspensão de execuções (stay period) previsto na Lei nº 11.101/2005. Em caso de insucesso, credores quirografários ameaçam requerer a falência direta da instituição.",
+    "statement": "Considerando a articulação entre a Lei nº 11.101/2005 (atualizada pela Lei nº 14.112/2020) e a Lei nº 6.024/1974 quanto ao regime de insolvência das instituições financeiras, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bancos privados podem optar livremente entre recuperação judicial comum ou intervenção do BCB, vedada a aplicação de regimes especiais a cooperativas de crédito."
+      },
+      {
+        "key": "B",
+        "text": "A exclusão legal das instituições financeiras é absoluta, vedando-se inclusive o decreto de falência durante a liquidação extrajudicial mesmo se insolvente a massa."
+      },
+      {
+        "key": "C",
+        "text": "Bancos não se sujeitam à recuperação judicial nem extrajudicial (exclusão relativa), mas admitem falência requerida pelo liquidante autorizado pelo BCB (art. 21, 'b')."
+      },
+      {
+        "key": "D",
+        "text": "Durante a liquidação extrajudicial, as execuções individuais de credores prosseguem normalmente nas varas cíveis, sem suspensão de prazos ou de fluência de juros."
+      },
+      {
+        "key": "E",
+        "text": "Na falência em geral, os créditos trabalhistas limitados a 150 salários-mínimos ficam abaixo dos créditos com garantia real e acima dos créditos tributários."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O **art. 2º, II, da Lei nº 11.101/2005** estabelece a chamada **exclusão relativa** para instituições financeiras públicas ou privadas, cooperativas de crédito, consórcios e entidades equiparadas: elas **não podem** se valer da recuperação judicial nem da extrajudicial, estando submetidas ao regime especial de resolução conduzido pelo BCB (Lei nº 6.024/1974 e DL nº 2.321/1987). Entretanto, não há imunidade absoluta à falência: nos termos do art. 21, 'b', da Lei nº 6.024/1974, o liquidante (autorizado pelo BCB) pode requerer a falência quando o ativo não for suficiente para cobrir pelo menos metade do valor dos créditos quirografários, ou quando houver indícios de crimes falimentares. A Lei nº 11.101/2005 aplica-se subsidiariamente às liquidações extrajudiciais (art. 34 da Lei nº 6.024/1974).",
+      "option_analysis": {
+        "A": "Incorreta. Instituições financeiras privadas **não** podem optar pela recuperação judicial, e as cooperativas de crédito sujeitam-se igualmente à Lei nº 6.024/1974 (art. 1º).",
+        "B": "Incorreta. Trata-se de exclusão **relativa**, e não absoluta: a falência é cabível nas hipóteses específicas da Lei nº 6.024/1974 (art. 21, 'b'), com aplicação subsidiária da Lei nº 11.101/2005.",
+        "C": "Correta. Expressa com exatidão o conceito de exclusão relativa do art. 2º, II, da Lei nº 11.101/2005 combinado com o art. 21, 'b', da Lei nº 6.024/1974.",
+        "D": "Incorreta. A decretação de liquidação extrajudicial produz a **suspensão das ações e execuções** iniciadas sobre direitos e interesses relativos ao acervo da entidade liquidanda (art. 18, 'a', da Lei nº 6.024/1974) e a suspensão da fluência de juros contra a massa (art. 18, 'd').",
+        "E": "Incorreta. Na ordem concursal do art. 83 da Lei nº 11.101/2005, os créditos trabalhistas (até 150 salários-mínimos por credor) ocupam o **primeiro lugar** (inciso I), **acima** dos créditos com garantia real (inciso II) e dos tributários (inciso III)."
+      },
+      "references": [
+        "Lei nº 11.101/2005, arts. 2º (II) e 83 (ordem de classificação de créditos na falência).",
+        "Lei nº 6.024/1974, arts. 18, 21 ('b') e 34."
+      ]
+    },
+    "tags": [
+      "lei-11101",
+      "falencia",
+      "recuperacao-judicial",
+      "exclusao-relativa",
+      "lei-6024"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

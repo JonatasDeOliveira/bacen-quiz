@@ -45,7 +45,27 @@ python3 pipeline/agents/explainer.py import \
   --input pipeline/cache/explained_batch.json
 ```
 
-## 3. Validação do Dataset e Atualização do `manifest.json`
+## 3. Gerador e Verificador de Questões Inéditas (`pipeline/agents/generator.py`)
+
+Gera questões inéditas no estilo **FGV (A–E)** e aplica verificação independente em duas fases (**Blind Solve** + **Auditoria Técnica Cruzada**).
+
+### Via Gemini API
+```bash
+python3 pipeline/agents/generator.py generate \
+  --target-file perfil_3_inteligencia_dados/bancos_de_dados.json \
+  --count 5 \
+  --author-model gemini-2.5-pro \
+  --verifier-model gemini-2.5-flash
+```
+
+### Modo lote offline (subagentes)
+```bash
+python3 pipeline/agents/generator.py make-blind --input drafts.json --out blind.json
+python3 pipeline/agents/generator.py check-blind --drafts drafts.json --answers blind_answers.json
+python3 pipeline/agents/generator.py import-verified --drafts drafts.json --answers blind_answers.json
+```
+
+## 4. Validação do Dataset e Atualização do `manifest.json`
 
 ```bash
 python3 pipeline/validate_dataset.py --update-manifest

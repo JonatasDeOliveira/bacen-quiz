@@ -118,5 +118,681 @@
       "probabilidade-condicional",
       "raciocinio-logico"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0001",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Lógica proposicional: proposições, conectivos, tabelas-verdade e equivalências",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "Em um relatório de conjuntura analisado por Auditores do Banco Central, consta a seguinte proposição condicional: \"Se o índice de liquidez subir e a inflação recuar, então o comitê reduzirá a taxa básica ou manterá o recolhimento compulsório.\" A negação lógica dessa proposição é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se o índice de liquidez subir e a inflação recuar, então o comitê não reduzirá a taxa básica e não manterá o recolhimento compulsório."
+      },
+      {
+        "key": "B",
+        "text": "Se o índice de liquidez não subir ou a inflação não recuar, então o comitê não reduzirá a taxa básica e não manterá o recolhimento compulsório."
+      },
+      {
+        "key": "C",
+        "text": "O índice de liquidez sobe e a inflação recua, e o comitê não reduzirá a taxa básica e não manterá o recolhimento compulsório."
+      },
+      {
+        "key": "D",
+        "text": "O índice de liquidez sobe ou a inflação recua, e o comitê não reduzirá a taxa básica e não manterá o recolhimento compulsório."
+      },
+      {
+        "key": "E",
+        "text": "O índice de liquidez sobe e a inflação recua, e o comitê não reduzirá a taxa básica ou não manterá o recolhimento compulsório."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Representando as proposições simples por $A$ (\"o índice de liquidez subir\"), $B$ (\"a inflação recuar\"), $C$ (\"o comitê reduzirá a taxa básica\") e $D$ (\"manterá o recolhimento compulsório\"), a frase original tem a forma $(A \\land B) \\to (C \\lor D)$. A negação de uma condicional $p \\to q$ é dada por $\\neg(p \\to q) \\equiv p \\land \\neg q$ (\"mantém a primeira e nega a segunda\"). Aplicando a lei de De Morgan ao consequente, $\\neg(C \\lor D) \\equiv \\neg C \\land \\neg D$. Logo, a negação correta é $(A \\land B) \\land (\\neg C \\land \\neg D)$.",
+      "option_analysis": {
+        "A": "Incorreto. Mantém o conectivo condicional ($\\to$), produzindo $(A \\land B) \\to (\\neg C \\land \\neg D)$, que é verdadeira quando $A \\land B$ é falsa e, portanto, não nega a proposição original.",
+        "B": "Incorreto. Também mantém o condicional, correspondendo à forma $(\\neg A \\lor \\neg B) \\to (\\neg C \\land \\neg D)$, distinta da negação lógica.",
+        "C": "Correto. Traduz exatamente $(A \\land B) \\land (\\neg C \\land \\neg D)$: afirma o antecedente e nega integralmente a disjunção do consequente via De Morgan.",
+        "D": "Incorreto. Troca indevidamente a conjunção do antecedente por uma disjunção ($A \\lor B$), alterando a tabela-verdade.",
+        "E": "Incorreto. Não aplica corretamente a lei de De Morgan ao consequente, pois mantém o conectivo \"ou\" em vez de trocá-lo por \"e\"."
+      },
+      "references": [
+        "Lógica proposicional: negação da implicação $\\neg(p \\to q) \\equiv p \\land \\neg q$.",
+        "Leis de De Morgan: $\\neg(C \\lor D) \\equiv \\neg C \\land \\neg D$."
+      ]
+    },
+    "tags": [
+      "logica-proposicional",
+      "negacao-condicional",
+      "leis-de-morgan",
+      "fgv-raciocinio-logico"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0002",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Lógica proposicional: proposições, conectivos, tabelas-verdade e equivalências",
+    "difficulty": "medio",
+    "context_text": "Considere as seguintes proposições simples acerca de um processo de supervisão:\n- $H$: \"O relatório foi homologado.\"\n- $N$: \"A nota técnica foi revisada.\"\n- $P$: \"O parecer é favorável.\"\n- $R$: \"O risco é baixo.\"",
+    "statement": "Sabe-se que a proposição \"Se o relatório foi homologado ou a nota técnica foi revisada, então o parecer é favorável se, e somente se, o risco é baixo\" é FALSA. Além disso, são VERDADEIRAS as afirmações \"Se o risco é baixo, então o relatório foi homologado\" e \"Não é verdade que a nota técnica foi revisada\". Nessas condições, é necessariamente VERDADEIRO afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O relatório foi homologado e exatamente uma das proposições \"o parecer é favorável\" e \"o risco é baixo\" é verdadeira."
+      },
+      {
+        "key": "B",
+        "text": "O relatório foi homologado e o risco é baixo."
+      },
+      {
+        "key": "C",
+        "text": "O relatório não foi homologado e o parecer é favorável."
+      },
+      {
+        "key": "D",
+        "text": "O parecer é favorável e o risco não é baixo."
+      },
+      {
+        "key": "E",
+        "text": "A nota técnica foi revisada ou tanto o parecer não é favorável quanto o risco não é baixo."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A proposição $(H \\lor N) \\to (P \\leftrightarrow R)$ só é falsa quando o antecedente é verdadeiro ($H \\lor N = V$) e o consequente é falso ($P \\leftrightarrow R = F$, isto é, $P$ e $R$ têm valores lógicos opostos). Como $\\neg N$ é verdadeira, temos $N = F$. Substituindo em $H \\lor N = V$, conclui-se obrigatoriamente que $H = V$. A premissa $R \\to H$ já é satisfeita automaticamente com $H = V$, seja $R = V$ (com $P = F$) ou $R = F$ (com $P = V$). Assim, as únicas atribuições possíveis para $(H, N, P, R)$ são $(V, F, F, V)$ e $(V, F, V, F)$, nas quais $H$ é verdadeira e exatamente uma entre $P$ e $R$ é verdadeira.",
+      "option_analysis": {
+        "A": "Correto. Em ambos os cenários compatíveis — $(V, F, F, V)$ e $(V, F, V, F)$ — tem-se $H = V$ e $P \\neq R$, ou seja, exatamente uma entre $P$ e $R$ é verdadeira.",
+        "B": "Incorreto. Não é necessariamente verdadeira, pois o cenário $(H, N, P, R) = (V, F, V, F)$ satisfaz todas as premissas com $R = F$.",
+        "C": "Incorreto. É necessariamente falsa, pois $H$ deve ser obrigatoriamente verdadeira.",
+        "D": "Incorreto. Não é necessariamente verdadeira, pois o cenário $(H, N, P, R) = (V, F, F, V)$ satisfaz todas as premissas com $P = F$ e $R = V$.",
+        "E": "Incorreto. É necessariamente falsa, já que $N = F$ e não é possível ter simultaneamente $P = F$ e $R = F$ (isso tornaria $P \\leftrightarrow R$ verdadeira)."
+      },
+      "references": [
+        "Tabelas-verdade dos conectivos disjunção ($\\lor$), condicional ($\\to$) e bicondicional ($\\leftrightarrow$)."
+      ]
+    },
+    "tags": [
+      "tabela-verdade",
+      "bicondicional",
+      "valoracao-logica",
+      "condicional"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0003",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Lógica de argumentação, diagramas lógicos e quantificadores",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "Considere a afirmação: \"Todo auditor do departamento que participa de inspeção de campo possui certificação em segurança.\" A negação lógica dessa afirmação é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nenhum auditor do departamento que participa de inspeção de campo possui certificação em segurança."
+      },
+      {
+        "key": "B",
+        "text": "Todo auditor do departamento que possui certificação em segurança participa de inspeção de campo."
+      },
+      {
+        "key": "C",
+        "text": "Existe pelo menos um auditor do departamento que não participa de inspeção de campo e não possui certificação em segurança."
+      },
+      {
+        "key": "D",
+        "text": "Todo auditor do departamento que não participa de inspeção de campo não possui certificação em segurança."
+      },
+      {
+        "key": "E",
+        "text": "Existe pelo menos um auditor do departamento que participa de inspeção de campo e não possui certificação em segurança."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Sendo $P(x)$ \"participa de inspeção de campo\" e $S(x)$ \"possui certificação em segurança\" no universo dos auditores do departamento, a afirmação tem a estrutura $\\forall x\\, (P(x) \\to S(x))$. Pela regra de negação do quantificador universal combinada à negação do condicional, $\\neg[\\forall x\\,(P(x) \\to S(x))] \\equiv \\exists x\\,(P(x) \\land \\neg S(x))$. Basta existir ao menos um contraexemplo: um auditor que participa de inspeção de campo e não possui certificação em segurança.",
+      "option_analysis": {
+        "A": "Incorreto. \"Nenhum...\" é uma afirmação contrária (mais forte), e não a contraditória; se metade dos inspetores tivesse certificação e metade não, tanto a original quanto esta seriam falsas.",
+        "B": "Incorreto. Trata-se da recíproca $\\forall x\\,(S(x) \\to P(x))$, sem relação de negação com a original.",
+        "C": "Incorreto. Nega incorretamente a hipótese $P(x)$; um auditor fora das inspeções sem certificação não contraria a frase original.",
+        "D": "Incorreto. Corresponde à inversa $\\forall x\\,(\\neg P(x) \\to \\neg S(x))$, que não nega a proposição dada.",
+        "E": "Correto. Representa exatamente o contraexemplo $\\exists x\\,(P(x) \\land \\neg S(x))$."
+      },
+      "references": [
+        "Lógica de primeira ordem: negação de quantificadores $\\neg(\\forall x\\,\\phi(x)) \\equiv \\exists x\\,\\neg\\phi(x)$."
+      ]
+    },
+    "tags": [
+      "quantificadores",
+      "negacao-todo",
+      "logica-primeira-ordem",
+      "contraexemplo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0004",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Lógica de argumentação, diagramas lógicos e quantificadores",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Considere verdadeiras as três premissas a seguir:\nI. Todo servidor da equipe Alfa domina SQL.\nII. Alguns servidores da equipe Alfa atuam no projeto Pix.\nIII. Nenhum servidor que atua no projeto Pix utiliza planilha manual.\n\nA partir exclusivamente dessas premissas, conclui-se necessariamente que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Todo servidor que atua no projeto Pix domina SQL."
+      },
+      {
+        "key": "B",
+        "text": "Algum servidor que domina SQL não utiliza planilha manual."
+      },
+      {
+        "key": "C",
+        "text": "Nenhum servidor que domina SQL utiliza planilha manual."
+      },
+      {
+        "key": "D",
+        "text": "Todo servidor da equipe Alfa atua no projeto Pix."
+      },
+      {
+        "key": "E",
+        "text": "Algum servidor da equipe Alfa utiliza planilha manual."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Sejam $A$ (equipe Alfa), $S$ (domina SQL), $P$ (atua no projeto Pix) e $M$ (usa planilha manual). Pelas premissas: $A \\subseteq S$ (I), $A \\cap P \\neq \\emptyset$ (II) e $P \\cap M = \\emptyset$ (III). De (II), existe ao menos um elemento $x \\in A \\cap P$. Como $x \\in A \\subseteq S$, então $x \\in S$. Como $x \\in P$ e $P \\cap M = \\emptyset$, então $x \\notin M$. Portanto, $x \\in S \\setminus M$, o que comprova necessariamente que algum servidor que domina SQL não utiliza planilha manual.",
+      "option_analysis": {
+        "A": "Incorreto. Pode haver servidores no projeto Pix que não pertencem à equipe Alfa e não dominam SQL.",
+        "B": "Correto. Decorre diretamente do elemento $x \\in A \\cap P$, que obrigatoriamente está em $S$ e fora de $M$.",
+        "C": "Incorreto. As premissas não impedem que um servidor da equipe Alfa que não atue no projeto Pix (ou alguém fora de $A$ e $P$ que domine SQL) utilize planilha manual.",
+        "D": "Incorreto. A premissa II garante apenas \"alguns\", não autorizando generalizar para \"todo\".",
+        "E": "Incorreto. É perfeitamente compatível com as premissas que nenhum servidor da equipe Alfa utilize planilha manual (por exemplo, $M = \\emptyset$)."
+      },
+      "references": [
+        "Diagramas lógicos de Euler-Venn e validade de silogismos categóricos."
+      ]
+    },
+    "tags": [
+      "diagramas-logicos",
+      "silogismo",
+      "argumentacao-logica",
+      "inclusao-conjuntos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0005",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Análise combinatória e princípio fundamental da contagem",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Uma comissão de inspeção composta por 4 auditores deve ser formada a partir de um grupo de 5 especialistas em Risco (entre os quais está Ana) e 4 especialistas em Tecnologia (entre os quais está Bruno). Sabe-se que a comissão deve conter pelo menos 2 especialistas em Risco e pelo menos 1 especialista em Tecnologia. Além disso, por motivo de impedimento, Ana e Bruno não podem integrar a comissão simultaneamente. O número total de maneiras distintas de formar essa comissão é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "64"
+      },
+      {
+        "key": "B",
+        "text": "76"
+      },
+      {
+        "key": "C",
+        "text": "80"
+      },
+      {
+        "key": "D",
+        "text": "82"
+      },
+      {
+        "key": "E",
+        "text": "100"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Como a comissão tem 4 pessoas, com pelo menos 2 de Risco ($R$) e pelo menos 1 de Tecnologia ($T$), há apenas duas composições possíveis: $(2R, 2T)$ ou $(3R, 1T)$. Sem a restrição entre Ana e Bruno, o total é $\\binom{5}{2}\\binom{4}{2} + \\binom{5}{3}\\binom{4}{1} = 10 \\times 6 + 10 \\times 4 = 60 + 40 = 100$. Desse total, subtraímos as comissões que contêm simultaneamente Ana (1 vaga de $R$) e Bruno (1 vaga de $T$). Para completar as 2 vagas restantes entre os 4 demais de $R$ e 3 demais de $T$: no caso $(2R, 2T)$, escolhem-se $(1R, 1T)$, dando $\\binom{4}{1}\\binom{3}{1} = 12$; no caso $(3R, 1T)$, escolhem-se $(2R, 0T)$, dando $\\binom{4}{2}\\binom{3}{0} = 6$. Logo, há $12 + 6 = 18$ comissões proibidas, restando $100 - 18 = 82$ comissões válidas.",
+      "option_analysis": {
+        "A": "Incorreto. Resulta de subtrair indevidamente duas vezes as combinações proibidas ($100 - 36 = 64$).",
+        "B": "Incorreto. Subtrai apenas um cenário ou comete erro de combinação (por exemplo, $100 - 24$).",
+        "C": "Incorreto. Corresponde a um erro na contagem das duplas proibidas com Ana e Bruno ($100 - 20$).",
+        "D": "Correto. $100 - (12 + 6) = 82$, validado pela separação exaustiva dos casos $(2R, 2T)$ e $(3R, 1T)$.",
+        "E": "Incorreto. Representa o total sem descontar as 18 comissões nas quais Ana e Bruno aparecem juntos."
+      },
+      "references": [
+        "Princípio multiplicativo, combinações simples $C(n,k) = \\binom{n}{k}$ e princípio da subtração complementar."
+      ]
+    },
+    "tags": [
+      "analise-combinatoria",
+      "combinacao-simples",
+      "contagem-com-restricao",
+      "principio-fundamental"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0006",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade básica e condicional",
+    "difficulty": "dificil",
+    "context_text": null,
+    "statement": "Em um modelo de monitoramento de transações financeiras instantâneas, estima-se que 4% das operações analisadas sejam efetivamente fraudulentas e 96% sejam legítimas. Quando uma operação é fraudulenta, o modelo dispara um alerta em 80% dos casos; quando é legítima, o modelo dispara um alerta (falso positivo) em 5% dos casos. Sorteando-se ao acaso uma operação para a qual o modelo disparou alerta, a probabilidade de ela ser efetivamente fraudulenta é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "32%"
+      },
+      {
+        "key": "B",
+        "text": "40%"
+      },
+      {
+        "key": "C",
+        "text": "50%"
+      },
+      {
+        "key": "D",
+        "text": "60%"
+      },
+      {
+        "key": "E",
+        "text": "80%"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Sejam $F$ o evento \"operação fraudulenta\", $L$ o evento \"operação legítima\" e $A$ o evento \"alerta disparado\". Pelo enunciado: $P(F) = 0,04$, $P(L) = 0,96$, $P(A \\mid F) = 0,80$ e $P(A \\mid L) = 0,05$. Pela probabilidade total: $P(A) = P(F)\\cdot P(A \\mid F) + P(L)\\cdot P(A \\mid L) = 0,04 \\times 0,80 + 0,96 \\times 0,05 = 0,032 + 0,048 = 0,080$. Aplicando o Teorema de Bayes: $P(F \\mid A) = \\frac{P(F)\\cdot P(A \\mid F)}{P(A)} = \\frac{0,032}{0,080} = 0,40 = 40\\%$.",
+      "option_analysis": {
+        "A": "Incorreto. Corresponde a $0,032$ multiplicado por $10$ (erro de casa decimal na probabilidade conjunta $P(F \\cap A) = 3,2\\%$), ignorando o denominador $P(A) = 8\\%$.",
+        "B": "Correto. Pelo Teorema de Bayes, $P(F \\mid A) = \\frac{0,032}{0,032 + 0,048} = \\frac{32}{80} = 40\\%$.",
+        "C": "Incorreto. Desconsidera o desbalanceamento entre as classes $F$ ($4\\%$) e $L$ ($96\\%$).",
+        "D": "Incorreto. Representa a probabilidade complementar $P(L \\mid A) = \\frac{0,048}{0,080} = 60\\%$, isto é, a chance de o alerta ser um falso positivo.",
+        "E": "Incorreto. Confunde $P(F \\mid A)$ com a sensibilidade $P(A \\mid F) = 80\\%$ (falácia da taxa-base)."
+      },
+      "references": [
+        "Teorema de Bayes e Lei da Probabilidade Total."
+      ]
+    },
+    "tags": [
+      "probabilidade-condicional",
+      "teorema-de-bayes",
+      "probabilidade-total",
+      "falso-positivo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0007",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos, proporções, porcentagem e matemática financeira básica",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "Em um levantamento interno realizado com 200 auditores sobre o domínio de três ferramentas computacionais — Python ($P$), R ($R$) e SQL ($S$) — apurou-se que:\n- 110 dominam Python;\n- 80 dominam R;\n- 130 dominam SQL;\n- 40 dominam Python e R;\n- 60 dominam Python e SQL;\n- 50 dominam R e SQL;\n- 20 dominam as três ferramentas.\n\nO número de auditores entrevistados que NÃO dominam nenhuma dessas três ferramentas é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Pelo princípio da inclusão-exclusão para três conjuntos, o número de auditores que dominam pelo menos uma das ferramentas é $n(P \\cup R \\cup S) = n(P) + n(R) + n(S) - n(P \\cap R) - n(P \\cap S) - n(R \\cap S) + n(P \\cap R \\cap S)$. Substituindo os valores: $110 + 80 + 130 - 40 - 60 - 50 + 20 = 320 - 150 + 20 = 190$. Como foram entrevistados 200 auditores, não dominam nenhuma das três ferramentas $200 - 190 = 10$ auditores.",
+      "option_analysis": {
+        "A": "Incorreto. Resultaria se a união somasse 200, o que não ocorre com os valores informados.",
+        "B": "Incorreto. Não corresponde a nenhum ajuste válido do diagrama de Venn.",
+        "C": "Incorreto. Erro de subtração aritmética no cálculo das interseções duplas.",
+        "D": "Correto. $n(P \\cup R \\cup S) = 190$; logo, o complementar no universo de 200 auditores é $200 - 190 = 10$. (Regiões exclusivas: apenas $P=30$, apenas $R=10$, apenas $S=40$, $P\\cap R$ apenas $=20$, $P\\cap S$ apenas $=40$, $R\\cap S$ apenas $=30$, os três $=20$, nenhum $=10$; soma $=200$.)",
+        "E": "Incorreto. Ocorre ao esquecer de somar de volta os 20 elementos da interseção tripla ($320 - 150 = 170$, restando $200 - 170 = 30$)."
+      },
+      "references": [
+        "Teoria dos conjuntos: princípio da inclusão-exclusão e diagrama de Venn para três conjuntos."
+      ]
+    },
+    "tags": [
+      "conjuntos",
+      "diagrama-de-venn",
+      "inclusao-exclusao",
+      "resolucao-de-problemas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0008",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos, proporções, porcentagem e matemática financeira básica",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Um investidor aplicou o capital inicial de R$ 50.000,00 em um título de renda fixa remunerado a juros compostos de 10% ao mês, durante exatamente 3 meses. Ao final do prazo, sobre os juros auferidos (rendimento bruto) incidiu imposto de renda retido na fonte à alíquota de 20%. O valor líquido resgatado por esse investidor ao término dos 3 meses foi igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "R$ 63.240,00"
+      },
+      {
+        "key": "B",
+        "text": "R$ 62.000,00"
+      },
+      {
+        "key": "C",
+        "text": "R$ 53.240,00"
+      },
+      {
+        "key": "D",
+        "text": "R$ 64.895,00"
+      },
+      {
+        "key": "E",
+        "text": "R$ 66.550,00"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Em regime de juros compostos, o montante bruto é $M = C(1 + i)^t = 50.000 \\times (1,10)^3 = 50.000 \\times 1,331 = 66.550,00$. Assim, os juros brutos auferidos são $J = 66.550,00 - 50.000,00 = 16.550,00$. O imposto de renda incide exclusivamente sobre os juros: $IR = 0,20 \\times 16.550,00 = 3.310,00$. Portanto, o valor líquido de resgate é $M_{\\text{líq}} = 66.550,00 - 3.310,00 = 63.240,00$ (ou diretamente $50.000 + 0,80 \\times 16.550 = 63.240,00$).",
+      "option_analysis": {
+        "A": "Correto. $M = 66.550$, juros $= 16.550$, IR de $20\\% = 3.310$ e resgate líquido $= 63.240,00$.",
+        "B": "Incorreto. Resulta do cálculo em regime de juros simples ($J = 50.000 \\times 0,10 \\times 3 = 15.000$; líquido $= 50.000 + 0,80 \\times 15.000 = 62.000,00$).",
+        "C": "Incorreto. Aplica a alíquota de 20% sobre todo o montante resgatado ($0,80 \\times 66.550 = 53.240,00$), tributando indevidamente o capital principal.",
+        "D": "Incorreto. Corresponde à aplicação equivocada de alíquota de 10% (e não 20%) sobre os juros ($50.000 + 0,90 \\times 16.550 = 64.895,00$).",
+        "E": "Incorreto. É o montante bruto, antes do desconto do imposto de renda."
+      },
+      "references": [
+        "Matemática financeira básica: montante em juros compostos $M = C(1+i)^t$ e tributação sobre o rendimento."
+      ]
+    },
+    "tags": [
+      "juros-compostos",
+      "porcentagem",
+      "imposto-de-renda",
+      "matematica-financeira"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-rlm-0009",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências lógicas, raciocínio analítico e resolução de problemas",
+    "difficulty": "dificil",
+    "context_text": null,
+    "statement": "Em uma rotina de validação numérica, define-se a sequência $(a_n)_{n \\ge 1}$ por $a_1 = 3$ e, para todo inteiro $n \\ge 1$:\n$$a_{n+1} = \\begin{cases} \\dfrac{a_n}{2}, & \\text{se } a_n \\text{ for par;} \\\\ 3a_n + 1, & \\text{se } a_n \\text{ for ímpar.} \\end{cases}$$\n\nA soma dos 2.027 primeiros termos dessa sequência, isto é, $a_1 + a_2 + \\dots + a_{2027}$, é igual a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "4.718"
+      },
+      {
+        "key": "B",
+        "text": "4.753"
+      },
+      {
+        "key": "C",
+        "text": "4.759"
+      },
+      {
+        "key": "D",
+        "text": "4.764"
+      },
+      {
+        "key": "E",
+        "text": "4.760"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Calculando os primeiros termos: $a_1 = 3$, $a_2 = 3(3)+1 = 10$, $a_3 = 10/2 = 5$, $a_4 = 3(5)+1 = 16$, $a_5 = 16/2 = 8$, $a_6 = 8/2 = 4$, $a_7 = 4/2 = 2$, $a_8 = 2/2 = 1$, $a_9 = 3(1)+1 = 4$, $a_{10} = 2$, $a_{11} = 1$, e assim por diante. Note que os cinco primeiros termos ($a_1$ a $a_5$) formam um prefixo não periódico de soma $3 + 10 + 5 + 16 + 8 = 42$. A partir de $a_6$, a sequência entra no ciclo periódico $(4, 2, 1)$, de período 3 e soma $4 + 2 + 1 = 7$. Do termo $a_6$ até $a_{2027}$ existem $2027 - 5 = 2022$ termos, o que equivale exatamente a $2022 \\div 3 = 674$ ciclos completos. Portanto, a soma total é $42 + 674 \\times 7 = 42 + 4.718 = 4.760$.",
+      "option_analysis": {
+        "A": "Incorreto. Considera apenas os 674 ciclos ($674 \\times 7 = 4.718$), esquecendo de somar o prefixo $a_1 + a_2 + a_3 + a_4 + a_5 = 42$.",
+        "B": "Incorreto. Resulta de contar erroneamente 673 ciclos em vez de 674 ($42 + 673 \\times 7 = 4.753$).",
+        "C": "Incorreto. Corresponde à soma apenas até o termo $a_{2026}$ ($4.760 - 1 = 4.759$), omitindo $a_{2027} = 1$.",
+        "D": "Incorreto. Acrescenta indevidamente um termo 4 extra ao total correto ($4.760 + 4 = 4.764$).",
+        "E": "Correto. Prefixo $42$ somado a $674$ ciclos completos de soma $7$: $42 + 4.718 = 4.760$."
+      },
+      "references": [
+        "Sequências definidas por recorrência e identificação de periodicidade (dinâmica de Collatz)."
+      ]
+    },
+    "tags": [
+      "sequencia-logica",
+      "recorrencia",
+      "periodicidade",
+      "soma-de-termos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

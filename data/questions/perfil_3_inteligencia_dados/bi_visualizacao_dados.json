@@ -1,1 +1,595 @@
-[]
+[
+  {
+    "id": "bcb-2026-ai-p3-bi-0001",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Business Intelligence, OLAP (roll-up, drill-down, slice, dice) e indicadores (KPIs)",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de supervisão do Banco Central do Brasil analisa um cubo OLAP de transações Pix estruturado com quatro dimensões — Tempo (dia → mês → trimestre → ano), Localidade (município → UF → macrorregião), Tipo de Participante (banco múltiplo, instituição de pagamento, cooperativa) e Canal (aplicativo móvel, API, iniciação) — além das medidas aditivas quantidade de transações e valor liquidado. Partindo da visão inicial detalhada por dia, UF, tipo de participante e canal, um auditor executa sequencialmente quatro ações analíticas:\nI. Restringe o cubo exclusivamente ao valor 'Nordeste' na dimensão Localidade, mantendo as demais dimensões livres.\nII. Agrega os registros diários para o nível de trimestre na dimensão Tempo.\nIII. Seleciona simultaneamente o subconjunto correspondente aos anos de 2025 e 2026, aos participantes 'instituição de pagamento' e 'cooperativa' e aos canais 'API' e 'iniciação'.\nIV. Reorganiza os eixos de visualização, movendo a dimensão Tipo de Participante das linhas para as colunas e Tempo das colunas para as linhas.",
+    "statement": "As operações OLAP executadas pelo auditor nas ações I, II, III e IV correspondem, correta e respectivamente, a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "dice, roll-up, slice e drill-across."
+      },
+      {
+        "key": "B",
+        "text": "roll-up, slice, pivot e dice."
+      },
+      {
+        "key": "C",
+        "text": "slice, drill-down, dice e roll-up."
+      },
+      {
+        "key": "D",
+        "text": "dice, drill-down, slice e pivot."
+      },
+      {
+        "key": "E",
+        "text": "slice, roll-up, dice e pivot."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Em cubos multidimensionais OLAP, **slice** fixa um único valor em uma única dimensão (criando uma fatia de menor dimensionalidade); **roll-up** (ou drill-up) sobe na hierarquia de uma dimensão agregando os dados (ex.: dia para trimestre); **dice** define um subcubo aplicando filtros simultâneos em duas ou mais dimensões; e **pivot** (ou rotação) altera a orientação dos eixos de exibição (linhas/colunas) sem modificar os dados subjacentes.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte dice e slice em I e III, além de classificar a rotação de eixos em IV como drill-across (operação que compara fatos de tabelas-fato distintas que compartilham dimensões conformadas).",
+        "B": "Incorreta. Nenhuma das quatro operações corresponde à ordem apresentada: I não agrega hierarquia, II não fatia uma dimensão e IV não define subcubo.",
+        "C": "Incorreta. Classifica II como drill-down (quando o correto é roll-up, pois sobe de dia para trimestre) e IV como roll-up (quando a troca de eixos é pivot).",
+        "D": "Incorreta. Inverte slice e dice (I fixa apenas uma dimensão; III filtra múltiplas dimensões) e troca roll-up por drill-down (II agrega para nível mais alto da hierarquia, não detalha).",
+        "E": "Correta. I é slice (filtro único em Localidade = Nordeste); II é roll-up (agregação de dia para trimestre); III é dice (subcubo definido por filtros em Tempo, Participante e Canal); IV é pivot (rotação de linhas e colunas)."
+      },
+      "references": [
+        "Kimball, R.; Ross, M. The Data Warehouse Toolkit (3rd ed.) — Operações Analíticas Multidimensionais",
+        "Han, J.; Kamber, M.; Pei, J. Data Mining: Concepts and Techniques (3rd ed.) — Cap. 4 (OLAP Operations)"
+      ]
+    },
+    "tags": [
+      "olap",
+      "cubo-multidimensional",
+      "roll-up",
+      "slice-dice",
+      "pivot"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0002",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Business Intelligence, OLAP (roll-up, drill-down, slice, dice) e indicadores (KPIs)",
+    "difficulty": "medio",
+    "context_text": "No âmbito do monitoramento prudencial de uma carteira de crédito corporativo, um departamento de supervisão do Banco Central do Brasil estrutura um painel executivo de indicadores-chave de desempenho (KPIs) e de risco (KRIs) com o objetivo de antecipar deteriorações antes que elas comprometam o índice de capital regulatório das instituições supervisionadas.",
+    "statement": "Sob a perspectiva de gestão de desempenho orientada a dados, assinale a opção que apresenta corretamente um indicador antecedente (*leading indicator*) seguido de um indicador de resultado (*lagging indicator*) coerentes com o monitoramento descrito:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Percentual de operações reestruturadas nos últimos 30 dias (leading) e taxa de inadimplência superior a 90 dias (lagging)."
+      },
+      {
+        "key": "B",
+        "text": "Taxa de inadimplência superior a 90 dias (leading) e índice de Basileia apurado ao fim do trimestre (lagging)."
+      },
+      {
+        "key": "C",
+        "text": "Quantidade acumulada de relatórios PDF emitidos pelo painel (leading) e provisão constituída sobre créditos em default (lagging)."
+      },
+      {
+        "key": "D",
+        "text": "Número de operações baixadas a prejuízo (leading) e percentual de clientes com atraso inicial de 15 a 30 dias (lagging)."
+      },
+      {
+        "key": "E",
+        "text": "Volume total de baixas contábeis para prejuízo no ano (leading) e número de acessos mensais ao painel pelos supervisores (lagging)."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Indicadores antecedentes (*leading indicators*) capturam sinais precoces ou fatores direcionadores que influenciam o desempenho futuro, permitindo ação preventiva antes da materialização do evento adverso. Já indicadores de resultado (*lagging indicators*) medem desfechos históricos já consolidados — são precisos para avaliação e prestação de contas, porém reativos.",
+      "option_analysis": {
+        "A": "Correta. O aumento recente de reestruturações de crédito sinaliza estresse financeiro emergente antes do default efetivo (leading), enquanto a inadimplência acima de 90 dias consolida perdas/atrasos já materializados (lagging).",
+        "B": "Incorreta. Tanto a inadimplência superior a 90 dias quanto o índice de Basileia trimestral são métricas históricas consolidadas (lagging indicators); a inadimplência > 90 dias não é um sinal preventivo de curto prazo em relação ao próprio default.",
+        "C": "Incorreta. A quantidade acumulada de relatórios PDF emitidos é uma métrica operacional/vaidade que não prediz deterioração de risco de crédito, não configurando indicador antecedente prudencial.",
+        "D": "Incorreta. Inverte os conceitos: operações baixadas a prejuízo são indicadores de resultado consolidado (lagging), enquanto atrasos iniciais de 15 a 30 dias atuam como sinal precoce de rolagem para inadimplência (leading).",
+        "E": "Incorreta. Baixas contábeis para prejuízo representam o estágio final da materialização da perda (lagging extremo), e o número de acessos ao painel é uma métrica de atividade ou vaidade sem relação causal direta com o risco de crédito."
+      },
+      "references": [
+        "Kaplan, R. S.; Norton, D. P. The Balanced Scorecard — Performance Drivers (Leading) vs. Outcome Measures (Lagging)",
+        "Parmenter, D. Key Performance Indicators: Developing, Implementing, and Using Winning KPIs (4th ed.)"
+      ]
+    },
+    "tags": [
+      "kpi",
+      "leading-indicator",
+      "lagging-indicator",
+      "business-intelligence",
+      "monitoramento-prudencial"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0003",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Business Intelligence, OLAP (roll-up, drill-down, slice, dice) e indicadores (KPIs)",
+    "difficulty": "dificil",
+    "context_text": "Em uma inspeção de risco de crédito, um auditor compara a taxa de inadimplência (operações em atraso > 90 dias sobre o total de operações) de duas instituições financeiras — Banco Alfa e Banco Beta — segmentadas por perfil de risco do tomador (Baixo Risco e Alto Risco):\n\n- **Banco Alfa**: 10 inadimplentes em 1.000 operações de Baixo Risco; 200 inadimplentes em 2.000 operações de Alto Risco.\n- **Banco Beta**: 60 inadimplentes em 4.000 operações de Baixo Risco; 120 inadimplentes em 1.000 operações de Alto Risco.",
+    "statement": "Ao confrontar as taxas segmentadas com as taxas agregadas das carteiras, um gestor conclui que 'o Banco Beta possui menor risco de crédito em geral, pois apresenta inadimplência agregada inferior'. A análise estatisticamente correta desses dados demonstra que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "há paradoxo de Simpson: o Banco Alfa tem menor inadimplência em ambos os grupos (1,0% e 10,0%), mas taxa agregada maior (7,0% vs. 3,6%) pelo mix de Alto Risco."
+      },
+      {
+        "key": "B",
+        "text": "a inversão observada decorre da falácia do apostador, devendo-se substituir a taxa ponderada pela média aritmética simples das inadimplências (5,5% para Alfa e 6,75% para Beta) sem investigar a variável de confusão."
+      },
+      {
+        "key": "C",
+        "text": "o gestor está correto, pois o Banco Beta registra inadimplência inferior tanto nos segmentos individuais quanto no agregado (3,6% vs. 7,0%), confirmando efeito de escala."
+      },
+      {
+        "key": "D",
+        "text": "o Banco Alfa apresenta maior inadimplência no segmento de Baixo Risco (1,5% vs. 1,0%), mas menor no de Alto Risco (10,0% vs. 12,0%), anulando qualquer efeito de composição."
+      },
+      {
+        "key": "E",
+        "text": "as taxas agregadas são iguais (5,3%), caracterizando viés de sobrevivência induzido pelo tamanho distinto das amostras de cada instituição."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Os dados ilustram o **Paradoxo de Simpson**, fenômeno em que uma tendência ou comparação observada em todos os subgrupos se inverte quando os dados são agregados, devido à presença de uma variável de confusão (aqui, o *mix* de perfil de risco da carteira). Calculando: **Alfa** tem $10/1000 = 1,0\\%$ (Baixo) e $200/2000 = 10,0\\%$ (Alto), com agregado $(10+200)/3000 = 210/3000 = 7,0\\%$. **Beta** tem $60/4000 = 1,5\\%$ (Baixo) e $120/1000 = 12,0\\%$ (Alto), com agregado $(60+120)/5000 = 180/5000 = 3,6\\%$. A inversão ocorre porque $66,7\\%$ da carteira de Alfa é de Alto Risco, contra apenas $20,0\\%$ em Beta.",
+      "option_analysis": {
+        "A": "Correta. Descreve com precisão o paradoxo de Simpson, acerta todas as porcentagens segmentadas e agregadas e aponta corretamente a causa (efeito de composição/mix de risco).",
+        "B": "Incorreta. O fenômeno não é a falácia do apostador (crença errônea sobre compensação de eventos independentes). Embora as médias simples sejam 5,5% e 6,75%, a conduta analítica correta em BI e inferência é identificar e estratificar pela variável de confusão (perfil de risco), explicando o paradoxo.",
+        "C": "Incorreta. Embora as taxas agregadas estejam certas (3,6% vs. 7,0%), o Banco Beta tem inadimplência *maior* em ambos os segmentos individuais (1,5% > 1,0% e 12,0% > 10,0%).",
+        "D": "Incorreta. Inverte os valores do segmento de Baixo Risco: Alfa é quem tem 1,0% (10/1.000) e Beta tem 1,5% (60/4.000).",
+        "E": "Incorreta. As taxas agregadas não são iguais: Alfa = 7,0% e Beta = 3,6%. Além disso, o fenômeno não é viés de sobrevivência, e sim confusão por composição de carteira."
+      },
+      "references": [
+        "Simpson, E. H. (1951). The Interpretation of Interaction in Contingency Tables. JRSS Series B",
+        "Pearl, J.; Mackenzie, D. The Book of Why — Cap. 6 (Simpson's Paradox)"
+      ]
+    },
+    "tags": [
+      "paradoxo-de-simpson",
+      "kpi",
+      "variavel-de-confusao",
+      "agregacao-dados",
+      "analise-credito"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0004",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Princípios de visualização de dados, storytelling e acessibilidade de gráficos",
+    "difficulty": "facil",
+    "context_text": "A equipe de estabilidade financeira do Banco Central do Brasil deseja incluir em um relatório técnico um único gráfico para comparar, entre seis grupos de instituições financeiras (porte S1 a S4, cooperativas e fintechs de crédito), a distribuição da taxa de juros efetiva cobrada em determinada modalidade — evidenciando mediana, dispersão interquartil, presença de outliers e eventual bimodalidade.",
+    "statement": "Considerando as boas práticas de visualização de dados, o tipo de gráfico mais adequado para atingir simultaneamente todos esses objetivos é o:",
+    "options": [
+      {
+        "key": "A",
+        "text": "gráfico de área empilhada representando a soma das taxas máximas de cada segmento."
+      },
+      {
+        "key": "B",
+        "text": "gráfico de barras agrupadas exibindo exclusivamente a média aritmética de cada grupo."
+      },
+      {
+        "key": "C",
+        "text": "gráfico de violino (violin plot) combinado com marcação de quartis ou boxplot interno."
+      },
+      {
+        "key": "D",
+        "text": "gráfico de linhas contínuas conectando as médias dos seis grupos categóricos não temporais."
+      },
+      {
+        "key": "E",
+        "text": "gráfico de setores (pizza) com seis fatias proporcionais à taxa média de cada grupo."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O **violin plot** (gráfico de violino) combina a representação de estimativa de densidade por kernel (KDE) — capaz de revelar **bimodalidade**, assimetria e caudas — com a síntese estatística de mediana e intervalo interquartil (ou boxplot interno) e eventuais pontos extremos (outliers). Por isso, supera o boxplot simples na detecção de distribuições multimodais e supera gráficos de média ao evitar a perda de informação distributiva.",
+      "option_analysis": {
+        "A": "Incorreta. Área empilhada serve para evolução acumulada de partes aditivas no tempo; somar taxas máximas entre segmentos distintos é estatisticamente incorreto e não exibe a distribuição.",
+        "B": "Incorreta. Barras com média aritmética escondem dispersão, assimetria, valores extremos e bimodalidade (problema clássico ilustrado pelo Quarteto de Anscombe e pelo Datasaurus Dozen).",
+        "C": "Correta. O violin plot com boxplot interno/quartis (ou jitter) evidencia de forma compacta mediana, IQR, outliers e forma completa da densidade (inclusive bimodalidade) para múltiplos grupos.",
+        "D": "Incorreta. Gráficos de linhas sugerem continuidade ou ordenação sequencial (como séries temporais), sendo inadequados para comparar grupos categóricos independentes e omitindo a distribuição.",
+        "E": "Incorreta. Gráficos de setores servem para partes de um todo aditivo, não para comparar taxas médias ou distribuições, e ocultam totalmente dispersão, outliers e bimodalidade."
+      },
+      "references": [
+        "Wilke, C. O. Fundamentals of Data Visualization — Cap. 7 e 9 (Visualizing Many Distributions at Once)",
+        "Hintze, J. L.; Nelson, R. D. (1998). Violin Plots: A Box Plot-Density Trace Synergism"
+      ]
+    },
+    "tags": [
+      "visualizacao-dados",
+      "violin-plot",
+      "escolha-de-grafico",
+      "distribuicao",
+      "bimodalidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0005",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Princípios de visualização de dados, storytelling e acessibilidade de gráficos",
+    "difficulty": "medio",
+    "context_text": "Para reportar a disponibilidade anual de um sistema crítico de liquidação financeira, uma área técnica elaborou um **gráfico de barras verticais** comparando 2025 ($96,0\\%$) e 2026 ($98,0\\%$). Entretanto, o eixo vertical foi truncado para iniciar em $95,0\\%$ e terminar em $100,0\\%$. Como resultado, a barra de 2025 tem altura proporcional a $1$ unidade ($96-95$) e a barra de 2026 tem altura proporcional a $3$ unidades ($98-95$).",
+    "statement": "À luz do princípio de integridade gráfica e do **Fator de Mentira (*Lie Factor*)** de Edward Tufte — definido como a razão entre a variação percentual exibida no gráfico e a variação percentual real nos dados —, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "o Lie Factor é aproximadamente 3,0, pois a barra de 2026 aparenta ser o triplo da barra de 2025, valor considerado aceitável segundo o critério de Tufte."
+      },
+      {
+        "key": "B",
+        "text": "o Lie Factor vale 96,0 (efeito visual de 200% sobre efeito real de 2,08%), violando a integridade de barras, que exigem base no zero."
+      },
+      {
+        "key": "C",
+        "text": "truncar o eixo vertical em zero é facultativo em gráficos de barras verticais, mas estritamente obrigatório em gráficos de linhas que acompanham índices econômicos."
+      },
+      {
+        "key": "D",
+        "text": "o Lie Factor é igual a 0,5, indicando subestimação visual da melhoria operacional, o que exige uso de escala logarítmica no eixo vertical."
+      },
+      {
+        "key": "E",
+        "text": "o Lie Factor é igual a 1,0, pois a diferença absoluta de 2 pontos percentuais é preservada pela escala linear entre 95% e 100%."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Segundo Edward Tufte, $\\text{Lie Factor} = \\frac{\\text{efeito exibido no gráfico}}{\\text{efeito nos dados}}$. Nos dados reais, a variação relativa de $96\\%$ para $98\\%$ é $(98-96)/96 = 2/96 \\approx 0,02083$ ($2,08\\%$). No gráfico truncado em $95\\%$, as alturas passam de $1$ para $3$, gerando variação visual de $(3-1)/1 = 2,00$ ($200\\%$). Logo, $\\text{Lie Factor} = 2 / (2/96) = 96,0$ — muito distante da faixa íntegra $[0,95; 1,05]$. Gráficos de barras codificam magnitude pelo **comprimento**, exigindo linha de base em zero.",
+      "option_analysis": {
+        "A": "Incorreta. A razão das alturas (3) não é o Lie Factor; além disso, mesmo um Lie Factor de 3,0 violaria amplamente o critério de integridade de Tufte (faixa próxima de 1, entre 0,95 e 1,05).",
+        "B": "Correta. Calcula exatamente o efeito real ($2/96 \\approx 2,08\\%$), o efeito gráfico ($2/1 = 200\\%$) e o Lie Factor ($200\\% / 2,0833\\% = 96,0$), concluindo pela necessidade de base zero em barras.",
+        "C": "Incorreta. Inverte a regra clássica: gráficos de barras *exigem* baseline em zero; já gráficos de linhas (que codificam posição e variação) podem, com sinalização clara, usar eixo não iniciado em zero quando o foco for pequenas flutuações relevantes (ex.: Selic ou temperatura).",
+        "D": "Incorreta. Há forte *superestimação* visual (não subestimação), e escala logarítmica não se aplica a percentuais de disponibilidade em faixa estreita (96%–98%).",
+        "E": "Incorreta. Embora o espaçamento de 2 p.p. seja linear, a percepção visual em barras compara comprimentos relativos (razão 3:1), gerando Lie Factor de 96,0 e não 1,0."
+      },
+      "references": [
+        "Tufte, E. R. The Visual Display of Quantitative Information (2nd ed.) — Graphical Integrity e Lie Factor",
+        "Cairo, A. How Charts Lie — Cap. 2 (Charts That Lie by Displaying Well-Chosen Data / Truncated Axes)"
+      ]
+    },
+    "tags": [
+      "escala-truncada",
+      "lie-factor",
+      "tufte",
+      "integridade-visual",
+      "grafico-de-barras"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0006",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Princípios de visualização de dados, storytelling e acessibilidade de gráficos",
+    "difficulty": "medio",
+    "context_text": "Uma apresentação mensal do Departamento de Monitoramento do Sistema Financeiro contém um painel sobrecarregado: gráficos de colunas em 3D com sombras projetadas, fundo em degradê cinza, bordas grossas em cada cartão, linhas de grade principais e secundárias pretas, rótulos de dados com quatro casas decimais em todas as barras e uma legenda distante obrigando o leitor a alternar o olhar repetidamente.",
+    "statement": "De acordo com os princípios de *data-ink ratio* (Edward Tufte) e de redução de saturação visual (*decluttering* / Gestalt), a intervenção que aprimora corretamente a eficácia comunicativa desse painel sem prejudicar o rigor analítico é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "maximizar o data-ink ratio de forma absoluta, suprimindo também nomes de eixos, unidades de medida, notas metodológicas e quaisquer linhas de referência de metas prudenciais."
+      },
+      {
+        "key": "B",
+        "text": "substituir cores neutras por uma cor saturada distinta para cada barra da mesma série temporal, reforçando o princípio gestáltico da proximidade e da continuidade."
+      },
+      {
+        "key": "C",
+        "text": "remover efeitos 3D, fundos em degradê, bordas supérfluas e grades pesadas, adotar rotulagem direta com precisão compatível à decisão e preservar títulos, unidades e linhas de referência."
+      },
+      {
+        "key": "D",
+        "text": "manter os efeitos 3D para melhorar o apelo estético executivo, compensando a perda de precisão pela exibição obrigatória de quatro casas decimais e bordas em negrito."
+      },
+      {
+        "key": "E",
+        "text": "concentrar todos os números em uma tabela densa de bordas duplas com fonte colorida alternada, pois a razão tinta-dados de tabelas é sempre inferior à de gráficos."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A razão tinta-dados (*data-ink ratio*), proposta por Tufte, busca maximizar a proporção de tinta (ou pixels) dedicada a exibir dados essenciais e minimizar o *chartjunk* (elementos decorativos ou redundantes que aumentam a carga cognitiva). A remoção de 3D, sombras, degradês e grades pesadas, somada à rotulagem direta (proximidade gestáltica) e precisão decimal adequada, reduz a saturação visual *preservando* o contexto crítico (unidades, eixos, metas e notas).",
+      "option_analysis": {
+        "A": "Incorreta. A aplicação dogmática de remover tudo (eixos, unidades, notas e referências) destrói a interpretabilidade e gera ambiguidade técnica; o princípio pede eliminar tinta *não essencial* ou redundante.",
+        "B": "Incorreta. Atribuir cores diferentes e saturadas a barras da mesma série quebra a unidade visual e desperdiça o canal pré-atentivo da cor, que deve destacar exceções ou categorias distintas.",
+        "C": "Correta. Elimina o *chartjunk* clássico e aplica proximidade (rotulagem direta), mantendo os elementos indispensáveis à interpretação rigorosa (unidades, títulos e referências).",
+        "D": "Incorreta. Projeções 3D em gráficos 2D introduzem distorção de perspectiva e dificultam a leitura exata dos comprimentos; excesso de casas decimais gera ruído numérico (falsa precisão).",
+        "E": "Incorreta. Bordas duplas e cores alternadas fortes reduzem a legibilidade da tabela (mais tinta não-dado), e o argumento não substitui a necessidade de visualização gráfica para padrões e tendências."
+      },
+      "references": [
+        "Tufte, E. R. The Visual Display of Quantitative Information (2nd ed.) — Data-Ink Ratio e Chartjunk",
+        "Knaflic, C. N. Storytelling with Data — Cap. 3 (Clutter Is Your Enemy!)"
+      ]
+    },
+    "tags": [
+      "data-ink-ratio",
+      "decluttering",
+      "chartjunk",
+      "storytelling",
+      "gestalt"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0007",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Princípios de visualização de dados, storytelling e acessibilidade de gráficos",
+    "difficulty": "facil",
+    "context_text": "Um painel público de indicadores de estabilidade do Sistema Financeiro Nacional classifica instituições e séries de alerta em gráficos de linhas e mapas de calor. No protótipo atual, séries críticas e séries normais diferenciam-se exclusivamente pelas cores vermelho vivo e verde folha, além de textos informativos em cinza claro sobre fundo branco.",
+    "statement": "Para garantir acessibilidade a pessoas com deficiência na visão de cores (especialmente deuteranopia e protanopia) e conformidade com diretrizes de legibilidade (como WCAG), a revisão mais adequada do painel consiste em:",
+    "options": [
+      {
+        "key": "A",
+        "text": "aplicar a paleta arco-íris (*jet/rainbow*) nos mapas de calor, pois a transição contínua de verde a vermelho maximiza a percepção uniforme de magnitude numérica."
+      },
+      {
+        "key": "B",
+        "text": "remover todos os textos e rótulos dos gráficos e disponibilizar os valores apenas via *tooltip* ao passar o mouse, eliminando qualquer dependência de contraste visual."
+      },
+      {
+        "key": "C",
+        "text": "usar paleta segura para daltônicos (ex.: azul e laranja/Okabe-Ito), dupla codificação (traços, rótulos ou marcadores) e maior contraste de texto."
+      },
+      {
+        "key": "D",
+        "text": "manter a codificação exclusiva por matiz vermelho-verde e orientar usuários daltônicos a utilizarem tabelas PDF externas sem vínculo com o painel interativo."
+      },
+      {
+        "key": "E",
+        "text": "trocar apenas o verde folha por verde-limão fluorescente, mantendo o vermelho vivo como canal único de alerta para aumentar o contraste cromático."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Deuteranopia e protanopia (formas mais comuns de daltonismo, afetando cerca de 8% dos homens) dificultam ou inviabilizam a distinção entre **vermelho e verde**. Diretrizes de acessibilidade (incluindo o critério WCAG 1.4.1 — Uso da Cor) determinam que a cor nunca seja o *único* meio de transmitir informação. A solução combina paletas seguras (*Okabe-Ito*, *Viridis*, *Cividis*, divergente azul-laranja), **dupla codificação** (forma, traço, padrão ou texto) e contraste adequado de luminância (ex.: ≥ 4,5:1 para texto normal no nível AA da WCAG).",
+      "option_analysis": {
+        "A": "Incorreta. A paleta *rainbow/jet* é sabidamente problemática: não é perceptualmente uniforme, cria falsas fronteiras visuais e é inacessível a pessoas com daltonismo.",
+        "B": "Incorreta. Ocultar informações essenciais apenas em *tooltips* viola acessibilidade (especialmente para impressão, leitores de tela e navegação por teclado/toque).",
+        "C": "Correta. Une paleta colorblind-safe (azul/laranja), redundância de canais visuais (dupla codificação) e contraste de luminância para textos, atendendo às melhores práticas de acessibilidade.",
+        "D": "Incorreta. Segregar usuários em documentos externos não garante acessibilidade inclusiva no produto principal quando há soluções de design simples e padronizadas.",
+        "E": "Incorreta. Variar a saturação entre vermelho e verde não resolve a confusão perceptual causada pela deuteranopia e protanopia e mantém a cor como canal único."
+      },
+      "references": [
+        "W3C — WCAG 2.2 (Critérios 1.4.1 Uso da Cor e 1.4.3 Contraste Mínimo)",
+        "Okabe, M.; Ito, K. Color Universal Design (CUD) — Paleta segura para daltônicos",
+        "Wilke, C. O. Fundamentals of Data Visualization — Cap. 19 (Common Pitfalls of Color Use)"
+      ]
+    },
+    "tags": [
+      "acessibilidade",
+      "daltonismo",
+      "wcag",
+      "okabe-ito",
+      "dupla-codificacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bi-0008",
+    "subject": "Análise, BI e Visualização de Dados",
+    "topic": "Análise exploratória de dados (EDA) e detecção de outliers",
+    "difficulty": "dificil",
+    "context_text": "Na análise exploratória de dados (EDA) de latência de liquidação (em milissegundos) de uma amostra de 9 operações em horário de pico, um auditor obteve os seguintes valores ordenados:\n\n$$X = [10,\\; 12,\\; 12,\\; 13,\\; 13,\\; 13,\\; 14,\\; 14,\\; 60]$$\n\nConsidere a regra de Tukey para outliers moderados ($x < Q_1 - 1,5 \\cdot \\text{IQR}$ ou $x > Q_3 + 1,5 \\cdot \\text{IQR}$), o *z-score* clássico ($|z| > 3$, onde $z_i = (x_i - \\bar{x}) / s$) e o *z-score* modificado baseado no MAD ($|M_i| > 3,5$, onde $M_i = 0,6745 \\cdot (x_i - \\text{Mediana}) / \\text{MAD}$ e $\\text{MAD} = \\text{Mediana}(|x_i - \\text{Mediana}|)$). Dados auxiliares: $\\bar{x} \\approx 17,89\\text{ ms}$ e desvio-padrão amostral $s \\approx 15,84\\text{ ms}$ (populacional $\\sigma \\approx 14,93\\text{ ms}$).",
+    "statement": "Ao avaliar especificamente a observação $x_9 = 60\\text{ ms}$ pelos três critérios, conclui-se corretamente que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "os três métodos classificam 60 ms como outlier, pois o z-score clássico resulta em aproximadamente 3,8 e o limite superior do IQR é 17 ms."
+      },
+      {
+        "key": "B",
+        "text": "apenas o z-score clássico detecta 60 ms como outlier, pois a mediana (13 ms) é pouco afetada pelo extremo e infla o valor do MAD para 15,8 ms."
+      },
+      {
+        "key": "C",
+        "text": "a regra de Tukey não detecta 60 ms porque o IQR vale 4 ms (limite superior de 20 ms) e o z-score modificado resulta em M ≈ 2,9, abaixo do corte de 3,5."
+      },
+      {
+        "key": "D",
+        "text": "Tukey (teto de 17 ms) e MAD (MAD = 1; M ≈ 31,7) detectam 60 ms, mas o z-score clássico falha (2,66 amostral; 2,82 populacional) por mascaramento."
+      },
+      {
+        "key": "E",
+        "text": "o MAD é igual a 0 ms porque a mediana aparece três vezes no conjunto de dados, inviabilizando o cálculo do z-score modificado sem recorrer ao desvio-padrão clássico."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A questão demonstra o clássico **efeito de mascaramento (*masking effect*)** em amostras pequenas com outlier severo:\n1. **IQR (Tukey)**: $Q_1 = 12$, $\\text{Mediana} = 13$, $Q_3 = 14$ (valor idêntico por dobradiças de Tukey exclusivas/inclusivas e por interpolação linear), logo $\\text{IQR} = 2$ e limite superior $= 14 + 1,5 \\times 2 = 17\\text{ ms}$. Como $60 > 17$, **detecta**.\n2. **z-score clássico**: o valor $60$ infla a média ($\\bar{x} = 161/9 \\approx 17,89$) e o desvio-padrão ($s \\approx 15,84$; $\\sigma \\approx 14,93$). Assim, $z_{\\text{amostral}} = (60 - 17,89)/15,84 \\approx 2,66$ e $z_{\\text{pop}} \\approx 2,82$ — ambos **menores que 3**, falhando em detectar.\n3. **MAD / z-score modificado**: desvios absolutos em relação a $13$ ordenados são $[0, 0, 0, 1, 1, 1, 1, 3, 47]$, cuja mediana é $\\text{MAD} = 1$. Logo, $M = 0,6745 \\times (60 - 13) / 1 \\approx 31,70 \\gg 3,5$ — **detecta com folga**.",
+      "option_analysis": {
+        "A": "Incorreta. O z-score clássico não é 3,8 (é ≈ 2,66 amostral / 2,82 populacional), ficando abaixo do limiar de 3 e falhando na detecção.",
+        "B": "Incorreta. É exatamente o oposto: o z-score clássico falha por mascaramento, e o MAD não é 15,8 ms — seu valor é 1 ms.",
+        "C": "Incorreta. O IQR vale 2 ms (14 − 12), não 4 ms; além disso, mesmo se o limite superior fosse 20 ms, 60 ainda ultrapassaria 20. O z-score modificado é ≈ 31,7, não 2,9.",
+        "D": "Correta. Apresenta corretamente o limite superior de Tukey (17 ms), o MAD (1 ms), o z-score modificado (≈ 31,7) e os z-scores clássicos abaixo de 3 devido ao mascaramento.",
+        "E": "Incorreta. Embora a mediana (13) apareça três vezes (gerando três desvios nulos), há 9 observações, logo a 5ª posição dos desvios absolutos ordenados $[0,0,0,1,1,1,1,3,47]$ é 1 ms, e não 0 ms."
+      },
+      "references": [
+        "Iglewicz, B.; Hoaglin, D. C. (1993). How to Detect and Handle Outliers — Modified Z-score (MAD)",
+        "Tukey, J. W. (1977). Exploratory Data Analysis — Boxplots e cercas 1,5 × IQR"
+      ]
+    },
+    "tags": [
+      "eda",
+      "outliers",
+      "iqr",
+      "z-score",
+      "mad"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  }
+]

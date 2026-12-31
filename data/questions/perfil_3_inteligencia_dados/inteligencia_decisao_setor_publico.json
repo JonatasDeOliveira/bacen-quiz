@@ -1,1 +1,586 @@
-[]
+[
+  {
+    "id": "bcb-2026-ai-p3-dec-0001",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Tomada de Decisão Orientada a Dados — Paradoxo de Simpson e Confusão",
+    "difficulty": "medio",
+    "context_text": "Uma unidade de inteligência de dados avaliou dois canais de renegociação de operações em atraso (Digital Assistido e Tradicional), comparando 1.000 contratos em cada canal ao longo do mesmo trimestre, estratificados por perfil de risco:\n\n- **Canal Digital Assistido:** Baixo risco = 180/200 regularizados (90%); Alto risco = 400/800 regularizados (50%); **Total = 580/1.000 (58%)**.\n- **Canal Tradicional:** Baixo risco = 680/800 regularizados (85%); Alto risco = 80/200 regularizados (40%); **Total = 760/1.000 (76%)**.\n\nDiante da taxa global superior do canal tradicional (76% vs. 58%), um gestor propôs encerrar imediatamente o canal digital.",
+    "statement": "Sob a ótica da tomada de decisão orientada a dados e da inferência analítica, o diagnóstico técnico correto sobre os resultados apresentados é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ocorreu erro aritmético no cálculo das taxas agregadas, visto que a média simples das taxas dos estratos deveria coincidir com o percentual global em ambos os canais."
+      },
+      {
+        "key": "B",
+        "text": "Trata-se do Paradoxo de Simpson: o canal digital supera o tradicional em ambos os estratos, mas tem taxa global menor por concentrar 80% de contratos de alto risco."
+      },
+      {
+        "key": "C",
+        "text": "O fenômeno comprova causalidade direta de que o canal tradicional reduz o risco de crédito dos contratos, dispensando ajuste pela distribuição de risco na comparação."
+      },
+      {
+        "key": "D",
+        "text": "A decisão de encerrar o canal digital é irrefutável, pois o indicador agregado de 76% contra 58% elimina automaticamente qualquer efeito de composição da carteira."
+      },
+      {
+        "key": "E",
+        "text": "Os dados demonstram correlação nula entre perfil de risco e taxa de regularização, caracterizando exclusivamente um caso de viés de sobrevivência por perda de registros."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "No Paradoxo de Simpson, uma tendência observada dentro de cada estrato se inverte quando os dados são agregados sem considerar uma variável de confusão (aqui, o perfil de risco da carteira). O canal digital tem desempenho superior tanto em baixo risco (90% > 85%) quanto em alto risco (50% > 40%), mas sua média global é puxada para baixo (58%) porque 80% de seus contratos são de alto risco, contra apenas 20% no canal tradicional.",
+      "option_analysis": {
+        "A": "Incorreta. Não há erro aritmético: a taxa global é uma média ponderada pelo tamanho de cada estrato (ex.: 0,2×90% + 0,8×50% = 58%; 0,8×85% + 0,2×40% = 76%), não a média simples.",
+        "B": "Correta. O exemplo ilustra classicamente o Paradoxo de Simpson causado pela variável de confusão 'perfil de risco', alertando contra decisões baseadas apenas em KPIs agregados.",
+        "C": "Incorreta. Os dados são observacionais e desbalanceados quanto ao risco; não autorizam inferir causalidade em favor do canal tradicional.",
+        "D": "Incorreta. A agregação ingênua mascara o efeito de confusão gerado pela composição desigual das carteiras entre os canais.",
+        "E": "Incorreta. Há forte associação entre perfil de risco e regularização (85–90% no baixo risco contra 40–50% no alto risco), e não se trata de viés de sobrevivência."
+      },
+      "references": [
+        "Pearl, J., & Mackenzie, D. (2018). The Book of Why — Cap. 6 (Paradoxes Galore / Simpson's Paradox)",
+        "Knaflic, C. N. / Enap — Tomada de Decisão Baseada em Evidências no Setor Público"
+      ]
+    },
+    "tags": [
+      "paradoxo-de-simpson",
+      "tomada-de-decisao",
+      "variavel-de-confusao",
+      "analise-de-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0002",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Avaliação de Impacto de Políticas Públicas — Contrafactual e Desenho Ex Post",
+    "difficulty": "dificil",
+    "context_text": "Para avaliar os efeitos de um programa público de educação financeira digital oferecido a microempreendedores de 40 municípios selecionados voluntariamente, uma equipe mediu a inadimplência dos participantes 6 meses antes e 12 meses depois do curso. Observou-se queda de 3,2 pontos percentuais na inadimplência, período em que houve também redução geral da taxa básica de juros e programa federal de renegociação de dívidas.",
+    "statement": "De acordo com o Guia Prático de Análise Ex Post da Casa Civil/IPEA e os métodos de avaliação de impacto de políticas públicas, a conclusão mais rigorosa sobre esse desenho avaliativo é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A avaliação ex ante realizada antes da implementação do curso dispensa qualquer mensuração ex post de impacto, pois projeta efeitos definitivos sem incerteza."
+      },
+      {
+        "key": "B",
+        "text": "Como os municípios aderiram voluntariamente ao programa, um modelo de diferenças-em-diferenças sem grupo de controle basta para eliminar viés de seleção em não observáveis."
+      },
+      {
+        "key": "C",
+        "text": "A queda de 3,2 pontos percentuais comprova o efeito causal exclusivo do curso, pois o desenho antes-e-depois elimina choques macroeconômicos comuns."
+      },
+      {
+        "key": "D",
+        "text": "A simples comparação antes-e-depois não isola o contrafactual nem o viés de autosseleção, exigindo grupo de controle comparável e checagem de tendências paralelas em DiD."
+      },
+      {
+        "key": "E",
+        "text": "Substituir o indicador de resultado (inadimplência) por contagem de apostilas entregues (produto/output) resolve o problema de atribuição causal sem grupo de comparação."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A avaliação de impacto exige estimar o contrafactual: o que teria acontecido com os beneficiários na ausência da política pública. A comparação simples antes-e-depois confunde o efeito do programa com choques temporais concomitantes (queda de juros, renegociação federal) e não corrige autosseleção (municípios/microempreendedores mais motivados). Um desenho quase-experimental como Diferenças-em-Diferenças (DiD) requer grupo de controle adequado e validação da hipótese de tendências paralelas antes da intervenção.",
+      "option_analysis": {
+        "A": "Incorreta. Avaliações ex ante apoiam o desenho e a viabilidade prévia da política, mas não substituem a verificação empírica ex post de efetividade e impacto.",
+        "B": "Incorreta. O método DiD pressupõe necessariamente um grupo de controle (não tratado) e controla apenas características não observáveis invariantes no tempo.",
+        "C": "Incorreta. A comparação antes-e-depois (reflexive comparison) é justamente vulnerável a tendências temporais e choques macroeconômicos simultâneos.",
+        "D": "Correta. Aponta corretamente as duas limitações centrais (ausência de contrafactual diante de choques externos e viés de autosseleção) e a condição fundamental do desenho DiD (tendências paralelas com grupo de controle).",
+        "E": "Incorreta. Contagem de apostilas mede entrega/produto (output) da avaliação executiva/de implementação, não impacto causal (outcome)."
+      },
+      "references": [
+        "Brasil — Casa Civil / IPEA (2018). Avaliação de Políticas Públicas: Guia Prático de Análise Ex Post (Vol. 2)",
+        "Gertler, P. J. et al. (2016). Impact Evaluation in Practice (2nd ed., World Bank / BID)"
+      ]
+    },
+    "tags": [
+      "avaliacao-politicas-publicas",
+      "contrafactual",
+      "diferencas-em-diferencas",
+      "ex-post"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0003",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Lei do Governo Digital (Lei nº 14.129/2021) — Princípios e Interoperabilidade",
+    "difficulty": "facil",
+    "context_text": "Uma autarquia federal está redesenhando um serviço digital de habilitação institucional. Durante o mapeamento de requisitos, a área jurídica determinou o cumprimento dos princípios e diretrizes previstos na Lei do Governo Digital (Lei nº 14.129/2021), visando simplificar a jornada do usuário e promover eficiência administrativa.",
+    "statement": "De acordo com a Lei nº 14.129/2021, está alinhada aos princípios, diretrizes e regras do Governo Digital a medida de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Promover a interoperabilidade de sistemas para evitar que o cidadão reapresente informações já constantes em bases oficiais da Administração."
+      },
+      {
+        "key": "B",
+        "text": "Substituir o número de inscrição no CPF por identificadores setoriais exclusivos em cada formulário público, proibindo a unificação cadastral em âmbito federal."
+      },
+      {
+        "key": "C",
+        "text": "Extinguir de modo imediato qualquer canal de atendimento presencial, inclusive para públicos vulneráveis ou serviços que demandem suporte técnico assistido."
+      },
+      {
+        "key": "D",
+        "text": "Restringir a publicação de dados abertos apenas a documentos em imagem escaneada (PDF), desde que acompanhados de cobrança tarifária proporcional ao tráfego gerado."
+      },
+      {
+        "key": "E",
+        "text": "Afastar a incidência da Lei Geral de Proteção de Dados Pessoais (LGPD) nos serviços prestados por meio da plataforma digital única do governo federal."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A Lei nº 14.129/2021 (Lei do Governo Digital) estabelece em seu art. 3º princípios e diretrizes como desburocratização, interoperabilidade de sistemas, promoção de dados abertos (inciso XIV), proteção de dados pessoais nos termos da LGPD (inciso XV) e uso do autosserviço. Em consonância com o princípio once-only (entrega única de dados) e o art. 38, os órgãos devem promover interoperabilidade e intercâmbio seguro de dados para não exigir do cidadão documentos ou informações que já constem em bases oficiais.",
+      "option_analysis": {
+        "A": "Correta. Reflete diretamente os princípios de interoperabilidade de sistemas, atuação integrada e eliminação de exigências redundantes já disponíveis em registros oficiais (arts. 3º e 38).",
+        "B": "Incorreta. A Lei nº 14.129/2021 (incluindo alteração da Lei nº 13.460/2017, art. 10-A) consagra exatamente o CPF como número suficiente para identificação do cidadão perante os órgãos públicos.",
+        "C": "Incorreta. A lei incentiva o acesso digital e o autosserviço, mas não extingue o atendimento presencial nem desconsidera a inclusão digital e a acessibilidade.",
+        "D": "Incorreta. Dados abertos devem ser gratuitos e em formato legível por máquina (não imagem escaneada), nos termos do art. 29 e da LAI.",
+        "E": "Incorreta. A proteção de dados pessoais prevista na LGPD é expressamente princípio/diretriz da Lei do Governo Digital (art. 3º, XV), não sendo afastada."
+      },
+      "references": [
+        "Brasil — Lei nº 14.129/2021 (Lei do Governo Digital), art. 3º, XIV e XV; art. 29; art. 38; e art. 54 (CPF único)"
+      ]
+    },
+    "tags": [
+      "lei-governo-digital",
+      "lei-14129",
+      "interoperabilidade",
+      "once-only"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0004",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Dados Abertos Governamentais e Interoperabilidade Técnica e Semântica",
+    "difficulty": "medio",
+    "context_text": "No cumprimento de seu Plano de Dados Abertos (PDA), uma entidade pública passou a publicar mensalmente estatísticas macroeconômicas e agregados de crédito em arquivos CSV e endpoints de API REST em JSON, acompanhados de dicionário de dados padronizado, licença aberta de livre reutilização e ausência de dados sujeitos a sigilo legal ou pessoal identificável.",
+    "statement": "Considerando a Política de Dados Abertos (Decreto nº 8.777/2016), o art. 29 da Lei nº 14.129/2021 e os níveis de interoperabilidade governamental, é correto afirmar que essa iniciativa:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dispensa o dicionário de dados e os metadados, já que arquivos CSV são autodescritivos quanto a unidade monetária e escala."
+      },
+      {
+        "key": "B",
+        "text": "Atende automaticamente ao nível 5 estrelas de dados abertos interligados (Linked Open Data), pois qualquer API REST em JSON já implementa URIs semânticas em RDF."
+      },
+      {
+        "key": "C",
+        "text": "Favorece a reutilização legível por máquina e a interoperabilidade técnica e semântica, harmonizando transparência ativa com sigilo bancário e LGPD."
+      },
+      {
+        "key": "D",
+        "text": "Exige a prévia desativação das restrições de sigilo bancário da LC nº 105/2001, visto que a política de dados abertos se sobrepõe às leis complementares de sigilo."
+      },
+      {
+        "key": "E",
+        "text": "Infringe a Lei do Governo Digital porque bases públicas em formato estruturado CSV ou JSON não podem ser disponibilizadas sem cobrança prévia de licença comercial."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O art. 29 da Lei nº 14.129/2021 estabelece que os dados de transparência ativa e os disponibilizados em formato aberto são de livre utilização pela sociedade, devendo adotar formatos abertos e legíveis por máquina (como CSV e JSON/API), observados o sigilo legal e a proteção de dados pessoais (harmonização LAI + Lei do Governo Digital + LGPD). A publicação de dicionário de dados padronizado apoia a interoperabilidade semântica, enquanto a disponibilização via API/CSV estruturado viabiliza a interoperabilidade técnica.",
+      "option_analysis": {
+        "A": "Incorreta. Arquivos CSV não são autodescritivos quanto a semântica, escala, unidade ou periodicidade; metadados e dicionários de dados são indispensáveis para qualidade e reuso.",
+        "B": "Incorreta. No modelo de 5 estrelas de Tim Berners-Lee, formatos abertos não proprietários como CSV alcançam 3 estrelas; 4 e 5 estrelas exigem identificadores URI/RDF e links semânticos para outros conjuntos de dados.",
+        "C": "Correta. Integra formatos legíveis por máquina (interoperabilidade técnica), dicionário de dados (interoperabilidade semântica) e respeito integral ao sigilo legal e à privacidade.",
+        "D": "Incorreta. A política de dados abertos não revoga nem se sobrepõe a hipóteses legais de sigilo (como o sigilo bancário da LC nº 105/2001) ou à proteção de dados pessoais da LGPD.",
+        "E": "Incorreta. Os dados abertos são de livre utilização e gratuitos (art. 29 da Lei nº 14.129/2021), sendo vedada cobrança de licença comercial."
+      },
+      "references": [
+        "Brasil — Lei nº 14.129/2021, art. 29 (Abertura dos Dados)",
+        "Brasil — Decreto nº 8.777/2016 (Política de Dados Abertos do Poder Executivo Federal)",
+        "CGU — Enunciado nº 4/2022 (Harmonização entre LAI, Lei nº 14.129/2021 e LGPD)"
+      ]
+    },
+    "tags": [
+      "dados-abertos",
+      "interoperabilidade",
+      "pda",
+      "tim-berners-lee"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0005",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Contexto Institucional do BCB — Open Finance",
+    "difficulty": "medio",
+    "context_text": "Uma instituição de pagamento autorizada pelo Banco Central do Brasil aderiu ao Open Finance na modalidade de iniciador de transação de pagamento (ITP) e também deseja receber dados cadastrais e transacionais de clientes oriundos de grandes bancos para ofertar crédito mais competitivo.",
+    "statement": "De acordo com o arcabouço regulatório do Open Finance no Brasil (Resolução Conjunta nº 1/2020 e normas complementares do CMN e BCB), assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Qualquer instituição não regulada pelo BCB pode consumir livremente as APIs transacionais de clientes pessoas físicas mediante simples scrape de tela autorizado em contrato."
+      },
+      {
+        "key": "B",
+        "text": "A troca de dados entre participantes ocorre de maneira assimétrica e sem reciprocidade, dispensando a utilização de APIs padronizadas e autenticação do usuário."
+      },
+      {
+        "key": "C",
+        "text": "A titularidade dos dados compartilhados transfere-se definitivamente para a instituição receptora, impedindo que o cliente revogue a autorização antes de 24 meses."
+      },
+      {
+        "key": "D",
+        "text": "O compartilhamento depende de consentimento livre, informado, específico, por prazo compatível com a finalidade e revogável pelo cliente, operando por APIs padronizadas e sob reciprocidade."
+      },
+      {
+        "key": "E",
+        "text": "O iniciador de transação de pagamento precisa obrigatoriamente manter a conta de depósito à vista ou conta de pagamento do cliente para instruir um pagamento via Pix."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O Open Finance brasileiro (instituído pela Resolução Conjunta nº 1/2020 do CMN/BCB) viabiliza o compartilhamento padronizado de dados e serviços por meio de APIs abertas e seguras entre instituições autorizadas/reguladas pelo BCB. O fluxo de dados de clientes exige consentimento livre, informado, prévio, inequívoco, específico quanto às finalidades, por prazo determinado e revogável a qualquer momento pelo titular, observando ainda o princípio da reciprocidade entre instituições receptoras e transmissoras. O iniciador de transação de pagamento (ITP) apenas inicia a ordem de pagamento por solicitação do cliente, sem deter a conta nem os fundos. (Conforme a Resolução Conjunta nº 7/2023, o prazo de validade do consentimento deve ser compatível com as finalidades, admitindo-se prazo indeterminado.)",
+      "option_analysis": {
+        "A": "Incorreta. O ecossistema substitui práticas inseguras como screen scraping por APIs seguras e certificadas, restritas a instituições participantes autorizadas e sujeitas à governança e fiscalização do BCB.",
+        "B": "Incorreta. A arquitetura exige APIs padronizadas, autenticação forte e reciprocidade de compartilhamento de dados entre as instituições participantes.",
+        "C": "Incorreta. A titularidade dos dados permanece com o cliente, e o consentimento é revogável a qualquer tempo, vedando-se aprisionamento temporal.",
+        "D": "Correta. Sintetiza fielmente os requisitos do consentimento do cliente, o uso de APIs padronizadas e o princípio da reciprocidade no Open Finance.",
+        "E": "Incorreta. Justamente o papel regulatório do ITP é iniciar o pagamento (ex.: Pix) a partir da conta mantida pelo cliente em outra instituição detentora, sem precisar manter a conta."
+      },
+      "references": [
+        "CMN / BCB — Resolução Conjunta nº 1, de 4 de maio de 2020 (Open Finance)",
+        "BCB — Resolução BCB nº 32/2020 e atualizações regulatórias do Open Finance (Resolução BCB nº 463/2025)"
+      ]
+    },
+    "tags": [
+      "open-finance",
+      "itp",
+      "apis-padronizadas",
+      "consentimento-bacen"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0006",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Contexto Institucional do BCB — Pix, DICT, SPI e Segurança",
+    "difficulty": "dificil",
+    "context_text": "No ecossistema do Pix, gerido pelo Banco Central do Brasil, um pagador informa uma chave aleatória ou número de celular para realizar uma transferência instantânea a partir de sua conta transacional. Durante uma análise técnica de arquitetura de dados e prevenção a fraudes, avaliaram-se os papéis do SPI, do DICT e do Mecanismo Especial de Devolução (MED).",
+    "statement": "A respeito do funcionamento institucional e da arquitetura de dados do Pix (Resolução BCB nº 1/2020 e regulamento anexo), assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O DICT mapeia chaves Pix às contas e registra notificações de infração e alertas antifraude, enquanto o SPI liquida as ordens em tempo real."
+      },
+      {
+        "key": "B",
+        "text": "A consulta de uma chave Pix no DICT expõe saldo bancário, extrato e escore de crédito do recebedor a qualquer pagador."
+      },
+      {
+        "key": "C",
+        "text": "O Mecanismo Especial de Devolução (MED) autoriza qualquer usuário pagador a estornar unilateralmente compras legítimas por arrependimento comercial diretamente no BCB."
+      },
+      {
+        "key": "D",
+        "text": "Por se tratar de uma CBDC de varejo, cada transação Pix transfere moedas digitais diretamente entre carteiras mantidas por pessoas físicas no balanço do Banco Central."
+      },
+      {
+        "key": "E",
+        "text": "A liquidação financeira entre contas de usuários ocorre por compensação multilateral diferida ao final do dia útil no DICT, dispensando contas de liquidação no SPI."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A arquitetura do Pix separa a camada de liquidação financeira (SPI — Sistema de Pagamentos Instantâneos, operando 24×7 em modalidade de liquidação bruta em tempo real entre contas PI mantidas pelas instituições no BCB) da camada de endereçamento e apoio antifraude (DICT — Diretório de Identificadores de Contas Transacionais, que armazena o vínculo entre chaves Pix e contas, além de indicadores de fraude/notificações de infração que suportam prevenção e o MED).",
+      "option_analysis": {
+        "A": "Correta. Descreve com precisão a divisão arquitetural entre o DICT (mapeamento chave–conta e base compartilhada de notificações de infração/antifraude) e o SPI (liquidação bruta em tempo real).",
+        "B": "Incorreta. O DICT não armazena saldos, extratos ou escores de crédito, preservando o sigilo bancário (LC nº 105/2001) e a minimização de dados (LGPD).",
+        "C": "Incorreta. O MED aplica-se a hipóteses regulamentadas de fundada suspeita de fraude ou falha operacional dos participantes, e não a desacordo ou arrependimento comercial.",
+        "D": "Incorreta. O Pix é um arranjo de pagamento instantâneo sobre moeda escritural/eletrônica mantida nas instituições financeiras e de pagamento, não sendo uma CBDC de varejo.",
+        "E": "Incorreta. Não há compensação multilateral diferida no fim do dia; o Pix liquida instantaneamente (24×7) operação a operação no SPI."
+      },
+      "references": [
+        "BCB — Resolução BCB nº 1, de 12 de agosto de 2020 (Regulamento do Pix e anexos)",
+        "BCB — Manual de Arquitetura / Especificações Técnicas do SPI e do DICT"
+      ]
+    },
+    "tags": [
+      "pix",
+      "dict",
+      "spi",
+      "mecanismo-especial-devolucao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0007",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Contexto Institucional do BCB — Drex (Real Digital)",
+    "difficulty": "dificil",
+    "context_text": "No âmbito da Agenda BC#, o projeto Drex (anteriormente denominado Real Digital) passou por fases piloto entre 2023 e 2025 voltadas a testar liquidação de ativos tokenizados e contratos inteligentes. Ao final de 2025, o Banco Central do Brasil reavaliou a plataforma inicial utilizada nos testes (Hyperledger Besu) e direcionou o ciclo seguinte (2026) para uma nova etapa com foco em arquitetura tecnologicamente agnóstica.",
+    "statement": "Considerando as diretrizes institucionais do Drex e sua evolução até 2026, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O projeto visa viabilizar liquidação programável e atômica (entrega contra pagamento) em modelo de duas camadas, priorizando privacidade e escalabilidade em abordagem agnóstica."
+      },
+      {
+        "key": "B",
+        "text": "O Drex foi concebido para substituir o papel das instituições financeiras intermediárias, abrindo contas correntes varejistas diretamente no Banco Central para toda a população."
+      },
+      {
+        "key": "C",
+        "text": "A finalidade central do Drex é substituir o Pix nos pagamentos instantâneos cotidianos de varejo mediante cobrança obrigatória de taxas variáveis por transação."
+      },
+      {
+        "key": "D",
+        "text": "A desativação da rede Hyperledger Besu em novembro de 2025 implicou a obrigação legal de adotar criptoativos públicos descentralizados sem controle regulatório."
+      },
+      {
+        "key": "E",
+        "text": "Os testes de privacidade do Piloto Drex concluíram que a transparência total de saldos em livro-razão público é plenamente compatível com a LC nº 105/2001 e com a LGPD."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O Drex é concebido em modelo de duas camadas (o BCB opera a infraestrutura/atacado e instituições financeiras e de pagamento fazem a intermediação junto a clientes) para viabilizar transações programáveis e liquidação atômica (entrega contra pagamento — DvP) com ativos tokenizados e garantias de crédito. O principal desafio técnico enfrentado nas fases 1 e 2 do Piloto Drex foi conciliar programabilidade/auditabilidade em blockchain com sigilo bancário (LC nº 105/2001), LGPD e escalabilidade. Por isso, em novembro de 2025, o BCB encerrou a plataforma Hyperledger Besu do piloto e avançou para a Fase 3 (2026) com abordagem tecnologicamente agnóstica.",
+      "option_analysis": {
+        "A": "Correta. Captura com precisão o propósito econômico (programabilidade e atomicidade DvP), o desenho em duas camadas e a diretriz atualizada pós-piloto (privacidade, escalabilidade e abordagem tecnologicamente agnóstica).",
+        "B": "Incorreta. O Drex preserva a intermediação financeira em duas camadas; não se trata de abertura de contas varejistas diretas da população no BCB.",
+        "C": "Incorreta. O Drex é complementar ao Pix, não seu substituto, e o Pix permanece como infraestrutura consolidada de pagamentos instantâneos de varejo.",
+        "D": "Incorreta. O BCB não migrou para criptoativos públicos sem regulação; o replanejamento busca infraestrutura controlada que atenda privacidade, segurança e escalabilidade.",
+        "E": "Incorreta. Foi exatamente a dificuldade de assegurar sigilo bancário (LC nº 105/2001) e privacidade (LGPD) em livro-razão distribuído com alto desempenho que motivou a revisão tecnológica."
+      },
+      "references": [
+        "BCB — Diretrizes e Comunicações oficiais do Drex / Piloto Drex (bcb.gov.br/estabilidadefinanceira/drex)",
+        "Brasil — Lei Complementar nº 105/2001 (Sigilo Bancário) e Lei nº 13.709/2018 (LGPD)"
+      ]
+    },
+    "tags": [
+      "drex",
+      "real-digital",
+      "cbdc",
+      "privacidade-sigilo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-dec-0008",
+    "subject": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+    "topic": "Contexto Institucional do BCB — SCR, IF.data e SupTech",
+    "difficulty": "medio",
+    "context_text": "No exercício da supervisão baseada em risco e dados (SupTech), um auditor do Banco Central precisa combinar informações individualizadas de carteiras de crédito para detecção precoce de concentração de risco, indicadores contábeis públicos comparativos entre conglomerados prudenciais e algoritmos de análise de redes para mapear exposições indiretas.",
+    "statement": "Considerando as características oficiais do SCR, do IF.data e da abordagem SupTech no âmbito do Banco Central do Brasil, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "A adoção de ferramentas SupTech pelo supervisor substitui os deveres legais de sigilo e elimina a necessidade de governança, validação e explicabilidade dos modelos."
+      },
+      {
+        "key": "B",
+        "text": "O SCR registra mensalmente operações com risco direto igual ou superior a R$ 200,00 (sob sigilo bancário), enquanto o IF.data expõe dados institucionais."
+      },
+      {
+        "key": "C",
+        "text": "Os registros do SCR ficam em sigilo absoluto inclusive perante o próprio titular, que não dispõe de canal para consultá-los."
+      },
+      {
+        "key": "D",
+        "text": "O IF.data divulga operações de crédito individualizadas identificadas pelo CPF de cada devedor para que o mercado avalie inadimplência de clientes sem autorização."
+      },
+      {
+        "key": "E",
+        "text": "O SCR tem caráter estritamente restritivo de negativação de crédito e permite que qualquer banco consulte livremente os dados do cliente sem autorização específica."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O Sistema de Informações de Créditos (SCR) é gerido pelo BCB e alimentado mensalmente pelas instituições financeiras com operações individualizadas de clientes cujo risco direto total seja igual ou superior a R$ 200,00; protegido pelo sigilo bancário (LC nº 105/2001), permite consulta por outras IFs apenas com autorização específica do cliente (Res. CMN nº 5.037/2022) e acesso gratuito pelo próprio titular via Registrato. Já o IF.data disponibiliza publicamente informações selecionadas (contábeis, de capital, crédito e desempenho) em nível institucional/conglomerado. Iniciativas de SupTech alavancam ciência de dados, grafos e IA sobre essas bases para supervisão proativa e baseada em risco.",
+      "option_analysis": {
+        "A": "Incorreta. Soluções de SupTech continuam integralmente submetidas ao sigilo legal, à governança de dados, à explicabilidade e à validação de modelos.",
+        "B": "Correta. Diferencia corretamente a granularidade, o piso de envio (R$ 200,00) e o regime de sigilo do SCR frente ao caráter público e institucional do IF.data.",
+        "C": "Incorreta. O próprio titular pode consultar gratuitamente seu relatório do SCR (histórico e operações) por meio do sistema Registrato (com conta Gov.br prata ou ouro).",
+        "D": "Incorreta. O IF.data apresenta dados públicos agregados/institucionais das entidades supervisionadas, nunca registros individualizados identificados por CPF.",
+        "E": "Incorreta. O SCR não é lista restritiva de negativação (registra inclusive operações a vencer/em dia) e exige autorização específica do cliente para consulta consolidada por outras instituições."
+      },
+      "references": [
+        "BCB — Sistema de Informações de Créditos (SCR) e Resolução CMN nº 5.037/2022",
+        "BCB — Portal IF.data e Iniciativas de SupTech na Supervisão do SFN"
+      ]
+    },
+    "tags": [
+      "scr",
+      "if-data",
+      "suptech",
+      "supervisao-baseada-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  }
+]

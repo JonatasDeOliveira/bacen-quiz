@@ -226,5 +226,225 @@
       "failover",
       "recuperacao-desastres"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-arq-0001",
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Controles preventivos, detectivos, corretivos e compensatórios",
+    "difficulty": "facil",
+    "context_text": "Em um trabalho de avaliação de controles técnicos em uma sala-cofre de data center e na rede corporativa de uma instituição financeira, o auditor catalogou quatro medidas distintas:\nI. Controle de acesso biométrico na porta que impede fisicamente a entrada de pessoas não autorizadas.\nII. Sistema SIEM que gera alerta ao correlacionar cinco tentativas consecutivas de login malsucedidas seguidas de sucesso em endereço IP anômalo.\nIII. Procedimento automatizado de restauração de servidor a partir de imagem limpa após detecção de malware.\nIV. Exigência de revisão diária reforçada de logs e aprovação dupla manual para um sistema legado que não suporta nativamente autenticação multifator (MFA).",
+    "statement": "A classificação correta dos controles I, II, III e IV é, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Corretivo, Preventivo, Compensatório e Detectivo."
+      },
+      {
+        "key": "B",
+        "text": "Preventivo, Corretivo, Detectivo e Dissuasivo."
+      },
+      {
+        "key": "C",
+        "text": "Preventivo, Detectivo, Corretivo e Compensatório."
+      },
+      {
+        "key": "D",
+        "text": "Compensatório, Detectivo, Preventivo e Corretivo."
+      },
+      {
+        "key": "E",
+        "text": "Detectivo, Preventivo, Compensatório e Corretivo."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Os controles de segurança classificam-se conforme o momento e a finalidade de atuação: Preventivo (impede a ocorrência do evento indesejado antes que aconteça — I); Detectivo (identifica e alerta eventos anômalos ou violações em andamento/ocorridas — II); Corretivo (restaura o estado normal ou mitiga os danos após a detecção — III); e Compensatório (fornece proteção alternativa equivalente quando o controle primário recomendado não pode ser implementado, como num legado sem MFA — IV).",
+      "option_analysis": {
+        "A": "Incorreto. Classifica equivocadamente todos os quatro controles.",
+        "B": "Incorreto. O alerta do SIEM é detectivo (não corretivo) e a restauração é corretiva (não detectiva).",
+        "C": "Correto. Mapeamento exato: I → Preventivo; II → Detectivo; III → Corretivo; IV → Compensatório.",
+        "D": "Incorreto. A biometria é o controle primário preventivo, não compensatório; e os demais itens estão deslocados.",
+        "E": "Incorreto. A biometria que bloqueia entrada é preventiva (não detectiva), e a restauração de imagem limpa é corretiva (não compensatória)."
+      },
+      "references": [
+        "NIST SP 800-53 Rev. 5 — Security and Privacy Controls for Information Systems and Organizations",
+        "ABNT NBR ISO/IEC 27002:2022 — Controles de segurança da informação"
+      ]
+    },
+    "tags": [
+      "arquitetura-de-controles",
+      "controle-compensatorio",
+      "controle-corretivo",
+      "controle-detectivo",
+      "controle-preventivo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-arq-0002",
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Continuidade de negócios, recuperação de desastres (BCP/DRP), RTO, RPO e backups imutáveis",
+    "difficulty": "medio",
+    "context_text": "No Plano de Recuperação de Desastres (DRP) de um sistema crítico de compensação financeira, a Análise de Impacto no Negócio (BIA) definiu os seguintes requisitos máximos toleráveis: a perda máxima de dados transacionais aceita pela instituição não pode ultrapassar **15 minutos**, e o sistema deve voltar a operar no ambiente de contingência em no máximo **2 horas** após um incidente severo. Além disso, a arquitetura precisa resistir a ataques de ransomware em que o invasor compromete contas administrativas do domínio corporativo.",
+    "statement": "A interpretação correta das métricas definidas pelo BIA e o controle de backup essencial para resistir ao comprometimento de credenciais administrativas são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTO de 15 minutos e MTD (Maximum Tolerable Downtime) de 2 horas; permitir que o administrador do domínio apague manualmente backups bloqueados quando necessário."
+      },
+      {
+        "key": "B",
+        "text": "RPO (Recovery Point Objective) de 15 minutos e RTO (Recovery Time Objective) de 2 horas; adotar estratégia 3-2-1-1-0 com backups imutáveis (WORM / object lock em modo compliance) e cópia segregada offline/air-gapped."
+      },
+      {
+        "key": "C",
+        "text": "MTBF de 15 minutos e RPO de 2 horas; armazenar as cópias de segurança sem testes periódicos de restauração para reduzir o desgaste dos discos de backup."
+      },
+      {
+        "key": "D",
+        "text": "RTO de 15 minutos e RPO de 2 horas; manter todos os backups montados em compartilhamento SMB acessível pelas mesmas credenciais do Active Directory de produção."
+      },
+      {
+        "key": "E",
+        "text": "RPO de 2 horas e MTTR de 15 minutos; utilizar apenas snapshots síncronos locais no mesmo storage primário sem retenção bloqueada, pois a replicação síncrona impede a propagação de ransomware."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O RPO (Recovery Point Objective) mede a perda máxima tolerável de dados no tempo (definindo a frequência de backup/replicação — aqui, 15 min). O RTO (Recovery Time Objective) mede o tempo máximo tolerável para restaurar o serviço após a interrupção (aqui, 2 horas). Contra ransomware com comprometimento de credenciais privilegiadas, adotam-se backups imutáveis (WORM / object lock em modo compliance, impedindo exclusão ou alteração mesmo por administradores durante o período de retenção), cópia air-gapped/segregada e testes regulares de restauração (regra 3-2-1-1-0: 3 cópias, 2 mídias diferentes, 1 offsite, 1 offline/imutável e 0 erros nos testes de restauração).",
+      "option_analysis": {
+        "A": "Incorreto. Troca os valores e invalida a imutabilidade: se o administrador de domínio puder apagar manualmente o backup durante a retenção, o controle não protege contra ransomware com escalação de privilégio.",
+        "B": "Correto. Associa corretamente RPO = 15 min (dados), RTO = 2 h (tempo de retorno) e a arquitetura resiliente contra ransomware (imutabilidade WORM + isolamento + verificação de restauração).",
+        "C": "Incorreto. MTBF refere-se ao tempo médio entre falhas de hardware/sistema, não perda de dados; e backup não testado não comprova recuperação (contraria o '0 erros' da regra 3-2-1-1-0).",
+        "D": "Incorreto. Inverte os conceitos de RTO e RPO; além disso, backups acessíveis via SMB com credenciais do AD de produção são os primeiros alvos criptografados ou apagados pelo ransomware.",
+        "E": "Incorreto. Além de trocar os valores, a replicação síncrona sem imutabilidade propaga instantaneamente a criptografia do ransomware para o destino."
+      },
+      "references": [
+        "ABNT NBR ISO 22301:2020 — Segurança e resiliência — Sistemas de gestão de continuidade de negócios",
+        "NIST SP 800-34 Rev. 1 — Contingency Planning Guide for Federal Information Systems",
+        "CISA — StopRansomware Guide (Immutable & Offline Backups)"
+      ]
+    },
+    "tags": [
+      "backup-imutavel",
+      "bcp-drp",
+      "regra-3-2-1-1-0",
+      "rpo",
+      "rto"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-arq-0003",
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "CIS Controls, NIST Cybersecurity Framework (CSF 2.0) e auditoria de controles técnicos",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de auditoria de TI está utilizando o NIST Cybersecurity Framework (CSF) 2.0, publicado em 2024, para avaliar a maturidade cibernética de uma instituição financeira regulada. Diferentemente da versão 1.1, o relatório de auditoria destacou explicitamente uma sexta função transversal responsável por estabelecer, comunicar e monitorar a estratégia, as expectativas e a política de gestão de riscos de segurança cibernética — incluindo a gestão de riscos da cadeia de suprimentos de cibersegurança (C-SCRM).",
+    "statement": "A nova função introduzida pelo NIST CSF 2.0 e o conjunto completo das seis funções do framework são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Supply Chain (Cadeia de Suprimentos); substitui integralmente a função Identify (Identificar), preservando o total de cinco funções estruturantes no NIST CSF 2.0."
+      },
+      {
+        "key": "B",
+        "text": "Govern (Governar); integra-se às cinco funções Identify (Identificar), Protect (Proteger), Detect (Detectar), Respond (Responder) e Audit (Auditar)."
+      },
+      {
+        "key": "C",
+        "text": "Compliance (Conformidade); complementa de modo transversal as funções Identify (Identificar), Protect (Proteger), Detect (Detectar), Respond (Responder) e Recover (Recuperar)."
+      },
+      {
+        "key": "D",
+        "text": "Govern (Governar); integra-se transversalmente às cinco funções existentes: Identify (Identificar), Protect (Proteger), Detect (Detectar), Respond (Responder) e Recover (Recuperar)."
+      },
+      {
+        "key": "E",
+        "text": "Assure (Assegurar); substitui a função Protect (Proteger) e restringe a aplicação do framework a operadores de infraestrutura crítica vinculados ao governo federal norte-americano."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O NIST CSF 2.0 (fevereiro de 2024) ampliou seu escopo para qualquer organização (não apenas infraestruturas críticas) e adicionou a sexta função transversal **Govern (GV)**, que orienta e supervisiona as outras cinco funções clássicas: **Identify (ID)**, **Protect (PR)**, **Detect (DE)**, **Respond (RS)** e **Recover (RC)**. Entre suas categorias estão contexto organizacional, estratégia de gestão de riscos, papéis/responsabilidades, política, supervisão e gestão de riscos da cadeia de suprimentos cibernética (C-SCRM).",
+      "option_analysis": {
+        "A": "Incorreto. Gestão de riscos da cadeia de suprimentos (GV.SC) é uma categoria dentro de Govern, e Identify permanece como uma das seis funções do framework.",
+        "B": "Incorreto. A função nova é de fato Govern, mas não existe a função 'Audit' no lugar de Recover no conjunto oficial de seis funções do NIST CSF 2.0.",
+        "C": "Incorreto. O nome oficial da sexta função é Govern (GV), não Compliance.",
+        "D": "Correto. Identifica exatamente a função transversal Govern (GV) e as cinco demais funções oficiais do NIST CSF 2.0.",
+        "E": "Incorreto. Não há função 'Assure' nem substituição de Protect; além disso, uma das grandes mudanças do CSF 2.0 foi justamente expandir o alcance para todo tipo de organização em escala global."
+      },
+      "references": [
+        "NIST — The NIST Cybersecurity Framework (CSF) 2.0 (February 2024)"
+      ]
+    },
+    "tags": [
+      "governanca-cibernetica",
+      "nist-csf-2-0",
+      "supply-chain-risk"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

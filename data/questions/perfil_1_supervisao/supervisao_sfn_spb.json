@@ -57,5 +57,376 @@
       "risco-operacional",
       "rwaopad"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p1-sfn-0001",
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Regulação prudencial (Basileia III): Índice de Basileia, ACP, LCR e NSFR",
+    "difficulty": "dificil",
+    "context_text": "Considere um banco enquadrado no Segmento 1 (S1) cujo montante total de Ativos Ponderados pelo Risco (RWA) é de R$ 50.000 milhões. Ao final do trimestre, o banco apresentou a seguinte composição de Patrimônio de Referência (PR): Capital Principal de R$ 3.400 milhões; Capital Complementar (Nível I adicional) de R$ 600 milhões; e Nível II de R$ 1.200 milhões. Suponha que, para essa data-base, o Adicional de Capital Principal (ACP) exigível totalize 3,5% do RWA (2,5% de Conservação + 0% Contracíclico + 1,0% Sistêmico). Quanto à liquidez, o Índice de Liquidez de Curto Prazo (LCR) está em 112% e o Índice de Liquidez de Longo Prazo (NSFR) em 105%.",
+    "statement": "Com base na Resolução CMN nº 4.958/2021 e nos requisitos de liquidez de Basileia III vigentes no Brasil, assinale a análise correta da situação prudencial desse banco.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O banco cumpre Pilar 1 e liquidez, mas tem insuficiência de ACP com maior déficit de R$ 750 milhões no Nível I, sujeitando-se a restrições à distribuição de resultados."
+      },
+      {
+        "key": "B",
+        "text": "O banco descumpre os pisos de Pilar 1 para Capital Principal (4,5%), Nível I (6,0%) e PR (8,0%), sujeitando-se à decretação automática de intervenção extrajudicial pelo BCB."
+      },
+      {
+        "key": "C",
+        "text": "O banco cumpre os requerimentos mínimos e o ACP integral, pois o Índice de Basileia de 10,4% supera a soma do mínimo de 8,0% com o adicional de conservação de 2,5%."
+      },
+      {
+        "key": "D",
+        "text": "O banco viola o indicador estrutural de liquidez (NSFR), cujo mínimo regulatório para bancos S1 é de 110%, embora cumpra o LCR mínimo de 100% em estresse de 30 dias."
+      },
+      {
+        "key": "E",
+        "text": "O banco apresenta déficit máximo de R$ 550 milhões no PR, bastando emitir novos instrumentos de dívida subordinada elegíveis ao Nível II para recompor integralmente o ACP."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Os índices apurados sobre RWA de R$ 50.000 milhões são: Capital Principal (ICP) = 3.400 / 50.000 = **6,8%**; Nível I (IN1) = (3.400 + 600) / 50.000 = **8,0%**; PR (Índice de Basileia) = (4.000 + 1.200) / 50.000 = **10,4%**. Todos atendem aos pisos mínimos de Pilar 1 (4,5%, 6,0% e 8,0%, respectivamente), bem como LCR (112% >= 100%, horizonte de 30 dias) e NSFR (105% >= 100%, horizonte de 1 ano). Contudo, somando-se o ACP de 3,5% (que deve ser cumprido exclusivamente com Capital Principal), os patamares exigíveis passam a ser **8,0%** (CP), **9,5%** (Nível I) e **11,5%** (PR). Assim, há déficit de 1,2 p.p. (R$ 600 mi) no CP, **1,5 p.p. (R$ 750 mi) no Nível I** e 1,1 p.p. (R$ 550 mi) no PR. Pela Resolução CMN nº 4.958/2021, a insuficiência de ACP acarreta restrições progressivas à distribuição de lucros, dividendos, JCP e remuneração variável — não intervenção automática.",
+      "option_analysis": {
+        "A": "Correta. Todos os percentuais, valores monetários do déficit (R$ 750 milhões no Nível I = 1,5% × R$ 50.000 mi) e a consequência regulatória (restrição à distribuição de resultados) estão exatos. Um aporte de R$ 750 milhões em Capital Principal recompõe simultaneamente CP (8,3%), Nível I (9,5%) e PR (11,9%).",
+        "B": "Incorreta. Os índices apurados (6,8%, 8,0% e 10,4%) superam folgadamente os mínimos de Pilar 1 (4,5%, 6,0% e 8,0%). A insuficiência ocorre apenas no colchão de ACP.",
+        "C": "Incorreta. Mesmo considerando apenas 2,5% de conservação, 8,0% + 2,5% = 10,5%, que já é superior a 10,4%; além disso, o enunciado inclui 1,0% de adicional sistêmico, elevando o total para 11,5%.",
+        "D": "Incorreta. Tanto o LCR (liquidez de curto prazo em estresse de 30 dias) quanto o NSFR (financiamento estável de longo prazo em horizonte de 1 ano) possuem requerimento mínimo de **100%**, e não 110%.",
+        "E": "Incorreta. Além de o déficit máximo não ser R$ 550 milhões (é R$ 750 milhões no Nível I), o ACP deve ser composto exclusivamente por **Capital Principal**, não podendo ser suprido por instrumentos de Nível II."
+      },
+      "references": [
+        "Resolução CMN nº 4.958/2021 (requerimentos mínimos de PR, Nível I, Capital Principal e ACP).",
+        "Resolução CMN nº 4.401/2015 (LCR) e Resolução CMN nº 4.616/2017 (NSFR)."
+      ]
+    },
+    "tags": [
+      "basileia-iii",
+      "indice-de-basileia",
+      "acp",
+      "lcr",
+      "nsfr"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-sfn-0002",
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Gerenciamento integrado de riscos e sistemas de controles internos (Res. CMN nº 4.557 e 4.968)",
+    "difficulty": "medio",
+    "context_text": "Durante uma inspeção prudencial de rotina em um conglomerado bancário classificado no Segmento 2 (S2), supervisores do Banco Central do Brasil avaliaram a governança da estrutura de gerenciamento integrado de riscos e do sistema de controles internos da instituição.",
+    "statement": "Considerando o disposto nas Resoluções CMN nº 4.557/2017 (gerenciamento de riscos e de capital) e nº 4.968/2021 (sistemas de controles internos), assinale a situação que configura **conformidade** com a regulamentação vigente.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A Declaração de Apetite por Riscos (RAS) é elaborada, aprovada e revisada anualmente pela diretoria comercial, sem necessidade de deliberação do conselho de administração."
+      },
+      {
+        "key": "B",
+        "text": "O diretor responsável pelo gerenciamento de riscos (CRO) acumula a direção executiva da tesouraria e do crédito corporativo, respondendo diretamente ao presidente comercial."
+      },
+      {
+        "key": "C",
+        "text": "A estrutura é proporcional ao modelo de negócios e segrega áreas de negócio (1ª linha), gestão de riscos (2ª linha) e auditoria interna independente (3ª linha)."
+      },
+      {
+        "key": "D",
+        "text": "A unidade de gerenciamento de riscos subordina-se hierarquicamente à auditoria interna, formando com ela uma única linha de defesa compartilhada na governança bancária."
+      },
+      {
+        "key": "E",
+        "text": "O sistema de controles internos dispensa testes periódicos em processos maduros, concentrando as avaliações exclusivamente após a materialização de perdas operacionais relevantes."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Resolução CMN nº 4.557/2017 consagra o princípio da **proporcionalidade** (alinhado à segmentação S1–S5 da Res. CMN nº 4.553/2017) e exige segregação independente entre as unidades de negócios (1ª linha), o gerenciamento de riscos e compliance (2ª linha, liderado pelo CRO sem atribuições negociais) e a auditoria interna independente (3ª linha), sendo a RAS (Risk Appetite Statement) aprovada pelo Conselho de Administração. Já a Resolução CMN nº 4.968/2021 exige sistema de controles internos com segregação de funções, testes periódicos de segurança e avaliações regulares pela auditoria interna.",
+      "option_analysis": {
+        "A": "Incorreta. A RAS deve ser aprovada e revisada (ao menos anualmente) pelo **Conselho de Administração** (ou, na sua ausência, pela diretoria da instituição), jamais pela diretoria comercial isoladamente.",
+        "B": "Incorreta. Há conflito de interesses vedado pela Res. CMN nº 4.557/2017: o CRO (diretor responsável pelo gerenciamento de riscos) não pode acumular funções de tomada/originação de riscos ou negociais.",
+        "C": "Correta. Reflete fielmente os princípios de proporcionalidade, segregação de funções e independência entre as três linhas de defesa exigidos pelas Resoluções CMN nº 4.557/2017 e nº 4.968/2021.",
+        "D": "Incorreta. No modelo de três linhas, a gestão de riscos integra a segunda linha de defesa e deve ser independente da auditoria interna (terceira linha), que precisa avaliar de forma autônoma a efetividade da própria gestão de riscos.",
+        "E": "Incorreta. A Res. CMN nº 4.968/2021 impõe avaliações e testes periódicos e contínuos dos controles internos, independentemente da ocorrência prévia de perdas operacionais."
+      },
+      "references": [
+        "Resolução CMN nº 4.557/2017 (estrutura de gerenciamento de riscos, de gerenciamento de capital e política de divulgação).",
+        "Resolução CMN nº 4.968/2021 (sistemas de controles internos, alterada pela Resolução CMN nº 5.178/2024)."
+      ]
+    },
+    "tags": [
+      "resolucao-cmn-4557",
+      "resolucao-cmn-4968",
+      "gerenciamento-de-riscos",
+      "controles-internos",
+      "tres-linhas"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-sfn-0003",
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Lei nº 9.613/1998 e Circular BCB nº 3.978/2020)",
+    "difficulty": "medio",
+    "context_text": "Durante auditoria de supervisão de conduta em uma instituição de pagamento autorizada a funcionar pelo BCB, o inspetor examinou o dossiê de monitoramento transacional (ciclo MSAC: monitoramento, seleção, análise e comunicação) referente a movimentações atípicas em espécie e transferências fracionadas incompatíveis com a capacidade financeira declarada de um cliente.",
+    "statement": "Nos termos da Lei nº 9.613/1998 e da Circular BCB nº 3.978/2020, assinale a afirmativa correta sobre os procedimentos e prazos de PLD/FT.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A formalização de dossiê é obrigatória apenas quando há comunicação efetiva ao Coaf, dispensando-se registro documental para os alertas analisados e descartados."
+      },
+      {
+        "key": "B",
+        "text": "Os registros de operações e os dossiês de análise devem ser guardados pelo prazo máximo de 5 anos, findo o qual devem ser obrigatoriamente eliminados pela instituição."
+      },
+      {
+        "key": "C",
+        "text": "Realizada a comunicação ao Coaf, a instituição deve notificar formalmente o cliente em até 5 dias úteis, garantindo o exercício do contraditório administrativo prévio."
+      },
+      {
+        "key": "D",
+        "text": "Admite-se terceirizar integralmente o procedimento de análise de operações suspeitas para escritórios especializados no exterior mediante cláusula de confidencialidade."
+      },
+      {
+        "key": "E",
+        "text": "São até 45 dias para seleção, 45 dias para análise e comunicação ao Coaf até o dia útil seguinte à decisão, vedada a terceirização do procedimento de análise."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A Circular BCB nº 3.978/2020 estrutura o monitoramento transacional em prazos objetivos: (i) até **45 dias** a partir da ocorrência da operação/situação para monitoramento e seleção (art. 39); (ii) até **45 dias** a partir da seleção para conclusão da análise (art. 43, § 1º); e (iii) comunicação ao **Coaf até o dia útil seguinte** ao da decisão (art. 48, § 2º). Toda análise deve ser formalizada em dossiê **independentemente** de haver comunicação ao Coaf, sendo **vedada a contratação de terceiros para realizar a análise** (admite-se apenas para serviços auxiliares). Ademais, é proibido dar ciência ao cliente da comunicação (Lei nº 9.613/1998, art. 11, II) e o prazo de guarda documental na Circular nº 3.978/2020 é de **10 anos**.",
+      "option_analysis": {
+        "A": "Incorreta. A Circular BCB nº 3.978/2020 exige a formalização da análise em dossiê **independentemente** de a operação ser ou não comunicada ao Coaf (para fins de trilha de auditoria e fiscalização pelo BCB).",
+        "B": "Incorreta. Na Circular BCB nº 3.978/2020, o prazo mínimo de manutenção das informações, registros e dossiês é de **10 anos** (e não máximo de 5 anos).",
+        "C": "Incorreta. Tanto a Lei nº 9.613/1998 (art. 11, II) quanto a Circular BCB nº 3.978/2020 determinam que a comunicação ao Coaf seja realizada **abstendo-se de dar ciência de tal ato a qualquer pessoa**, inclusive ao cliente investigado (vedação de *tipping-off*).",
+        "D": "Incorreta. É expressamente vedada a contratação de terceiros para realizar o procedimento de análise das operações/situações suspeitas, admitindo-se apenas terceirização de serviços auxiliares.",
+        "E": "Correta. Reproduz com exatidão os prazos de 45 dias (seleção), 45 dias (análise), dia útil seguinte (comunicação ao Coaf) e a vedação à terceirização do núcleo decisório da análise."
+      },
+      "references": [
+        "Circular BCB nº 3.978/2020, arts. 39, 43, 48 e Capítulo X (guarda de documentos por 10 anos).",
+        "Lei nº 9.613/1998, art. 11 (comunicações ao Coaf sem ciência ao cliente e exclusão de responsabilidade administrativa/civil por comunicações de boa-fé)."
+      ]
+    },
+    "tags": [
+      "pld-ft",
+      "circular-bcb-3978",
+      "coaf",
+      "lei-9613",
+      "monitoramento-transacional"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-sfn-0004",
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Sistema de Pagamentos Brasileiro (SPB), STR, SPI, Pix e arranjos de pagamento",
+    "difficulty": "medio",
+    "context_text": "A arquitetura moderna do Sistema de Pagamentos Brasileiro (SPB) combina infraestruturas críticas operadas pelo Banco Central do Brasil — como o Sistema de Transferência de Reservas (STR) e o Sistema de Pagamentos Instantâneos (SPI) — com o ecossistema de arranjos e instituições de pagamento regulado pela Lei nº 12.865/2013.",
+    "statement": "A respeito do funcionamento técnico e jurídico do STR, do SPI, do Pix e das infraestruturas do SPB, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ambos operam em LBTR com definitividade em moeda de banco central; o SPI funciona continuamente (24x7) por meio de Contas Pagamento Instantâneo (Contas PI) no BCB."
+      },
+      {
+        "key": "B",
+        "text": "O Pix constitui uma instituição de pagamento pública federal, enquanto o SPI representa o arranjo de pagamento responsável pelas regras de uso e pelo diretório de chaves."
+      },
+      {
+        "key": "C",
+        "text": "A liquidação das operações no SPI depende de compensação prévia em câmaras privadas de cartões, permanecendo indisponível nos finais de semana e feriados nacionais."
+      },
+      {
+        "key": "D",
+        "text": "Em transferências cursadas no STR entre participantes diretos, o banco remetente pode revogar unilateralmente a ordem em até 24 horas após o crédito ao destinatário."
+      },
+      {
+        "key": "E",
+        "text": "O STR adota liquidação diferida líquida (LDL) no encerramento do dia, permitindo aos bancos manter saldo devedor ilimitado em reservas bancárias durante o período intradia."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No SPB, o **STR** (desde 2002) e o **SPI** (desde 2020) são sistemas operados pelo BCB que utilizam o modelo de **liquidação bruta em tempo real (LBTR)** em moeda de banco central, conferindo irrevogabilidade e incondicionalidade (*settlement finality*) à liquidação. A principal diferença operacional está na disponibilidade e nas contas: o STR liquida transações de grande valor em Contas Reservas Bancárias / Contas de Liquidação no horário de funcionamento do sistema; o SPI liquida pagamentos instantâneos do **arranjo Pix** em regime contínuo **24x7x365** mediante **Contas PI** (pré-financiadas, vedando saldo negativo).",
+      "option_analysis": {
+        "A": "Correta. Descreve com precisão técnica a operação LBTR, a definitividade em moeda de banco central e o funcionamento 24x7 do SPI por meio das Contas PI.",
+        "B": "Incorreta. Os conceitos estão invertidos: o **Pix** é o **arranjo de pagamento** instantâneo instituído pelo BCB (regras, procedimentos e ecossistema), enquanto o **SPI** é a **infraestrutura centralizada de liquidação** (o DICT é o diretório de identificadores).",
+        "C": "Incorreta. O SPI liquida diretamente em moeda de banco central sem passar por câmaras de cartões e funciona continuamente, inclusive em finais de semana e feriados.",
+        "D": "Incorreta. Uma das características fundamentais do STR e da Lei nº 10.214/2001 é a **definitividade** (*finality*): uma vez liquidada, a transferência é irrevogável e incondicional.",
+        "E": "Incorreta. O STR opera em LBTR (e não LDL) e **não admite saldo negativo** em conta de reservas bancárias (risco de crédito intradia controlado por operações compromissadas/redesconto intradia colateralizados)."
+      },
+      "references": [
+        "Lei nº 10.214/2001 (SPB e câmaras de compensação e liquidação).",
+        "Lei nº 12.865/2013 (arranjos e instituições de pagamento).",
+        "Resolução BCB nº 1/2020 (Regulamento do Pix) e Resolução BCB nº 195/2022 (Regulamento do SPI)."
+      ]
+    },
+    "tags": [
+      "spb",
+      "str",
+      "spi",
+      "pix",
+      "lbtr"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-sfn-0005",
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Regimes especiais de resolução bancária (Intervenção, Liquidação Extrajudicial e RAET)",
+    "difficulty": "dificil",
+    "context_text": "Diante de grave deterioração patrimonial e risco de incapacidade de pagamento em instituições supervisionadas, o Banco Central do Brasil dispõe de três regimes especiais de resolução previstos na Lei nº 6.024/1974 e no Decreto-Lei nº 2.321/1987: Intervenção, Liquidação Extrajudicial e Regime de Administração Especial Temporária (RAET).",
+    "statement": "Em relação às características, à duração e aos efeitos jurídicos desses regimes de resolução, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A indisponibilidade de bens do art. 36 da Lei nº 6.024/1974 atinge apenas acionistas minoritários sem poder de gestão, preservando o patrimônio dos diretores estatutários."
+      },
+      {
+        "key": "B",
+        "text": "Os regimes especiais da Lei nº 6.024/1974 restringem-se aos bancos comerciais privados, excluindo expressamente cooperativas de crédito e instituições de pagamento do SPB."
+      },
+      {
+        "key": "C",
+        "text": "O RAET produz automaticamente a suspensão da exigibilidade das obrigações vencidas, o bloqueio dos depósitos à vista e o vencimento antecipado das dívidas da instituição."
+      },
+      {
+        "key": "D",
+        "text": "Na liquidação extrajudicial, mantêm-se integralmente as atividades normais sob gestão de conselho diretor nomeado pelo BCB para preservar a continuidade até solução de mercado."
+      },
+      {
+        "key": "E",
+        "text": "A intervenção suspende atividades por até 6 meses (prorrogável uma vez por igual período) com indisponibilidade de bens; o RAET mantém as atividades sob conselho diretor."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O ordenamento brasileiro distingue claramente os três regimes de resolução: (1) **Intervenção** (Lei nº 6.024/1974): medida cautelar/recuperacional que suspende temporariamente as atividades normais e a exigibilidade das obrigações vencidas, sob gestão de interventor, com prazo de **até 6 meses prorrogável uma única vez por até mais 6 meses** (máximo de 12 meses); (2) **Liquidação Extrajudicial** (Lei nº 6.024/1974): regime de insolvência que interrompe definitivamente o funcionamento e retira a instituição do SFN, conduzido por liquidante; (3) **RAET** (DL nº 2.321/1987): não afeta o curso normal dos negócios (preserva funções críticas e evita contágio sistêmico), sob gestão de conselho diretor nomeado pelo BCB. Em todos eles há perda do poder de gestão pelos controladores e incidência da indisponibilidade de bens de administradores (art. 36 da Lei nº 6.024/1974, aplicável subsidiariamente ao RAET).",
+      "option_analysis": {
+        "A": "Incorreta. O art. 36 da Lei nº 6.024/1974 torna indisponíveis todos os bens dos **administradores** (e estende-se, em hipóteses legais da Lei nº 9.447/1997, aos controladores), não atingindo acionistas minoritários sem gestão.",
+        "B": "Incorreta. A Lei nº 6.024/1974 abrange instituições financeiras privadas, públicas não federais e cooperativas de crédito (art. 1º), e a Lei nº 12.865/2013 (art. 13) estende os regimes especiais às instituições de pagamento integrantes do SPB.",
+        "C": "Incorreta. O RAET foi concebido justamente para **não interromper** as atividades normais nem suspender depósitos/obrigações, preservando a estabilidade financeira.",
+        "D": "Incorreta. A descrição apresentada refere-se ao **RAET**, e não à liquidação extrajudicial (que visa interromper o funcionamento e retirar a instituição insolvente do SFN).",
+        "E": "Correta. Sintetiza corretamente o prazo legal da intervenção (6 + 6 meses = máx. 12 meses), a suspensão de atividades, a indisponibilidade de bens dos administradores (art. 36) e a continuidade operacional no RAET sob conselho diretor."
+      },
+      "references": [
+        "Lei nº 6.024/1974, arts. 1º, 4º, 6º, 15 e 36 (intervenção e liquidação extrajudicial).",
+        "Decreto-Lei nº 2.321/1987 (RAET) e Lei nº 12.865/2013, art. 13 (aplicação a instituições de pagamento)."
+      ]
+    },
+    "tags": [
+      "regimes-de-resolucao",
+      "intervencao",
+      "liquidacao-extrajudicial",
+      "raet",
+      "lei-6024"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

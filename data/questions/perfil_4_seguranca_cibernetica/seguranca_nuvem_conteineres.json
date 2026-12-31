@@ -633,5 +633,229 @@
       "nist",
       "paas"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-cld-0001",
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Modelo de responsabilidade compartilhada em nuvem (IaaS, PaaS, SaaS)",
+    "difficulty": "facil",
+    "context_text": "Uma instituição supervisionada pelo Banco Central contratou três serviços em nuvem pública: um conjunto de máquinas virtuais (IaaS) para sistemas legados, um banco de dados relacional gerenciado (PaaS) e uma suíte corporativa de e-mail e colaboração (SaaS). Durante uma auditoria de conformidade, a equipe interna alegou que, por se tratar de nuvem pública, toda a gestão de segurança — incluindo classificação de dados, permissões de usuários e configuração de sistema operacional — seria responsabilidade exclusiva do provedor.",
+    "statement": "De acordo com o modelo de responsabilidade compartilhada (Shared Responsibility Model) em computação em nuvem, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "No modelo SaaS, o provedor assume integralmente a responsabilidade pela governança dos dados, pelas contas de usuários e pela configuração de permissões de acesso da organização cliente."
+      },
+      {
+        "key": "B",
+        "text": "A classificação e proteção dos dados do cliente, a gestão de identidades/acessos (IAM) dos usuários finais e a responsabilização perante o regulador permanecem sempre sob responsabilidade do cliente em IaaS, PaaS e SaaS."
+      },
+      {
+        "key": "C",
+        "text": "No modelo IaaS, o provedor é responsável pela aplicação de patches no sistema operacional convidado (guest OS) e pelas regras do firewall lógico dentro das máquinas virtuais."
+      },
+      {
+        "key": "D",
+        "text": "A migração de IaaS para PaaS amplia a obrigação do cliente sobre a camada de sistema operacional subjacente e a manutenção da rede física do provedor."
+      },
+      {
+        "key": "E",
+        "text": "A segurança física dos data centers e a proteção do hypervisor são transferidas ao cliente sempre que o serviço é contratado sob o modelo PaaS ou IaaS."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "No modelo de responsabilidade compartilhada em nuvem, o provedor responde pela 'segurança DA nuvem' (instalações físicas, hardware, rede subjacente e hypervisor). O cliente responde sempre pela 'segurança NA nuvem', cuja superfície diminui de IaaS para PaaS e SaaS. Contudo, independentemente do modelo (IaaS, PaaS ou SaaS), a classificação dos dados, a gestão de acessos/identidades dos usuários e o accountability regulatório (inclusive perante o BCB/ANPD) nunca são transferidos ao provedor.",
+      "option_analysis": {
+        "A": "Incorreto. Mesmo em SaaS, o cliente permanece responsável por gerir contas/identidades dos seus usuários, MFA, permissões de compartilhamento e classificação/governança dos seus dados.",
+        "B": "Correto. Em qualquer modelo de serviço, o cliente retém a responsabilidade pelos seus dados, pelas identidades/acessos de seus usuários e pela prestação de contas (accountability) regulatória.",
+        "C": "Incorreto. Em IaaS, a manutenção do guest OS (patches, hardening) e as configurações de firewall lógico/regras de rede da VM cabem ao cliente.",
+        "D": "Incorreto. Ocorre exatamente o inverso: ao migrar de IaaS para PaaS, a responsabilidade sobre o sistema operacional subjacente e o runtime é assumida pelo provedor, reduzindo o escopo operacional do cliente.",
+        "E": "Incorreto. A segurança física dos data centers e a integridade do hypervisor são responsabilidades permanentes do provedor de nuvem em todos os modelos de nuvem pública."
+      },
+      "references": [
+        "NIST SP 500-292 — Cloud Computing Reference Architecture",
+        "CSA — Security Guidance for Critical Areas of Focus in Cloud Computing",
+        "Resolução CMN nº 4.893/2021 — Contratação de serviços de computação em nuvem"
+      ]
+    },
+    "tags": [
+      "computacao-em-nuvem",
+      "iaas-paas-saas",
+      "modelo-responsabilidade-compartilhada",
+      "seguranca-em-nuvem"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-cld-0002",
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "CSPM, CWPP, IAM em nuvem e segurança de infraestrutura como código (IaC)",
+    "difficulty": "medio",
+    "context_text": "Uma instituição financeira utiliza infraestrutura como código (Terraform) para provisionar recursos em múltiplas contas de nuvem pública. Apesar de os templates passarem por revisão humana antes do merge, um engenheiro alterou manualmente um bucket de armazenamento diretamente no console da nuvem durante um incidente, tornando-o publicamente acessível (configuration drift), além de deixar uma porta administrativa SSH (22/TCP) aberta para `0.0.0.0/0` em um security group.",
+    "statement": "Para prevenir desvios antes do provisionamento e detectar continuamente erros de configuração e drift em tempo de execução no plano de controle da nuvem, a combinação arquitetural mais adequada é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adotar apenas uma solução CWPP (Cloud Workload Protection Platform) sem integração às APIs do provedor, pois o agente instalado no kernel Linux monitora políticas de buckets S3 e alterações no console da nuvem."
+      },
+      {
+        "key": "B",
+        "text": "Substituir o Terraform por criação manual via console gráfico e adotar apenas um scanner DAST semanal sobre a página institucional pública da organização."
+      },
+      {
+        "key": "C",
+        "text": "Implementar exclusivamente um WAF (Web Application Firewall) na borda HTTP, visto que ele inspeciona alterações no plano de controle IAM e corrige buckets de objetos públicos."
+      },
+      {
+        "key": "D",
+        "text": "Integrar scanners estáticos de IaC (ex.: Checkov/Trivy) na esteira CI/CD e operar uma plataforma CSPM (Cloud Security Posture Management) conectada via APIs ao plano de controle para detecção contínua de misconfigurations e drift."
+      },
+      {
+        "key": "E",
+        "text": "Habilitar permissões `AdministratorAccess` permanentes para toda a equipe de desenvolvimento, acelerando a correção manual de desvios de configuração sem necessidade de pipeline automatizado."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A segurança moderna de nuvem combina abordagem shift-left (análise estática de templates IaC no CI/CD, bloqueando recursos inseguros antes do deploy) com monitoramento contínuo em produção via CSPM (Cloud Security Posture Management), que consulta o plano de controle das contas via APIs para identificar erros de configuração (buckets públicos, security groups abertos, excesso de privilégio), violações de benchmarks (CIS) e configuration drift decorrente de alterações manuais fora da esteira.",
+      "option_analysis": {
+        "A": "Incorreto. CWPP foca na proteção das cargas de trabalho (VMs, contêineres, serverless — runtime, vulnerabilidades de pacotes, integridade de processos), enquanto a postura de configuração do plano de controle (buckets, security groups, drift) é o domínio do CSPM.",
+        "B": "Incorreto. Abandona os benefícios de auditabilidade e repetibilidade do IaC; scanners DAST testam aplicações web em execução, não o plano de controle da nuvem.",
+        "C": "Incorreto. WAF protege tráfego de camada 7 (HTTP/HTTPS), não monitorando APIs de gerenciamento de nuvem, IAM ou permissões de buckets.",
+        "D": "Correto. Scanners de IaC atuam preventivamente no CI/CD, enquanto CSPM oferece visibilidade contínua do plano de controle para detectar desvios e misconfigurations como buckets públicos e portas abertas.",
+        "E": "Incorreto. Conceder privilégios amplos permanentes viola o princípio do menor privilégio e agrava ainda mais o risco de alterações indevidas e comprometimento de contas."
+      },
+      "references": [
+        "CIS Benchmarks — Cloud Provider Foundations",
+        "NIST SP 800-204 — Security Strategies for Microservices-based Application Systems",
+        "Gartner — Market Guide for Cloud Security Posture Management (CSPM) e CNAPP"
+      ]
+    },
+    "tags": [
+      "configuration-drift",
+      "cspm",
+      "cwpp",
+      "iac",
+      "terraform"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-cld-0003",
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Segurança em Kubernetes: RBAC, Network Policies, Pod Security, secrets e service mesh",
+    "difficulty": "dificil",
+    "context_text": "Durante a revisão de segurança de um cluster Kubernetes em produção que hospeda microsserviços financeiros segregados por namespaces (`pagamentos`, `relatorios` e `auditoria`), o auditor constatou três configurações:\n1. Não existe nenhuma `NetworkPolicy` definida no namespace `pagamentos`.\n2. O cluster utiliza um plugin CNI que suporta enforcement de `NetworkPolicy` (Cilium).\n3. A `ServiceAccount` utilizada pelos pods do namespace `relatorios` está vinculada por meio de um `ClusterRoleBinding` à `ClusterRole` nativa `cluster-admin`.",
+    "statement": "Sobre o comportamento efetivo dessas configurações e a remediação recomendada, assinale a afirmativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sem `NetworkPolicy`, todo tráfego de entrada e saída entre pods é permitido por padrão no Kubernetes; deve-se aplicar política de default deny (combinada com allowlists explícitas) e substituir o `ClusterRoleBinding` por `Role`/`RoleBinding` com menor privilégio restrito ao namespace necessário."
+      },
+      {
+        "key": "B",
+        "text": "Para corrigir o isolamento de rede, basta definir a permissão `deny` dentro da própria `NetworkPolicy` nativa, pois o recurso `NetworkPolicy` da API padrão do Kubernetes suporta regras explícitas de bloqueio com precedência sobre regras de permissão."
+      },
+      {
+        "key": "C",
+        "text": "Substituir o `ClusterRoleBinding` por um `PodSecurityPolicy` (PSP) no Kubernetes 1.29+ resolve o excesso de privilégios na API do cluster, já que o PSP substituiu integralmente o RBAC no controle de acesso à API."
+      },
+      {
+        "key": "D",
+        "text": "Uma única `NetworkPolicy` permitindo apenas tráfego HTTP de entrada no pod `api-pagamentos` mantém irrestrito o acesso de todos os demais pods a esse mesmo pod; o RBAC do Kubernetes utiliza modelo allow-by-default para `ServiceAccounts`."
+      },
+      {
+        "key": "E",
+        "text": "A ausência de `NetworkPolicy` em `pagamentos` ativa automaticamente o bloqueio total (default deny) entre namespaces; o `ClusterRoleBinding` deve ser mantido porque apenas usuários humanos, e não `ServiceAccounts`, são afetados por RBAC."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Por padrão no Kubernetes, a comunicação entre todos os pods (mesmo entre namespaces distintos) é irrestrita (flat network). Quando pelo menos uma `NetworkPolicy` seleciona um pod para ingress/egress, o tráfego não explicitamente permitido passa a ser bloqueado (as regras são aditivas/allow-only; não há regra explícita `deny` na API nativa). No RBAC, o acesso é deny-by-default e aplica-se igualmente a usuários e `ServiceAccounts`; conceder `cluster-admin` via `ClusterRoleBinding` dá controle total sobre o cluster inteiro, devendo ser substituído por `Role` e `RoleBinding` com permissões mínimas no namespace pertinente.",
+      "option_analysis": {
+        "A": "Correto. Descreve com precisão o comportamento padrão de rede do Kubernetes, a necessidade de default-deny + allowlists (viável porque o Cilium aplica enforcement) e o princípio do menor privilégio no RBAC (`Role`/`RoleBinding`).",
+        "B": "Incorreto. A API nativa `networking.k8s.io/v1 NetworkPolicy` é exclusivamente aditiva (allow-only); ela não possui diretivas explícitas de `deny` (que só existem em extensões de terceiros como CiliumNetworkPolicy ou Calico).",
+        "C": "Incorreto. `PodSecurityPolicy` (PSP) foi depreciado e removido no Kubernetes v1.25 (substituído por Pod Security Admission/Standards); além disso, PSP/PSA controlam segurança do spec dos pods, não substituindo o RBAC da API.",
+        "D": "Incorreto. Quando uma `NetworkPolicy` seleciona um pod para um tipo de tráfego (ex.: Ingress), todo tráfego de entrada não liberado explicitamente passa a ser negado; e o RBAC é deny-by-default, nunca allow-by-default.",
+        "E": "Incorreto. O oposto é verdadeiro: sem `NetworkPolicy`, todo tráfego é permitido. Além disso, `ServiceAccounts` são sujeitos de RBAC; dar-lhes `cluster-admin` é risco crítico de comprometimento total do cluster."
+      },
+      "references": [
+        "Kubernetes Official Documentation — Network Policies, RBAC Authorization e Pod Security Standards",
+        "CIS Kubernetes Benchmark",
+        "NIST SP 800-190 — Application Container Security Guide"
+      ]
+    },
+    "tags": [
+      "cilium",
+      "kubernetes",
+      "menor-privilegio",
+      "network-policy",
+      "rbac"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

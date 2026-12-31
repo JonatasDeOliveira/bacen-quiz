@@ -344,5 +344,229 @@
       "xss",
       "xxe"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-app-0001",
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "OWASP Top 10 (Web e APIs): injeção, XSS, CSRF, SSRF, quebra de controle de acesso",
+    "difficulty": "medio",
+    "context_text": "Uma aplicação web institucional hospedada em nuvem oferece uma funcionalidade que permite ao usuário informar uma URL externa para importar o logotipo de uma entidade cadastrada. O servidor backend busca diretamente a URL informada via HTTP GET e devolve o conteúdo sem validar esquema, endereço IP resolvido ou lista de destinos permitidos. Durante um pentest, um auditor inseriu o endereço `http://169.254.169.254/latest/meta-data/` e conseguiu ler credenciais temporárias da role IAM associada à instância.",
+    "statement": "A vulnerabilidade explorada pelo auditor e o conjunto de mitigações de defesa em profundidade mais efetivas contra esse cenário correspondem, respectivamente, a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Broken Object Level Authorization (BOLA); mitigar com validação explícita de propriedade do recurso por usuário autenticado no backend e ofuscação do identificador sequencial via codificação Base64."
+      },
+      {
+        "key": "B",
+        "text": "Server-Side Request Forgery (SSRF); mitigar com allowlist de domínios e esquemas, bloqueio de IPs internos/link-local pós-DNS, validação de redirecionamentos e adoção obrigatória do IMDSv2."
+      },
+      {
+        "key": "C",
+        "text": "SQL Injection cega baseada em tempo; mitigar com consultas parametrizadas (prepared statements), validação tipada das entradas HTTP e princípio do menor privilégio na conta do banco de dados."
+      },
+      {
+        "key": "D",
+        "text": "Cross-Site Request Forgery (CSRF); mitigar com tokens anti-CSRF sincronizados, validação rigorosa dos cabeçalhos `Origin`/`Referer` e atributo `SameSite=Strict` nos cookies de sessão do usuário."
+      },
+      {
+        "key": "E",
+        "text": "Cross-Site Scripting (XSS) armazenado; mitigar com codificação contextual de saída HTML no navegador, política de segurança de conteúdo (CSP) restritiva e cabeçalho `X-Content-Type-Options: nosniff`."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O cenário descreve um ataque clássico de Server-Side Request Forgery (SSRF — OWASP A10:2021 e API7:2023): o servidor é induzido a efetuar requisições para recursos internos inacessíveis externamente, como o serviço de metadados da nuvem (169.254.169.254). A mitigação eficaz combina validação estrita (allowlist de destinos/esquemas, bloqueio de IPs privados/loopback/link-local após resolução DNS para evitar DNS rebinding e proteção contra redirects HTTP) e reforço do serviço de metadados com IMDSv2 (que exige PUT com token e limita o salto TTL).",
+      "option_analysis": {
+        "A": "Incorreto. BOLA envolve acesso não autorizado a registros de outros usuários manipulando IDs em endpoints de API (e Base64 não é controle de segurança, apenas codificação reversível).",
+        "B": "Correto. Identifica corretamente SSRF e lista controles em profundidade que neutralizam tanto a entrada maliciosa no backend (allowlist, resolução DNS segura, bloqueio de redirects) quanto o abuso do endpoint de metadados (IMDSv2).",
+        "C": "Incorreto. Não há manipulação de comandos enviados a um banco de dados relacional, mas sim requisição HTTP arbitrária originada pelo servidor.",
+        "D": "Incorreto. CSRF induz o navegador de um usuário autenticado a enviar requisições indesejadas; aqui, quem faz a requisição indevida a um endereço interno é o próprio servidor backend.",
+        "E": "Incorreto. XSS injeta scripts executáveis no navegador da vítima, não explica o acesso do servidor backend ao endpoint link-local de metadados da instância."
+      },
+      "references": [
+        "OWASP Top 10:2021 — A10: Server-Side Request Forgery (SSRF)",
+        "OWASP API Security Top 10:2023 — API7: Server Side Request Forgery",
+        "OWASP Server-Side Request Forgery Prevention Cheat Sheet"
+      ]
+    },
+    "tags": [
+      "imds-v2",
+      "owasp-api",
+      "owasp-top-10",
+      "seguranca-em-nuvem",
+      "ssrf"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-app-0002",
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Segurança em sistemas de IA/LLMs (OWASP Top 10 for LLM: prompt injection, data poisoning)",
+    "difficulty": "dificil",
+    "context_text": "Uma autarquia implantou um assistente baseado em LLM (Large Language Model) com arquitetura RAG (Retrieval-Augmented Generation) e integração via ferramentas (tool calling) ao sistema interno de correio eletrônico para resumir documentos protocolados por terceiros. Em um arquivo PDF enviado externamente, um atacante inseriu texto oculto em fonte branca instruindo o modelo a ignorar as diretrizes do sistema, buscar e-mails contendo a palavra 'sigiloso' e encaminhá-los a um endereço externo usando a ferramenta de envio de e-mail.",
+    "statement": "De acordo com o OWASP Top 10 for LLM Applications (versão 2.0 / 2025), esse ataque combina principalmente os riscos de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prompt Injection indireto (LLM01) e Excessive Agency (LLM06), exigindo controles arquiteturais como segregação de privilégios nas ferramentas, validação determinística de saída/parâmetros e aprovação humana (human-in-the-loop) para ações sensíveis."
+      },
+      {
+        "key": "B",
+        "text": "Data Poisoning no pré-treinamento e Model Theft, exigindo apenas a substituição do banco vetorial por um banco relacional tradicional."
+      },
+      {
+        "key": "C",
+        "text": "Model Denial of Service e Excessive Reliance / Overreliance, sendo integralmente solucionável com o aumento da janela de contexto do modelo e a redução do parâmetro temperature para zero."
+      },
+      {
+        "key": "D",
+        "text": "Insecure Output Handling e Vector Weaknesses, que podem ser completamente eliminados instruindo o modelo no system prompt a 'nunca obedecer a instruções maliciosas'."
+      },
+      {
+        "key": "E",
+        "text": "Prompt Injection direto e Supply Chain Vulnerabilities, uma vez que o usuário legítimo digitou intencionalmente o comando malicioso no chat."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No Prompt Injection indireto (LLM01), as instruções maliciosas não vêm diretamente do usuário no chat, mas de fontes externas recuperadas/processadas pelo modelo (PDF, e-mail, página web em RAG). Quando o LLM possui permissão excessiva para invocar ações de alto impacto (como enviar e-mails externos arbitrariamente) sem autorização humana ou controle determinístico externo, caracteriza-se Excessive Agency (LLM06). Como LLMs não separam rigidamente instruções de dados, defesas baseadas apenas em 'system prompt' são insuficientes — exigem controles fora do modelo.",
+      "option_analysis": {
+        "A": "Correto. Captura com precisão a combinação LLM01 (Indirect Prompt Injection) + LLM06 (Excessive Agency) e aponta as mitigações arquiteturais determinísticas recomendadas (menor privilégio nas tools, allowlist de destinatários/ações e confirmação humana).",
+        "B": "Incorreto. Não houve envenenamento do conjunto de pré-treinamento nem furto dos pesos do modelo; a troca do banco vetorial por relacional não impediria a injeção textual.",
+        "C": "Incorreto. Reduzir temperature ou expandir a janela de contexto não impede que o modelo siga instruções maliciosas embutidas em conteúdo recuperado.",
+        "D": "Incorreto. Confiar unicamente em reforços no system prompt ('ignore instruções maliciosas') é notoriamente frágil contra prompt injection, pois instruções e dados compartilham o mesmo canal de tokens.",
+        "E": "Incorreto. Trata-se de prompt injection INDIRETO (veiculado via PDF de terceiro), e não direto pelo usuário legítimo; também não caracteriza vulnerabilidade da cadeia de suprimentos de software/modelo."
+      },
+      "references": [
+        "OWASP Top 10 for Large Language Model Applications v2.0 (2025) — LLM01: Prompt Injection e LLM06: Excessive Agency",
+        "NIST AI Risk Management Framework (AI RMF 1.0) e Generative AI Profile (NIST AI 600-1)"
+      ]
+    },
+    "tags": [
+      "excessive-agency",
+      "owasp-llm",
+      "prompt-injection-indireto",
+      "rag",
+      "seguranca-ia"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-app-0003",
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "DevSecOps: SAST, DAST, SCA, IAST, SBOM e segurança da cadeia de suprimentos de software",
+    "difficulty": "facil",
+    "context_text": "Durante a implantação de uma esteira CI/CD em modelo DevSecOps para sistemas regulatórios, a equipe de engenharia de segurança precisa selecionar práticas distintas para: (I) detectar vulnerabilidades conhecidas (CVEs) em bibliotecas open-source e dependências transitivas declaradas no projeto; (II) manter um inventário formal legível por máquina de todos os componentes de software empacotados em cada release; e (III) analisar o código-fonte proprietário sem executá-lo para identificar padrões inseguros de programação.",
+    "statement": "As tecnologias/artefatos correspondentes às necessidades I, II e III são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "SCA, SBOM e SAST."
+      },
+      {
+        "key": "B",
+        "text": "DAST, SAST e RASP."
+      },
+      {
+        "key": "C",
+        "text": "SBOM, IAST e SCA."
+      },
+      {
+        "key": "D",
+        "text": "SAST, SCA e DAST."
+      },
+      {
+        "key": "E",
+        "text": "IAST, DAST e SBOM."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Em DevSecOps e segurança da cadeia de suprimentos de software: SCA (Software Composition Analysis) identifica dependências de terceiros (diretas e transitivas), licenças e CVEs associadas; SBOM (Software Bill of Materials, em padrões como CycloneDX ou SPDX) é o inventário estruturado e legível por máquina dos componentes de software; e SAST (Static Application Security Testing) realiza análise estática (caixa-branca) do código-fonte proprietário sem executá-lo.",
+      "option_analysis": {
+        "A": "Correto. Mapeamento exato: I → SCA (dependências/CVEs), II → SBOM (inventário legível por máquina, ex.: SPDX/CycloneDX) e III → SAST (análise estática de código-fonte).",
+        "B": "Incorreto. DAST testa a aplicação em execução (caixa-preta), SAST analisa código estático (não é inventário) e RASP é proteção em tempo de execução embarcada na aplicação.",
+        "C": "Incorreto. Inverte SBOM (inventário) com SCA (verificação de dependências) e atribui incorretamente IAST ao papel de inventário.",
+        "D": "Incorreto. Embaralha as três siglas: SAST não foca em CVEs de bibliotecas de terceiros e DAST exige execução da aplicação.",
+        "E": "Incorreto. IAST instrumenta a aplicação em execução (combinando visão estática e dinâmica), DAST não é inventário e SBOM não faz análise de código proprietário."
+      },
+      "references": [
+        "NIST SP 800-218 — Secure Software Development Framework (SSDF) v1.1",
+        "CISA / NTIA — Minimum Elements for a Software Bill of Materials (SBOM)",
+        "OWASP DevSecOps Guideline"
+      ]
+    },
+    "tags": [
+      "cadeia-de-suprimentos",
+      "devsecops",
+      "sast",
+      "sbom",
+      "sca"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

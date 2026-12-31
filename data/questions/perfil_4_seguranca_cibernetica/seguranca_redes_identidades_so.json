@@ -562,5 +562,299 @@
       "gerenciamento-pacotes",
       "linux"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-net-0001",
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Arquitetura Zero Trust (NIST SP 800-207), microsegmentação e defesa em profundidade",
+    "difficulty": "medio",
+    "context_text": "Na modernização do acesso remoto e da comunicação entre sistemas internos, uma instituição financeira decidiu migrar de um modelo tradicional baseado em perímetro e VPN corporativa ampla para uma Arquitetura Zero Trust alinhada ao NIST SP 800-207. A equipe de arquitetura precisa separar claramente os componentes do Plano de Controle (Control Plane) e do Plano de Dados (Data Plane) responsáveis por avaliar políticas dinamicamente e impor o acesso por sessão a cada recurso.",
+    "statement": "Segundo a arquitetura lógica do NIST SP 800-207, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O Policy Engine (PE) decide conceder, negar ou revogar o acesso a um recurso com base em políticas e sinais contínuos; o Policy Administrator (PA) estabelece ou encerra o caminho de comunicação entre sujeito e recurso por meio de comandos ao Policy Enforcement Point (PEP), situado no plano de dados."
+      },
+      {
+        "key": "B",
+        "text": "Uma vez que o usuário conclua a autenticação inicial na rede interna corporativa, o acesso lateral a todos os demais recursos do segmento fica implicitamente confiado até o encerramento do expediente."
+      },
+      {
+        "key": "C",
+        "text": "O Policy Administrator (PA) e o Policy Engine (PE) atuam no plano de dados como proxy reverso de tráfego HTTP, enquanto o Continuous Diagnostics and Mitigation (CDM) atua apenas como firewall de borda."
+      },
+      {
+        "key": "D",
+        "text": "A adoção de Zero Trust dispensa a criptografia de comunicação entre serviços internos em trânsito (como mTLS), visto que o plano de controle já valida a assinatura digital do endereço MAC na camada de enlace."
+      },
+      {
+        "key": "E",
+        "text": "O Policy Enforcement Point (PEP) reside no plano de controle e toma sozinho a decisão final de confiança sem consultar o Policy Engine, utilizando apenas a localização IP interna do dispositivo."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Na arquitetura lógica Zero Trust do NIST SP 800-207, o Policy Decision Point (PDP) fica no Plano de Controle e divide-se em dois componentes: Policy Engine (PE), que toma a decisão de concessão/negação/revogação usando a política corporativa e sinais externos (CDM, Threat Intel, PKI, IAM, logs), e Policy Administrator (PA), que configura e sinaliza o Policy Enforcement Point (PEP). O PEP fica no Plano de Dados, sendo responsável por habilitar, monitorar e encerrar as conexões diretas entre o sujeito e o recurso corporativo. Nunca há confiança implícita baseada na localização de rede.",
+      "option_analysis": {
+        "A": "Correto. Descreve com exatidão as atribuições do PE, do PA (plano de controle) e do PEP (plano de dados) conforme a Figura 2 e Seção 3.1 do NIST SP 800-207.",
+        "B": "Incorreto. Viola o princípio central do Zero Trust: autenticação e autorização são dinâmicas, estritamente aplicadas e avaliadas por sessão/recurso, sem confiança implícita após entrar na rede.",
+        "C": "Incorreto. PE e PA pertencem ao plano de controle (não encaminham o tráfego da aplicação no plano de dados). O CDM fornece informações sobre a postura/saúde dos ativos corporativos ao PE.",
+        "D": "Incorreto. Zero Trust exige proteção criptográfica de toda comunicação independentemente da localização de rede (ex.: mTLS/TLS), não confiando na camada de enlace/MAC.",
+        "E": "Incorreto. O PEP está no plano de dados (não no plano de controle) e não decide isoladamente; além disso, Zero Trust rejeita confiança implícita baseada em IP ou rede interna."
+      },
+      "references": [
+        "NIST SP 800-207 — Zero Trust Architecture"
+      ]
+    },
+    "tags": [
+      "microsegmentacao",
+      "nist-sp-800-207",
+      "pep-pdp",
+      "zero-trust"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-net-0002",
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Gestão de identidades e acessos: OAuth 2.0, OpenID Connect, SAML, Kerberos, MFA e FIDO2",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira desenvolve um aplicativo móvel nativo (cliente público) que precisa autenticar clientes e consumir APIs de consulta de saldos e extratos usando OpenID Connect (OIDC) sobre OAuth 2.0. Como o aplicativo é distribuído nos dispositivos dos usuários, ele não consegue armazenar com segurança um `client_secret` estático.",
+    "statement": "Para proteger o fluxo Authorization Code contra ataques de interceptação do código de autorização (authorization code interception) e distinguir corretamente autenticação de autorização segundo as especificações OAuth 2.0 (RFC 6749/RFC 7636/RFC 9700) e OpenID Connect Core, a implementação recomendada é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transmitir o `code_verifier` em texto claro na requisição inicial ao endpoint `/authorize` e omitir o parâmetro `code_challenge`, garantindo que o servidor de autorização valide a posse secreta do aplicativo."
+      },
+      {
+        "key": "B",
+        "text": "Empregar Authorization Code Flow com PKCE (`code_challenge_method=S256`), enviando `code_challenge = BASE64URL(SHA256(code_verifier))` em `/authorize` e provando posse com o `code_verifier` em `/token`, usando `id_token` (JWT) para autenticar o usuário e `access_token` para autorizar chamadas às APIs."
+      },
+      {
+        "key": "C",
+        "text": "Adotar o fluxo implícito (Implicit Flow) retornando diretamente o `access_token` no fragmento da URL, pois ele evita a troca no endpoint de token e elimina riscos de vazamento no histórico ou redirecionamentos."
+      },
+      {
+        "key": "D",
+        "text": "Utilizar o fluxo Resource Owner Password Credentials (ROPC), coletando diretamente login e senha do usuário no aplicativo cliente e transmitindo-os em requisições HTTP subsequentes às APIs de recursos."
+      },
+      {
+        "key": "E",
+        "text": "Embutir um `client_secret` único no código binário do aplicativo móvel e ofuscá-lo em Base64, substituindo o `id_token` pelo `access_token` para fins de autenticação do usuário no cliente."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Segundo a RFC 7636 e as melhores práticas atuais (OAuth 2.0 Security BCP — RFC 9700), clientes públicos (apps móveis, SPAs) e mesmo clientes confidenciais devem utilizar Authorization Code Flow com PKCE (Proof Key for Code Exchange) usando `S256`. O cliente envia o resumo (`code_challenge`) na ida a `/authorize` e o segredo efêmero (`code_verifier`) na troca em `/token`; assim, um atacante que intercepte o `code` não consegue resgatar os tokens. No OIDC, `id_token` (sempre JWT) atesta autenticação do usuário, enquanto `access_token` autoriza acesso às APIs.",
+      "option_analysis": {
+        "A": "Incorreto. Inverte o protocolo: enviar o `code_verifier` na requisição inicial exporia o segredo antes da hora, anulando a proteção do PKCE. O `code_challenge` (hash SHA-256) é enviado em `/authorize`, e o `code_verifier` em `/token`.",
+        "B": "Correto. Descreve corretamente a mecânica criptográfica do PKCE com `S256`, o fluxo recomendado pela RFC 9700 e a separação entre `id_token` (autenticação OIDC) e `access_token` (autorização OAuth 2.0).",
+        "C": "Incorreto. O Implicit Flow foi depreciado no OAuth 2.0 Security BCP (RFC 9700) justamente por expor tokens diretamente na URL de redirecionamento, aumentando o risco de vazamento e injeção.",
+        "D": "Incorreto. O fluxo ROPC também foi depreciado (RFC 9700), pois expõe credenciais primárias do usuário ao cliente, inviabiliza MFA/passkeys adequadamente e viola a segregação de responsabilidades.",
+        "E": "Incorreto. Aplicativos nativos são clientes públicos incapazes de proteger um `client_secret` (Base64 é trivialmente reversível); além disso, `access_token` não deve ser usado pelo cliente como prova de autenticação do usuário (esse papel é do `id_token`)."
+      },
+      "references": [
+        "IETF RFC 7636 — Proof Key for Code Exchange by OAuth Public Clients (PKCE)",
+        "IETF RFC 9700 — Best Current Practice for OAuth 2.0 Security (2025)",
+        "OpenID Connect Core 1.0 Specification"
+      ]
+    },
+    "tags": [
+      "oauth-2-0",
+      "oidc",
+      "pkce",
+      "rfc-9700",
+      "seguranca-identidades"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-net-0003",
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Firewalls (NGFW), WAF, IDS/IPS, VPNs (IPsec, WireGuard), DNSSEC e segurança BGP/TLS",
+    "difficulty": "dificil",
+    "context_text": "Para mitigar ataques de envenenamento de cache DNS (DNS cache poisoning) direcionados ao domínio de um portal de serviços financeiros, a equipe de redes decidiu implantar DNSSEC em todas as zonas autoritativas e habilitar validação criptográfica nos resolvedores recursivos. Contudo, um gestor levantou dúvidas sobre as propriedades de segurança efetivamente entregues pelo DNSSEC e sobre o mecanismo de encadeamento de confiança entre a zona pai e a zona filha.",
+    "statement": "Considerando as especificações técnicas do DNSSEC (RFC 4033–4035), assinale a alternativa correta:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O DNSSEC criptografa todo o payload das consultas e respostas DNS entre cliente e resolvedor, garantindo confidencialidade contra interceptação passiva e substituindo a necessidade de DoH ou DoT."
+      },
+      {
+        "key": "B",
+        "text": "A cadeia de confiança é quebrada intencionalmente em cada nível hierárquico para evitar dependência da zona raiz; por isso, não se utiliza o registro DS (Delegation Signer) na zona pai."
+      },
+      {
+        "key": "C",
+        "text": "O DNSSEC elimina ataques de negação de serviço distribuído (DDoS) por amplificação DNS, uma vez que os registros RRSIG e DNSKEY reduzem substancialmente o tamanho das respostas UDP."
+      },
+      {
+        "key": "D",
+        "text": "O DNSSEC provê autenticação de origem e integridade dos dados (incluindo negação autenticada de existência via NSEC/NSEC3), estabelecendo a cadeia de confiança por meio do registro DS na zona pai que referencia o hash da chave KSK (DNSKEY) da zona filha."
+      },
+      {
+        "key": "E",
+        "text": "A assinatura de cada conjunto de registros (RRset) é armazenada no registro TXT padrão, ficando a validação sob responsabilidade exclusiva do navegador do usuário final sem participação do resolvedor recursivo."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O DNSSEC adiciona assinaturas digitais aos registros DNS para garantir autenticação de origem e integridade dos dados (além da negação autenticada de existência com NSEC/NSEC3, evitando spoofing de NXDOMAIN). A cadeia de confiança parte da zona raiz (âncora de confiança) até a zona filha por meio do registro DS (Delegation Signer) publicado na zona pai, contendo o digest da KSK (Key Signing Key) da zona filha. Importante: DNSSEC NÃO fornece confidencialidade (as consultas seguem em texto claro; para sigilo usam-se DoT/DoH) e NÃO mitiga DDoS de amplificação (aliás, respostas assinadas são maiores!).",
+      "option_analysis": {
+        "A": "Incorreto. DNSSEC não criptografa consultas nem respostas DNS (não provê confidencialidade). Para confidencialidade no transporte utilizam-se DNS over TLS (DoT) ou DNS over HTTPS (DoH).",
+        "B": "Incorreto. O mecanismo central do DNSSEC é justamente a cadeia contínua de confiança hierárquica a partir da raiz, viabilizada pelo registro DS na zona pai apontando para a KSK/DNSKEY da zona filha.",
+        "C": "Incorreto. O DNSSEC não mitiga DDoS por amplificação; pelo contrário, a inclusão de registros RRSIG e DNSKEY torna as respostas DNS significativamente maiores.",
+        "D": "Correto. Sintetiza com rigor as garantias do DNSSEC (autenticação de origem, integridade e NSEC/NSEC3) e o funcionamento do registro DS no encadeamento de confiança.",
+        "E": "Incorreto. As assinaturas são armazenadas em registros RRSIG (não TXT), e a validação criptográfica é realizada tipicamente pelo resolvedor recursivo validador (que retorna o bit AD quando válido)."
+      },
+      "references": [
+        "IETF RFC 4033 / 4034 / 4035 — DNS Security Introduction and Requirements",
+        "NIST SP 800-81-2 — Secure Domain Name System (DNS) Deployment Guide"
+      ]
+    },
+    "tags": [
+      "cadeia-de-confianca",
+      "dns-cache-poisoning",
+      "dnssec",
+      "registro-ds",
+      "rrsig"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-net-0004",
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Firewalls (NGFW), WAF, IDS/IPS, VPNs (IPsec, WireGuard), DNSSEC e segurança BGP/TLS",
+    "difficulty": "medio",
+    "context_text": "Uma API transacional de pagamentos está sendo atualizada de TLS 1.2 para TLS 1.3 (RFC 8446). Para otimizar a latência em dispositivos móveis com conexões intermitentes, um desenvolvedor sugeriu habilitar o recurso `0-RTT Early Data` do TLS 1.3 indiscriminadamente para todas as requisições da API, inclusive `POST /transferencias`.",
+    "statement": "Sob a perspectiva de segurança do protocolo TLS 1.3, é correto avaliar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O TLS 1.3 garante Perfect Forward Secrecy (PFS) em todas as suítes de cifras por remover a troca estática de chaves RSA; porém, dados enviados em `0-RTT` não são intrinsecamente protegidos contra ataques de repetição (replay), não devendo ser usados para operações não idempotentes como `POST /transferencias`."
+      },
+      {
+        "key": "B",
+        "text": "O TLS 1.3 mantém compatibilidade nativa com cifras baseadas em RC4, modo CBC e hash SHA-1 para assegurar interoperabilidade com clientes financeiros legados sem perda de segurança."
+      },
+      {
+        "key": "C",
+        "text": "Em TLS 1.3, o handshake completo exige mais round-trips que o TLS 1.2 (3-RTT contra 2-RTT) porque o protocolo adiciona duas etapas separadas de compressão TLS para mitigar ataques como CRIME."
+      },
+      {
+        "key": "D",
+        "text": "O modo `0-RTT` oferece proteção matemática superior contra replay em comparação ao handshake completo `1-RTT`, pois utiliza uma nova troca efêmera Diffie-Hellman antes de qualquer dado da aplicação trafegar."
+      },
+      {
+        "key": "E",
+        "text": "O TLS 1.3 eliminou o uso de certificados X.509 e de assinaturas digitais na autenticação do servidor, substituindo-os integralmente por chaves pré-compartilhadas (PSK) em conexões públicas da internet."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O TLS 1.3 (RFC 8446) simplificou radicalmente o protocolo: removeu cifras legadas/inseguras (RC4, 3DES, CBC, MD5, SHA-1, compressão TLS) e a troca de chaves estática RSA, impondo troca efêmera (ECDHE/DHE) com Perfect Forward Secrecy (PFS) obrigatória e reduzindo o handshake completo para 1-RTT. O recurso opcional 0-RTT (Early Data) retoma sessão com PSK e permite enviar dados no primeiro voo, mas NÃO oferece proteção contra ataques de replay; portanto, não deve ser aceito para endpoints não idempotentes como transferências financeiras. (Ressalva técnica: no TLS 1.3, o handshake completo garante PFS; apenas o modo opcional de retomada `psk_ke` sem `(EC)DHE` não oferece PFS.)",
+      "option_analysis": {
+        "A": "Correto. Aponta duas características essenciais do TLS 1.3: PFS obrigatória (sem troca estática RSA) e o risco inerente de replay em 0-RTT, que contraindica operações não idempotentes.",
+        "B": "Incorreto. O TLS 1.3 removeu expressamente RC4, CBC, SHA-1, MD5, 3DES e troca estática RSA, admitindo apenas cifras AEAD modernas (como AES-GCM, ChaCha20-Poly1305 e AES-CCM).",
+        "C": "Incorreto. O TLS 1.3 reduziu o handshake completo de 2-RTT (TLS 1.2) para 1-RTT, e removeu a compressão TLS justamente para eliminar vulnerabilidades como CRIME.",
+        "D": "Incorreto. O modo 0-RTT não realiza nova troca efêmera Diffie-Hellman antes do envio dos early data (por isso não tem forward secrecy nem proteção intrínseca contra replay no primeiro voo).",
+        "E": "Incorreto. Certificados X.509 e assinaturas digitais continuam sendo a base da autenticação de servidores (e clientes via mTLS) na web pública com TLS 1.3; PSK é usada principalmente em retomada de sessão."
+      },
+      "references": [
+        "IETF RFC 8446 — The Transport Layer Security (TLS) Protocol Version 1.3",
+        "NIST SP 800-52 Rev. 2 — Guidelines for the Selection, Configuration, and Use of TLS Implementations"
+      ]
+    },
+    "tags": [
+      "0-rtt-replay",
+      "perfect-forward-secrecy",
+      "rfc-8446",
+      "tls-1-3"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

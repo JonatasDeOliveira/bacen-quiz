@@ -1148,5 +1148,600 @@
       "indice-de-precos",
       "macroeconomia"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0001",
+    "subject": "Macroeconomia",
+    "topic": "Política monetária: regime de metas para inflação (Decreto nº 12.079/2024)",
+    "difficulty": "medio",
+    "context_text": "Em 26 de junho de 2024, foi editado o Decreto nº 12.079/2024, que instituiu, a partir de 1º de janeiro de 2025, a nova sistemática de meta contínua para a inflação no Brasil, revogando o modelo de ano-calendário previsto no Decreto nº 3.088/1999.",
+    "statement": "De acordo com as disposições do Decreto nº 12.079/2024 e da sistemática vigente de meta contínua para a inflação, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A meta é considerada descumprida quando a variação acumulada em 12 meses desviar-se da faixa de tolerância por seis meses consecutivos, hipótese em que o BCB deve divulgar nota no Relatório de Política Monetária e carta aberta ao Ministro da Fazenda."
+      },
+      {
+        "key": "B",
+        "text": "A alteração da meta e do respectivo intervalo de tolerância pelo CMN exige antecedência mínima de dezoito meses para o início de sua aplicação, mantendo-se a divulgação semestral do Relatório de Inflação."
+      },
+      {
+        "key": "C",
+        "text": "Após o envio da primeira carta aberta por descumprimento da meta, o BCB fica dispensado de emitir nova comunicação oficial até que se completem doze meses adicionais fora do intervalo de tolerância, independentemente do prazo antes estipulado."
+      },
+      {
+        "key": "D",
+        "text": "A meta contínua é aferida pela variação acumulada em 12 meses de índice de preços escolhido pelo Banco Central do Brasil, sendo considerada descumprida quando permanecer fora da faixa de tolerância por três meses consecutivos ou seis alternados."
+      },
+      {
+        "key": "E",
+        "text": "A meta e seu intervalo de tolerância podem ser alterados a qualquer tempo pelo Conselho Monetário Nacional (CMN), mediante proposta do Presidente do Banco Central do Brasil, com vigência imediata no trimestre civil subsequente."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O Decreto nº 12.079/2024 estabeleceu, a partir de 1º de janeiro de 2025, a sistemática de meta contínua aferida pela variação acumulada em 12 meses do índice de preços apurada mês a mês (art. 1º, parágrafo único). Segundo o art. 2º, a meta é descumprida quando essa variação desviar-se por **seis meses consecutivos** do intervalo de tolerância. Ocorrendo o descumprimento, o BCB deve publicar nota no Relatório de Política Monetária (RPM, divulgado trimestralmente) e carta aberta ao Ministro de Estado da Fazenda (art. 6º), contendo: (i) descrição detalhada das causas, (ii) medidas necessárias ao retorno e (iii) prazo esperado para que produzam efeito. Eventuais alterações da meta ou do intervalo pelo CMN exigem proposta do Ministro da Fazenda e antecedência mínima de 36 meses (art. 2º, § 2º).",
+      "option_analysis": {
+        "A": "Correta. Reproduz fielmente os arts. 2º e 6º do Decreto nº 12.079/2024: descumprimento caracterizado por seis meses consecutivos fora do intervalo de tolerância e prestação de contas via nota no RPM e carta aberta ao Ministro de Estado da Fazenda.",
+        "B": "Incorreta. A antecedência mínima exigida para alteração da meta e do intervalo de tolerância é de **trinta e seis meses** (não dezoito), e o relatório passou a denominar-se **Relatório de Política Monetária**, com divulgação **trimestral** (até o último dia de cada trimestre civil, art. 5º).",
+        "C": "Incorreta. Nos termos do art. 6º, § 1º, o BCB deve divulgar **nova** nota e carta caso a inflação não retorne ao intervalo no prazo estipulado ou caso o BCB considere necessário atualizar as medidas ou o prazo esperado.",
+        "D": "Incorreta. O índice de preços é escolhido pelo CMN, mediante proposta do Ministro da Fazenda (art. 4º), e não pelo BCB. Ademais, o critério de descumprimento é exclusivamente de seis meses consecutivos fora da faixa (art. 2º), sem previsão de três meses consecutivos ou seis alternados.",
+        "E": "Incorreta. A proposta de fixação ou alteração compete ao Ministro de Estado da Fazenda (e não ao Presidente do BCB), e qualquer alteração exige antecedência mínima de 36 meses para o início de sua aplicação (art. 2º, § 2º), vedando vigência imediata."
+      },
+      "references": [
+        "Brasil. Decreto nº 12.079, de 26 de junho de 2024 — arts. 1º, 2º, 4º, 5º e 6º.",
+        "Conselho Monetário Nacional. Resolução CMN nº 5.141, de 26 de junho de 2024.",
+        "Banco Central do Brasil. Relatório de Política Monetária (RPM)."
+      ]
+    },
+    "tags": [
+      "meta-continua",
+      "decreto-12079-2024",
+      "politica-monetaria",
+      "cmn",
+      "rpm"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0002",
+    "subject": "Macroeconomia",
+    "topic": "Política monetária: regra de Taylor e canais de transmissão",
+    "difficulty": "medio",
+    "context_text": "Suponha que o comitê de política monetária de uma economia utilize uma regra de Taylor padrão para balizar a taxa nominal básica de juros ($i_t$):\n\n$$i_t = r^* + \\pi_t + \\phi_\\pi (\\pi_t - \\pi^*) + \\phi_y (y_t - y^*)$$\n\nem que $r^*$ é a taxa real neutra de juros, $\\pi_t$ é a inflação acumulada em 12 meses, $\\pi^*$ é a meta de inflação e $(y_t - y^*)$ é o hiato do produto. Em determinado período, observam-se $r^* = 4{,}5\\%$ a.a., $\\pi^* = 3{,}0\\%$ a.a., $\\pi_t = 4{,}6\\%$ a.a., $(y_t - y^*) = +1{,}0\\%$, $\\phi_\\pi = 0{,}5$ e $\\phi_y = 0{,}5$.",
+    "statement": "Com base nesses parâmetros, a taxa nominal de juros prescrita pela regra, a taxa real *ex post* implícita ($i_t - \\pi_t$) e a avaliação sobre o Princípio de Taylor são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10{,}40\\%$ a.a.; $5{,}80\\%$ a.a.; o Princípio de Taylor é violado, pois $\\phi_\\pi = 0{,}5 < 1$, gerando indeterminação de preços."
+      },
+      {
+        "key": "B",
+        "text": "$9{,}90\\%$ a.a.; $5{,}30\\%$ a.a.; o Princípio de Taylor é atendido, pois $\\phi_\\pi = 0{,}5 > 0$ assegura elevação do juro real."
+      },
+      {
+        "key": "C",
+        "text": "$10{,}40\\%$ a.a.; $5{,}80\\%$ a.a.; o Princípio de Taylor é atendido, pois a resposta total da taxa nominal à inflação é $1{,}5 > 1$."
+      },
+      {
+        "key": "D",
+        "text": "$9{,}40\\%$ a.a.; $4{,}80\\%$ a.a.; o Princípio de Taylor é atendido, pois o juro nominal excede a meta de inflação em mais de 6 p.p."
+      },
+      {
+        "key": "E",
+        "text": "$8{,}80\\%$ a.a.; $4{,}20\\%$ a.a.; o Princípio de Taylor é violado, porque o juro real fica abaixo da taxa neutra $r^*$."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Substituindo os valores na regra de Taylor:\n\n$$i_t = 4{,}5 + 4{,}6 + 0{,}5\\,(4{,}6 - 3{,}0) + 0{,}5\\,(1{,}0) = 9{,}1 + 0{,}8 + 0{,}5 = 10{,}40\\%\\text{ a.a.}$$\n\nA taxa real *ex post* implícita (aproximação de Fisher) é $i_t - \\pi_t = 10{,}40\\% - 4{,}60\\% = 5{,}80\\%$ a.a., isto é, $1{,}30$ p.p. acima da taxa neutra ($r^* = 4{,}50\\%$), colocando a política monetária em terreno contracionista para conter a demanda via canais de taxa de juros, crédito, câmbio e expectativas. Reescrevendo a regra como $i_t = (r^* - \\phi_\\pi \\pi^*) + (1 + \\phi_\\pi)\\pi_t + \\phi_y(y_t - y^*)$, nota-se que $\\frac{\\partial i_t}{\\partial \\pi_t} = 1 + \\phi_\\pi = 1{,}5 > 1$, satisfazendo o **Princípio de Taylor** (juro real aumenta em $0{,}5$ p.p. para cada $1$ p.p. de alta na inflação).",
+      "option_analysis": {
+        "A": "Incorreta. Embora os números $10{,}40\\%$ e $5{,}80\\%$ estejam corretos, comete erro conceitual clássico: o parâmetro $\\phi_\\pi$ mede a resposta do juro **real** à inflação, de modo que a resposta do juro nominal é $1 + \\phi_\\pi = 1{,}5 > 1$. Logo, o Princípio de Taylor é **atendido**.",
+        "B": "Incorreta. Omite o termo do hiato do produto ($0{,}5 \\times 1{,}0 = 0{,}50$ p.p.), resultando em $9{,}90\\%$ em vez de $10{,}40\\%$.",
+        "C": "Correta. O cálculo fornece $i_t = 10{,}40\\%$ a.a., juro real de $5{,}80\\%$ a.a. e atendimento do Princípio de Taylor ($1 + \\phi_\\pi = 1{,}5 > 1$), condição necessária para estabilidade e determinação da inflação em modelos novo-keynesianos.",
+        "D": "Incorreta. Subtrai indevidamente o termo do hiato do produto ($9{,}1 + 0{,}8 - 0{,}5 = 9{,}40\\%$), invertendo o sinal estabilizador da política monetária perante uma economia aquecida.",
+        "E": "Incorreta. Substitui indevidamente $\\pi_t$ por $\\pi^*$ no termo fora dos parênteses ($4{,}5 + 3{,}0 + 0{,}8 + 0{,}5 = 8{,}80\\%$), o que levaria a juro real contraintuitivamente abaixo do neutro ($4{,}20\\% < 4{,}50\\%$) diante de inflação acima da meta e hiato positivo."
+      },
+      "references": [
+        "Taylor, J. B. (1993). Discretion versus policy rules in practice. Carnegie-Rochester Conference Series on Public Policy.",
+        "Woodford, M. Interest and Prices: Foundations of a Theory of Monetary Policy.",
+        "Blanchard, O. Macroeconomia."
+      ]
+    },
+    "tags": [
+      "regra-de-taylor",
+      "principio-de-taylor",
+      "politica-monetaria",
+      "hiato-do-produto"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0003",
+    "subject": "Macroeconomia",
+    "topic": "Modelos IS-LM, IS-LM-BP (Mundell-Fleming)",
+    "difficulty": "dificil",
+    "context_text": "Considere uma pequena economia aberta descrita pelo modelo Mundell-Fleming (IS-LM-BP) com preços fixos e perfeita mobilidade de capitais ($r = r^* = 5$, em pontos percentuais):\n\n- Consumo: $C = 150 + 0{,}75(Y - T)$, com $T = 200$\n- Investimento: $I = 250 - 20r$\n- Gastos do governo: $G = 250$\n- Exportações líquidas: $NX = 100 - 0{,}15Y + 25e$ (em que $e$ é a taxa de câmbio nominal, sendo aumentos de $e$ depreciações da moeda doméstica)\n- Mercado monetário (LM): $\\frac{M}{P} = 0{,}5Y - 10r$, com $\\frac{M}{P} = 700$\n\nSuponha que o governo promova uma expansão fiscal elevando $G$ de $250$ para $290$ ($\\Delta G = +40$).",
+    "statement": "Comparando os novos equilíbrios de curto prazo após a expansão fiscal sob regime de **câmbio flutuante** e sob regime de **câmbio fixo** (mantida a taxa de câmbio inicial de equilíbrio $e_0 = 4{,}0$), é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sob ambos os regimes, $Y$ sobe de $1.500$ para $1.600$, diferindo porque no flutuante há depreciação cambial para $e = 5{,}6$ com $M/P$ constante."
+      },
+      {
+        "key": "B",
+        "text": "Sob câmbio fixo, $Y$ sobe para $1.600$, mas $M/P$ recua para $650$ para conter entrada de capitais; sob flutuante, $Y$ permanece em $1.500$."
+      },
+      {
+        "key": "C",
+        "text": "Sob câmbio flutuante, $Y = 1.500$ e $e$ aprecia para $2{,}4$ ($\\Delta NX = -40$); sob fixo, $Y = 1.600$ com expansão de $M/P$ para $750$."
+      },
+      {
+        "key": "D",
+        "text": "Sob câmbio flutuante, $Y$ fica em $1.500$ por *crowding out* do investimento privado via alta permanente de $r$; sob fixo, $Y$ sobe para $1.600$."
+      },
+      {
+        "key": "E",
+        "text": "Sob câmbio flutuante, $Y$ sobe para $1.600$ e $e$ se aprecia para $2{,}4$; sob câmbio fixo, $Y$ fica em $1.500$ com contração de $M/P$ para $650$."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Com perfeita mobilidade de capitais, $r = r^* = 5$.\n\n1. **Equilíbrio inicial**: pela LM, $700 = 0{,}5Y - 10(5) \\Rightarrow Y_0 = 1.500$. Pela IS, $Y = 0{,}75Y + 150 - 150 + 250 - 100 + 250 + 100 - 0{,}15Y + 25e \\Rightarrow 0{,}40Y = 500 + 25e$. Com $Y_0 = 1.500$, obtém-se $600 = 500 + 25e_0 \\Rightarrow e_0 = 4{,}0$.\n\n2. **Expansão fiscal ($G = 290$) sob câmbio flutuante**: como $M/P = 700$ e $r = 5$ não mudam, a LM trava a renda em $Y_1 = 1.500$. Na IS, $600 = 540 + 25e_1 \\Rightarrow e_1 = 60/25 = 2{,}4$ (apreciação de $1{,}6$). As exportações líquidas caem em $25 \\times (2{,}4 - 4{,}0) = -40$, promovendo *crowding out* completo sobre $G$.\n\n3. **Expansão fiscal ($G = 290$) sob câmbio fixo ($e = 4{,}0$)**: na IS, $0{,}40Y_1 = 540 + 25(4{,}0) = 640 \\Rightarrow Y_1 = 1.600$ ($\\Delta Y = +100$, multiplicador keynesiano de economia aberta $1/0{,}4 = 2{,}5$). Para impedir a apreciação cambial, o banco central compra divisas e expande $M/P$ endogenamente para $0{,}5(1.600) - 50 = 750$.",
+      "option_analysis": {
+        "A": "Incorreta. No câmbio flutuante, a entrada de capitais induzida pela pressão altista nos juros **aprecia** o câmbio (queda de $e$ para $2{,}4$), reduzindo $NX$ e anulando o efeito sobre $Y$.",
+        "B": "Incorreta. Para evitar a apreciação cambial provocada pelo ingresso de capitais externos, o banco central compra moeda estrangeira e **aumenta** (não reduz) a oferta real de moeda, levando $M/P$ de $700$ para $750$.",
+        "C": "Correta. Todos os valores algébricos ($Y = 1.500$, $e = 2{,}4$, $\\Delta NX = -40$ no flutuante; $Y = 1.600$, $M/P = 750$ no fixo) e mecanismos econômicos estão exatos.",
+        "D": "Incorreta. O mecanismo correto de *crowding out* nesse modelo ocorre via apreciação cambial e queda das **exportações líquidas** ($\\Delta NX = -40$), e não por aumento permanente da taxa de juros doméstica, pois $r = r^* = 5$.",
+        "E": "Incorreta. Inverte o resultado clássico de Mundell-Fleming: sob perfeita mobilidade de capitais, a política fiscal é impotente no câmbio flutuante e plenamente eficaz no câmbio fixo."
+      },
+      "references": [
+        "Mankiw, N. G. Macroeconomia — capítulo sobre economia aberta no curto prazo (Mundell-Fleming).",
+        "Blanchard, O. Macroeconomia — regimes cambiais e eficácia das políticas fiscal e monetária."
+      ]
+    },
+    "tags": [
+      "mundell-fleming",
+      "is-lm-bp",
+      "cambio-flutuante",
+      "cambio-fixo",
+      "politica-fiscal"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0004",
+    "subject": "Macroeconomia",
+    "topic": "Curva de Phillips, expectativas racionais e inconsistência dinâmica",
+    "difficulty": "dificil",
+    "context_text": "No modelo de inconsistência dinâmica da política monetária de Kydland-Prescott e Barro-Gordon, a oferta agregada (Curva de Phillips com surpresa inflacionária) é dada por:\n\n$$y = y_n + \\alpha (\\pi - \\pi^e)$$\n\nA sociedade e a autoridade monetária têm função perda quadrática dada por:\n\n$$L = \\frac{1}{2}(\\pi - \\pi^*)^2 + \\frac{\\lambda}{2}\\bigl(y - (y_n + k)\\bigr)^2$$\n\nem que $k > 0$ reflete distorções reais (como tributação e poder de mercado) que fazem a meta de produto $y_n + k$ exceder o produto natural $y_n$. Considere os parâmetros $\\pi^* = 2{,}0\\%$, $\\lambda = 1{,}5$, $\\alpha = 0{,}8$ e $k = 2{,}0$ (em pontos percentuais).",
+    "statement": "Sob expectativas racionais ($\\pi^e = \\mathbb{E}[\\pi]$), comparando o equilíbrio com **discricionariedade** (o banco central reotimiza $\\pi$ tomando $\\pi^e$ como dado) ao equilíbrio com **compromisso crível com regra** ($\\pi = \\pi^*$), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sob discricionariedade, o banco central logra surpreender sistematicamente os agentes privados, atingindo inflação de $3{,}22\\%$ e reduzindo a perda social abaixo de $3{,}00$."
+      },
+      {
+        "key": "B",
+        "text": "Sob discricionariedade, a inflação de equilíbrio atinge $4{,}40\\%$ (viés inflacionário de $2{,}40$ p.p.) com $y = y_n$, elevando a perda social de $3{,}00$ (regra) para $5{,}88$."
+      },
+      {
+        "key": "C",
+        "text": "O viés inflacionário é nulo quando $k > 0$, pois expectativas racionais eliminam qualquer incentivo de desvio mesmo na ausência de compromisso institucional."
+      },
+      {
+        "key": "D",
+        "text": "O viés inflacionário discricionário é de $3{,}75$ p.p., levando a inflação de equilíbrio para $5{,}75\\%$, com produto acima do natural ($y = y_n + 2{,}0$)."
+      },
+      {
+        "key": "E",
+        "text": "A inflação de equilíbrio discricionária é $3{,}60\\%$ (viés de $\\alpha k = 1{,}60$ p.p.), sendo independente do peso relativo $\\lambda$ atribuído ao hiato do produto na função perda."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Substituindo a restrição $y - (y_n + k) = \\alpha(\\pi - \\pi^e) - k$ na função perda e derivando em relação a $\\pi$ (tomando $\\pi^e$ como dado):\n\n$$\\frac{\\partial L}{\\partial \\pi} = (\\pi - \\pi^*) + \\lambda \\alpha\\bigl[\\alpha(\\pi - \\pi^e) - k\\bigr] = 0$$\n\nSob expectativas racionais, em equilíbrio não há surpresa sistemática ($\\pi^e = \\pi$), de modo que $y = y_n$ e:\n\n$$\\pi^{\\text{disc}} = \\pi^* + \\lambda \\alpha k = 2{,}0 + (1{,}5)(0{,}8)(2{,}0) = 4{,}40\\%$$\n\nO viés inflacionário é $\\lambda\\alpha k = 2{,}40$ p.p. Sem ganho de produto ($y = y_n$), a perda social sob regra é $L^{\\text{regra}} = 0 + \\frac{1{,}5}{2}(-2{,}0)^2 = 3{,}00$, enquanto sob discricionariedade salta para $L^{\\text{disc}} = \\frac{1}{2}(4{,}4 - 2{,}0)^2 + 3{,}00 = 2{,}88 + 3{,}00 = 5{,}88$.",
+      "option_analysis": {
+        "A": "Incorreta. O valor $3{,}22\\%$ ($\\pi^* + \\frac{\\lambda\\alpha k}{1+\\lambda\\alpha^2}$) corresponderia à escolha ótima de trapaça *apenas se* o setor privado acreditasse ingenuamente em $\\pi^e = \\pi^*$. Com expectativas racionais, os agentes antecipam o incentivo e ajustam $\\pi^e$ até $4{,}40\\%$.",
+        "B": "Correta. Apresenta exatamente $\\pi^{\\text{disc}} = 4{,}40\\%$, viés de $2{,}40$ p.p., produto igual ao natural ($y = y_n$) e perdas sociais de $3{,}00$ (regra) e $5{,}88$ (discricionariedade).",
+        "C": "Incorreta. É precisamente a interação entre $k > 0$ e a antecipação racional pelos agentes privados que gera o viés inflacionário positivo e torna a promessa $\\pi = \\pi^*$ temporalmente inconsistente.",
+        "D": "Incorreta. Calcula incorretamente o viés como $\\frac{\\lambda}{\\alpha}k = \\frac{1{,}5}{0{,}8}(2{,}0) = 3{,}75$ p.p. e supõe ganho permanente de produto ($y = y_n + 2{,}0$), violando expectativas racionais.",
+        "E": "Incorreta. O viés depende diretamente de $\\lambda$ ($\\lambda\\alpha k$): quanto mais conservador o banqueiro central (menor $\\lambda$, proposta de Rogoff, 1985), menor o viés inflacionário de equilíbrio."
+      },
+      "references": [
+        "Kydland, F. E.; Prescott, E. C. (1977). Rules rather than discretion: The inconsistency of optimal plans. Journal of Political Economy.",
+        "Barro, R. J.; Gordon, D. B. (1983). Rules, discretion and reputation in a model of monetary policy. Journal of Monetary Economics.",
+        "Romer, D. Advanced Macroeconomics — capítulo sobre política monetária."
+      ]
+    },
+    "tags": [
+      "inconsistencia-dinamica",
+      "barro-gordon",
+      "kydland-prescott",
+      "curva-de-phillips",
+      "vies-inflacionario"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0005",
+    "subject": "Macroeconomia",
+    "topic": "Política fiscal, restrição orçamentária intertemporal e sustentabilidade da dívida pública",
+    "difficulty": "medio",
+    "context_text": "A dinâmica da razão dívida pública líquida/PIB ($b_t$), na ausência de senhoriagem e de ajustes patrimoniais, é descrita em tempo discreto por:\n\n$$b_t = \\frac{1 + r}{1 + g}\\, b_{t-1} - s_t$$\n\nem que $r$ é a taxa real de juros incidente sobre a dívida, $g$ é a taxa real de crescimento do PIB e $s_t$ é o resultado primário como proporção do PIB (positivo para superávit). Considere uma economia com $b_{t-1} = 82{,}0\\%$ do PIB, $r = 6{,}5\\%$ a.a. e $g = 2{,}5\\%$ a.a.",
+    "statement": "Para estabilizar a razão dívida/PIB em $82{,}0\\%$ ($b_t = b_{t-1}$), o superávit primário requerido ($s^*$) e a trajetória de $b_t$ caso o governo entregue efetivamente $s_t = 1{,}20\\%$ do PIB são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$s^* = 2{,}00\\%$ do PIB; se $s_t = 1{,}20\\%$, a dívida sobe para $82{,}80\\%$ do PIB."
+      },
+      {
+        "key": "B",
+        "text": "$s^* = 3{,}28\\%$ do PIB; se $s_t = 1{,}20\\%$, a dívida sobe para $84{,}08\\%$ do PIB."
+      },
+      {
+        "key": "C",
+        "text": "$s^* = 5{,}20\\%$ do PIB; se $s_t = 1{,}20\\%$, a dívida sobe para $86{,}00\\%$ do PIB."
+      },
+      {
+        "key": "D",
+        "text": "$s^* = 3{,}20\\%$ do PIB; se $s_t = 1{,}20\\%$, a dívida reduz-se para $80{,}00\\%$ do PIB devido ao crescimento real de $2{,}5\\%$."
+      },
+      {
+        "key": "E",
+        "text": "$s^* = 3{,}20\\%$ do PIB; se $s_t = 1{,}20\\%$, a dívida sobe para $84{,}00\\%$ do PIB."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Impondo a condição de estabilização $b_t = b_{t-1} = b$ na equação em tempo discreto:\n\n$$s^* = \\frac{r - g}{1 + g}\\, b = \\frac{0{,}065 - 0{,}025}{1 + 0{,}025} \\times 0{,}82 = \\frac{0{,}04}{1{,}025} \\times 0{,}82 = 0{,}032 = 3{,}20\\%\\text{ do PIB}$$\n\nComo o coeficiente $\\frac{1{,}065}{1{,}025} \\times 0{,}82 = 0{,}852$ ($85{,}20\\%$ do PIB), caso o governo entregue apenas $s_t = 1{,}20\\%$ do PIB, a nova razão dívida/PIB será:\n\n$$b_t = 85{,}20\\% - 1{,}20\\% = 84{,}00\\%\\text{ do PIB}$$\n\n(elevação de $2{,}00$ p.p., igual ao hiato $s^* - s_t$). Vale notar que, caso houvesse $r < g$, seria possível estabilizar a dívida mesmo com déficits primários moderados — situação que exige cautela analítica quanto à sustentabilidade de longo prazo se o diferencial se inverter.",
+      "option_analysis": {
+        "A": "Incorreta. Subestima o superávit necessário ao omitir o multiplicador correto sobre o estoque inicial da dívida.",
+        "B": "Incorreta. Aplica a aproximação de tempo contínuo $(r - g)b = 0{,}04 \\times 82\\% = 3{,}28\\%$ (que levaria a $84{,}08\\%$), mas o enunciado forneceu explicitamente a equação exata em tempo discreto, com denominador $(1 + g) = 1{,}025$.",
+        "C": "Incorreta. Soma indevidamente $(r - g) = 4{,}0\\%$ ao valor de $s_t$ ou confunde a carga de juros reais sobre a dívida ($0{,}065 \\times 0{,}82 = 5{,}33\\%$) com o esforço fiscal líquido de crescimento.",
+        "D": "Incorreta. Embora acerte $s^* = 3{,}20\\%$, conclui erroneamente que um superávit **inferior** ao estabilizador reduziria a dívida. Como $r > g$, $s_t < s^*$ produz trajetória ascendente da razão dívida/PIB.",
+        "E": "Correta. O superávit primário estabilizador exato em tempo discreto é $3{,}20\\%$ do PIB e, com $s_t = 1{,}20\\%$, a razão dívida/PIB avança exatamente $2{,}00$ p.p., para $84{,}00\\%$ do PIB."
+      },
+      "references": [
+        "Blanchard, O. (2019). Public Debt and Low Interest Rates. American Economic Review.",
+        "Blanchard, O. Macroeconomia — capítulo sobre dívida pública e restrição orçamentária do governo.",
+        "Secretaria do Tesouro Nacional / BCB. Metodologia de acompanhamento fiscal e sustentabilidade da dívida."
+      ]
+    },
+    "tags": [
+      "sustentabilidade-da-divida",
+      "politica-fiscal",
+      "superavit-primario",
+      "divida-pib"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0006",
+    "subject": "Macroeconomia",
+    "topic": "Crescimento econômico (Solow e modelos endógenos)",
+    "difficulty": "dificil",
+    "context_text": "Considere uma economia fechada descrita pelo modelo de crescimento de Solow com progresso tecnológico poupador de trabalho (*Harrod-neutral*) e função de produção agregada Cobb-Douglas:\n\n$$Y_t = K_t^{1/3} (A_t L_t)^{2/3}$$\n\nA taxa de poupança é $s = 0{,}40$, a taxa de depreciação do capital é $\\delta = 0{,}06$, a taxa de crescimento populacional é $n = 0{,}02$ e a taxa de progresso tecnológico é $g = 0{,}02$. Define-se $k = K/(AL)$ e $y = Y/(AL)$.",
+    "statement": "No estado estacionário (*steady state*) dessa economia, os valores de $k^*$, $y^*$ e $c^*$ (consumo por unidade de trabalho efetivo), as taxas de crescimento de longo prazo do produto agregado ($Y$) e do produto *per capita* ($Y/L$), e o diagnóstico de eficiência dinâmica em relação à Regra de Ouro são:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k^* = 64$, $y^* = 4$, $c^* = 2{,}40$; $Y$ cresce a $10\\%$ e $Y/L$ a $2\\%$; há ineficiência dinâmica ($\\text{PMgK} > \\delta + n + g$)."
+      },
+      {
+        "key": "B",
+        "text": "$k^* = 8$, $y^* = 2$, $c^* = 1{,}20$; $Y$ cresce a $2\\%$ e $Y/L$ a $0\\%$; há eficiência dinâmica, pois $s > s_{\\text{ouro}} = 1/3$."
+      },
+      {
+        "key": "C",
+        "text": "$k^* = 8$, $y^* = 2$, $c^* = 0{,}80$; $Y$ cresce a $4\\%$ e $Y/L$ a $4\\%$; a economia situa-se na Regra de Ouro ($s = s_{\\text{ouro}}$)."
+      },
+      {
+        "key": "D",
+        "text": "$k^* = 8$, $y^* = 2$, $c^* = 1{,}20$; $Y$ cresce a $4\\%$ e $Y/L$ a $2\\%$; há ineficiência dinâmica ($s > s_{\\text{ouro}} = 1/3$)."
+      },
+      {
+        "key": "E",
+        "text": "$k^* = 4$, $y^* = 2$, $c^* = 0{,}80$; $Y$ cresce a $4\\%$ e $Y/L$ a $2\\%$; há subacumulação ($s < s_{\\text{ouro}} = 1/2$)."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Na forma intensiva, $y = k^\\alpha$ com $\\alpha = 1/3$. No estado estacionário, $s\\,(k^*)^\\alpha = (\\delta + n + g)\\,k^*$, logo:\n\n$$k^* = \\left(\\frac{s}{\\delta + n + g}\\right)^{\\frac{1}{1-\\alpha}} = \\left(\\frac{0{,}40}{0{,}06 + 0{,}02 + 0{,}02}\\right)^{3/2} = 4^{3/2} = 8$$\n\nDaí seguem $y^* = 8^{1/3} = 2$ e $c^* = (1 - s)y^* = 0{,}60 \\times 2 = 1{,}20$. Na trajetória de crescimento balanceado, $k$ e $y = Y/(AL)$ são constantes, o produto *per capita* $Y/L$ cresce à taxa $g = 2\\%$ e o produto agregado $Y$ cresce a $n + g = 4\\%$. Pela **Regra de Ouro** para a função Cobb-Douglas, o consumo estacionário é maximizado quando $s_{\\text{ouro}} = \\alpha = 1/3 \\approx 33{,}3\\%$ (onde $\\text{PMgK} = \\delta + n + g$). Como $s = 0{,}40 > 1/3$, temos $\\text{PMgK} = \\frac{1}{3}(8)^{-2/3} = \\frac{1}{12} \\approx 8{,}33\\% < 10\\%$: há sobreacumulação de capital (**ineficiência dinâmica**), e uma redução da poupança elevaria o consumo estacionário.",
+      "option_analysis": {
+        "A": "Incorreta. Eleva $4$ ao cubo em vez de $4^{3/2}$, atribui $\\delta + n + g = 10\\%$ ao crescimento de $Y$ e inverte o sinal da desigualdade de ineficiência dinâmica (o correto é $\\text{PMgK} < \\delta + n + g$).",
+        "B": "Incorreta. Ignora o progresso tecnológico ($g = 2\\%$) nas taxas de crescimento e inverte a conclusão sobre eficiência dinâmica: quando $s > s_{\\text{ouro}}$, há **ineficiência** dinâmica.",
+        "C": "Incorreta. Confunde consumo ($1{,}20$) com investimento ($0{,}80$), atribui $g + n = 4\\%$ ao produto *per capita* e afirma incorretamente que $s = 0{,}40$ atinge a Regra de Ouro.",
+        "D": "Correta. Todos os valores de estado estacionário ($k^*=8$, $y^*=2$, $c^*=1{,}20$), taxas de crescimento ($Y$ a $4\\%$, $Y/L$ a $2\\%$) e o diagnóstico de ineficiência dinâmica ($s = 0{,}40 > 1/3$, $\\text{PMgK} = 8{,}33\\% < 10\\%$) estão corretos.",
+        "E": "Incorreta. Esquece o expoente $3/2$ ao calcular $k^*$, troca $(1-s)$ por $s$ em $c^*$ ($0{,}40 \\times 2 = 0{,}80$ é o investimento!) e erra a elasticidade do capital ($\\alpha = 1/3$, não $1/2$)."
+      },
+      "references": [
+        "Romer, D. Advanced Macroeconomics — capítulo 1 (The Solow Growth Model).",
+        "Jones, C. I. Introdução à Teoria do Crescimento Econômico."
+      ]
+    },
+    "tags": [
+      "modelo-de-solow",
+      "regra-de-ouro",
+      "ineficiencia-dinamica",
+      "crescimento-economico"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0007",
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "medio",
+    "context_text": "Considere os seguintes dados macroeconômicos anuais (em bilhões de dólares) para uma economia aberta, elaborados segundo o Sistema de Contas Nacionais e o Manual de Balanço de Pagamentos (BPM6):\n\n- Produto Interno Bruto ($PIB$): $1.000$\n- Consumo das famílias ($C$): $620$; Investimento ($I$): $200$; Gastos do governo ($G$): $210$\n- Tributos líquidos de transferências ($T$): $180$\n- Exportações de bens e serviços ($X$): $180$; Importações de bens e serviços ($M$): $210$\n- Renda primária líquida ($RP$): $-40$ (remessa líquida ao exterior de $40$)\n- Renda secundária líquida ($RS$, transferências unilaterais correntes): $+10$\n- Conta de capital ($CK$): $+5$\n- Conta financeira excluindo reservas internacionais ($CF_{\\text{ex-res}}$, convenção BPM6 = ativos menos passivos): $-75$\n- Erros e omissões: $0$",
+    "statement": "Com base nas identidades da contabilidade nacional e do balanço de pagamentos (BPM6), os valores da **poupança privada ($S_{\\text{priv}}$)**, do **saldo em transações correntes ($TC$)** e da **variação de reservas internacionais ($\\Delta R$)** são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$S_{\\text{priv}} = 170$; $TC = -60$; $\\Delta R = -20$ (perda de reservas)."
+      },
+      {
+        "key": "B",
+        "text": "$S_{\\text{priv}} = 200$; $TC = -30$; $\\Delta R = +50$ (acúmulo de reservas)."
+      },
+      {
+        "key": "C",
+        "text": "$S_{\\text{priv}} = 170$; $TC = -60$; $\\Delta R = +20$ (acúmulo de reservas)."
+      },
+      {
+        "key": "D",
+        "text": "$S_{\\text{priv}} = 160$; $TC = -70$; $\\Delta R = +10$ (acúmulo de reservas)."
+      },
+      {
+        "key": "E",
+        "text": "$S_{\\text{priv}} = 200$; $TC = -60$; $\\Delta R = -130$ (perda de reservas)."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "1. **Renda Nacional Disponível ($RND$)**:\n$$RND = PIB + RP + RS = 1.000 - 40 + 10 = 970$$\n\n2. **Poupança privada e pública**:\n$$S_{\\text{priv}} = RND - T - C = 970 - 180 - 620 = 170$$\n$$S_{\\text{gov}} = T - G = 180 - 210 = -30$$\n\n3. **Transações Correntes ($TC$)**:\n$$TC = (X - M) + RP + RS = (180 - 210) - 40 + 10 = -60$$\nConferência pela identidade fundamental: $S_{\\text{priv}} + S_{\\text{gov}} - I = 170 - 30 - 200 = -60 = TC$.\n\n4. **Variação de reservas no BPM6**: a identidade do BPM6 (com erros e omissões nulos) é $TC + CK = CF_{\\text{total}} = CF_{\\text{ex-res}} + \\Delta R$. Assim:\n$$-60 + 5 = -75 + \\Delta R \\implies -55 = -75 + \\Delta R \\implies \\Delta R = +20$$\nOu seja, a entrada líquida de capitais ($75$, registrada como $-75$ no BPM6 por aumento líquido de passivos/queda de ativos) mais o saldo de $CK$ ($+5$) supera a necessidade externa de financiamento ($-60$), permitindo **acúmulo de reservas internacionais de $20$**.",
+      "option_analysis": {
+        "A": "Incorreta. Acerta $S_{\\text{priv}} = 170$ e $TC = -60$, mas erra o sinal da variação de reservas na convenção BPM6: como a entrada líquida de $75$ mais $CK = +5$ cobre o déficit em $TC$ de $60$ com folga de $20$, há **acúmulo** ($+20$) e não perda ($-20$).",
+        "B": "Incorreta. Calcula $S_{\\text{priv}}$ sobre o $PIB$ ($1.000 - 180 - 620 = 200$) em vez da $RND$, e ignora $RP$ e $RS$ em $TC$, restringindo-o à balança de bens e serviços ($-30$).",
+        "C": "Correta. Respeita integralmente a identidade poupança-investimento ($170 - 30 - 200 = -60 = TC$) e a convenção de sinais do BPM6 ($\\Delta R = +20$).",
+        "D": "Incorreta. Subtrai indevidamente a renda secundária ($RS = +10$) em vez de somá-la ao calcular $RND$ e $TC$.",
+        "E": "Incorreta. Usa o $PIB$ em vez da $RND$ na poupança privada e soma incorretamente $-55 + (-75) = -130$ na equação da conta financeira."
+      },
+      "references": [
+        "FMI. Balance of Payments and International Investment Position Manual — 6th Edition (BPM6).",
+        "Banco Central do Brasil. Nota Técnica sobre a adoção do BPM6 no Brasil.",
+        "Feijó, C. A.; Ramos, R. L. O. Contabilidade Social."
+      ]
+    },
+    "tags": [
+      "contabilidade-nacional",
+      "balanco-de-pagamentos",
+      "bpm6",
+      "transacoes-correntes",
+      "reservas-internacionais"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-macro-0008",
+    "subject": "Macroeconomia",
+    "topic": "Curva de Phillips, expectativas racionais e taxa de sacrifício",
+    "difficulty": "medio",
+    "context_text": "Considere uma economia descrita por uma Curva de Phillips aceleracionista com expectativas puramente adaptativas ($\\pi_t^e = \\pi_{t-1}$) e por uma Lei de Okun estacionária:\n\n- Curva de Phillips: $\\pi_t - \\pi_{t-1} = -0{,}5\\,(u_t - u_n)$\n- Lei de Okun: $\\frac{Y_t - Y_n}{Y_n} = -2{,}0\\,(u_t - u_n)$\n\nO banco central pretende reduzir a inflação de $8{,}0\\%$ a.a. para $3{,}0\\%$ a.a. ($\\Delta \\pi = -5{,}0$ p.p.).",
+    "statement": "Sob expectativas puramente adaptativas e comparando esse cenário a outro em que um anúncio **crível** ancora imediatamente metade da desinflação pretendida nas expectativas inflacionárias ($\\pi_t^e = 0{,}5\\,\\pi_{t-1} + 0{,}5\\,\\pi^*$), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A ancoragem parcial das expectativas reduz o desemprego necessário de $10{,}0$ para $5{,}0$ ponto-anos, mas eleva a perda acumulada do PIB para $25{,}0\\%$ devido ao aumento do coeficiente de Okun."
+      },
+      {
+        "key": "B",
+        "text": "Sob expectativas adaptativas, exigem-se $10{,}0$ ponto-anos e perda de $20{,}0\\%$ do PIB (taxa de sacrifício de $4{,}0\\%$/p.p.); com metade ancorada, o custo cai pela metade."
+      },
+      {
+        "key": "C",
+        "text": "Independentemente do tempo em que a desinflação é executada (1 ano ou 5 anos), o custo acumulado sob expectativas adaptativas dobra se o banco central optar por uma desinflação gradual em vez de choque."
+      },
+      {
+        "key": "D",
+        "text": "Sob expectativas adaptativas, a desinflação exige $5{,}0$ ponto-anos de desemprego excedente e perda acumulada de $10{,}0\\%$ do PIB anual, com taxa de sacrifício de $2{,}0\\%$ do PIB por ponto percentual de inflação."
+      },
+      {
+        "key": "E",
+        "text": "Sob expectativas puramente racionais com credibilidade plena e preços instantaneamente flexíveis, a taxa de sacrifício de uma desinflação anunciada ainda seria igual a $2{,}0$ ponto-anos de desemprego por p.p. de inflação."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Sob expectativas puramente adaptativas ($\\pi_t^e = \\pi_{t-1}$), somando a Curva de Phillips ao longo da desinflação:\n\n$$\\sum (\\pi_t - \\pi_{t-1}) = \\pi_{\\text{final}} - \\pi_{\\text{inicial}} = -5{,}0 = -0{,}5 \\sum (u_t - u_n)$$\n\nLogo, o total requerido de desemprego excedente é $\\sum (u_t - u_n) = \\frac{5{,}0}{0{,}5} = 10{,}0$ ponto-anos (isto é, $2{,}0$ ponto-anos por $1$ p.p. de desinflação). Pela Lei de Okun, cada ponto-ano de desemprego acima do natural custa $2{,}0\\%$ do PIB anual, gerando perda acumulada de $10{,}0 \\times 2{,}0\\% = 20{,}0\\%$ do PIB e **taxa de sacrifício** de $\\frac{20{,}0\\%}{5{,}0} = 4{,}0\\%$ do PIB por p.p. de desinflação. Se a credibilidade ancora metade da desinflação ($2{,}5$ p.p. caem imediatamente via expectativa $\\pi_t^e = 0{,}5(8) + 0{,}5(3) = 5{,}5\\%$), resta apenas $2{,}5$ p.p. a reduzir via hiato de desemprego, cortando o custo pela metade ($5{,}0$ ponto-anos e $10{,}0\\%$ do PIB). (A redução exata à metade aplica-se à desinflação imediata em 1 período.)",
+      "option_analysis": {
+        "A": "Incorreta. A credibilidade das expectativas não altera o parâmetro estrutural da Lei de Okun ($-2{,}0$); portanto, $5{,}0$ ponto-anos correspondem a $10{,}0\\%$ do PIB, e não $25{,}0\\%$.",
+        "B": "Correta. Calcula com exatidão os $10{,}0$ ponto-anos de desemprego excedente, a perda de $20{,}0\\%$ do PIB, a taxa de sacrifício de $4{,}0\\%$ do PIB por p.p. e a queda pela metade mediante ancoragem parcial crível.",
+        "C": "Incorreta. Na Curva de Phillips linear com expectativas puramente adaptativas, o custo acumulado total independe da velocidade da desinflação (por exemplo, $10$ p.p. por $1$ ano ou $2$ p.p. por $5$ anos resultam ambos em $10$ ponto-anos).",
+        "D": "Incorreta. Multiplica $5{,}0$ por $1{,}0$ (em vez de dividir por $0{,}5$), obtendo metade do custo real sob expectativas puramente adaptativas.",
+        "E": "Incorreta. Conforme a crítica de Lucas / Sargent (1982), com expectativas racionais, credibilidade plena e preços flexíveis, uma desinflação perfeitamente antecipada ocorre **sem** perda de produto (taxa de sacrifício próxima de zero)."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — capítulo sobre Curva de Phillips, desinflação e taxa de sacrifício.",
+        "Mankiw, N. G. Macroeconomia — capítulo sobre oferta agregada e trade-off de curto prazo.",
+        "Sargent, T. J. (1982). The Ends of Four Big Inflations."
+      ]
+    },
+    "tags": [
+      "curva-de-phillips",
+      "taxa-de-sacrificio",
+      "lei-de-okun",
+      "desinflacao",
+      "credibilidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

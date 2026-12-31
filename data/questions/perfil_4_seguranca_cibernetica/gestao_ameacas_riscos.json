@@ -1,1 +1,226 @@
-[]
+[
+  {
+    "id": "bcb-2026-ai-p4-ris-0001",
+    "subject": "Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos",
+    "topic": "Metodologias de gestão de riscos (ISO/IEC 27005, NIST RMF, FAIR)",
+    "difficulty": "medio",
+    "context_text": "Durante uma auditoria temática de risco cibernético em uma instituição financeira participante do SFN, a equipe constatou que o comitê executivo utiliza uma matriz qualitativa 3×3 (Baixo, Médio, Alto) baseada na ISO/IEC 27005 para priorizar investimentos de segurança. Contudo, a diretoria financeira solicitou uma metodologia complementar capaz de expressar a exposição ao risco de indisponibilidade do sistema de liquidação em termos monetários anuais e distribuições de probabilidade, de modo a subsidiar a análise de custo-benefício de um novo controle.",
+    "statement": "Considerando a integração entre a ISO/IEC 27005:2022 e a taxonomia quantitativa FAIR (Factor Analysis of Information Risk), a abordagem tecnicamente adequada para atender à solicitação da diretoria consiste em:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Substituir o processo de gestão de riscos da ISO/IEC 27005 pela métrica CVSS Base, convertendo diretamente o escore de 0 a 10 em perda financeira esperada mediante multiplicação linear pelo valor patrimonial do ativo."
+      },
+      {
+        "key": "B",
+        "text": "Adotar a taxonomia FAIR para eliminar a necessidade de identificar cenários de ameaça e vulnerabilidade, calculando o risco exclusivamente pela média histórica de incidentes registrados nos últimos cinco anos."
+      },
+      {
+        "key": "C",
+        "text": "Manter o arcabouço de processo da ISO/IEC 27005 e empregar o modelo FAIR na etapa de análise quantitativa, decompondo o risco em frequência de eventos de perda (LEF) e magnitude da perda (LM), simulados probabilisticamente."
+      },
+      {
+        "key": "D",
+        "text": "Aplicar a metodologia FAIR como framework de conformidade normativa em substituição ao Sistema de Gestão de Segurança da Informação (SGSI), pois a ISO/IEC 27005 proíbe explicitamente o uso de técnicas quantitativas."
+      },
+      {
+        "key": "E",
+        "text": "Definir o risco quantitativo no FAIR como o produto entre a frequência de contato (Contact Frequency) e a resistência do controle (Resistance Strength), desconsiderando perdas secundárias regulatórias e reputacionais."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A ISO/IEC 27005:2022 é um arcabouço de processo para gestão de riscos de segurança da informação (alinhado à ISO 31000 e à ISO/IEC 27001:2022) que admite explicitamente abordagens qualitativas, semiquantitativas e quantitativas. O FAIR (Factor Analysis of Information Risk) complementa perfeitamente essa norma na etapa de análise e avaliação de riscos ao fornecer uma taxonomia quantitativa que decompõe o risco em Loss Event Frequency (LEF) e Loss Magnitude (LM — perdas primárias e secundárias), geralmente estimados via faixas calibradas e simulação de Monte Carlo.",
+      "option_analysis": {
+        "A": "Incorreto. O CVSS Base mede a severidade técnica intrínseca de uma vulnerabilidade, não sendo uma medida de risco financeiro; multiplicá-lo linearmente pelo valor do ativo produz resultados sem fundamentação probabilística ou econômica.",
+        "B": "Incorreto. O FAIR exige explicitamente a definição precisa do cenário de risco (ativo, ameaça, efeito) e decompõe a vulnerabilidade comparando Threat Capability (TCap) com Resistance Strength (RS), não se limitando à média histórica bruta.",
+        "C": "Correto. ISO/IEC 27005 fornece a governança e o processo cíclico de gestão de riscos, enquanto o FAIR opera como motor analítico quantitativo, modelando LEF (derivada de TEF e Vulnerabilidade) e LM (perdas primárias e secundárias) com distribuições de probabilidade.",
+        "D": "Incorreto. O FAIR não é um framework de conformidade nem substitui o SGSI; além disso, a ISO/IEC 27005 não proíbe técnicas quantitativas, pelo contrário, reconhece que elas podem fornecer maior precisão quando dados suficientes estão disponíveis.",
+        "E": "Incorreto. No FAIR, maior Resistance Strength (RS) reduz — e não aumenta — a probabilidade de vulnerabilidade, portanto jamais se multiplica diretamente pela frequência de contato para compor risco. Além disso, o FAIR contempla explicitamente perdas secundárias (multas regulatórias, danos reputacionais, litígios)."
+      },
+      "references": [
+        "ABNT NBR ISO/IEC 27005:2022 — Segurança da informação, segurança cibernética e proteção da privacidade — Orientações sobre gestão de riscos de segurança da informação",
+        "The Open Group — Open FAIR Risk Taxonomy (O-RT) Standard",
+        "NIST SP 800-37 Rev. 2 — Risk Management Framework (RMF)"
+      ]
+    },
+    "tags": [
+      "fair",
+      "gestao-de-riscos",
+      "iso-27005",
+      "risco-quantitativo",
+      "simulacao-monte-carlo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-ris-0002",
+    "subject": "Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos",
+    "topic": "Gestão de vulnerabilidades: varredura, CVSS, priorização e gestão de patches",
+    "difficulty": "medio",
+    "context_text": "Após uma varredura autenticada de vulnerabilidades em servidores críticos do ambiente corporativo de um banco central, a equipe de gestão de vulnerabilidades identificou simultaneamente duas falhas distintas:\n- Falha X: CVSS Base 9.8, afetando um serviço legado isolado em rede interna sem acesso externo, sem código de exploração público conhecido e com probabilidade EPSS (Exploit Prediction Scoring System) de 0,2% nos próximos 30 dias.\n- Falha Y: CVSS Base 7.5, afetando um gateway de API exposto à internet, listada no catálogo KEV (Known Exploited Vulnerabilities) da CISA e com escore EPSS de 89%.",
+    "statement": "Sob a ótica de gestão de vulnerabilidades baseada em risco (Risk-Based Vulnerability Management), a decisão correta de priorização e sua respectiva justificativa técnica são:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adiar igualmente a correção de ambas as falhas até a próxima janela trimestral de manutenção, visto que as métricas EPSS e KEV aplicam-se exclusivamente a ambientes de nuvem pública e não a servidores corporativos."
+      },
+      {
+        "key": "B",
+        "text": "Tratar a listagem no catálogo KEV como indicador de impacto potencial máximo no cálculo de confidencialidade, integridade e disponibilidade, substituindo integralmente a análise de criticidade do ativo afetado."
+      },
+      {
+        "key": "C",
+        "text": "Recalcular exclusivamente o grupo de métricas Base do CVSS para incorporar o contexto de isolamento de rede da Falha X, uma vez que o padrão CVSS v3.1 e v4.0 não prevê métricas ambientais ou de ameaça."
+      },
+      {
+        "key": "D",
+        "text": "Priorizar a correção da Falha Y sobre a Falha X, pois o CVSS Base reflete apenas a severidade técnica intrínseca, enquanto a exposição à internet, a exploração ativa (KEV) e o elevado EPSS indicam risco imediato muito superior."
+      },
+      {
+        "key": "E",
+        "text": "Priorizar obrigatoriamente a correção da Falha X sobre a Falha Y, pois qualquer vulnerabilidade com CVSS Base acima de 9.0 apresenta, por definição matemática, probabilidade de exploração superior às vulnerabilidades de severidade alta."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O CVSS Base mede apenas a gravidade técnica intrínseca da vulnerabilidade (explorabilidade teórica e impacto em C/I/D), sem considerar se ela está sendo explorada na prática ou a criticidade/exposição do ativo. Na gestão moderna de vulnerabilidades baseada em risco, combina-se severidade técnica (CVSS) com inteligência de ameaças (CISA KEV, EPSS) e contexto ambiental/de negócio (exposição, criticidade, controles compensatórios). Assim, a Falha Y exige remediação imediata.",
+      "option_analysis": {
+        "A": "Incorreto. KEV e EPSS são independentes do modelo de hospedagem (on-premises ou nuvem). Uma falha ativamente explorada em um gateway exposto exige ação emergencial, jamais espera trimestral.",
+        "B": "Incorreto. O catálogo KEV indica confirmação empírica de exploração ativa (evidência de ameaça/verossimilhança), e não impacto máximo de CIA, tampouco substitui a avaliação de criticidade do ativo.",
+        "C": "Incorreto. Tanto o CVSS v3.1 (grupos Base, Temporal e Ambiental) quanto o CVSS v4.0 (grupos Base, Threat, Environmental e Supplemental) possuem grupos específicos para refletir ameaça atual e contexto do ambiente, sem alterar o grupo Base.",
+        "D": "Correto. A Falha Y combina exposição externa, exploração ativa confirmada (KEV) e altíssima probabilidade estatística de exploração (EPSS 89%), gerando risco real superior ao da Falha X, mitigada por isolamento e sem exploração conhecida.",
+        "E": "Incorreto. O CVSS Base não representa probabilidade real de exploração; estudos empíricos mostram que muitas vulnerabilidades com CVSS > 9.0 nunca chegam a ser exploradas em campo, enquanto falhas com CVSS 7.x são frequentemente usadas em ataques reais."
+      },
+      "references": [
+        "FIRST — Common Vulnerability Scoring System (CVSS) v3.1 e v4.0 Specification Documents",
+        "FIRST — Exploit Prediction Scoring System (EPSS) User Guide",
+        "CISA — Known Exploited Vulnerabilities (KEV) Catalog"
+      ]
+    },
+    "tags": [
+      "cisa-kev",
+      "cvss",
+      "epss",
+      "gestao-de-vulnerabilidades",
+      "priorizacao-baseada-em-risco"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-ris-0003",
+    "subject": "Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos",
+    "topic": "Modelagem de ameaças (STRIDE, DREAD, PASTA) e análise de superfície de ataque",
+    "difficulty": "dificil",
+    "context_text": "Na fase de concepção de uma nova API de liquidação instantânea integrada a participantes indiretos, o arquiteto de segurança conduziu uma sessão de modelagem de ameaças utilizando o framework STRIDE sobre o diagrama de fluxo de dados (DFD). Foram documentados dois cenários prioritários:\n1. Um participante malicioso tenta interceptar e modificar o campo 'valor' em uma requisição JSON antes da validação de assinatura digital no servidor de destino.\n2. Um operador interno autorizado envia uma ordem de estorno e, posteriormente, nega ter realizado a transação, alegando que não há evidência verificável de autoria da ação.",
+    "statement": "De acordo com a taxonomia STRIDE e as respectivas propriedades de segurança violadas, os cenários 1 e 2 correspondem, respectivamente, a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Spoofing (violação de Autenticidade) e Information Disclosure (violação de Confidencialidade)."
+      },
+      {
+        "key": "B",
+        "text": "Tampering (violação de Integridade) e Repudiation (violação de Não Repúdio)."
+      },
+      {
+        "key": "C",
+        "text": "Elevation of Privilege (violação de Autorização) e Denial of Service (violação de Disponibilidade)."
+      },
+      {
+        "key": "D",
+        "text": "Tampering (violação de Integridade) e Spoofing (violação de Autenticidade)."
+      },
+      {
+        "key": "E",
+        "text": "Information Disclosure (violação de Confidencialidade) e Repudiation (violação de Não Repúdio)."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O modelo STRIDE associa seis categorias de ameaças às propriedades de segurança correspondentes: Spoofing (Autenticidade), Tampering (Integridade), Repudiation (Não Repúdio/Irretratabilidade), Information Disclosure (Confidencialidade), Denial of Service (Disponibilidade) e Elevation of Privilege (Autorização). Alterar dados em trânsito configura Tampering (Integridade); negar a autoria de uma ação sem provas auditáveis configura Repudiation (Não Repúdio).",
+      "option_analysis": {
+        "A": "Incorreto. Spoofing trata de falsificação de identidade, e Information Disclosure diz respeito à exposição indevida de dados confidenciais.",
+        "B": "Correto. A adulteração do campo 'valor' viola a integridade (Tampering) e é mitigada por assinatura digital/MAC/mTLS; a negativa de autoria viola o não repúdio (Repudiation) e é mitigada por logs imutáveis e assinaturas digitais vinculadas à identidade do operador.",
+        "C": "Incorreto. Elevation of Privilege refere-se à obtenção de privilégios além dos autorizados, e Denial of Service trata da indisponibilidade do serviço.",
+        "D": "Incorreto. O cenário 1 é corretamente Tampering, mas o cenário 2 descreve um usuário legítimo negando uma ação executada (Repudiation), não falsificação de identidade (Spoofing).",
+        "E": "Incorreto. O cenário 2 é Repudiation, porém o cenário 1 envolve modificação não autorizada do payload (Tampering), não mera leitura indevida (Information Disclosure)."
+      },
+      "references": [
+        "Microsoft Security Development Lifecycle (SDL) — Threat Modeling / STRIDE Framework",
+        "Shostack, A. — Threat Modeling: Designing for Security (Wiley)"
+      ]
+    },
+    "tags": [
+      "api-financeira",
+      "dfd",
+      "modelagem-de-ameacas",
+      "nao-repudio",
+      "stride"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  }
+]

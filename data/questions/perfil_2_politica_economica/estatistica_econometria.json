@@ -695,5 +695,601 @@
       "probabilidade",
       "processos-estocasticos"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0001",
+    "subject": "Estatística e Econometria",
+    "topic": "Modelo de regressão linear clássico (MQO), propriedades e testes de especificação",
+    "difficulty": "facil",
+    "context_text": "Considere que o verdadeiro processo gerador de dados é dado pelo modelo linear:\n\n$$Y = \\beta_0 + \\beta_1 X_1 + \\beta_2 X_2 + u, \\qquad \\mathbb{E}[u \\mid X_1, X_2] = 0$$\n\ncom parâmetros verdadeiros $\\beta_1 = 2{,}0$ e $\\beta_2 = -3{,}0$. Um analista omite erroneamente a variável $X_2$ e estima por MQO a regressão curta $Y = \\tilde{\\beta}_0 + \\tilde{\\beta}_1 X_1 + v$. Na amostra, observam-se $\\text{Cov}(X_1, X_2) = 12$ e $\\text{Var}(X_1) = 8$.",
+    "statement": "A respeito do Teorema de Gauss-Markov e do viés de variável omitida em $\\tilde{\\beta}_1$, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O estimador $\\tilde{\\beta}_1$ permanece não viesado, pois $\\mathbb{E}[u \\mid X_1, X_2] = 0$ assegura a exogeneidade mesmo após a omissão de $X_2$."
+      },
+      {
+        "key": "B",
+        "text": "O viés é $-4{,}5$ ($\\mathbb{E}[\\tilde{\\beta}_1 \\mid X_1] = -2{,}5$), e o Teorema de Gauss-Markov garante BLUE sem exigir normalidade dos erros."
+      },
+      {
+        "key": "C",
+        "text": "Sem normalidade dos erros, o MQO deixa de ser BLUE, mesmo atendidas homocedasticidade, linearidade e ausência de autocorrelação."
+      },
+      {
+        "key": "D",
+        "text": "O viés é $+4{,}5$ ($\\mathbb{E}[\\tilde{\\beta}_1 \\mid X_1] = 6{,}5$), pois os efeitos de $\\beta_2$ e $\\text{Cov}(X_1, X_2)$ se cancelam na regressão curta."
+      },
+      {
+        "key": "E",
+        "text": "A omissão de $X_2$ gera viés em $\\tilde{\\beta}_1$ apenas em amostras pequenas, desaparecendo em amostras grandes (consistência assintótica)."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A fórmula do viés de variável omitida para a regressão curta $Y = \\tilde{\\beta}_0 + \\tilde{\\beta}_1 X_1 + v$ é:\n\n$$\\mathbb{E}[\\tilde{\\beta}_1 \\mid X_1] = \\beta_1 + \\beta_2\\,\\delta_{21} = \\beta_1 + \\beta_2\\,\\frac{\\text{Cov}(X_1, X_2)}{\\text{Var}(X_1)}$$\n\nSubstituindo os valores: $\\delta_{21} = \\frac{12}{8} = 1{,}5$, logo:\n$$\\text{Viés} = (-3{,}0) \\times 1{,}5 = -4{,}5 \\implies \\mathbb{E}[\\tilde{\\beta}_1 \\mid X_1] = 2{,}0 - 4{,}5 = -2{,}5$$\nObserva-se severa inversão de sinal ($-2{,}5$ contra $+2{,}0$). Quanto ao **Teorema de Gauss-Markov**, as hipóteses de linearidade, amostra aleatória, ausência de colinearidade perfeita, média condicional zero e homocedasticidade (com ausência de autocorrelação) bastam para que MQO seja **BLUE**. A **normalidade** dos erros é necessária apenas para inferência exata ($t$ e $F$) em amostras finitas.",
+      "option_analysis": {
+        "A": "Incorreta. A omissão de $X_2$ transfere $\\beta_2 X_2$ para o erro composto $v = \\beta_2 X_2 + u$; como $\\beta_2 \\neq 0$ e $\\text{Cov}(X_1, X_2) \\neq 0$, viola-se $\\mathbb{E}[v \\mid X_1] = 0$.",
+        "B": "Correta. Calcula exatamente $\\text{Viés} = -4{,}5$ e $\\mathbb{E}[\\tilde{\\beta}_1 \\mid X_1] = -2{,}5$, além de enunciar corretamente o escopo do Teorema de Gauss-Markov (BLUE independe de normalidade).",
+        "C": "Incorreta. Normalidade não faz parte das hipóteses de Gauss-Markov; sem normalidade, MQO continua sendo BLUE (embora testes $t$ e $F$ passem a valer apenas assintoticamente).",
+        "D": "Incorreta. Como $\\beta_2 < 0$ e $\\delta_{21} > 0$, o produto é **negativo** ($-4{,}5$), jamais positivo ($+4{,}5$).",
+        "E": "Incorreta. O viés de variável omitida **não desaparece** com o aumento de $n$, tornando o estimador $\\tilde{\\beta}_1$ tanto viesado quanto **inconsistente**."
+      },
+      "references": [
+        "Wooldridge, J. M. Introdução à Econometria — capítulos 3 (Viés de variável omitida e Gauss-Markov).",
+        "Gujarati, D. N.; Porter, D. C. Econometria Básica."
+      ]
+    },
+    "tags": [
+      "mqo",
+      "gauss-markov",
+      "blue",
+      "vies-variavel-omitida",
+      "exogeneidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0002",
+    "subject": "Estatística e Econometria",
+    "topic": "Violação de hipóteses: heterocedasticidade, autocorrelação, multicolinearidade e endogeneidade",
+    "difficulty": "dificil",
+    "context_text": "Um econometrista estima por MQO, com amostra de $n = 200$ observações, uma regressão linear múltipla com intercepto e $k = 2$ variáveis explicativas ($X_1$ e $X_2$). Para testar heterocedasticidade pelo **teste geral de White**, regride o quadrado dos resíduos ($\\hat{u}_i^2$) sobre o intercepto, $X_1$, $X_2$, $X_1^2$, $X_2^2$ e o termo de interação $X_1 X_2$, obtendo $R^2_{\\text{aux}} = 0{,}08$. Considere os valores críticos de $\\chi^2$ ao nível de $5\\%$: $\\chi^2_{2;0{,}05} = 5{,}99$; $\\chi^2_{5;0{,}05} = 11{,}07$; $\\chi^2_{6;0{,}05} = 12{,}59$.",
+    "statement": "Sobre o resultado do teste de White, suas consequências e as correções apropriadas (inclusive no caso de autocorrelação serial), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sob heterocedasticidade e autocorrelação, o MQG é sempre viesado, e Durbin-Watson vale mesmo com variável dependente defasada."
+      },
+      {
+        "key": "B",
+        "text": "$LM = 16{,}0$ deve ser comparado a $\\chi^2_{2;0{,}05} = 5{,}99$, pois os graus de liberdade igualam os $k = 2$ regressores lineares originais."
+      },
+      {
+        "key": "C",
+        "text": "$LM = 16{,}0 > \\chi^2_{5;0{,}05} = 11{,}07$ rejeita $H_0$; MQO segue consistente, mas exige erros-padrão robustos (White ou Newey-West)."
+      },
+      {
+        "key": "D",
+        "text": "$LM = 16{,}0$ rejeita homocedasticidade; logo, MQO torna-se viesado e inconsistente, exigindo substituição imediata pelo estimador MQ2E."
+      },
+      {
+        "key": "E",
+        "text": "Os graus de liberdade são $6$ (incluindo o intercepto), e erros-padrão usuais de MQO continuam válidos para testes $t$ quando $n > 100$."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na regressão auxiliar do teste geral de White com $k$ regressores originais (sem contar o intercepto), incluem-se os termos lineares, quadráticos e produtos cruzados, totalizando $q = \\frac{k(k+3)}{2}$ restrições. Para $k = 2$, temos $q = \\frac{2 \\times 5}{2} = 5$ graus de liberdade ($X_1, X_2, X_1^2, X_2^2, X_1X_2$).\n\nA estatística do multiplicador de Lagrange é:\n$$LM = n\\, R^2_{\\text{aux}} = 200 \\times 0{,}08 = 16{,}0$$\nComo $16{,}0 > \\chi^2_{5;0{,}05} = 11{,}07$, **rejeita-se $H_0$** (homocedasticidade) a $5\\%$. A heterocedasticidade (e a autocorrelação pura, sem variável dependente defasada) **não causa viés nem inconsistência** nos coeficientes de MQO, mas destrói a propriedade BLUE e invalida a matriz de variância-covariância usual (logo, testes $t$ e $F$). Para inferência assintoticamente válida, utilizam-se erros-padrão robustos de White (EHW) ou, com autocorrelação, Newey-West (HAC). Alternativamente, pode-se aplicar MQG/MQGP (GLS/FGLS) para recuperar eficiência.",
+      "option_analysis": {
+        "A": "Incorreta. O teste de Durbin-Watson é **inválido** quando há variável dependente defasada ($Y_{t-1}$) entre os regressores (exigindo $h$ de Durbin ou teste de Breusch-Godfrey), e MQG é eficiente/não viesado quando a estrutura de covariância é corretamente especificada.",
+        "B": "Incorreta. Usa erroneamente $gl = 2$ (número de variáveis originais) em vez de $gl = 5$ (todas as variáveis da regressão auxiliar, exceto o intercepto).",
+        "C": "Correta. Acerta $LM = 16{,}0$, graus de liberdade $gl = 5$, decisão de rejeição a $5\\%$, preservação de não viesamento/consistência e correção via White/Newey-West (HAC).",
+        "D": "Incorreta. Heterocedasticidade não provoca viés nem inconsistência em MQO (desde que $\\mathbb{E}[u \\mid X] = 0$), e MQ2E é método para **endogeneidade**, não para heterocedasticidade.",
+        "E": "Incorreta. O intercepto não entra nos graus de liberdade do teste ($gl = 5$, não $6$); além disso, erros-padrão usuais de MQO **não** se tornam válidos em amostras grandes sob heterocedasticidade."
+      },
+      "references": [
+        "White, H. (1980). A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity. Econometrica.",
+        "Newey, W. K.; West, K. D. (1987). A Simple, Positive Semi-definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix. Econometrica.",
+        "Wooldridge, J. M. Introdução à Econometria — capítulos 8 e 12."
+      ]
+    },
+    "tags": [
+      "heterocedasticidade",
+      "teste-de-white",
+      "autocorrelacao",
+      "newey-west",
+      "erros-robustos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0003",
+    "subject": "Estatística e Econometria",
+    "topic": "Variáveis instrumentais (MQ2E), dados em painel e diferenças-em-diferenças",
+    "difficulty": "dificil",
+    "context_text": "Para estimar o efeito causal de uma variável endógena $X$ sobre $Y$ no modelo $Y = \\beta_0 + \\beta_1 X + u$, um pesquisador do BCB recorre a uma variável instrumental externa $Z$ (modelo exatamente identificado). Na amostra, foram computados os seguintes momentos amostrais: $\\widehat{\\text{Cov}}(X, Y) = 0{,}45$, $\\widehat{\\text{Var}}(X) = 0{,}10$, $\\widehat{\\text{Cov}}(Z, Y) = 0{,}36$ e $\\widehat{\\text{Cov}}(Z, X) = 0{,}12$.",
+    "statement": "Comparando as estimativas de MQO e de Variáveis Instrumentais (VI/MQ2E) e avaliando as hipóteses de identificação do estimador VI, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\hat{\\beta}_{\\text{MQO}} = 4{,}50$ e $\\hat{\\beta}_{\\text{VI}} = 0{,}33$; o teste de Sargan-Hansen aplica-se idealmente em modelos exatamente identificados."
+      },
+      {
+        "key": "B",
+        "text": "$\\hat{\\beta}_{\\text{MQO}} = 4{,}50$ e $\\hat{\\beta}_{\\text{VI}} = 3{,}60$; a restrição de exclusão é testável em identificação exata via estatística $F$ de 1º estágio."
+      },
+      {
+        "key": "C",
+        "text": "$\\hat{\\beta}_{\\text{MQO}} = 3{,}00$ e $\\hat{\\beta}_{\\text{VI}} = 4{,}50$; mesmo com instrumento fraco ($\\text{Cov}(Z, X) \\approx 0$), MQ2E é não viesado em amostra finita."
+      },
+      {
+        "key": "D",
+        "text": "$\\hat{\\beta}_{\\text{MQO}} = 4{,}50$ e $\\hat{\\beta}_{\\text{VI}} = 3{,}00$; sendo $Z$ válido, o erro-padrão assintótico de VI é sempre menor que o de MQO."
+      },
+      {
+        "key": "E",
+        "text": "$\\hat{\\beta}_{\\text{MQO}} = 4{,}50$ e $\\hat{\\beta}_{\\text{VI}} = 3{,}00$; a exclusão não é testável em identificação exata e MQ2E é consistente, mas viesado em amostra finita."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "1. **Cálculo das estimativas**:\n$$\\hat{\\beta}_{\\text{MQO}} = \\frac{\\widehat{\\text{Cov}}(X, Y)}{\\widehat{\\text{Var}}(X)} = \\frac{0{,}45}{0{,}10} = 4{,}50$$\n$$\\hat{\\beta}_{\\text{VI}} = \\frac{\\widehat{\\text{Cov}}(Z, Y)}{\\widehat{\\text{Cov}}(Z, X)} = \\frac{0{,}36}{0{,}12} = 3{,}00$$\n(A forma reduzida dividida pelo 1º estágio equivale ao estimador de razão de Wald/VI; com mais instrumentos, obtém-se via MQ2E.)\n\n2. **Condições de validade**:\n- **Relevância**: $\\text{Cov}(Z, X) \\neq 0$ — testável no 1º estágio (regra prática de Staiger-Stock: $F > 10$ para mitigar instrumentos fracos);\n- **Exogeneidade / restrição de exclusão**: $\\text{Cov}(Z, u) = 0$ — **não é testável** diretamente quando há identificação exata (testes de sobreidentificação de Sargan/Hansen exigem mais instrumentos que variáveis endógenas, e ainda assim supõem ao menos um instrumento válido).\n\n3. **Propriedades**: sob instrumentos válidos, VI/MQ2E é **consistente**, mas **viesado em amostras finitas** (especialmente severo com instrumentos fracos, quando o viés se aproxima do de MQO) e possui variância assintótica **maior** que a de MQO.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte numerador e denominador da razão VI ($0{,}12/0{,}36 = 0{,}33$) e erra o requisito do teste de Sargan-Hansen, que só existe com **sobreidentificação** ($m > k_{\\text{endóg}}$).",
+        "B": "Incorreta. Erra a divisão $\\hat{\\beta}_{\\text{VI}}$ ($0{,}36 / 0{,}12 = 3{,}00$, não $3{,}60$) e afirma erroneamente que a restrição de exclusão é testável via $F$ de primeiro estágio (o $F$ testa **relevância**, não exogeneidade).",
+        "C": "Incorreta. Inverte MQO e VI; além disso, MQ2E é **viesado em amostras finitas**, e instrumentos fracos agravam enormemente esse viés e distorcem as inferências assintóticas.",
+        "D": "Incorreta. A variância assintótica de VI é dividida por $R^2_{X,Z} \\le 1$; logo, $\\text{Var}(\\hat{\\beta}_{\\text{VI}}) \\ge \\text{Var}(\\hat{\\beta}_{\\text{MQO}})$. Se $X$ fosse exógeno, MQO seria mais eficiente.",
+        "E": "Correta. Apresenta os cálculos exatos ($4{,}50$ e $3{,}00$) e todas as propriedades formais de identificação, relevância, restrição de exclusão e consistência/viés em amostra finita."
+      },
+      "references": [
+        "Angrist, J. D.; Pischke, J.-S. Mostly Harmless Econometrics — capítulo 4 (Instrumental Variables).",
+        "Wooldridge, J. M. Introdução à Econometria — capítulo 15.",
+        "Stock, J. H.; Yogo, M. (2005). Testing for Weak Instruments in Linear IV Regression."
+      ]
+    },
+    "tags": [
+      "variaveis-instrumentais",
+      "mq2e",
+      "instrumento-fraco",
+      "sargan-hansen",
+      "endogeneidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0004",
+    "subject": "Estatística e Econometria",
+    "topic": "Variáveis instrumentais (MQ2E), dados em painel e diferenças-em-diferenças",
+    "difficulty": "dificil",
+    "context_text": "Na análise de um painel balanceado de instituições financeiras brasileiras ao longo de vários trimestres, um auditor deseja estimar o efeito de uma variável variante no tempo $X_{it}$ sobre o índice de inadimplência $Y_{it}$:\n\n$$Y_{it} = \\beta X_{it} + \\alpha_i + u_{it}$$\n\nem que $\\alpha_i$ representa a heterogeneidade individual não observada invariante no tempo. Para decidir entre **Efeitos Fixos (EF)** e **Efeitos Aleatórios (EA)**, obtiveram-se os seguintes resultados escalares para $\\beta$:\n\n- Efeitos Fixos: $\\hat{\\beta}_{\\text{EF}} = 1{,}80$, com erro-padrão $EP(\\hat{\\beta}_{\\text{EF}}) = 0{,}50$\n- Efeitos Aleatórios: $\\hat{\\beta}_{\\text{EA}} = 1{,}00$, com erro-padrão $EP(\\hat{\\beta}_{\\text{EA}}) = 0{,}30$\n\nConsidere $\\chi^2_{1;0{,}05} = 3{,}84$.",
+    "statement": "Calculando a estatística do **teste de Hausman** e interpretando as propriedades dos estimadores EF e EA, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$H = 4{,}00 > 3{,}84$ rejeita $H_0$ a $5\\%$; prefere-se Efeitos Fixos, pois EA é inconsistente (embora EF omita variáveis invariantes)."
+      },
+      {
+        "key": "B",
+        "text": "$H = 5{,}00 > 3{,}84$ rejeita $H_0$; em EF, uma *dummy* invariante no tempo é estimada diretamente junto aos demais coeficientes."
+      },
+      {
+        "key": "C",
+        "text": "$H = 3{,}20 < 3{,}84$ não rejeita $H_0$; confirma-se ausência de correlação entre $\\alpha_i$ e os regressores variantes no tempo."
+      },
+      {
+        "key": "D",
+        "text": "$H \\approx 1{,}88 < 3{,}84$ não rejeita $H_0$; prefere-se Efeitos Aleatórios por ser consistente e mais eficiente que EF."
+      },
+      {
+        "key": "E",
+        "text": "$H = 4{,}00 > 3{,}84$ rejeita $H_0$; opta-se por Efeitos Aleatórios, pois permanece consistente mesmo com $\\text{Cov}(X_{it}, \\alpha_i) \\neq 0$."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No teste de especificação de Hausman (1978):\n- $H_0$: $\\text{Cov}(X_{it}, \\alpha_i) = 0$ — tanto EF quanto EA são consistentes, mas **EA é eficiente**;\n- $H_1$: $\\text{Cov}(X_{it}, \\alpha_i) \\neq 0$ — **EF permanece consistente**, mas **EA torna-se inconsistente**.\n\nPara um parâmetro escalar, usando as variâncias ($\\widehat{\\text{Var}}(\\hat{\\beta}_{\\text{EF}}) = 0{,}50^2 = 0{,}25$ e $\\widehat{\\text{Var}}(\\hat{\\beta}_{\\text{EA}}) = 0{,}30^2 = 0{,}09$):\n\n$$H = \\frac{(\\hat{\\beta}_{\\text{EF}} - \\hat{\\beta}_{\\text{EA}})^2}{\\widehat{\\text{Var}}(\\hat{\\beta}_{\\text{EF}}) - \\widehat{\\text{Var}}(\\hat{\\beta}_{\\text{EA}})} = \\frac{(1{,}80 - 1{,}00)^2}{0{,}25 - 0{,}09} = \\frac{0{,}64}{0{,}16} = 4{,}00$$\n\nComo $H = 4{,}00 > \\chi^2_{1;0{,}05} = 3{,}84$, rejeita-se $H_0$ ao nível de $5\\%$, recomendando-se o estimador de **Efeitos Fixos**. Como a transformação *within* subtrai a média temporal de cada indivíduo, qualquer variável estritamente invariante no tempo é eliminada e não tem seu coeficiente identificado pelo EF.",
+      "option_analysis": {
+        "A": "Correta. Calcula exatamente $H = 4{,}00$, compara com $\\chi^2_{1;0{,}05} = 3{,}84$, conclui corretamente por EF e aponta a limitação quanto a variáveis invariantes no tempo.",
+        "B": "Incorreta. Esquece de elevar o numerador ao quadrado ($0{,}80 / 0{,}16 = 5{,}00$) e afirma incorretamente que o EF consegue estimar diretamente o efeito de uma *dummy* invariante no tempo (ela é perfeitamente colinear com $\\alpha_i$ e some na diferenciação *within*).",
+        "C": "Incorreta. Subtrai erros-padrão ($0{,}50 - 0{,}30 = 0{,}20 \\Rightarrow 0{,}64/0{,}20 = 3{,}20$) em vez de subtrair **variâncias**.",
+        "D": "Incorreta. Soma indevidamente as variâncias no denominador ($0{,}25 + 0{,}09 = 0{,}34 \\Rightarrow 0{,}64/0{,}34 \\approx 1{,}88$). Como EA é eficiente sob $H_0$, a variância da diferença é $\\text{Var}(\\hat{\\beta}_{\\text{EF}}) - \\text{Var}(\\hat{\\beta}_{\\text{EA}})$.",
+        "E": "Incorreta. Inverte a conclusão: rejeitar $H_0$ significa que EA é **inconsistente** e que **EF** deve ser escolhido."
+      },
+      "references": [
+        "Hausman, J. A. (1978). Specification Tests in Econometrics. Econometrica.",
+        "Wooldridge, J. M. Econometric Analysis of Cross Section and Panel Data — capítulo 10."
+      ]
+    },
+    "tags": [
+      "dados-em-painel",
+      "efeitos-fixos",
+      "efeitos-aleatorios",
+      "teste-de-hausman",
+      "econometria"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0005",
+    "subject": "Estatística e Econometria",
+    "topic": "Variáveis instrumentais (MQ2E), dados em painel e diferenças-em-diferenças",
+    "difficulty": "medio",
+    "context_text": "Para avaliar o impacto de uma linha de liquidez regulatória sobre o volume médio de crédito concedido por bancos (em bilhões de reais), um estudo utiliza o estimador de **Diferenças-em-Diferenças (DiD)** com dois grupos e dois períodos ($2\\times 2$):\n\n- Grupo tratado (bancos elegíveis): pré $= 120$; pós $= 156$\n- Grupo de controle (bancos não elegíveis): pré $= 100$; pós $= 118$\n\nA regressão correspondente é $Y_{it} = \\alpha + \\beta_1\\,\\text{Trat}_i + \\beta_2\\,\\text{Pós}_t + \\delta\\,(\\text{Trat}_i \\times \\text{Pós}_t) + \\varepsilon_{it}$.",
+    "statement": "A respeito dos parâmetros estimados nessa regressão e da hipótese identificadora do método DiD, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O efeito é $\\hat{\\delta} = +36$ ($156 - 120$), sendo o estimador imune a choques específicos do grupo tratado no período pós-tratamento."
+      },
+      {
+        "key": "B",
+        "text": "O efeito é $\\hat{\\delta} = +38$ ($156 - 118$), e o método exige igualdade de níveis médios entre tratados e controles no pré-tratamento."
+      },
+      {
+        "key": "C",
+        "text": "$\\hat{\\alpha} = 120$, $\\hat{\\beta}_1 = -20$, $\\hat{\\beta}_2 = 18$, $\\hat{\\delta} = +18$; tendências paralelas no pós são diretamente testáveis."
+      },
+      {
+        "key": "D",
+        "text": "$\\hat{\\alpha} = 100$, $\\hat{\\beta}_1 = 20$, $\\hat{\\beta}_2 = 18$, $\\hat{\\delta} = +18$; exige tendências paralelas, não igualdade de níveis."
+      },
+      {
+        "key": "E",
+        "text": "$\\hat{\\alpha} = 100$, $\\hat{\\beta}_1 = 18$, $\\hat{\\beta}_2 = 20$, $\\hat{\\delta} = +2$; o método resiste a efeitos de antecipação da política."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A tabela de médias condicionais do modelo saturado $Y_{it} = \\alpha + \\beta_1\\,\\text{Trat}_i + \\beta_2\\,\\text{Pós}_t + \\delta\\,(\\text{Trat}_i \\times \\text{Pós}_t) + \\varepsilon_{it}$ fornece:\n- Controle, pré ($\\text{Trat}=0, \\text{Pós}=0$): $\\hat{\\alpha} = 100$;\n- Tratado, pré ($\\text{Trat}=1, \\text{Pós}=0$): $\\hat{\\alpha} + \\hat{\\beta}_1 = 120 \\Rightarrow \\hat{\\beta}_1 = 20$;\n- Controle, pós ($\\text{Trat}=0, \\text{Pós}=1$): $\\hat{\\alpha} + \\hat{\\beta}_2 = 118 \\Rightarrow \\hat{\\beta}_2 = 18$;\n- Tratado, pós ($\\text{Trat}=1, \\text{Pós}=1$): $100 + 20 + 18 + \\hat{\\delta} = 156 \\Rightarrow \\hat{\\delta} = +18$.\n\nLogo, $\\hat{\\delta}_{\\text{DiD}} = (156 - 120) - (118 - 100) = 36 - 18 = +18$ bilhões de reais (efeito médio do tratamento sobre os tratados — ATT). A hipótese crucial é a de **tendências paralelas** contrafactuais: na ausência da política, o grupo tratado teria evoluído paralelamente ao controle ($+18$), não sendo necessário que tenham níveis iniciais idênticos. Choques assimétricos no período pós ou efeitos de antecipação violam a identificação.",
+      "option_analysis": {
+        "A": "Incorreta. A diferença antes-depois ($156 - 120 = 36$) ignora a tendência temporal comum ($+18$), e o DiD **não** é imune a choques assimétricos exclusivos dos tratados no pós.",
+        "B": "Incorreta. A diferença pós ($156 - 118 = 38$) incorpora erroneamente a diferença inicial permanente ($20$) entre os grupos; o DiD **não** exige igualdade de níveis no pré-tratamento.",
+        "C": "Incorreta. Troca a categoria de referência (com $\\text{Trat}=0, \\text{Pós}=0$, o intercepto é $100$, não $120$) e afirma que tendências paralelas contrafactuais pós-tratamento seriam testáveis — elas são fundamentalmente não observáveis (testa-se apenas a plausibilidade via *pré-tendências*).",
+        "D": "Correta. Todos os coeficientes estimados ($\\hat{\\alpha}=100$, $\\hat{\\beta}_1=20$, $\\hat{\\beta}_2=18$, $\\hat{\\delta}=+18$), o conceito de ATT e a hipótese de tendências paralelas estão rigorosamente corretos.",
+        "E": "Incorreta. Troca $\\hat{\\beta}_1$ e $\\hat{\\beta}_2$, erra $\\hat{\\delta}$ ($+2$ em vez de $+18$) e ignora que efeitos de antecipação distorcem a linha de base pré-tratamento."
+      },
+      "references": [
+        "Angrist, J. D.; Pischke, J.-S. Mostly Harmless Econometrics — capítulo 5 (Differences-in-Differences).",
+        "Callaway, B.; Sant'Anna, P. H. C. (2021). Difference-in-Differences with multiple time periods. Journal of Econometrics."
+      ]
+    },
+    "tags": [
+      "diferencas-em-diferencas",
+      "did",
+      "tendencias-paralelas",
+      "inferencia-causal",
+      "att"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0006",
+    "subject": "Estatística e Econometria",
+    "topic": "Séries temporais: estacionariedade, ARIMA, raízes unitárias, cointegração e modelos VAR/VEC",
+    "difficulty": "medio",
+    "context_text": "Considere o seguinte processo autorregressivo de primeira ordem, $\\text{AR}(1)$, para a taxa de inflação mensal anualizada:\n\n$$y_t = 1{,}2 + 0{,}6\\, y_{t-1} + \\varepsilon_t$$\n\nem que $\\varepsilon_t$ é um ruído branco com média zero e variância $\\sigma_\\varepsilon^2 = 1{,}6$. Suponha que, no período corrente $T$, observou-se $y_T = 5{,}0$.",
+    "statement": "Sobre a estacionariedade, os momentos incondicionais, a função de autocorrelação ($\\rho_k$) e a previsão ótima dois passos à frente ($\\hat{y}_{T+2 \\mid T}$), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "É estacionário (raiz $5/3 > 1$), com $\\mu = 3{,}00$, $\\text{Var}(y_t) = 2{,}50$, $\\rho_1 = 0{,}60$, $\\rho_2 = 0{,}36$ e $\\hat{y}_{T+2 \\mid T} = 3{,}72$."
+      },
+      {
+        "key": "B",
+        "text": "É estacionário pois a raiz de $1 - 0{,}6\\,z = 0$ é $z = 0{,}6 < 1$; $\\mu = 1{,}20$ e $\\text{Var}(y_t) = 4{,}00$."
+      },
+      {
+        "key": "C",
+        "text": "Tem $\\mu = 3{,}00$, $\\text{Var}(y_t) = 1{,}60$, $\\rho_1 = 0{,}60$, $\\rho_2 = 0{,}36$ e previsão $\\hat{y}_{T+2 \\mid T} = 4{,}20$."
+      },
+      {
+        "key": "D",
+        "text": "Num $\\text{AR}(1)$ estacionário, a FACP decai geometricamente e a FAC sofre corte abrupto após a defasagem $1$."
+      },
+      {
+        "key": "E",
+        "text": "Tem $\\mu = 3{,}00$, $\\text{Var}(y_t) = 4{,}00$ (divisão por $1 - 0{,}6$), e a previsão converge para $5{,}00$ no longo prazo."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Para o processo $\\text{AR}(1)$ $y_t = c + \\phi y_{t-1} + \\varepsilon_t$:\n1. **Estacionariedade**: polinômio característico $(1 - 0{,}6\\,L) = 0 \\Rightarrow L = 1/0{,}6 = 5/3 \\approx 1{,}67 > 1$ (raiz **fora** do círculo unitário, equivalente a $|\\phi| = 0{,}6 < 1$). Logo, o processo é covariância-estacionário.\n2. **Média incondicional**: $\\mu = \\frac{c}{1 - \\phi} = \\frac{1{,}2}{1 - 0{,}6} = 3{,}00$.\n3. **Variância incondicional**: $\\text{Var}(y_t) = \\frac{\\sigma_\\varepsilon^2}{1 - \\phi^2} = \\frac{1{,}6}{1 - 0{,}36} = \\frac{1{,}6}{0{,}64} = 2{,}50$.\n4. **Autocorrelação (FAC)**: $\\rho_k = \\phi^k \\Rightarrow \\rho_1 = 0{,}60$ e $\\rho_2 = 0{,}36$. (Na $\\text{AR}(p)$, a FAC decai e a FACP corta após $p$.)\n5. **Previsões dinâmicas dado $y_T = 5{,}0$**:\n- $\\hat{y}_{T+1 \\mid T} = 1{,}2 + 0{,}6(5{,}0) = 4{,}20$\n- $\\hat{y}_{T+2 \\mid T} = 1{,}2 + 0{,}6(4{,}20) = 3{,}72$\n(À medida que $h \\to \\infty$, $\\hat{y}_{T+h \\mid T} \\to \\mu = 3{,}00$.)",
+      "option_analysis": {
+        "A": "Correta. Todos os resultados analíticos e numéricos — raiz $5/3 > 1$, $\\mu = 3{,}00$, $\\text{Var}(y_t) = 2{,}50$, $\\rho_1 = 0{,}60$, $\\rho_2 = 0{,}36$ e $\\hat{y}_{T+2 \\mid T} = 3{,}72$ — estão exatos.",
+        "B": "Incorreta. A raiz do polinômio $1 - 0{,}6z = 0$ é $z = 5/3 > 1$ (não $0{,}6 < 1$); além disso, erra tanto a média ($3{,}00$, não $1{,}2$) quanto a variância ($2{,}50$, não $4{,}00$).",
+        "C": "Incorreta. Confunde a variância do ruído branco ($1{,}60$) com a variância incondicional da série ($2{,}50$) e apresenta a previsão de **um** passo à frente ($4{,}20$) no lugar da de **dois** passos ($3{,}72$).",
+        "D": "Incorreta. Inverte a regra de identificação Box-Jenkins: em um $\\text{AR}(1)$, a **FAC** decai exponencialmente e a **FACP** sofre corte abrupto após a defasagem $1$ (o oposto caracteriza um $\\text{MA}(1)$).",
+        "E": "Incorreta. Divide $\\sigma_\\varepsilon^2$ por $(1 - \\phi)$ em vez de $(1 - \\phi^2)$ e afirma erroneamente que a previsão converge para $y_T = 5{,}00$ (comportamento de passeio aleatório, não de $\\text{AR}(1)$ estacionário)."
+      },
+      "references": [
+        "Enders, W. Applied Econometric Time Series — capítulo 2 (Stationary Time-Series Models).",
+        "Hamilton, J. D. Time Series Analysis."
+      ]
+    },
+    "tags": [
+      "series-temporais",
+      "arima",
+      "estacionariedade",
+      "autocorrelacao",
+      "box-jenkins"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0007",
+    "subject": "Estatística e Econometria",
+    "topic": "Séries temporais: estacionariedade, ARIMA, raízes unitárias, cointegração e modelos VAR/VEC",
+    "difficulty": "dificil",
+    "context_text": "Duas séries macroeconômicas integradas de primeira ordem, $y_t \\sim I(1)$ e $x_t \\sim I(1)$, foram submetidas ao procedimento de **Engle-Granger** em duas etapas. Na primeira etapa, estimou-se a relação de longo prazo $y_t = 2{,}0 + 1{,}5\\,x_t + u_t$, cujos resíduos $\\hat{u}_t$ foram testados quanto à presença de raiz unitária via ADF. Na segunda etapa, estimou-se o seguinte Modelo de Correção de Erros (VECM) para $y_t$:\n\n$$\\Delta y_t = -0{,}25\\,(y_{t-1} - 2{,}0 - 1{,}5\\,x_{t-1}) + 0{,}40\\,\\Delta x_t + e_t$$",
+    "statement": "Supondo que, no período $t-1$, observaram-se $x_{t-1} = 10{,}0$ e $y_{t-1} = 21{,}0$ (e considerando $\\Delta x_t = 0$ no período $t$), assinale a afirmativa correta sobre os testes ADF, cointegração e dinâmica de correção de erros.",
+    "options": [
+      {
+        "key": "A",
+        "text": "No ADF, a estatística $\\tau$ segue distribuição $t$ padrão sob $H_0$, sendo a hipótese nula a estacionariedade da série."
+      },
+      {
+        "key": "B",
+        "text": "Engle-Granger usa críticos mais negativos que o ADF; com $u_{t-1} = +4{,}0$, $\\mathbb{E}[\\Delta y_t] = -1{,}0$ (meia-vida $\\approx 2{,}41$)."
+      },
+      {
+        "key": "C",
+        "text": "Engle-Granger identifica diretamente até $K-1$ vetores de cointegração quando $K \\ge 3$, dispensando Johansen."
+      },
+      {
+        "key": "D",
+        "text": "Séries $I(1)$ não cointegradas geram em MQO $R^2$ baixo e estatística $t$ próxima de zero, evitando regressão espúria."
+      },
+      {
+        "key": "E",
+        "text": "Como $u_{t-1} = +4{,}0$, o termo de correção eleva $y_t$ em $+1{,}0$, gerando convergência estável ao longo prazo."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "1. **Cointegração (Engle-Granger)**: duas séries $I(1)$ são cointegradas se existe combinação linear $u_t = y_t - \\beta_0 - \\beta_1 x_t$ que seja estacionária $I(0)$. Como $\\hat{u}_t$ resulta de parâmetros estimados (que tendem a minimizar a soma de quadrados dos resíduos), os valores críticos do teste ADF sobre $\\hat{u}_t$ (Engle-Granger / MacKinnon) são **mais negativos** (mais rigorosos) que os valores críticos do teste DF/ADF comum para séries observadas.\n\n2. **Dinâmica do VECM**: em $t-1$, o equilíbrio de longo prazo para $x_{t-1} = 10{,}0$ é $y^*_{t-1} = 2{,}0 + 1{,}5(10{,}0) = 17{,}0$. Portanto, $u_{t-1} = 21{,}0 - 17{,}0 = +4{,}0$ ($y$ está acima do equilíbrio). Com $\\Delta x_t = 0$, a variação esperada é:\n$$\\mathbb{E}[\\Delta y_t] = -0{,}25 \\times 4{,}0 = -1{,}0$$\nOu seja, $25\\%$ do desvio é corrigido por período. A meia-vida satisfaz $(1 - 0{,}25)^h = 0{,}5 \\Rightarrow h = \\frac{\\ln(0{,}5)}{\\ln(0{,}75)} \\approx 2{,}41$ períodos.",
+      "option_analysis": {
+        "A": "Incorreta. Duplo erro clássico: (i) $H_0$ no ADF é **raiz unitária** (não estacionariedade), não estacionariedade; e (ii) sob $H_0$, a estatística $\\tau$ **não** segue a distribuição $t$ padrão (possui cauda esquerda mais pesada, exigindo tabelas de Dickey-Fuller/MacKinnon).",
+        "B": "Correta. Descreve com rigor os valores críticos de Engle-Granger (mais negativos que DF/ADF padrão), calcula $u_{t-1} = +4{,}0$ e $\\mathbb{E}[\\Delta y_t] = -1{,}0$ e obtém corretamente a meia-vida de $2{,}41$ períodos.",
+        "C": "Incorreta. O método em duas etapas de Engle-Granger só identifica diretamente **um** vetor de cointegração (sendo sensível à escolha da variável normalizada); para sistemas com $K \\ge 3$ e múltiplos vetores (até $K-1$), utiliza-se o método de máxima verossimilhança de **Johansen**.",
+        "D": "Incorreta. O fenômeno da **regressão espúria** (Granger-Newbold, 1974) produz exatamente o oposto: $R^2$ **artificialmente alto**, estatísticas $t$ infladas e estatística Durbin-Watson muito baixa ($R^2 > DW$).",
+        "E": "Incorreta. Como $y_{t-1}$ está **acima** do equilíbrio ($21 > 17$), a convergência estável exige variação **negativa** ($-1{,}0$), e não positiva ($+1{,}0$)."
+      },
+      "references": [
+        "Engle, R. F.; Granger, C. W. J. (1987). Co-Integration and Error Correction: Representation, Estimation, and Testing. Econometrica.",
+        "Granger, C. W. J.; Newbold, P. (1974). Spurious regressions in econometrics. Journal of Econometrics.",
+        "Enders, W. Applied Econometric Time Series — capítulo 6."
+      ]
+    },
+    "tags": [
+      "adf",
+      "raiz-unitaria",
+      "cointegracao",
+      "engle-granger",
+      "vecm"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-est-0008",
+    "subject": "Estatística e Econometria",
+    "topic": "Séries temporais: estacionariedade, ARIMA, raízes unitárias, cointegração e modelos VAR/VEC",
+    "difficulty": "medio",
+    "context_text": "Considere um modelo de Vetor Autorregressivo estacionário, $\\text{VAR}(4)$, estimado para um banco central com $K = 3$ variáveis endógenas — inflação ($\\pi_t$), hiato do produto ($h_t$) e taxa básica de juros ($i_t$) — incluindo um intercepto em cada equação.",
+    "statement": "A respeito da parametrização, da identificação estrutural por decomposição de Cholesky, da função impulso-resposta (FIR) e do teste de causalidade de Granger nesse $\\text{VAR}(4)$, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Há $15$ parâmetros nas equações da média e nenhuma restrição extra para choques estruturais, pois os resíduos reduzidos são ortogonais."
+      },
+      {
+        "key": "B",
+        "text": "Há $39$ parâmetros na média e $3$ restrições em Cholesky ($6$ em $\\Sigma_u$); Granger testa precedência preditiva, não causalidade estrutural."
+      },
+      {
+        "key": "C",
+        "text": "Em Cholesky, a ordenação das variáveis não altera FIR nem FEVD, mesmo quando há forte correlação contemporânea entre os resíduos."
+      },
+      {
+        "key": "D",
+        "text": "O teste de causalidade de Granger de $i_t$ para $\\pi_t$ inclui conjuntamente valores contemporâneos e futuros de $i_t$ na equação de $\\pi_t$."
+      },
+      {
+        "key": "E",
+        "text": "MQO equação a equação em VAR irrestrito é assintoticamente ineficiente frente ao SUR, exigindo máxima verossimilhança conjunta."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "1. **Parametrização**: em um $\\text{VAR}(p)$ com $K$ variáveis e intercepto, cada equação possui $1 + Kp$ parâmetros. Para $K = 3$ e $p = 4$:\n$$\\text{Parâmetros da média} = K(1 + Kp) = 3(1 + 3 \\times 4) = 3 \\times 13 = 39$$\nA matriz de covariância dos resíduos reduzidos $\\Sigma_u$ (simétrica) tem $\\frac{K(K+1)}{2} = 6$ parâmetros livres. Para recuperar choques estruturais ortogonais via **decomposição de Cholesky** (matriz triangular inferior), impõem-se $\\frac{K(K-1)}{2} = 3$ restrições recursivas de zero sobre os efeitos contemporâneos.\n\n2. **Ordenação e causalidade**: sempre que $\\Sigma_u$ não for diagonal, a FIR e a FEVD **dependem da ordenação** escolhida em Cholesky. Por fim, o teste de **causalidade de Granger** verifica se defasagens de uma variável melhoram a previsão de outra (teste $F$ ou $\\chi^2$ conjunto sobre os coeficientes defasados), expressando precedência preditiva — e não necessariamente causalidade econômica estrutural (por exemplo, devido a expectativas *forward-looking* ou variáveis omitidas).",
+      "option_analysis": {
+        "A": "Incorreta. Ignora a natureza vetorial ($K(1+Kp) = 39$, não $15$) e pressupõe incorretamente ortogonalidade dos resíduos em forma reduzida.",
+        "B": "Correta. Acerta o número de parâmetros da média ($39$), os elementos livres de $\\Sigma_u$ ($6$), as restrições recursivas ($3$) e a distinção rigorosa entre causalidade de Granger e causalidade estrutural.",
+        "C": "Incorreta. O oposto é verdadeiro: quando há correlação contemporânea entre os erros reduzidos, a ordenação de Cholesky altera significativamente tanto as FIRs quanto a decomposição da variância (FEVD).",
+        "D": "Incorreta. O teste de Granger inclui exclusivamente valores **defasados** ($i_{t-1}, \\dots, i_{t-p}$), jamais valores contemporâneos ou futuros.",
+        "E": "Incorreta. Em um VAR irrestrito onde todas as equações compartilham exatamente os **mesmos regressores**, MQO aplicado equação por equação é assintoticamente (e em amostra finita) equivalente ao MQG/SUR (não há ganho de eficiência com SUR)."
+      },
+      "references": [
+        "Sims, C. A. (1980). Macroeconomics and Reality. Econometrica.",
+        "Enders, W. Applied Econometric Time Series — capítulo 5 (Multiequation Time-Series Models).",
+        "Lütkepohl, H. New Introduction to Multiple Time Series Analysis."
+      ]
+    },
+    "tags": [
+      "modelos-var",
+      "cholesky",
+      "impulso-resposta",
+      "fevd",
+      "causalidade-de-granger"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

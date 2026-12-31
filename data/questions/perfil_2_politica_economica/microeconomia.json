@@ -831,5 +831,300 @@
       "fpp",
       "tecnologia"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p2-micro-0001",
+    "subject": "Microeconomia",
+    "topic": "Teoria do consumidor: preferências, utilidade, demanda hicksiana/marshalliana e Slutsky",
+    "difficulty": "medio",
+    "context_text": "Considere um consumidor cujas preferências sobre dois bens ($x_1$ e $x_2$) são representadas pela função utilidade Cobb-Douglas:\n\n$$U(x_1, x_2) = x_1^{0{,}4}\\, x_2^{0{,}6}$$\n\nA renda nominal do consumidor é $m = 200$ e os preços iniciais são $p_1 = 2$ e $p_2 = 1$. Suponha que o preço do bem $1$ aumente para $p_1' = 5$, mantendo-se $p_2$ e $m$ constantes.",
+    "statement": "Utilizando a **decomposição de Slutsky** (compensação de renda que torna a cesta inicial exatamente acessível aos novos preços), os efeitos **substituição ($\\Delta x_1^S$)**, **renda ($\\Delta x_1^R$)** e **total ($\\Delta x_1^T$)** sobre a demanda do bem $1$ são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta x_1^S = -16{,}0$; $\\Delta x_1^R = -8{,}0$; $\\Delta x_1^T = -24{,}0$."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta x_1^S = -14{,}4$; $\\Delta x_1^R = +9{,}6$; $\\Delta x_1^T = -4{,}8$."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta x_1^S = -9{,}6$; $\\Delta x_1^R = -14{,}4$; $\\Delta x_1^T = -24{,}0$."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta x_1^S = -24{,}0$; $\\Delta x_1^R = 0$; $\\Delta x_1^T = -24{,}0$, pois preferências Cobb-Douglas têm efeito renda nulo."
+      },
+      {
+        "key": "E",
+        "text": "$\\Delta x_1^S = -14{,}4$; $\\Delta x_1^R = -9{,}6$; $\\Delta x_1^T = -24{,}0$."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Para a utilidade Cobb-Douglas $U = x_1^{0{,}4} x_2^{0{,}6}$, a demanda marshalliana pelo bem $1$ é $x_1(p_1, m) = \\frac{0{,}4\\,m}{p_1}$.\n\n1. **Situação inicial**: $x_1(2, 200) = \\frac{80}{2} = 40$ unidades.\n2. **Situação final**: $x_1(5, 200) = \\frac{80}{5} = 16$ unidades. Logo, $\\Delta x_1^T = 16 - 40 = -24{,}0$.\n3. **Renda compensada de Slutsky**:\n$$m' = m + x_1^0 (p_1' - p_1) = 200 + 40(5 - 2) = 320$$\n4. **Demanda compensada aos novos preços**: $x_1(p_1', m') = \\frac{0{,}4 \\times 320}{5} = \\frac{128}{5} = 25{,}6$ unidades.\n5. **Decomposição**:\n- Efeito substituição: $\\Delta x_1^S = 25{,}6 - 40 = -14{,}4$;\n- Efeito renda: $\\Delta x_1^R = 16 - 25{,}6 = -9{,}6$.\nComo o bem $1$ é **normal**, o aumento de preço gera efeito renda negativo que reforça o efeito substituição negativo.",
+      "option_analysis": {
+        "A": "Incorreta. Não corresponde à compensação exata de Slutsky ($m' = 320$ gera $x_1' = 25{,}6$, e não $24{,}0$).",
+        "B": "Incorreta. Atribui efeito renda positivo ($+9{,}6$), o que só ocorreria se o bem $1$ fosse **inferior** diante de um aumento de preço. Na Cobb-Douglas, ambos os bens são normais ($\\partial x_1 / \\partial m > 0$).",
+        "C": "Incorreta. Troca os valores dos efeitos substituição e renda entre si.",
+        "D": "Incorreta. Quem apresenta efeito renda nulo é a função **quase-linear** (no bem não linear), e não a função Cobb-Douglas.",
+        "E": "Correta. Apresenta com precisão $\\Delta x_1^S = -14{,}4$, $\\Delta x_1^R = -9{,}6$ e $\\Delta x_1^T = -24{,}0$ ($\\Delta x_1^S + \\Delta x_1^R = \\Delta x_1^T$)."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — capítulo sobre a equação de Slutsky.",
+        "Mas-Colell, A.; Whinston, M. D.; Green, J. R. Microeconomic Theory."
+      ]
+    },
+    "tags": [
+      "equacao-de-slutsky",
+      "efeito-substituicao",
+      "efeito-renda",
+      "cobb-douglas",
+      "demanda-marshalliana"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-micro-0002",
+    "subject": "Microeconomia",
+    "topic": "Estruturas de mercado: oligopólio (Cournot, Bertrand, Stackelberg)",
+    "difficulty": "dificil",
+    "context_text": "Em um mercado duopolista com bens homogêneos, a função de demanda inversa é dada por:\n\n$$P(Q) = 140 - Q, \\qquad Q = q_1 + q_2$$\n\nAmbas as firmas operam com custo marginal constante e igual a $CMg_1 = CMg_2 = 20$ e custo fixo nulo.",
+    "statement": "Comparando os equilíbrios de **Cournot**, **Stackelberg** (com a firma $1$ como líder) e **Bertrand** (competição simultânea em preços), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Em Bertrand, as duas firmas dividem o lucro de monopólio ($1.800$ cada), produzindo conjuntamente $Q = 60$ ao preço $P = 80$, por não haver diferenciação de produto."
+      },
+      {
+        "key": "B",
+        "text": "Em Cournot, cada firma produz $q = 30$ ($Q = 60$, $P = 80$); em Stackelberg, o lucro da seguidora aumenta para $1.800$ porque ela escolhe após observar a produção da líder."
+      },
+      {
+        "key": "C",
+        "text": "Em Stackelberg, a líder produz $q_1 = 60$ (lucro de $1.800$) e a seguidora produz $q_2 = 30$ (lucro de $900$), gerando $P = 50$ e lucro agregado da indústria ($2.700$) inferior ao de Cournot ($3.200$)."
+      },
+      {
+        "key": "D",
+        "text": "Em Cournot, o preço de equilíbrio é $P = 60$ e cada firma lucra $1.600$; em Stackelberg, a vantagem do primeiro a mover permite à líder dobrar seu lucro em relação a Cournot, atingindo $3.200$."
+      },
+      {
+        "key": "E",
+        "text": "O preço de equilíbrio decresce na seguinte ordem: $P_{\\text{Bertrand}} > P_{\\text{Cournot}} > P_{\\text{Stackelberg}}$, pois a liderança em Stackelberg reduz o excedente do consumidor frente a Cournot."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "1. **Função de melhor resposta (Cournot)**: $\\max_{q_i} (140 - q_i - q_j - 20)q_i \\Rightarrow 120 - 2q_i - q_j = 0 \\Rightarrow q_i = 60 - 0{,}5\\,q_j$.\n- **Equilíbrio de Cournot (simétrico)**: $q_1 = q_2 = \\frac{120}{3} = 40$, $Q_C = 80$, $P_C = 60$ e lucros $\\pi_1 = \\pi_2 = (60 - 20)\\times 40 = 1.600$ (lucro total $= 3.200$).\n\n2. **Equilíbrio de Stackelberg (firma $1$ líder)**: substitui $q_2 = 60 - 0{,}5\\,q_1$ no lucro da líder:\n$$\\pi_1 = \\bigl(120 - q_1 - (60 - 0{,}5\\,q_1)\\bigr)q_1 = (60 - 0{,}5\\,q_1)q_1$$\nCPO: $60 - q_1 = 0 \\Rightarrow q_1^* = 60$ e $q_2^* = 60 - 30 = 30$. Assim, $Q_S = 90$, $P_S = 50$, $\\pi_1^* = (50-20)\\times 60 = 1.800$ e $\\pi_2^* = (50-20)\\times 30 = 900$ (lucro total $= 2.700 < 3.200$).\n\n3. **Equilíbrio de Bertrand (custos simétricos)**: $P_B = CMg = 20$, $Q_B = 120$ e $\\pi_1 = \\pi_2 = 0$.",
+      "option_analysis": {
+        "A": "Incorreta. Em Bertrand com bens homogêneos e $CMg$ simétricos constantes, a guerra de preços conduz ao resultado competitivo ($P = 20$, $Q = 120$, lucro zero), conhecido como paradoxo de Bertrand — não ao monopólio/cartel.",
+        "B": "Incorreta. $Q = 60$ e $P = 80$ correspondem ao **monopólio/cartel**, não a Cournot; além disso, a seguidora em Stackelberg **perde** lucro ($900$ contra $1.600$ em Cournot), caracterizando desvantagem do segundo a mover.",
+        "C": "Correta. Todos os valores de Stackelberg ($q_1 = 60$, $q_2 = 30$, $P = 50$, $\\pi_1 = 1.800$, $\\pi_2 = 900$, soma $= 2.700$) e Cournot (soma $= 3.200$) estão exatos.",
+        "D": "Incorreta. A primeira parte (Cournot: $P=60$, lucros $1.600$) é verdadeira, mas na liderança de Stackelberg a firma $1$ lucra $1.800$ (ganho de $200$), e não $3.200$.",
+        "E": "Incorreta. A ordenação correta dos preços é $P_{\\text{Cartel}} (80) > P_{\\text{Cournot}} (60) > P_{\\text{Stackelberg}} (50) > P_{\\text{Bertrand}} (20)$, e o excedente do consumidor **aumenta** em Stackelberg frente a Cournot ($Q$ sobe de $80$ para $90$)."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — capítulo sobre oligopólio.",
+        "Pindyck, R. S.; Rubinfeld, D. L. Microeconomia."
+      ]
+    },
+    "tags": [
+      "oligopolio",
+      "cournot",
+      "stackelberg",
+      "bertrand",
+      "vantagem-primeiro-mover"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-micro-0003",
+    "subject": "Microeconomia",
+    "topic": "Falhas de mercado: assimetria de informação (seleção adversa e risco moral)",
+    "difficulty": "dificil",
+    "context_text": "No modelo de seleção adversa de Akerlof aplicado a um mercado de ativos de crédito (ou veículos usados), a qualidade (valor de reserva do vendedor) $V$ distribui-se uniformemente no intervalo $[40, 100]$ (em milhares de reais). Os vendedores conhecem exatamente $V$, mas os compradores observam apenas a distribuição agregada. Todos os compradores são neutros ao risco e atribuem a cada unidade uma disposição a pagar igual a $1{,}2\\,V$, pois conseguem explorá-la de forma mais produtiva.",
+    "statement": "Considerando que cada vendedor negocia apenas se o preço de mercado $P$ satisfizer $P \\ge V$, e que o equilíbrio competitivo ocorre quando o preço iguala a disposição esperada a pagar dos compradores ($P = \\mathbb{E}[1{,}2\\,V \\mid V \\le P]$), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Todos os ativos são negociados ao preço de equilíbrio $P^* = 84$ mil reais, pois o prêmio de produtividade de $20\\%$ elimina integralmente o efeito da seleção adversa."
+      },
+      {
+        "key": "B",
+        "text": "O mercado colapsa integralmente ($P^* < 40$, nenhuma transação ocorre), pois sempre que há assimetria de informação sobre qualidade não existe equilíbrio com trocas positivas."
+      },
+      {
+        "key": "C",
+        "text": "A introdução de garantias ou certificação crível com custo baixo configura um mecanismo de risco moral, pois impede que o comprador altere seu esforço após a compra."
+      },
+      {
+        "key": "D",
+        "text": "Ocorre equilíbrio parcial com preço $P^* = 70$ mil reais, no qual exatamente metade dos ativos ofertados ($V \\in [40, 70]$) é negociada no mercado."
+      },
+      {
+        "key": "E",
+        "text": "Ocorre equilíbrio parcial com $P^* = 60$ mil reais, negociando-se apenas $1/3$ dos ativos ($V \\in [40, 60]$), com perda de trocas socialmente eficientes."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Como $V \\sim U[40, 100]$, para qualquer preço candidato $P \\in [40, 100]$, somente os vendedores com $V \\le P$ ofertam o ativo. A qualidade média esperada entre os ativos ofertados é $\\mathbb{E}[V \\mid V \\le P] = \\frac{40 + P}{2}$.\n\n- Teste para mercado completo ($P = 100$): $\\mathbb{E}[V] = 70 \\Rightarrow$ disposição a pagar $= 1{,}2 \\times 70 = 84 < 100$. Logo, o mercado completo não se sustenta.\n- Condição de equilíbrio interior:\n$$P^* = 1{,}2 \\cdot \\frac{40 + P^*}{2} = 24 + 0{,}6\\,P^* \\implies 0{,}4\\,P^* = 24 \\implies P^* = 60$$\n\nConferência: em $P^* = 60$, a qualidade média é $(40+60)/2 = 50$ e a disposição a pagar dos compradores é $1{,}2 \\times 50 = 60$. A fração negociada é $\\frac{60 - 40}{100 - 40} = \\frac{20}{60} = \\frac{1}{3}$. Apesar de todas as unidades gerarem excedente positivo ($1{,}2V > V$), $2/3$ das trocas eficientes deixam de ocorrer devido à seleção adversa.",
+      "option_analysis": {
+        "A": "Incorreta. Em $P = 84$, os vendedores com qualidade entre $84$ e $100$ saem do mercado, derrubando a qualidade média abaixo de $70$ e impedindo que o preço se sustente em $84$.",
+        "B": "Incorreta. Quando $P = 40$, a disposição a pagar é $1{,}2 \\times 40 = 48 > 40$, impedindo o colapso total. Há equilíbrio interior estável em $P^* = 60$.",
+        "C": "Incorreta. Garantias e certificações antes da transação atuam como mecanismos de **sinalização** (*signaling*) ou triagem (*screening*) para mitigar **seleção adversa** (assimetria *ex ante*), não risco moral (assimetria *ex post*).",
+        "D": "Incorreta. Em $P = 70$, a qualidade média ofertada é $(40+70)/2 = 55$ e a disposição a pagar é $1{,}2 \\times 55 = 66 < 70$, logo $70$ não é equilíbrio.",
+        "E": "Correta. O preço de equilíbrio é $P^* = 60$ mil reais, negociando-se $1/3$ dos ativos ($V \\in [40, 60]$) com perda de bem-estar social (ineficiência de mercado) em relação à informação simétrica."
+      },
+      "references": [
+        "Akerlof, G. A. (1970). The Market for 'Lemons': Quality Uncertainty and the Market Mechanism. Quarterly Journal of Economics.",
+        "Mas-Colell, A.; Whinston, M. D.; Green, J. R. Microeconomic Theory — capítulo 13 (Adverse Selection)."
+      ]
+    },
+    "tags": [
+      "selecao-adversa",
+      "akerlof",
+      "assimetria-de-informacao",
+      "risco-moral",
+      "falhas-de-mercado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p2-micro-0004",
+    "subject": "Microeconomia",
+    "topic": "Teoria dos jogos: equilíbrio de Nash, indução retroativa e jogos repetidos",
+    "difficulty": "medio",
+    "context_text": "Considere um jogo simultâneo em forma normal entre um **Banco Comercial** (jogador linha: escolher *Risco Alto* ou *Risco Baixo*) e o **Supervisor Bancário** (jogador coluna: escolher *Fiscalizar* ou *Não Fiscalizar*). Os pares de *payoffs* $(\\text{Banco}, \\text{Supervisor})$ são:\n\n- (*Risco Alto*, *Fiscalizar*): $(-4,\\, 0)$\n- (*Risco Alto*, *Não Fiscalizar*): $(6,\\, -8)$\n- (*Risco Baixo*, *Fiscalizar*): $(2,\\, 0)$\n- (*Risco Baixo*, *Não Fiscalizar*): $(2,\\, 2)$",
+    "statement": "Seja $p$ a probabilidade de o Banco escolher *Risco Alto* e $q$ a probabilidade de o Supervisor escolher *Fiscalizar*. Sobre o equilíbrio de Nash desse jogo, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Existe equilíbrio de Nash único em estratégias puras no perfil (*Risco Baixo*, *Não Fiscalizar*), pois o banco prefere evitar a multa de $-4$."
+      },
+      {
+        "key": "B",
+        "text": "Se a penalidade regulatória tornar-se mais severa (reduzindo o *payoff* do Banco em (*Risco Alto*, *Fiscalizar*) de $-4$ para $-8$), o Supervisor precisará aumentar $q^*$ para dissuadir o risco."
+      },
+      {
+        "key": "C",
+        "text": "Não há equilíbrio de Nash em estratégias puras; no equilíbrio em estratégias mistas, $p^* = 40\\%$ e $q^* = 20\\%$, pois cada jogador iguala suas próprias probabilidades."
+      },
+      {
+        "key": "D",
+        "text": "Não há equilíbrio de Nash em estratégias puras; no único equilíbrio em estratégias mistas, $p^* = 20\\%$ e $q^* = 40\\%$, com *payoffs* esperados de $2$ (Banco) e $0$ (Supervisor)."
+      },
+      {
+        "key": "E",
+        "text": "No equilíbrio em estratégias mistas, o Banco escolhe $p^* = 25\\%$ para maximizar o próprio *payoff* esperado em face de $q^* = 40\\%$."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "**1. Estratégias puras**:\n- Se *Fiscalizar*: Banco escolhe *Risco Baixo* ($2 > -4$).\n- Se *Risco Baixo*: Supervisor escolhe *Não Fiscalizar* ($2 > 0$).\n- Se *Não Fiscalizar*: Banco escolhe *Risco Alto* ($6 > 2$).\n- Se *Risco Alto*: Supervisor escolhe *Fiscalizar* ($0 > -8$).\nNão há equilíbrio em estratégias puras.\n\n**2. Estratégias mistas** (condição de indiferença do oponente):\n- Para deixar o **Banco** indiferente: $-4q + 6(1 - q) = 2q + 2(1 - q) \\Rightarrow 6 - 10q = 2 \\Rightarrow q^* = 0{,}40$ ($40\\%$). *Payoff* esperado do Banco: $2$.\n- Para deixar o **Supervisor** indiferente: $0\\cdot p + 0\\cdot(1 - p) = -8p + 2(1 - p) \\Rightarrow 10p = 2 \\Rightarrow p^* = 0{,}20$ ($20\\%$). *Payoff* esperado do Supervisor: $0$.",
+      "option_analysis": {
+        "A": "Incorreta. O perfil (*Risco Baixo*, *Não Fiscalizar*) não é equilíbrio de Nash porque, dado que o Supervisor não fiscaliza, o Banco tem incentivo unilateral a desviar para *Risco Alto* ($6 > 2$).",
+        "B": "Incorreta. Resultado clássico dos jogos de inspeção: aumentar a penalidade ($-4 \\to -8$) **reduz** a probabilidade ótima de fiscalização necessária para manter o Banco indiferente ($-8q + 6(1-q) = 2 \\Rightarrow q^* = 4/14 \\approx 28{,}6\\% < 40\\%$).",
+        "C": "Incorreta. Inverte $p^*$ e $q^*$: o papel de $p^*$ é deixar o **Supervisor** indiferente (resultando em $20\\%$) e o de $q^*$ é deixar o **Banco** indiferente (resultando em $40\\%$).",
+        "D": "Correta. Não há equilíbrio puro e o único equilíbrio em estratégias mistas é $(p^*, q^*) = (20\\%, 40\\%)$, com retornos esperados $2$ e $0$.",
+        "E": "Incorreta. Em estratégias mistas, cada jogador escolhe sua probabilidade para tornar o **adversário** indiferente; o valor exato é $p^* = 20\\%$, e não $25\\%$."
+      },
+      "references": [
+        "Gibbons, R. Game Theory for Applied Economists — capítulo 1 (Mixed-Strategy Nash Equilibrium).",
+        "Fiani, R. Teoria dos Jogos — jogos de inspeção e estratégias mistas."
+      ]
+    },
+    "tags": [
+      "teoria-dos-jogos",
+      "equilibrio-de-nash",
+      "estrategias-mistas",
+      "supervisao-bancaria"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

@@ -56,5 +56,227 @@
       "dlt",
       "livro-razao"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p4-cri-0001",
+    "subject": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+    "topic": "Criptografia simétrica (AES, ChaCha20) e assimétrica (RSA, ECC) e funções hash (SHA-2/3)",
+    "difficulty": "dificil",
+    "context_text": "Uma aplicação de mensageria segura protege pacotes transacionais utilizando criptografia simétrica no modo AES-256-GCM e realiza troca de chaves com curvas elípticas (ECC). Durante uma revisão de código, um auditor descobriu que, para economizar processamento e facilitar testes, o desenvolvedor definiu um valor fixo (`nonce = 0x0000...`) para o vetor de inicialização (IV/nonce) em todas as mensagens criptografadas com a mesma chave AES.",
+    "statement": "A consequência criptográfica exata dessa falha no modo AES-GCM e a vantagem técnica comparativa de ECC sobre RSA em tamanho de chave correspondem a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O reuso de (chave, nonce) em AES-GCM é catastrófico: compromete a confidencialidade (reuso do keystream CTR) e quebra a autenticidade (permite recuperar a subchave GHASH e forjar tags); já ECC equivale a RSA com chaves bem menores (ex.: ECC-256 ≈ RSA-3072)."
+      },
+      {
+        "key": "B",
+        "text": "Como o AES-256-GCM emprega chave simétrica de 256 bits, o uso de nonce fixo mantém-se seguro sempre que as mensagens ultrapassem 16 bytes; adicionalmente, curvas elípticas (ECC) não são admitidas em protocolos financeiros modernos como o TLS 1.3."
+      },
+      {
+        "key": "C",
+        "text": "A reutilização determinística do nonce em AES-GCM reduz a exposição a ataques estatísticos por estabilizar o tamanho do texto cifrado; comparativamente, chaves RSA de 1024 bits oferecem hoje resistência equivalente à de curvas ECC de 384 bits."
+      },
+      {
+        "key": "D",
+        "text": "AES-GCM atua exclusivamente na confidencialidade sem gerar tag de autenticidade integrada ao modo; assim, a correção adequada consiste em anexar um resumo CRC32 ao texto cifrado e substituir o algoritmo assimétrico ECC por funções de resumo MD5."
+      },
+      {
+        "key": "E",
+        "text": "O reuso de nonce em AES-GCM provoca apenas leve degradação de desempenho no cálculo da tag de autenticação, preservando confidencialidade e integridade; além disso, ECC requer chaves aproximadamente dez vezes maiores que RSA para o mesmo nível de segurança."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "AES-GCM é um algoritmo AEAD (Authenticated Encryption with Associated Data) que combina cifragem de fluxo CTR com autenticação polinomial GMAC/GHASH. Repetir o par (chave, nonce) é uma falha crítica (conhecida como 'forbidden attack' de Joux): permite fazer XOR entre textos cifrados para eliminar o keystream (quebrando a confidencialidade) e permite resolver o polinômio sobre GF(2^128) para recuperar a subchave de autenticação H (forjando tags válidas para mensagens arbitrárias). Quanto à criptografia assimétrica, ECC atinge o nível de segurança de 128 bits com chaves de ~256 bits, equivalente a RSA de ~3072 bits.",
+      "option_analysis": {
+        "A": "Correto. Descreve perfeitamente tanto a catástrofe criptográfica do reuso de nonce no AES-GCM (CTR + GHASH) quanto a equivalência aproximada entre ECC-256 e RSA-3072 (nível de segurança de 128 bits, NIST SP 800-57).",
+        "B": "Incorreto. O tamanho da chave (256 bits) não mitiga o reuso do nonce em modo CTR/GCM; e ECC (ECDHE/ECDSA/Ed25519) é amplamente usado no TLS 1.3.",
+        "C": "Incorreto. Criptografia semântica probabilística não deve ser determinística com nonce fixo; e RSA-1024 é considerado obsoleto/fraco (~80 bits de segurança), jamais comparável a ECC-384 (~192 bits).",
+        "D": "Incorreto. AES-GCM é AEAD (confidencialidade + integridade/autenticidade). CRC32 não oferece segurança criptográfica e MD5 é função hash quebrada, não algoritmo de troca de chaves.",
+        "E": "Incorreto. O impacto é devastador (perda total de confidencialidade e autenticidade), não mera lentidão; e ECC usa chaves muito menores (não maiores) que RSA para igual segurança."
+      },
+      "references": [
+        "NIST SP 800-38D — Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC",
+        "NIST SP 800-57 Part 1 Rev. 5 — Recommendation for Key Management"
+      ]
+    },
+    "tags": [
+      "aead",
+      "aes-gcm",
+      "ecc-vs-rsa",
+      "nonce-reuse"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-cri-0002",
+    "subject": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+    "topic": "Gestão do ciclo de vida de chaves, HSM, KMS e introdução à criptografia pós-quântica",
+    "difficulty": "dificil",
+    "context_text": "Uma autoridade certificadora ligada à infraestrutura de pagamentos estuda seu plano plurianual de criptoagilidade para proteção de chaves em módulos de segurança de hardware (HSM) e certificados X.509 compatíveis com a ICP-Brasil. A diretoria está especialmente preocupada com a ameaça 'Harvest Now, Decrypt Later' (coletar hoje tráfego cifrado com troca de chaves clássica para decifrá-lo futuramente com computadores quânticos relevantes) e solicitou a adoção gradual dos algoritmos pós-quânticos padronizados pelo NIST em 2024.",
+    "statement": "Considerando o papel do HSM, a arquitetura ICP-Brasil e os padrões de criptografia pós-quântica (PQC) do NIST (FIPS 203 e FIPS 204), é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para mitigar 'Harvest Now, Decrypt Later', prioriza-se o encapsulamento de chaves ML-KEM (FIPS 203, Kyber), enquanto ML-DSA (FIPS 204, Dilithium) foca em assinaturas digitais; e o HSM protege chaves privadas em fronteira física resistente a adulteração."
+      },
+      {
+        "key": "B",
+        "text": "Para neutralizar o risco 'Harvest Now, Decrypt Later' na confidencialidade de longo prazo, recomenda-se substituir imediatamente o algoritmo simétrico AES-256 por RSA-2048, uma vez que o algoritmo de Shor compromete exclusivamente cifras simétricas."
+      },
+      {
+        "key": "C",
+        "text": "O padrão ML-KEM (FIPS 203) substitui assinaturas digitais em certificados X.509 de longa duração, enquanto o ML-DSA (FIPS 204) destina-se exclusivamente ao encapsulamento de chaves simétricas de sessão em enlaces de comunicação de alta latência."
+      },
+      {
+        "key": "D",
+        "text": "Na hierarquia oficial da ICP-Brasil, a Autoridade Certificadora (AC) Raiz emite diretamente todos os certificados digitais finais para cidadãos e instituições financeiras, dispensando Autoridades de Registro (AR) e Autoridades Certificadoras intermediárias."
+      },
+      {
+        "key": "E",
+        "text": "O armazenamento das chaves privadas de Autoridades Certificadoras em arquivos protegidos por senha forte no disco do servidor web assegura fronteira física de proteção e zeroização equivalentes às de um HSM certificado segundo o padrão FIPS 140-3."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Em agosto de 2024, o NIST publicou os primeiros padrões finais de Criptografia Pós-Quântica (PQC): FIPS 203 — ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism, derivado do CRYSTALS-Kyber) para estabelecimento/troca de chaves (foco imediato contra 'Harvest Now, Decrypt Later'); e FIPS 204 — ML-DSA (derivado do CRYSTALS-Dilithium) para assinaturas digitais (além do FIPS 205 — SLH-DSA). O HSM (ex.: FIPS 140-3) protege o ciclo de vida de chaves privadas em hardware dedicado resistente a adulteração. Na ICP-Brasil, a AC Raiz (ITI) segue hierarquia de cadeia com ACs intermediárias e ARs responsáveis pela validação presencial/documental.",
+      "option_analysis": {
+        "A": "Correto. Diferencia corretamente ML-KEM (FIPS 203) e ML-DSA (FIPS 204), prioriza o encapsulamento de chaves contra 'Harvest Now, Decrypt Later' e define com precisão a função de segurança física/lógica do HSM.",
+        "B": "Incorreto. O algoritmo de Shor quebra criptografia assimétrica baseada em fatoração/logaritmo discreto (RSA, ECC, DH). O AES-256 permanece resistente contra ataques quânticos conhecidos (o algoritmo de Grover reduz sua força efetiva pela metade, para ~128 bits, ainda segura).",
+        "C": "Incorreto. Inverte os dois padrões: ML-KEM (FIPS 203) é para encapsulamento/estabelecimento de chaves; ML-DSA (FIPS 204) é para assinaturas digitais.",
+        "D": "Incorreto. Na ICP-Brasil, a AC Raiz não emite certificados para usuários finais; ela credencia e emite certificados para ACs subordinadas/intermediárias, apoiadas por ARs.",
+        "E": "Incorreto. Um arquivo em disco não possui proteção física contra adulteração (zeroização), nem isolamento criptográfico dedicado exigido por certificações como FIPS 140-3."
+      },
+      "references": [
+        "NIST FIPS 203 (ML-KEM) e FIPS 204 (ML-DSA) — August 2024",
+        "NIST FIPS 140-3 — Security Requirements for Cryptographic Modules",
+        "MP nº 2.200-2/2001 — Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil)"
+      ]
+    },
+    "tags": [
+      "criptografia-pos-quantica",
+      "hsm",
+      "icp-brasil",
+      "ml-dsa",
+      "ml-kem"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-cri-0003",
+    "subject": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+    "topic": "Gestão de Acessos Privilegiados (PAM), cofre de senhas, princípio do menor privilégio e JIT",
+    "difficulty": "facil",
+    "context_text": "Uma auditoria interna constatou que dez administradores de banco de dados compartilhavam a mesma credencial estática `sa`/`root` anotada em um gerenciador de planilhas local, mantendo privilégios elevados ativos 24 horas por dia em servidores de produção sem gravação das sessões executadas.",
+    "statement": "A solução de Gestão de Acessos Privilegiados (PAM — Privileged Access Management) alinhada às boas práticas de menor privilégio, zero standing privileges e acesso Just-in-Time (JIT) consiste em:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Desabilitar os logs de auditoria de comandos nas sessões administrativas para evitar impacto de armazenamento, confiando exclusivamente na declaração verbal dos administradores."
+      },
+      {
+        "key": "B",
+        "text": "Armazenar as credenciais em cofre digital com rotação automática e individualização da identidade do operador, conceder elevação temporária sob demanda (JIT) mediante aprovação/chamado, exigir MFA e gravar/auditar as sessões privilegiadas."
+      },
+      {
+        "key": "C",
+        "text": "Substituir o acesso administrativo via PAM por conexão direta RDP/SSH exposta à internet pública, protegido apenas por ocultação da porta TCP padrão."
+      },
+      {
+        "key": "D",
+        "text": "Manter a conta compartilhada única com privilégio permanente, mas ampliar o tamanho da senha para 16 caracteres e trocá-la manualmente uma vez por ano."
+      },
+      {
+        "key": "E",
+        "text": "Conceder acesso privilegiado permanente (standing privilege) a todos os integrantes da equipe de TI para eliminar atrasos durante incidentes fora do horário comercial."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "O PAM moderno busca eliminar privilégios permanentes (zero standing privileges) e contas compartilhadas não rastreáveis. Seus pilares incluem: cofre de senhas/chaves com rotação automática, acesso Just-in-Time (JIT) por tempo limitado mediante aprovação/justificativa, autenticação forte (MFA), individualização nominal (accountability / não repúdio) e gravação/monitoramento completo das sessões privilegiadas.",
+      "option_analysis": {
+        "A": "Incorreto. Sem gravação de sessão e logs imutáveis, perde-se a capacidade de detecção de abuso e a investigação forense de incidentes envolvendo contas privilegiadas.",
+        "B": "Correto. Integra todos os controles essenciais de PAM: cofre com rotação automática, elevação temporária JIT, atribuição nominal, MFA e gravação/auditoria de sessão.",
+        "C": "Incorreto. Expor RDP/SSH à internet pública agrava drasticamente a superfície de ataque; 'segurança por obscuridade' (trocar porta) não substitui controles reais de acesso.",
+        "D": "Incorreto. Contas compartilhadas com privilégio permanente inviabilizam rastreabilidade individual e ampliam a janela de comprometimento por movimento lateral.",
+        "E": "Incorreto. Standing privileges permanentes violam o princípio do menor privilégio e ampliam o raio de impacto (blast radius) em caso de comprometimento de credencial."
+      },
+      "references": [
+        "NIST SP 800-53 Rev. 5 — Controle AC-6 (Least Privilege) e AC-2 (Account Management)",
+        "CIS Controls v8.1 — Controle 5 (Account Management) e Controle 6 (Access Control Management)"
+      ]
+    },
+    "tags": [
+      "cofre-de-senhas",
+      "jit-access",
+      "menor-privilegio",
+      "pam",
+      "zero-standing-privileges"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

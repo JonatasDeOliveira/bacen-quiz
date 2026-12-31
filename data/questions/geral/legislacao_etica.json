@@ -178,5 +178,683 @@
       "etica",
       "servico-publico"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0001",
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 4.595/1964 (Sistema Financeiro Nacional e atribuições do CMN e BCB)",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "Considerando a disciplina do Sistema Financeiro Nacional prevista na Lei nº 4.595/1964, com as alterações promovidas pela Lei Complementar nº 179/2021, e a composição vigente do Conselho Monetário Nacional (CMN) estabelecida pelo art. 8º da Lei nº 9.069/1995 (na redação atual dada pela Lei nº 14.600/2023), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O CMN é presidido pelo Presidente do Banco Central do Brasil e integrado pelos Ministros de Estado da Fazenda e do Desenvolvimento, Indústria, Comércio e Serviços."
+      },
+      {
+        "key": "B",
+        "text": "Compete privativamente ao CMN fiscalizar as instituições financeiras, aplicar-lhes penalidades e emitir papel-moeda e moeda metálica."
+      },
+      {
+        "key": "C",
+        "text": "O Banco Central do Brasil é órgão normativo superior do SFN, subordinado hierarquicamente ao CMN e ao Ministério da Fazenda."
+      },
+      {
+        "key": "D",
+        "text": "O CMN é integrado pelos Ministros de Estado da Fazenda (que o preside) e do Planejamento e Orçamento e pelo Presidente do Banco Central do Brasil, cabendo ao BCB cumprir e fazer cumprir as disposições legais e as normas expedidas pelo Conselho."
+      },
+      {
+        "key": "E",
+        "text": "Após a edição da Lei Complementar nº 179/2021, compete privativamente ao CMN regulamentar as condições de remuneração e limites das operações de redesconto e de compra e venda de títulos públicos federais para política monetária."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Nos termos do art. 8º da Lei nº 9.069/1995 (atualizado pela Lei nº 14.600/2023), o Conselho Monetário Nacional (CMN) possui três integrantes: o Ministro de Estado da Fazenda (Presidente do colegiado), o Ministro de Estado do Planejamento e Orçamento e o Presidente do Banco Central do Brasil. Já o art. 9º da Lei nº 4.595/1964 atribui ao BCB o papel de cumprir e fazer cumprir as disposições que lhe são atribuídas pela legislação em vigor e as normas expedidas pelo CMN. Com a LC nº 179/2021, as condições de redesconto e operações de mercado aberto passaram a ser disciplinadas pelo próprio BCB (art. 10, V e XII).",
+      "option_analysis": {
+        "A": "Incorreto. O CMN é presidido pelo Ministro da Fazenda, e o segundo ministro integrante é o do Planejamento e Orçamento (não o do MDIC).",
+        "B": "Incorreto. Fiscalizar instituições financeiras, aplicar penalidades e emitir papel-moeda e moeda metálica são atribuições privativas do Banco Central do Brasil (Lei nº 4.595/1964, art. 10).",
+        "C": "Incorreto. O órgão normativo de cúpula do subsistema de moeda, crédito, capitais e câmbio é o CMN; o BCB é entidade supervisora/executora e, desde a LC nº 179/2021 (art. 6º), não se subordina hierarquicamente ao Ministério da Fazenda.",
+        "D": "Correto. Reflete exatamente a composição vigente do CMN (art. 8º da Lei nº 9.069/1995, com redação da Lei nº 14.600/2023) e a atribuição do BCB prevista no art. 9º da Lei nº 4.595/1964.",
+        "E": "Incorreto. A LC nº 179/2021 alterou os incisos V e XII do art. 10 da Lei nº 4.595/1964 e revogou dispositivos do art. 4º, transferindo ao próprio BCB a edição de regulamentação sobre remuneração, limites, prazos e garantias de redesconto e operações de compra e venda de títulos públicos federais para política monetária."
+      },
+      "references": [
+        "Lei nº 4.595/1964, arts. 2º, 3º, 4º, 9º e 10.",
+        "Lei nº 9.069/1995, art. 8º (com redação da Lei nº 14.600/2023).",
+        "Lei Complementar nº 179/2021, arts. 6º, 7º e 13."
+      ]
+    },
+    "tags": [
+      "lei-4595",
+      "cmn",
+      "composicao-cmn",
+      "sistema-financeiro-nacional"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0002",
+    "subject": "Legislação e Ética",
+    "topic": "Lei Complementar nº 179/2021 (Autonomia do Banco Central do Brasil)",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "Nos termos da Lei Complementar nº 179/2021, que dispõe sobre os objetivos e a autonomia do Banco Central do Brasil (BCB), é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O objetivo fundamental do BCB é fomentar o pleno emprego, tendo como objetivo secundário assegurar a estabilidade de preços."
+      },
+      {
+        "key": "B",
+        "text": "O BCB é autarquia de natureza especial, caracterizada pela ausência de vinculação a Ministério, de tutela ou de subordinação hierárquica, competindo privativamente a ele conduzir a política monetária necessária ao cumprimento das metas estabelecidas pelo Conselho Monetário Nacional."
+      },
+      {
+        "key": "C",
+        "text": "As metas de política monetária são fixadas privativamente pela Diretoria Colegiada do BCB, sem participação do Conselho Monetário Nacional."
+      },
+      {
+        "key": "D",
+        "text": "A Diretoria Colegiada do BCB é composta por sete membros, incluído seu Presidente, nomeados pelo Presidente da República após sabatina na Câmara dos Deputados."
+      },
+      {
+        "key": "E",
+        "text": "Por possuir autonomia financeira, o BCB fica dispensado de integrar os sistemas estruturantes de orçamento e contabilidade da Administração Pública Federal e de apresentar relatórios ao Senado Federal."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A Lei Complementar nº 179/2021 qualifica o Banco Central do Brasil como autarquia de natureza especial, sem vinculação a Ministério, sem tutela e sem subordinação hierárquica, dotada de autonomia técnica, operacional, administrativa e financeira (art. 6º). Ademais, estabelece que as metas de política monetária são fixadas pelo CMN, cabendo privativamente ao BCB conduzir a política monetária necessária ao seu cumprimento (art. 2º). O objetivo fundamental é assegurar a estabilidade de preços (art. 1º, caput).",
+      "option_analysis": {
+        "A": "Incorreto. Inverte a hierarquia legal: assegurar a estabilidade de preços é o objetivo fundamental (art. 1º, caput); zelar pela estabilidade e eficiência do sistema financeiro, suavizar as flutuações do nível de atividade econômica e fomentar o pleno emprego são objetivos secundários (art. 1º, parágrafo único).",
+        "B": "Correto. Corresponde fielmente aos arts. 2º e 6º da LC nº 179/2021.",
+        "C": "Incorreto. As metas de política monetária continuam sendo estabelecidas pelo CMN (art. 2º).",
+        "D": "Incorreto. A Diretoria Colegiada tem 9 membros (1 Presidente e 8 Diretores), conforme art. 3º, e a aprovação prévia cabe ao Senado Federal (art. 4º, caput, e CF/1988, art. 52, III, \"d\").",
+        "E": "Incorreto. O BCB corresponde a órgão setorial nos sistemas da Administração Pública Federal (art. 6º, § 1º), e seu Presidente deve apresentar, semestralmente, em arguição pública no Senado Federal, relatório de inflação e relatório de estabilidade financeira (art. 11)."
+      },
+      "references": [
+        "Lei Complementar nº 179/2021, arts. 1º, 2º, 3º, 4º, 6º e 11."
+      ]
+    },
+    "tags": [
+      "lc-179-2021",
+      "autonomia-bcb",
+      "objetivo-fundamental",
+      "autarquia-especial"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0003",
+    "subject": "Legislação e Ética",
+    "topic": "Lei Complementar nº 179/2021 (Autonomia do Banco Central do Brasil)",
+    "difficulty": "dificil",
+    "context_text": null,
+    "statement": "Em determinado exercício financeiro, o Conselho Monetário Nacional (CMN) entendeu que o Presidente do Banco Central do Brasil apresentou desempenho comprovada e recorrentemente insuficiente para o alcance dos objetivos legais da autarquia, deliberando por propor sua exoneração ao Presidente da República. Com base na Lei Complementar nº 179/2021, assinale a alternativa correta acerca dos mandatos, da exoneração, da vacância e das vedações pós-mandato da Diretoria Colegiada do BCB.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O Presidente da República poderá exonerar o dirigente imediatamente após o recebimento da proposta do CMN, submetendo o ato à ratificação posterior da Câmara dos Deputados por maioria simples."
+      },
+      {
+        "key": "B",
+        "text": "Ocorrendo a vacância do cargo de Presidente do BCB, o cargo será exercido interinamente pelo Diretor mais idoso, independentemente do tempo de exercício no cargo, e o substituto nomeado iniciará novo mandato integral de 4 anos."
+      },
+      {
+        "key": "C",
+        "text": "O aperfeiçoamento da exoneração por desempenho insuficiente depende de prévia aprovação, por maioria absoluta, do Senado Federal; e, após o término do mandato, exoneração a pedido ou demissão justificada, é vedado ao ex-dirigente exercer atividade profissional junto a instituições do SFN por 6 meses, assegurada remuneração compensatória paga pelo BCB."
+      },
+      {
+        "key": "D",
+        "text": "O mandato do Presidente do BCB tem duração de 4 anos, com início em 1º de janeiro do primeiro ano de mandato do Presidente da República, admitindo-se até duas reconduções consecutivas."
+      },
+      {
+        "key": "E",
+        "text": "Em caso de condenação criminal proferida por órgão colegiado que acarrete proibição temporária de acesso a cargos públicos, a exoneração do Diretor exige nova autorização prévia de dois terços do Senado Federal."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A LC nº 179/2021 fixa rigorosas garantias institucionais. Na hipótese do art. 5º, IV (comprovado e recorrente desempenho insuficiente), cabe ao CMN submeter ao Presidente da República a proposta de exoneração, cujo aperfeiçoamento depende de prévia aprovação, por maioria absoluta, do Senado Federal (art. 5º, § 1º). Além disso, o art. 10, III e parágrafo único, impõe quarentena de 6 meses após o exercício do mandato, exoneração a pedido ou demissão justificada, vedando participação no controle societário ou exercício de atividade profissional em instituições do SFN, com remuneração compensatória paga pelo BCB.",
+      "option_analysis": {
+        "A": "Incorreto. A aprovação deve ser prévia, pelo Senado Federal (e não posterior pela Câmara), e exige quórum de maioria absoluta (art. 5º, § 1º).",
+        "B": "Incorreto. Na vacância, assume interinamente o Diretor com mais tempo no exercício do cargo — usando-se a idade apenas como critério de desempate (art. 5º, § 3º) —, e o substituto nomeado apenas completa o mandato restante, tomando posse em até 15 dias da aprovação no Senado (art. 5º, § 2º).",
+        "C": "Correto. Reproduz fielmente as exigências do art. 5º, § 1º (maioria absoluta do Senado) e do art. 10, III e parágrafo único (quarentena de 6 meses com remuneração compensatória).",
+        "D": "Incorreto. O mandato do Presidente do BCB inicia-se em 1º de janeiro do terceiro ano de mandato do Presidente da República (art. 4º, § 1º), e admite-se apenas uma recondução (art. 4º, § 3º).",
+        "E": "Incorreto. A prévia aprovação do Senado por maioria absoluta aplica-se apenas à hipótese do inciso IV (desempenho insuficiente), não à condenação transitada em julgado ou por órgão colegiado (art. 5º, III e § 1º)."
+      },
+      "references": [
+        "Lei Complementar nº 179/2021, arts. 4º, 5º e 10."
+      ]
+    },
+    "tags": [
+      "lc-179-2021",
+      "exoneracao-bcb",
+      "quarentena",
+      "mandatos-fixos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0004",
+    "subject": "Legislação e Ética",
+    "topic": "Código de Ética Profissional do Servidor Público (Decreto nº 1.171/1994) e Código de Conduta do BCB",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Um consultor temporário que presta serviços sem retribuição financeira a uma autarquia federal adotou conduta considerada incompatível com a moralidade administrativa, sendo submetido à apuração da Comissão de Ética do órgão. Considerando o Anexo do Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O consultor está alcançado pelo Código de Ética, e a pena aplicável pela Comissão de Ética é a de censura, cuja fundamentação constará de parecer assinado por todos os seus integrantes, com ciência do faltoso."
+      },
+      {
+        "key": "B",
+        "text": "Por não receber remuneração dos cofres públicos nem ocupar cargo efetivo, o consultor não se enquadra no conceito de servidor público para fins de apuração ética."
+      },
+      {
+        "key": "C",
+        "text": "A Comissão de Ética pode aplicar diretamente ao servidor, conforme a gravidade da falta, as penalidades de censura, advertência formal, suspensão de até 30 dias ou demissão."
+      },
+      {
+        "key": "D",
+        "text": "Os fatos e atos verificados na conduta cotidiana da vida privada do servidor público não podem influenciar seu conceito na vida funcional, por se tratarem de esferas absolutamente incomunicáveis."
+      },
+      {
+        "key": "E",
+        "text": "Os registros sobre a conduta ética do servidor mantidos pela Comissão de Ética têm caráter exclusivamente estatístico, sendo vedado fornecê-los aos organismos encarregados do quadro de carreira para fins de promoção."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O inciso XXIV do Anexo do Decreto nº 1.171/1994 adota conceito amplo de servidor público para fins de apuração ética, abrangendo todo aquele que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária ou excepcional, ainda que sem retribuição financeira, ligado direta ou indiretamente a órgão do poder estatal (incluindo autarquias). Segundo o inciso XXII, a única pena aplicável pela Comissão de Ética é a de censura, fundamentada em parecer assinado por todos os seus integrantes, com ciência do faltoso.",
+      "option_analysis": {
+        "A": "Correto. Alinha-se exatamente aos incisos XXII e XXIV do Anexo do Decreto nº 1.171/1994.",
+        "B": "Incorreto. O inciso XXIV expressamente inclui prestadores de serviço temporários ou excepcionais, \"ainda que sem retribuição financeira\".",
+        "C": "Incorreto. A Comissão de Ética aplica somente a pena de censura (inciso XXII); advertência, suspensão e demissão são penalidades disciplinares da Lei nº 8.112/1990.",
+        "D": "Incorreto. A regra deontológica do inciso VI (Seção I) estabelece que a função pública se integra na vida particular de cada servidor, de modo que os atos de sua vida privada podem acrescer ou diminuir seu bom conceito na vida funcional.",
+        "E": "Incorreto. Nos termos do inciso XVIII, incumbe à Comissão de Ética fornecer aos organismos encarregados da execução do quadro de carreira os registros sobre conduta ética para instruir e fundamentar promoções e demais procedimentos próprios da carreira."
+      },
+      "references": [
+        "Decreto nº 1.171/1994, Anexo, incisos VI, XVIII, XXII e XXIV."
+      ]
+    },
+    "tags": [
+      "decreto-1171",
+      "comissao-de-etica",
+      "censura",
+      "etica-no-servico-publico"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0005",
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Em relação ao regime disciplinar, às sindicâncias e à prescrição da ação disciplinar previstos na Lei nº 8.112/1990 (aplicável às autarquias federais, inclusive as em regime especial), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A ação disciplinar para infrações puníveis com demissão prescreve em 3 anos, contados exclusivamente da data em que o fato ocorreu."
+      },
+      {
+        "key": "B",
+        "text": "A sindicância pode resultar na aplicação direta de penalidade de suspensão por até 60 dias, dispensando-se a instauração de processo administrativo disciplinar (PAD)."
+      },
+      {
+        "key": "C",
+        "text": "A abertura de sindicância ou a instauração de PAD suspende — e não interrompe — o curso do prazo prescricional, retomando-se a contagem pelo saldo remanescente após o término do procedimento."
+      },
+      {
+        "key": "D",
+        "text": "A ação disciplinar quanto às infrações puníveis com advertência prescreve em 2 anos, e quanto às puníveis com suspensão, em 3 anos."
+      },
+      {
+        "key": "E",
+        "text": "A ação disciplinar prescreve em 5 anos para infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; em 2 anos para suspensão; e em 180 dias para advertência, começando o prazo a correr da data em que o fato se tornou conhecido."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O art. 142 da Lei nº 8.112/1990 disciplina os prazos prescricionais da ação disciplinar: 5 anos para demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão (inciso I); 2 anos para suspensão (inciso II); e 180 dias para advertência (inciso III). O § 1º determina que o prazo de prescrição começa a correr da data em que o fato se tornou conhecido, e o § 3º prevê que a abertura de sindicância ou a instauração de PAD interrompe a prescrição até a decisão final proferida por autoridade competente.",
+      "option_analysis": {
+        "A": "Incorreto. O prazo é de 5 anos (não 3), e o termo inicial é a data em que o fato se tornou conhecido pela Administração (art. 142, I e § 1º).",
+        "B": "Incorreto. A sindicância pode aplicar advertência ou suspensão de até 30 dias (art. 145, II); acima de 30 dias, é obrigatória a instauração de PAD (art. 146).",
+        "C": "Incorreto. A instauração de sindicância ou PAD interrompe (e não suspende) a prescrição até a decisão final (art. 142, § 3º).",
+        "D": "Incorreto. Os prazos corretos são 180 dias para advertência e 2 anos para suspensão (art. 142, II e III).",
+        "E": "Correto. Reproduz integralmente os incisos I, II e III e o § 1º do art. 142 da Lei nº 8.112/1990."
+      },
+      "references": [
+        "Lei nº 8.112/1990, arts. 1º, 142, 145 e 146."
+      ]
+    },
+    "tags": [
+      "lei-8112",
+      "prescricao-disciplinar",
+      "sindicancia",
+      "pad"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0006",
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 12.527/2011 (Lei de Acesso à Informação) e sigilo bancário (LC nº 105/2001)",
+    "difficulty": "facil",
+    "context_text": null,
+    "statement": "De acordo com a Lei de Acesso à Informação (Lei nº 12.527/2011), quanto ao procedimento de atendimento ao cidadão e aos prazos máximos de restrição de acesso a informações públicas e pessoais, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quando não for possível autorizar o acesso imediato, o órgão ou entidade deverá responder ao pedido em até 30 dias, improrrogáveis."
+      },
+      {
+        "key": "B",
+        "text": "Os prazos máximos de restrição de acesso às informações classificadas como ultrassecreta, secreta e reservada são, respectivamente, de 50, 25 e 10 anos."
+      },
+      {
+        "key": "C",
+        "text": "Os prazos máximos de restrição de acesso são de 25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada), enquanto as informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito pelo prazo máximo de 100 anos a contar da data de sua produção."
+      },
+      {
+        "key": "D",
+        "text": "As informações que puderem colocar em risco a segurança do Presidente da República e de seus familiares diretos são classificadas como ultrassecretas, permanecendo em sigilo permanente."
+      },
+      {
+        "key": "E",
+        "text": "Em nenhuma hipótese poderá ser negado acesso a informação classificada sob sigilo quando requerida por jornalista ou pesquisador acadêmico devidamente identificado."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Lei nº 12.527/2011 (LAI) estabelece em seu art. 24, § 1º, os prazos máximos de classificação de sigilo: 25 anos para ultrassecreta, 15 anos para secreta e 5 anos para reservada. Já as informações pessoais relativas à intimidade, vida privada, honra e imagem terão acesso restrito, independentemente de classificação de sigilo, pelo prazo máximo de 100 anos a contar da data de sua produção (art. 31, § 1º, I).",
+      "option_analysis": {
+        "A": "Incorreto. O prazo legal, quando impossível o acesso imediato, é de até 20 dias, prorrogável por mais 10 dias mediante justificativa expressa (art. 11, §§ 1º e 2º).",
+        "B": "Incorreto. Os prazos de 50, 25 e 10 anos não correspondem à LAI vigente; o correto é 25, 15 e 5 anos.",
+        "C": "Correto. Expressa exatamente os prazos dos arts. 24, § 1º, e 31, § 1º, I, da Lei nº 12.527/2011.",
+        "D": "Incorreto. Tais informações são classificadas como reservadas e ficam sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição (art. 24, § 2º), vedando-se sigilo permanente.",
+        "E": "Incorreto. O tratamento de informações classificadas observa as restrições legais e o credenciamento, não havendo dispensa genérica para jornalistas ou pesquisadores; além disso, para dados pessoais, pode haver acesso com consentimento ou para pesquisa científica desde que observados os requisitos do art. 31, § 3º."
+      },
+      "references": [
+        "Lei nº 12.527/2011 (LAI), arts. 11, 24 (§§ 1º e 2º) e 31 (§ 1º, I)."
+      ]
+    },
+    "tags": [
+      "lai",
+      "lei-12527",
+      "prazos-de-sigilo",
+      "informacoes-pessoais"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0007",
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 12.527/2011 (Lei de Acesso à Informação) e sigilo bancário (LC nº 105/2001)",
+    "difficulty": "dificil",
+    "context_text": null,
+    "statement": "No curso de uma auditoria conduzida pelo Banco Central do Brasil em instituição financeira sob fiscalização, surgem indícios de crime de ação penal pública, ao mesmo tempo em que uma comissão de processo administrativo disciplinar (PAD) de outro órgão federal solicita ao BCB acesso a extratos sigilosos de um servidor investigado. À luz da Lei Complementar nº 105/2001, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "As instituições financeiras podem opor sigilo bancário ao Banco Central do Brasil durante fiscalização ordinária, somente cedendo os dados após ordem judicial ou decretação de intervenção."
+      },
+      {
+        "key": "B",
+        "text": "A comissão de inquérito administrativo destinada a apurar responsabilidade de servidor público depende de prévia autorização do Poder Judiciário para obter informações sigilosas; e o BCB, ao verificar crime de ação pública, deve comunicá-lo ao Ministério Público no prazo máximo de 15 dias a contar do recebimento do processo com manifestação de seus serviços jurídicos."
+      },
+      {
+        "key": "C",
+        "text": "A quebra de sigilo solicitada por Comissão Parlamentar de Inquérito (CPI) federal depende obrigatoriamente de prévia homologação judicial pelo STF, mesmo após aprovação pelo plenário da CPI."
+      },
+      {
+        "key": "D",
+        "text": "As empresas de fomento comercial (factoring) estão excluídas da abrangência da LC nº 105/2001, por não se enquadrarem na definição clássica de banco comercial."
+      },
+      {
+        "key": "E",
+        "text": "O dever de sigilo previsto na LC nº 105/2001 vincula apenas as instituições financeiras privadas, não se estendendo às operações realizadas pelo BCB ou às informações que este obtiver no exercício de suas atribuições."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Nos termos do art. 3º, § 1º, da LC nº 105/2001, dependem de prévia autorização do Poder Judiciário a prestação de informações e o fornecimento de documentos sigilosos solicitados por comissão de inquérito administrativo destinada a apurar responsabilidade de servidor público (independentemente de existir processo judicial em curso, § 2º). Por sua vez, o art. 9º e § 1º determinam que, verificando crime definido em lei como de ação pública (ou indícios), o BCB e a CVM informarão ao Ministério Público no prazo máximo de 15 dias, contado do recebimento do processo, com manifestação dos respectivos serviços jurídicos.",
+      "option_analysis": {
+        "A": "Incorreto. O sigilo não pode ser oposto ao BCB no desempenho de suas funções de fiscalização nem ao proceder a inquérito em instituição submetida a regime especial (art. 2º, § 1º, I e II).",
+        "B": "Correto. Reflete com exatidão o disposto nos arts. 3º, § 1º, e 9º, caput e § 1º, da LC nº 105/2001.",
+        "C": "Incorreto. As CPIs federais, mediante prévia aprovação do plenário da respectiva CPI (ou do Plenário da Câmara/Senado), obtêm informações sigilosas diretamente das instituições financeiras ou por intermédio do BCB/CVM (art. 4º, §§ 1º e 2º).",
+        "D": "Incorreto. O art. 1º, § 2º, determina expressamente que as empresas de fomento comercial ou factoring obedecerão às normas da LC nº 105/2001 aplicáveis às instituições financeiras.",
+        "E": "Incorreto. O dever de sigilo é expressamente extensivo ao Banco Central do Brasil em relação às operações que realizar e às informações que obtiver no exercício de suas atribuições (art. 2º, caput)."
+      },
+      "references": [
+        "Lei Complementar nº 105/2001, arts. 1º (§ 2º), 2º (caput e § 1º), 3º (§§ 1º e 2º), 4º e 9º (§ 1º)."
+      ]
+    },
+    "tags": [
+      "lc-105-2001",
+      "sigilo-bancario",
+      "comunicacao-mp",
+      "inquerito-administrativo"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0008",
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 13.709/2018 (LGPD) aplicada ao setor público",
+    "difficulty": "medio",
+    "context_text": null,
+    "statement": "Em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD), no que concerne ao tratamento de dados pessoais pelo Poder Público e às sanções administrativas aplicáveis a órgãos e entidades públicas, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O tratamento de dados pessoais por autarquias federais exige, como regra absoluta, o consentimento prévio e por escrito de cada titular, mesmo quando destinado ao cumprimento de atribuições legais de supervisão."
+      },
+      {
+        "key": "B",
+        "text": "Em caso de incidente de segurança com dados pessoais, a Agência Nacional de Proteção de Dados (ANPD) pode aplicar ao órgão público multa simples de até 2% de seu orçamento anual, limitada a R$ 50 milhões por infração."
+      },
+      {
+        "key": "C",
+        "text": "O tratamento de dados pessoais pelas pessoas jurídicas de direito público deve atender à finalidade pública, na persecução do interesse público, sendo obrigatória a indicação de um encarregado quando realizarem operações de tratamento, ficando excluída a aplicação de multa simples e multa diária aos órgãos e entidades públicas."
+      },
+      {
+        "key": "D",
+        "text": "É livre e irrestrita a transferência, por órgãos públicos, de bases de dados pessoais a entidades privadas para fins de exploração comercial e elaboração de perfis de consumo."
+      },
+      {
+        "key": "E",
+        "text": "A aplicação da LGPD afasta a incidência das normas de responsabilidade previstas na Lei nº 8.112/1990, na Lei de Improbidade Administrativa e na Lei de Acesso à Informação."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O art. 23 da LGPD autoriza o tratamento de dados pessoais pelas pessoas jurídicas de direito público para o atendimento de sua finalidade pública, na persecução do interesse público, visando executar competências legais ou cumprir atribuições do serviço público, desde que informadas as hipóteses (inciso I) e indicado um encarregado (inciso III). Quanto às sanções, o art. 52, § 3º, exclui expressamente a multa simples (inciso II) e a multa diária (inciso III) em relação às entidades e órgãos públicos, sem prejuízo de outras sanções administrativas da LGPD (como advertência e publicização da infração) e das normas das Leis nº 8.112/1990, 8.429/1992 e 12.527/2011.",
+      "option_analysis": {
+        "A": "Incorreto. Para o cumprimento de competências ou atribuições legais do serviço público (arts. 7º, III, e 23), o tratamento independe de consentimento do titular.",
+        "B": "Incorreto. O art. 52, § 3º, da LGPD exclui expressamente as sanções de multa simples (inciso II) e multa diária (inciso III) para entidades e órgãos públicos.",
+        "C": "Correto. Sintetiza fielmente o disposto nos arts. 23 (caput, I e III) e 52, § 3º, da Lei nº 13.709/2018.",
+        "D": "Incorreto. O art. 26, § 1º, veda ao Poder Público transferir a entidades privadas dados pessoais constantes de bases a que tenha acesso, salvo nas hipóteses taxativas previstas em lei (como execução descentralizada de atividade pública, dados acessíveis publicamente, contratos/convênios ou prevenção a fraudes).",
+        "E": "Incorreto. O art. 52, § 3º, ressalva expressamente a aplicação cumulativa do disposto nas Leis nº 8.112/1990, 8.429/1992 e 12.527/2011."
+      },
+      "references": [
+        "Lei nº 13.709/2018 (LGPD), arts. 23, 26 (§ 1º) e 52 (§ 3º)."
+      ]
+    },
+    "tags": [
+      "lgpd",
+      "lei-13709",
+      "poder-publico",
+      "sancoes-anpd"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-leg-0009",
+    "subject": "Legislação e Ética",
+    "topic": "Improbidade Administrativa (Lei nº 8.429/1992 atualizada) e Lei Anticorrupção (Lei nº 12.846/2013)",
+    "difficulty": "dificil",
+    "context_text": null,
+    "statement": "Em apuração conjunta envolvendo irregularidade em contrato administrativo de uma autarquia federal, constatou-se que: (i) uma empresa contratada pagou vantagem indevida a um agente público para vencer certame; (ii) um segundo servidor, sem dolo e agindo apenas com negligência na conferência de notas fiscais, gerou prejuízo patrimonial ao erário. Considerando a Lei de Improbidade Administrativa (Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021 e jurisprudência do STF) e a Lei Anticorrupção (Lei nº 12.846/2013), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O segundo servidor não responde por ato de improbidade administrativa, pois a LIA exige conduta dolosa com vontade livre e consciente de alcançar o resultado ilícito; já a empresa contratada responde objetivamente nos âmbitos administrativo e civil pela Lei nº 12.846/2013, sujeitando-se à multa administrativa de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo, excluídos os tributos."
+      },
+      {
+        "key": "B",
+        "text": "O segundo servidor responde por improbidade culposa que causa lesão ao erário (art. 10), sujeitando-se à suspensão dos direitos políticos por até 12 anos."
+      },
+      {
+        "key": "C",
+        "text": "A responsabilização da pessoa jurídica pela Lei nº 12.846/2013 é subjetiva, exigindo comprovação de dolo específico de seus acionistas controladores para aplicação da multa administrativa."
+      },
+      {
+        "key": "D",
+        "text": "Os atos de improbidade que atentam exclusivamente contra os princípios da Administração Pública (art. 11) sujeitam o agente à perda da função pública e à suspensão dos direitos políticos por até 4 anos."
+      },
+      {
+        "key": "E",
+        "text": "Caso a conduta da pessoa jurídica já seja sancionada como ato lesivo pela Lei Anticorrupção, as sanções da Lei de Improbidade Administrativa devem ser obrigatoriamente acumuladas sobre o mesmo fato e pessoa jurídica, sem vedação ao bis in idem."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A Lei nº 14.230/2021 extinguiu a modalidade culposa de improbidade administrativa: todos os tipos (arts. 9º, 10 e 11) exigem dolo específico, definido no art. 1º, § 2º, como \"a vontade livre e consciente de alcançar o resultado ilícito\". Assim, mera negligência não configura improbidade (sem prejuízo de eventual apuração disciplinar/civil comum). Por outro lado, a Lei Anticorrupção (Lei nº 12.846/2013) institui responsabilidade objetiva da pessoa jurídica (art. 2º) nas esferas administrativa e civil, prevendo multa administrativa de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do PAR, excluídos os tributos (art. 6º, I).",
+      "option_analysis": {
+        "A": "Correto. Reflete exatamente o regime vigente do art. 1º, §§ 1º e 2º, da LIA (exigência de dolo) e dos arts. 2º e 6º, I, da Lei nº 12.846/2013 (responsabilidade objetiva e faixa de multa).",
+        "B": "Incorreto. A modalidade culposa do art. 10 da LIA foi abolida pela Lei nº 14.230/2021.",
+        "C": "Incorreto. A Lei nº 12.846/2013 adota responsabilidade objetiva (independe de culpa ou dolo) para a pessoa jurídica (art. 2º); a responsabilidade subjetiva aplica-se apenas a seus dirigentes ou administradores (art. 3º, § 2º).",
+        "D": "Incorreto. Para o art. 11 da LIA (violação a princípios), o art. 12, III, prevê multa civil de até 24 vezes o valor da remuneração e proibição de contratar/receber benefícios por até 4 anos — não havendo perda da função pública nem suspensão dos direitos políticos.",
+        "E": "Incorreto. O art. 3º, § 2º, e o art. 12, § 7º, da Lei nº 8.429/1992 vedam a aplicação de sanções da LIA à pessoa jurídica quando o mesmo ato já for sancionado como ato lesivo à Administração Pública pela Lei nº 12.846/2013 (observância ao princípio do non bis in idem)."
+      },
+      "references": [
+        "Lei nº 8.429/1992 (com redação da Lei nº 14.230/2021), arts. 1º (§§ 1º e 2º), 3º (§ 2º), 10, 11 e 12 (III e § 7º).",
+        "Lei nº 12.846/2013, arts. 2º, 3º e 6º (I)."
+      ]
+    },
+    "tags": [
+      "improbidade-administrativa",
+      "lei-14230",
+      "lei-anticorrupcao",
+      "lei-12846"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

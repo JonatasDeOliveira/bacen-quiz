@@ -1,1 +1,226 @@
-[]
+[
+  {
+    "id": "bcb-2026-ai-p4-def-0001",
+    "subject": "Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes",
+    "topic": "SOC, SIEM, SOAR, EDR/XDR e correlação de eventos de segurança",
+    "difficulty": "facil",
+    "context_text": "O Centro de Operações de Segurança (SOC) de uma infraestrutura crítica do mercado financeiro recebe diariamente bilhões de logs provenientes de firewalls, proxies, controladores de domínio, nuvem e agentes de endpoint. Recentemente, a gestão percebeu que os analistas de Nível 1 gastavam tempo excessivo realizando tarefas manuais repetitivas após cada alerta crítico, como consultar reputação de IPs em bases externas, abrir chamados, coletar evidências preliminares e solicitar isolamento de hosts.",
+    "statement": "Para manter a coleta centralizada e correlação de eventos e, simultaneamente, automatizar a orquestração dos fluxos repetitivos de triagem e resposta por meio de playbooks integrados, o SOC deve combinar, respectivamente, as tecnologias de:",
+    "options": [
+      {
+        "key": "A",
+        "text": "IDS (Intrusion Detection System) e SBOM (Software Bill of Materials)."
+      },
+      {
+        "key": "B",
+        "text": "DLP (Data Loss Prevention) e WAF (Web Application Firewall)."
+      },
+      {
+        "key": "C",
+        "text": "CASB (Cloud Access Security Broker) e IAM (Identity and Access Management)."
+      },
+      {
+        "key": "D",
+        "text": "SOAR (Security Orchestration, Automation and Response) e SAST (Static Application Security Testing)."
+      },
+      {
+        "key": "E",
+        "text": "SIEM (Security Information and Event Management) e SOAR (Security Orchestration, Automation and Response)."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O SIEM centraliza a ingestão, normalização, indexação e correlação de logs de múltiplas fontes para detectar ameaças e gerar alertas. Já o SOAR integra-se ao SIEM e às demais ferramentas (EDR, firewall, TI, ITSM) para orquestrar e automatizar fluxos de triagem, enriquecimento e contenção por meio de playbooks, reduzindo o MTTR e a fadiga de alertas.",
+      "option_analysis": {
+        "A": "Incorreto. IDS monitora tráfego de rede ou host em busca de intrusões (sem correlacionar todo o ecossistema de logs) e SBOM é o inventário de componentes de software.",
+        "B": "Incorreto. DLP previne exfiltração de dados sensíveis e WAF protege aplicações web/APIs contra ataques na camada HTTP; nenhuma das duas executa correlação ampla de logs ou orquestração de playbooks de SOC.",
+        "C": "Incorreto. CASB aplica visibilidade e políticas no acesso a aplicações SaaS/nuvem, e IAM gerencia identidades, autenticação e autorização de usuários.",
+        "D": "Incorreto. Inverte o papel do SOAR (que não é o motor principal de correlação de logs) e inclui SAST, que é ferramenta de análise estática de código-fonte no ciclo de desenvolvimento seguro.",
+        "E": "Correto. O SIEM realiza agregação e correlação de eventos para detecção, enquanto o SOAR executa orquestração e automação de resposta via playbooks integrados."
+      },
+      "references": [
+        "NIST SP 800-92 — Guide to Computer Security Log Management",
+        "Gartner / MITRE — Ten Strategies of a World-Class Cybersecurity Operations Center"
+      ]
+    },
+    "tags": [
+      "correlacao-de-eventos",
+      "playbooks",
+      "siem",
+      "soar",
+      "soc"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-def-0002",
+    "subject": "Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes",
+    "topic": "Threat Intelligence, IoCs, TTPs, MITRE ATT&CK e Cyber Kill Chain",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de Threat Intelligence do setor financeiro analisou uma campanha de intrusão conduzida por um grupo avançado persistente (APT). Ao apresentar o relatório à diretoria de defesa cibernética, um analista sugeriu bloquear apenas os hashes SHA-256 dos binários maliciosos e os endereços IP de comando e controle (C2) observados. O líder técnico discordou, recomendando estruturar regras de detecção comportamental no EDR/SIEM mapeadas às matrizes do MITRE ATT&CK.",
+    "statement": "À luz da Pirâmide da Dor (Pyramid of Pain) de David Bianco e dos conceitos de inteligência de ameaças, a recomendação do líder técnico justifica-se porque:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O bloqueio de hashes no firewall de perímetro é suficiente para impedir ataques do tipo living-off-the-land (LotL), nos quais o invasor utiliza binários legítimos assinados do próprio sistema operacional."
+      },
+      {
+        "key": "B",
+        "text": "Hashes e IPs são facilmente modificados pelo atacante com baixo esforço, ao passo que detectar e mitigar TTPs no topo da pirâmide força o adversário a reaprender ou reestruturar sua forma de operação."
+      },
+      {
+        "key": "C",
+        "text": "A matriz MITRE ATT&CK limita-se a listar indicadores atômicos de comprometimento (IoCs), substituindo a necessidade de regras baseadas em comportamento de processos e telemetria de endpoints."
+      },
+      {
+        "key": "D",
+        "text": "A Cyber Kill Chain e o MITRE ATT&CK são incompatíveis entre si, pois o ATT&CK trata exclusivamente de ataques físicos e engenharia social fora da fase de pós-exploração."
+      },
+      {
+        "key": "E",
+        "text": "Endereços IP e hashes de arquivos são classificados como TTPs (Táticas, Técnicas e Procedimentos), demandando custo proibitivo para o adversário alterá-los a cada nova campanha."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Na Pirâmide da Dor (Pyramid of Pain), indicadores técnicos simples como hashes (base) e endereços IP são triviais de alterar pelo atacante (por ex., recompilando o malware ou trocando servidores VPS). Já as TTPs (Táticas, Técnicas e Procedimentos), catalogadas no MITRE ATT&CK, ocupam o topo da pirâmide: quando o defensor cria detecções comportamentais contra elas, o atacante precisa abandonar ou reconstruir todo o seu método operacional, elevando drasticamente seu custo de ataque.",
+      "option_analysis": {
+        "A": "Incorreto. Em ataques living-off-the-land (LotL), o invasor abusa de ferramentas nativas legítimas (como certutil, PowerShell, bitsadmin); bloquear o hash dessas ferramentas quebraria funções do sistema operacional, e firewalls de perímetro não inspecionam execuções locais de binários.",
+        "B": "Correto. Reflete com precisão a Pirâmide da Dor: a detecção comportamental de TTPs (como uso anômalo de PowerShell/WMI ou despejo do LSASS) é muito mais resiliente e onerosa para o invasor do que o simples bloqueio reativo de hashes e IPs.",
+        "C": "Incorreto. O MITRE ATT&CK cataloga comportamentos adversariais (táticas, técnicas, subtécnicas e procedimentos), não sendo uma lista de IoCs atômicos como hashes ou IPs.",
+        "D": "Incorreto. Cyber Kill Chain e MITRE ATT&CK são complementares; o ATT&CK cobre todo o ciclo de vida (de reconhecimento e acesso inicial até exfiltração e impacto), com forte detalhamento de pós-exploração.",
+        "E": "Incorreto. Hashes e IPs estão na base da Pirâmide da Dor (IoCs simples, triviais ou fáceis de mudar), e não no nível de TTPs."
+      },
+      "references": [
+        "MITRE ATT&CK Enterprise Framework (attack.mitre.org)",
+        "Bianco, D. — The Pyramid of Pain",
+        "NIST SP 800-150 — Guide to Cyber Threat Information Sharing"
+      ]
+    },
+    "tags": [
+      "iocs",
+      "mitre-attack",
+      "piramide-da-dor",
+      "threat-intelligence",
+      "ttps"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p4-def-0003",
+    "subject": "Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes",
+    "topic": "Ciclo de resposta a incidentes (NIST SP 800-61), contenção, erradicação e lições aprendidas",
+    "difficulty": "dificil",
+    "context_text": "Durante a resposta a um incidente suspeito de ransomware em um servidor Linux que também pode servir de prova em futura investigação criminal e apuração administrativa, a equipe de CSIRT precisa conter o avanço lateral sem destruir artefatos forenses essenciais. Um técnico propôs desligar imediatamente o servidor da tomada (hard power-off) antes de qualquer coleta ou isolamento de rede.",
+    "statement": "Considerando as diretrizes do NIST SP 800-61, a ordem de volatilidade (RFC 3227) e os requisitos de cadeia de custódia (ISO/IEC 27037), a conduta tecnicamente correta para o CSIRT é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Isolar o servidor logicamente da rede (contenção) para interromper propagação e C2, preservar primeiro dados mais voláteis (memória RAM, conexões ativas, processos), gerar hashes criptográficos (ex.: SHA-256) das evidências coletadas e documentar cada custódia e transferência."
+      },
+      {
+        "key": "B",
+        "text": "Formatar o disco e restaurar o backup mais recente antes de coletar logs ou imagens forenses, visto que a fase de recuperação no NIST SP 800-61 sempre precede a coleta de evidências e a contenção."
+      },
+      {
+        "key": "C",
+        "text": "Dispensar a fase de lições aprendidas após o retorno operacional quando a causa raiz for confirmada por antivírus, pois o registro documental pós-incidente não integra o ciclo de resposta a incidentes."
+      },
+      {
+        "key": "D",
+        "text": "Executar o desligamento abrupto da energia imediatamente após o primeiro alerta, pois a memória RAM jamais armazena chaves de criptografia, processos em execução ou evidências de conexões de rede maliciosas."
+      },
+      {
+        "key": "E",
+        "text": "Copiar os arquivos suspeitos diretamente do servidor comprometido para um pen drive pessoal usando o utilitário padrão de cópia do sistema operacional infectado, dispensando registro de data/hora, hash ou bloqueador de escrita."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O isolamento lógico de rede contém o incidente (impedindo movimentação lateral e exfiltração/C2) enquanto preserva o sistema energizado para coleta forense conforme a ordem de volatilidade da RFC 3227 (registradores/cache, memória RAM, tabela de rotas/conexões de rede, processos, antes de discos). A preservação da cadeia de custódia (ISO/IEC 27037) exige cálculo imediato de hash criptográfico (como SHA-256), uso de mídia estéril/bloqueador de escrita quando aplicável e registro cronológico ininterrupto de quem coletou, acessou, transportou e armazenou cada evidência.",
+      "option_analysis": {
+        "A": "Correto. Combina contenção segura (isolamento de rede), respeito à ordem de volatilidade (RFC 3227) e rigor de cadeia de custódia (ISO/IEC 27037) para admissibilidade técnica e jurídica das evidências.",
+        "B": "Incorreto. Restaurar antes de conter e preservar evidências apaga vestígios da invasão e pode resultar em reinfecção imediata pelo mesmo vetor não erradicado.",
+        "C": "Incorreto. A atividade pós-incidente (lições aprendidas) é etapa essencial do NIST SP 800-61 (incluindo sua integração ao NIST CSF 2.0 na Rev. 3) para aprimorar detecção, playbooks e controles preventivos.",
+        "D": "Incorreto. O hard power-off destrói dados altamente voláteis, incluindo processos fileless em memória, sockets abertos e possíveis chaves de criptografia de ransomware ainda residentes na RAM.",
+        "E": "Incorreto. Cópia simples sem validação de hash, sem ferramenta confiável, sem registro de cadeia de custódia e em mídia pessoal compromete a integridade, a autenticidade e a admissibilidade legal da prova."
+      },
+      "references": [
+        "NIST SP 800-61 Rev. 2 / Rev. 3 — Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+        "IETF RFC 3227 — Guidelines for Evidence Collection and Archiving",
+        "ABNT NBR ISO/IEC 27037 — Diretrizes para identificação, coleta, aquisição e preservação de evidência digital"
+      ]
+    },
+    "tags": [
+      "cadeia-de-custodia",
+      "forense-digital",
+      "nist-sp-800-61",
+      "ordem-de-volatilidade",
+      "ransomware"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  }
+]

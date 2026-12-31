@@ -1501,5 +1501,918 @@
       "interpretacao-de-texto",
       "lingua-portuguesa"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0001",
+    "subject": "Língua Portuguesa",
+    "topic": "Compreensão e interpretação de textos",
+    "difficulty": "medio",
+    "context_text": "No regime de metas para a inflação, a credibilidade da autoridade monetária não se constrói apenas por meio de ajustes tempestivos na taxa básica de juros, mas sobretudo pela coerência entre o discurso oficial e a ação prática ao longo do tempo. Quando agentes econômicos percebem que o banco central hesita em reagir a pressões inflacionárias persistentes, as expectativas para horizontes mais longos tendem a se desancorar. Uma vez perdida essa âncora, o custo desinflacionário eleva-se sensivelmente, exigindo juros mais altos por períodos mais prolongados para restabelecer a estabilidade de preços.",
+    "statement": "Com base exclusivamente nas informações apresentadas no texto, assinale a inferência correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ajustes rápidos na taxa básica de juros são suficientes para manter as expectativas ancoradas, independentemente da comunicação oficial."
+      },
+      {
+        "key": "B",
+        "text": "A desancoragem das expectativas reduz o tempo necessário para que o banco central reconduza a inflação ao centro da meta."
+      },
+      {
+        "key": "C",
+        "text": "A convergência entre o que o banco central comunica e o que efetivamente pratica contribui para conter o custo futuro de combate à inflação."
+      },
+      {
+        "key": "D",
+        "text": "No regime de metas, choques inflacionários transitórios devem ser combatidos imediatamente com elevação permanente da taxa de juros."
+      },
+      {
+        "key": "E",
+        "text": "O aumento dos juros em qualquer cenário provoca invariavelmente hesitação dos agentes econômicos e perda de credibilidade institucional."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A alternativa C sintetiza fielmente a relação causal do texto: a credibilidade depende sobretudo da 'coerência entre o discurso oficial e a ação prática ao longo do tempo'; quando essa âncora se perde, 'o custo desinflacionário eleva-se sensivelmente'. Logo, manter tal convergência ajuda a conter esse custo futuro.",
+      "option_analysis": {
+        "A": "Incorreta. O texto nega a suficiência dos ajustes isolados ao afirmar que a credibilidade 'não se constrói apenas por meio de ajustes tempestivos na taxa básica de juros, mas sobretudo pela coerência entre o discurso oficial e a ação prática'.",
+        "B": "Incorreta. Ocorre inversão de sentido: segundo o trecho final, perdida a âncora, são necessários 'juros mais altos por períodos mais prolongados', aumentando — e não reduzindo — o tempo e o esforço desinflacionário.",
+        "C": "Correta. Articula com precisão o início ('coerência entre o discurso oficial e a ação prática') e o desfecho ('Uma vez perdida essa âncora, o custo desinflacionário eleva-se sensivelmente').",
+        "D": "Incorreta. Extrapolação: o texto refere-se a 'pressões inflacionárias persistentes' (não transitórias) e não propõe elevação 'permanente' dos juros.",
+        "E": "Incorreta. Distorção: o texto diz que a hesitação do banco central — e não o aumento dos juros — leva à desancoragem das expectativas."
+      },
+      "references": [
+        "FGV — Compreensão e inferência textual em textos expositivo-argumentativos.",
+        "Koch, I. G. V.; Elias, V. M. Ler e compreender: os sentidos do texto."
+      ]
+    },
+    "tags": [
+      "interpretacao-de-textos",
+      "inferencia",
+      "politica-monetaria",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0002",
+    "subject": "Língua Portuguesa",
+    "topic": "Tipologia e gêneros textuais",
+    "difficulty": "facil",
+    "context_text": "As plataformas digitais de pagamento ampliaram o acesso da população a serviços financeiros, mas também tornaram os usuários mais expostos a fraudes sofisticadas. Por isso, é indispensável que as políticas públicas de inclusão financeira caminhem lado a lado com programas permanentes de educação para o consumo consciente. Sem cidadãos capazes de avaliar riscos, juros e cláusulas contratuais, a democratização do crédito corre o risco de converter-se em fonte de superendividamento estrutural, fragilizando tanto o orçamento das famílias quanto a solidez do sistema financeiro.",
+    "statement": "Quanto à tipologia textual predominante e à finalidade discursiva, o trecho acima classifica-se como",
+    "options": [
+      {
+        "key": "A",
+        "text": "dissertativo-argumentativo, pois defende uma tese acerca da necessidade de educação financeira acompanhando a inclusão digital."
+      },
+      {
+        "key": "B",
+        "text": "injuntivo, uma vez que enumera instruções operacionais passo a passo para que os usuários evitem fraudes bancárias."
+      },
+      {
+        "key": "C",
+        "text": "narrativo, porque relata cronologicamente a evolução histórica dos pagamentos digitais no mercado financeiro brasileiro."
+      },
+      {
+        "key": "D",
+        "text": "descritivo, dado que se limita a detalhar características físicas e técnicas das plataformas contemporâneas de pagamento."
+      },
+      {
+        "key": "E",
+        "text": "expositivo neutro, já que apresenta definições técnicas sobre superendividamento sem expressar posicionamento avaliativo."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O texto é predominantemente dissertativo-argumentativo: apresenta uma tese explícita — 'é indispensável que as políticas públicas de inclusão financeira caminhem lado a lado com programas permanentes de educação para o consumo consciente' — e a sustenta com argumento de consequência ('corre o risco de converter-se em fonte de superendividamento estrutural').",
+      "option_analysis": {
+        "A": "Correta. O marcador modalizador 'é indispensável' e a justificativa causal ('Sem cidadãos capazes...') evidenciam tomada de posição defendida por argumentos.",
+        "B": "Incorreta. Não há verbos no imperativo nem instruções procedimentais passo a passo, traços típicos do texto injuntivo.",
+        "C": "Incorreta. Não há progressão temporal de acontecimentos, personagens ou enredo característicos da narração.",
+        "D": "Incorreta. O texto não se restringe a caracterizar objetos ou cenários; ele problematiza um fenômeno e defende uma diretriz pública.",
+        "E": "Incorreta. Embora traga uma contextualização inicial, não há neutralidade expositiva, pois o autor emite juízo de valor explícito ('é indispensável', 'mais expostos a fraudes sofisticadas')."
+      },
+      "references": [
+        "Marcuschi, L. A. Produção textual, análise de gêneros e compreensão.",
+        "Adam, J.-M. Les textes: types et prototypes."
+      ]
+    },
+    "tags": [
+      "tipologia-textual",
+      "argumentacao",
+      "educacao-financeira",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0003",
+    "subject": "Língua Portuguesa",
+    "topic": "Coesão e coerência textual",
+    "difficulty": "medio",
+    "context_text": "Os testes de estresse macroprudenciais têm demonstrado que os principais bancos brasileiros mantêm reservas de capital suficientes para absorver choques severos de crédito e de mercado. Posto que os cenários adversos simulados sejam improváveis no curto prazo, o monitoramento contínuo dessas instituições permanece inegociável, uma vez que interconexões financeiras podem amplificar rapidamente desequilíbrios localizados.",
+    "statement": "No período 'Posto que os cenários adversos simulados sejam improváveis no curto prazo, o monitoramento contínuo dessas instituições permanece inegociável', a locução conjuntiva destacada ('Posto que') pode ser substituída, sem prejuízo do sentido original e da correção gramatical, por:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Porquanto"
+      },
+      {
+        "key": "B",
+        "text": "Contanto que"
+      },
+      {
+        "key": "C",
+        "text": "Portanto"
+      },
+      {
+        "key": "D",
+        "text": "À medida que"
+      },
+      {
+        "key": "E",
+        "text": "Ainda que"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No contexto, a locução 'Posto que', acompanhada do verbo no presente do subjuntivo ('sejam'), tem valor concessivo — admite um fato contrário (improbabilidade dos cenários no curto prazo) sem impedir a ação principal (necessidade do monitoramento). Apenas 'Ainda que' mantém esse sentido e a exigência do subjuntivo.",
+      "option_analysis": {
+        "A": "Incorreta. 'Porquanto' é conjunção causal/explicativa (equivale a 'visto que', 'pois'), e não concessiva; além disso, não se harmoniza com o subjuntivo 'sejam'.",
+        "B": "Incorreta. 'Contanto que' é locução conjuntiva condicional (equivale a 'desde que'), alterando radicalmente o argumento ao condicionar o monitoramento à improbabilidade do choque.",
+        "C": "Incorreta. 'Portanto' é conjunção coordenativa conclusiva, incompatível com a subordinação e com o modo subjuntivo 'sejam'.",
+        "D": "Incorreta. 'À medida que' expressa proporcionalidade (e pede indicativo), mudando o sentido lógico do período.",
+        "E": "Correta. 'Ainda que' é locução conjuntiva concessiva que rege o modo subjuntivo ('Ainda que os cenários adversos simulados sejam improváveis...'), preservando rigorosamente o sentido e a correção."
+      },
+      "references": [
+        "Bechara, E. Moderna Gramática Portuguesa (conjunções subordinativas concessivas).",
+        "FGV — Valor lógico-semântico de 'posto que' e conectores equivalentes."
+      ]
+    },
+    "tags": [
+      "coesao-textual",
+      "conectores",
+      "concessao",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0004",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica, significação vocabular e reescrita de frases",
+    "difficulty": "dificil",
+    "context_text": "A modernização da infraestrutura de pagamentos instantâneos promoveu ganhos expressivos de eficiência econômica. Todavia, embora tenha ampliado a concorrência entre provedores financeiros, a iniciativa não dispensou o fortalecimento dos protocolos de segurança cibernética exigidos pelo regulador.",
+    "statement": "Assinale a opção em que a reescrita do segundo período preserva integralmente o sentido original e respeita a norma-padrão da língua portuguesa.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A iniciativa, conquanto ampliasse a concorrência entre provedores financeiros, prescindiu, porém, do fortalecimento dos protocolos de segurança cibernética exigidos pelo regulador."
+      },
+      {
+        "key": "B",
+        "text": "Entretanto, ainda que tenha ampliado a concorrência entre provedores financeiros, a iniciativa não prescindiu do fortalecimento dos protocolos de segurança cibernética exigidos pelo regulador."
+      },
+      {
+        "key": "C",
+        "text": "Por conseguinte, mesmo tendo ampliado a concorrência entre provedores financeiros, a iniciativa não abriu mão de fortalecer os protocolos de segurança cibernética exigidos pelo regulador."
+      },
+      {
+        "key": "D",
+        "text": "Contudo, visto que ampliou a concorrência entre provedores financeiros, a iniciativa não dispensou o fortalecimento dos protocolos de segurança cibernética exigidos pelo regulador."
+      },
+      {
+        "key": "E",
+        "text": "No entanto, à medida que ampliava a concorrência entre provedores financeiros, a iniciativa não dispensou o fortalecimento à protocolos de segurança cibernética exigidos pelo regulador."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A reescrita em B mantém os dois nexos lógicos do original: 'Entretanto' equivale ao adversativo 'Todavia'; 'ainda que' equivale ao concessivo 'embora' (com verbo no subjuntivo 'tenha ampliado'); e 'não prescindiu de' equivale corretamente a 'não dispensou', com regência nominal/verbal impecável.",
+      "option_analysis": {
+        "A": "Incorreta. Além de suprimir a negação e inverter o sentido ('prescindiu de' significa 'dispensou', oposto de 'não dispensou'), repete inadequadamente ideia de oposição e altera o tempo verbal.",
+        "B": "Correta. Substituições exatas e gramaticalmente corretas: 'Todavia' -> 'Entretanto'; 'embora' -> 'ainda que'; 'não dispensou o fortalecimento' -> 'não prescindiu do fortalecimento' (o verbo 'prescindir' rege a preposição 'de').",
+        "C": "Incorreta. 'Por conseguinte' expressa conclusão, alterando o valor adversativo de 'Todavia'.",
+        "D": "Incorreta. 'Visto que' estabelece relação de causa, substituindo erroneamente a relação concessiva introduzida por 'embora'.",
+        "E": "Incorreta. 'À medida que' introduz ideia de proporcionalidade (e não concessão), além de conter erro grave de crase em 'fortalecimento à protocolos' (substantivo masculino plural sem artigo definido)."
+      },
+      "references": [
+        "Bechara, E. Moderna Gramática Portuguesa.",
+        "Cegalla, D. P. Novíssima Gramática da Língua Portuguesa (regência de 'prescindir')."
+      ]
+    },
+    "tags": [
+      "reescrita-de-frases",
+      "conectores",
+      "regencia-verbal",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0005",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe do período simples e composto",
+    "difficulty": "dificil",
+    "context_text": "Relatório técnico divulgado pelo departamento de supervisão prudencial destacou que as instituições que incorporam modelos de aprendizado de máquina à concessão de crédito precisam garantir auditabilidade algorítmica. Ressaltou-se ainda que, caso se identifique viés discriminatório em bases históricas, impõe-se a recalibração imediata dos parâmetros estatísticos.",
+    "statement": "A respeito da classificação sintática das palavras 'que' e 'se' presentes no texto, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Na primeira frase, ambas as ocorrências de 'que' funcionam como pronomes relativos e exercem a função de sujeito."
+      },
+      {
+        "key": "B",
+        "text": "Em 'Ressaltou-se ainda que', o vocábulo 'se' atua como índice de indeterminação do sujeito, razão pela qual o verbo permanece no singular."
+      },
+      {
+        "key": "C",
+        "text": "Em 'destacou que as instituições', o vocábulo 'que' é conjunção consecutiva que retoma o antecedente 'Relatório técnico'."
+      },
+      {
+        "key": "D",
+        "text": "Em 'caso se identifique viés discriminatório', o vocábulo 'se' é pronome apassivador, e o termo 'viés discriminatório' exerce a função de sujeito paciente."
+      },
+      {
+        "key": "E",
+        "text": "Em 'impõe-se a recalibração imediata', o vocábulo 'se' é conjunção integrante que introduz oração subordinada substantiva objetiva direta."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "No segmento 'caso se identifique viés discriminatório', 'identificar' é verbo transitivo direto acompanhado do pronome apassivador 'se', equivalendo à voz passiva analítica 'caso viés discriminatório seja identificado'. Portanto, 'viés discriminatório' é o sujeito paciente da oração.",
+      "option_analysis": {
+        "A": "Incorreta. Apenas o segundo 'que' ('as instituições que incorporam...') é pronome relativo (sujeito de 'incorporam'). O primeiro 'que' ('destacou que...') é conjunção integrante, introduzindo oração subordinada substantiva objetiva direta.",
+        "B": "Incorreta. Em 'Ressaltou-se ainda que...', o verbo 'ressaltar' é transitivo direto, o 'se' é partícula apassivadora e a oração substantiva ('que... estatísticos') é o sujeito paciente oracional (equivalente a 'Que... estatísticos foi ainda ressaltado').",
+        "C": "Incorreta. 'Que' em 'destacou que' é conjunção integrante (não consecutiva) e não retoma antecedente algum.",
+        "D": "Correta. 'Identificar' é VTD + 'se' apassivador = voz passiva sintética. O teste da voz passiva confirma: 'caso viés discriminatório seja identificado'.",
+        "E": "Incorreta. 'Se' não é conjunção integrante nessa ocorrência; trata-se de pronome apassivador ligado ao VTD 'impor', tendo 'a recalibração imediata dos parâmetros estatísticos' como sujeito paciente."
+      },
+      "references": [
+        "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo.",
+        "Bechara, E. Moderna Gramática Portuguesa (funções do 'que' e do 'se')."
+      ]
+    },
+    "tags": [
+      "sintaxe",
+      "voz-passiva-sintetica",
+      "funcoes-do-que-e-se",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0006",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal e nominal",
+    "difficulty": "medio",
+    "context_text": "Durante a elaboração do relatório trimestral de estabilidade financeira, a equipe técnica analisou a adequação gramatical de cinco minutas redigidas por diferentes divisões internas antes de encaminhá-las à aprovação superior.",
+    "statement": "Assinale a minuta que está integralmente de acordo com as regras de concordância verbal e nominal da norma-padrão.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Houveram diversas manifestações técnicas acerca da resolução, mas não se verificou, até o momento, falhas relevantes no controle de liquidez."
+      },
+      {
+        "key": "B",
+        "text": "Faz mais de dez anos que não se registram crises sistêmicas dessa magnitude, e seguem anexas ao parecer as planilhas de sensibilidade solicitadas."
+      },
+      {
+        "key": "C",
+        "text": "Devem haver motivos prudenciais consistentes para que se mantenha elevadas as exigências de capital contracíclico das instituições."
+      },
+      {
+        "key": "D",
+        "text": "No âmbito da auditoria, tratam-se de riscos operacionais complexos cujas mitigações exigem bastante recursos tecnológicos e humanos."
+      },
+      {
+        "key": "E",
+        "text": "A análise dos demonstrativos bancários e das notas explicativas pareciam indicar que já havia sido corrigidas as inconsistências contábeis."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A alternativa B aplica corretamente três regras clássicas: (1) verbo 'fazer' indicando tempo decorrido é impessoal e fica no singular ('Faz mais de dez anos'); (2) voz passiva sintética concorda com o sujeito paciente plural ('registram-se crises' / 'não se registram crises'); (3) o adjetivo 'anexas' concorda em gênero e número com 'as planilhas'.",
+      "option_analysis": {
+        "A": "Incorreta. Dois erros: 'haver' com sentido de existir é impessoal ('Houve diversas manifestações'), e na voz passiva sintética 'verificaram-se falhas' deve ir ao plural para concordar com o sujeito 'falhas relevantes'.",
+        "B": "Correta. 'Faz' (tempo decorrido, impessoal), 'não se registram crises sistêmicas' (VTD + se + sujeito plural) e 'seguem anexas... as planilhas' (concordância nominal e verbal perfeitas).",
+        "C": "Incorreta. Dois erros: na locução com verbo impessoal 'haver', o auxiliar também fica no singular ('Deve haver motivos'); e 'mantenham elevadas as exigências' exige plural em 'mantenham' (concordando com 'as exigências').",
+        "D": "Incorreta. Dois erros: em 'trata-se de riscos', o 'se' é índice de indeterminação do sujeito (VTI), mantendo o verbo no singular; e o pronome indefinido 'bastantes' (com valor de 'muitos') deve flexionar no plural ('bastantes recursos').",
+        "E": "Incorreta. Dois erros: o núcleo do sujeito 'A análise' é singular ('parecia indicar', não 'pareciam'); e na voz passiva analítica, o auxiliar e o particípio concordam com 'as inconsistências' ('haviam sido corrigidas')."
+      },
+      "references": [
+        "Bechara, E. Moderna Gramática Portuguesa (concordância verbal e nominal).",
+        "Rocha Lima, C. H. Gramática Normativa da Língua Portuguesa."
+      ]
+    },
+    "tags": [
+      "concordancia-verbal",
+      "concordancia-nominal",
+      "verbos-impessoais",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0007",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência verbal e nominal e emprego da crase",
+    "difficulty": "dificil",
+    "context_text": "No âmbito do ecossistema de Open Finance, a regulamentação visa garantir que o compartilhamento de dados cadastrais e transacionais ocorra mediante consentimento expresso do cliente, assegurando proteção ___ privacidade e acesso ___ condições competitivas de crédito, sem prejuízo ___ diretrizes de segurança estabelecidas pelo regulador, que permanece atento ___ qualquer tentativa de uso indevido dessas informações.",
+    "statement": "Considerando a norma-padrão quanto ao emprego do acento indicativo de crase, assinale a opção que preenche corretamente, na ordem apresentada, as lacunas do texto.",
+    "options": [
+      {
+        "key": "A",
+        "text": "à — a — às — a"
+      },
+      {
+        "key": "B",
+        "text": "à — às — às — à"
+      },
+      {
+        "key": "C",
+        "text": "a — a — as — a"
+      },
+      {
+        "key": "D",
+        "text": "à — a — as — à"
+      },
+      {
+        "key": "E",
+        "text": "a — às — às — a"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "A sequência correta é 'à — a — às — a': ocorre crase diante de 'privacidade' (singular determinado) e de 'diretrizes' (plural determinado), mas não ocorre diante de 'condições' (plural sem artigo, pois 'a' está no singular) nem diante de 'qualquer' (pronome indefinido que rejeita artigo).",
+      "option_analysis": {
+        "A": "Correta. (1) 'proteção à privacidade': regência 'proteção a' + artigo feminino 'a'. (2) 'acesso a condições': 'a' no singular antes de substantivo plural rejeita crase. (3) 'sem prejuízo às diretrizes': regência 'prejuízo a' + artigo plural 'as'. (4) 'atento a qualquer': não se usa crase antes de pronome indefinido.",
+        "B": "Incorreta. A quarta lacuna precede pronome indefinido ('qualquer'), contexto em que a crase é proibida; além disso, a segunda lacuna ('às condições') pressuporia artigo definido ausente no contexto genérico, embora a quarta torne a opção inequivocamente errada.",
+        "C": "Incorreta. Faltam os acentos obrigatórios em 'à privacidade' e 'às diretrizes'.",
+        "D": "Incorreta. Omite a crase em 'às diretrizes' (que exige artigo definido pela restrição 'estabelecidas pelo regulador') e coloca crase proibida antes de 'qualquer'.",
+        "E": "Incorreta. Omite a crase obrigatória na primeira lacuna ('proteção à privacidade')."
+      },
+      "references": [
+        "Bechara, E. Moderna Gramática Portuguesa (emprego do acento grave).",
+        "Cegalla, D. P. Novíssima Gramática da Língua Portuguesa."
+      ]
+    },
+    "tags": [
+      "crase",
+      "regencia-nominal",
+      "open-finance",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0008",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação e efeitos de sentido",
+    "difficulty": "medio",
+    "context_text": "As instituições de pagamento que não atendiam aos requisitos mínimos de patrimônio líquido foram notificadas pela área de fiscalização. Em nota complementar, o diretor afirmou: 'A estabilidade do arranjo depende de governança rigorosa, transparência operacional e capital compatível com os riscos assumidos.'",
+    "statement": "Caso fossem inseridas vírgulas isolando a oração 'que não atendiam aos requisitos mínimos de patrimônio líquido' — escrevendo-se 'As instituições de pagamento, que não atendiam aos requisitos mínimos de patrimônio líquido, foram notificadas pela área de fiscalização' —, o período sofreria alteração de sentido porque passaria a indicar que",
+    "options": [
+      {
+        "key": "A",
+        "text": "a notificação atingiu exclusivamente uma parcela específica das instituições de pagamento, excluindo as demais."
+      },
+      {
+        "key": "B",
+        "text": "a área de fiscalização notificou as instituições antes mesmo de definir os requisitos mínimos de patrimônio."
+      },
+      {
+        "key": "C",
+        "text": "as instituições de pagamento deixaram de atender aos requisitos apenas após o recebimento da notificação oficial."
+      },
+      {
+        "key": "D",
+        "text": "todas as instituições de pagamento referidas no contexto descumpriam os requisitos mínimos e foram notificadas."
+      },
+      {
+        "key": "E",
+        "text": "nenhuma instituição de pagamento cumpriu os requisitos, tornando inválida a atuação preventiva da fiscalização."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Sem vírgulas, 'que não atendiam aos requisitos mínimos de patrimônio líquido' é oração subordinada adjetiva restritiva (restringe o conjunto apenas às inadimplentes). Com vírgulas, torna-se adjetiva explicativa, atribuindo o descumprimento como característica generalizada a todo o conjunto referido ('As instituições de pagamento').",
+      "option_analysis": {
+        "A": "Incorreta. Essa leitura corresponde à frase original sem vírgulas (oração adjetiva restritiva), e não à versão modificada com vírgulas.",
+        "B": "Incorreta. O uso de vírgulas não altera a relação cronológica entre a criação da norma e a notificação.",
+        "C": "Incorreta. O tempo verbal 'atendiam' permanece inalterado e indica fato anterior/concomitante, não posterior à notificação.",
+        "D": "Correta. As vírgulas transformam a adjetiva restritiva em explicativa, generalizando a propriedade para a totalidade das instituições de pagamento mencionadas.",
+        "E": "Incorreta. Não há no texto modificado qualquer afirmação sobre invalidade da atuação fiscalizatória."
+      },
+      "references": [
+        "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (orações adjetivas restritivas e explicativas).",
+        "FGV — Pontuação e alteração de sentido."
+      ]
+    },
+    "tags": [
+      "pontuacao",
+      "oracao-adjetiva",
+      "efeitos-de-sentido",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0009",
+    "subject": "Língua Portuguesa",
+    "topic": "Ortografia oficial e acentuação gráfica",
+    "difficulty": "facil",
+    "context_text": "Na revisão final de um parecer administrativo elaborado por uma equipe de auditoria do Banco Central, foram analisadas cinco frases quanto à grafia oficial vigente (Acordo Ortográfico), à acentuação gráfica e ao emprego adequado de homônimos e parônimos.",
+    "statement": "Assinale a frase redigida integralmente em conformidade com a ortografia oficial e o uso preciso do vocabulário.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A comissão decidiu retificar a norma anterior, confirmando integralmente todos os seus dispositivos sem nenhuma alteração."
+      },
+      {
+        "key": "B",
+        "text": "O auditor encaminhou o processo para a cessão de conformidade, a fim de verificar a exceção tributária."
+      },
+      {
+        "key": "C",
+        "text": "A auto-regulamentação do setor exige infraestrutura segura e idéias inovadoras no combate às fraudes eletrônicas."
+      },
+      {
+        "key": "D",
+        "text": "Não compreendemos o por quê de a instituição não ter apresentado os balancetes antes do encerramento da seção extraordinária."
+      },
+      {
+        "key": "E",
+        "text": "O relatório apontou um risco iminente de iliquidez, razão pela qual o comitê manteve o acompanhamento macroprudencial."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Apenas a alternativa E está correta: 'iminente' (prestes a ocorrer, distinto de 'eminente' = ilustre), 'iliquidez', 'razão', 'comitê' e 'macroprudencial' (sem hífen após 'macro-' diante de consoante 'p') seguem integralmente a ortografia oficial e a semântica dos parônimos.",
+      "option_analysis": {
+        "A": "Incorreta. Há erro vocabular entre parônimos: confirmar sem alteração significa 'ratificar', não 'retificar' (que significa corrigir).",
+        "B": "Incorreta. Emprega 'cessão' (ato de ceder) no lugar de 'seção' (divisão, departamento).",
+        "C": "Incorreta. Apresenta dois erros face ao Acordo Ortográfico: grafa 'auto-regulamentação' (correto: 'autorregulamentação', sem hífen e com duplicação do 'r') e acentua o ditongo aberto em paroxítona 'idéias' (correto: 'ideias').",
+        "D": "Incorreta. Dois erros: 'o por quê' antes de 'de' deveria ser substantivado junto e acentuado ('o porquê de'); e 'seção extraordinária' (reunião) deveria ser grafada 'sessão extraordinária'.",
+        "E": "Correta. 'Iminente' (próximo a acontecer), 'comitê' (acento circunflexo correto) e 'macroprudencial' (junto e sem hífen) respeitam rigorosamente o Acordo Ortográfico."
+      },
+      "references": [
+        "Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP).",
+        "Acordo Ortográfico da Língua Portuguesa (1990)."
+      ]
+    },
+    "tags": [
+      "ortografia-oficial",
+      "acentuacao-grafica",
+      "paronimos-homonimos",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0010",
+    "subject": "Língua Portuguesa",
+    "topic": "Emprego das classes de palavras e tempos/modos verbais",
+    "difficulty": "facil",
+    "context_text": "Se a autoridade monetária tivesse adiado o início do ciclo de aperto diante das pressões observadas no primeiro trimestre, a desancoragem das expectativas teria se agravado nos meses subsequentes. Assim, quando o comitê revisar o cenário prospectivo na próxima reunião, deverá considerar o efeito defasado dos juros reais.",
+    "statement": "No que se refere à correlação dos tempos e modos verbais no texto, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A forma 'tivesse adiado' expressa uma certeza consolidada no passado, equivalendo ao pretérito perfeito do indicativo."
+      },
+      {
+        "key": "B",
+        "text": "A locução 'teria se agravado' poderia ser substituída por 'se agravava', sem alterar o valor hipotético no passado."
+      },
+      {
+        "key": "C",
+        "text": "A forma 'revisar' está flexionada no futuro do subjuntivo, indicando eventualidade futura condicionante da ação expressa por 'deverá considerar'."
+      },
+      {
+        "key": "D",
+        "text": "O verbo 'revisar' encontra-se no infinitivo pessoal, podendo ser substituído por 'revisava' sem quebra de correlação temporal."
+      },
+      {
+        "key": "E",
+        "text": "A substituição de 'tivesse adiado' por 'tenha adiado' preservaria a correlação padrão com o futuro do pretérito composto 'teria se agravado'."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Em 'quando o comitê revisar o cenário prospectivo', a conjunção temporal 'quando' projeta ação futura, exigindo o futuro do subjuntivo ('revisar'), em perfeita correlação com o futuro do presente da oração principal ('deverá considerar').",
+      "option_analysis": {
+        "A": "Incorreta. 'Tivesse adiado' está no pretérito mais-que-perfeito composto do subjuntivo, expressando hipótese irreal (contrafactual) no passado — não uma certeza consolidada.",
+        "B": "Incorreta. 'Se agravava' é pretérito imperfeito do indicativo (fato habitual ou em curso no passado), mas não mantém o caráter composto contrafactual de 'teria se agravado' (futuro do pretérito composto) em período hipotético.",
+        "C": "Correta. O verbo 'revisar' em 'quando o comitê revisar' está no futuro do subjuntivo (note o contraste com verbos irregulares: 'quando o comitê vir / propuser / mantiver'), articulando-se adequadamente ao futuro do presente 'deverá considerar'.",
+        "D": "Incorreta. Não é infinitivo pessoal, e sim futuro do subjuntivo; 'revisava' (passado) quebraria totalmente a correlação com 'na próxima reunião' e 'deverá considerar'.",
+        "E": "Incorreta. 'Tenha adiado' (pretérito perfeito composto do subjuntivo) não estabelece correlação padrão com o futuro do pretérito composto ('teria se agravado') em oração condicional contrafactual."
+      },
+      "references": [
+        "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (correlação verbal).",
+        "Bechara, E. Moderna Gramática Portuguesa."
+      ]
+    },
+    "tags": [
+      "tempos-verbais",
+      "modos-verbais",
+      "correlacao-verbal",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0011",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência verbal e nominal e emprego da crase",
+    "difficulty": "facil",
+    "context_text": "As políticas de prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FT) buscam fortalecer a integridade do sistema financeiro nacional. Nesse contexto, uma instrução normativa foi revisada para evitar desvios de regência comuns na redação técnica.",
+    "statement": "Assinale a frase cuja regência verbal respeita integralmente a norma-padrão da língua portuguesa.",
+    "options": [
+      {
+        "key": "A",
+        "text": "As instituições financeiras devem obedecer rigorosamente os procedimentos de identificação do beneficiário final."
+      },
+      {
+        "key": "B",
+        "text": "A omissão de controles internos eficazes implica graves sanções administrativas e reputacionais à entidade supervisionada."
+      },
+      {
+        "key": "C",
+        "text": "O departamento prefere mais a prevenção automatizada do que a revisão exclusivamente manual de alertas."
+      },
+      {
+        "key": "D",
+        "text": "Os técnicos assistiram ontem a palestra inaugural sobre inteligência artificial aplicada à fiscalização bancária."
+      },
+      {
+        "key": "E",
+        "text": "O grupo de trabalho chegou no consenso necessário para atualizar o manual de comunicação de operações atípicas."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "No sentido de 'acarretar, resultar em', o verbo 'implicar' é transitivo direto na norma culta ('implica graves sanções', sem a preposição 'em'). A frase também emprega corretamente o objeto indireto 'à entidade supervisionada' com o acento indicativo de crase.",
+      "option_analysis": {
+        "A": "Incorreta. O verbo 'obedecer' é transitivo indireto e exige a preposição 'a': 'obedecer rigorosamente aos procedimentos'.",
+        "B": "Correta. 'Implicar' (no sentido de acarretar) rege objeto direto sem preposição ('implica graves sanções').",
+        "C": "Incorreta. O verbo 'preferir' rejeita os reforços 'mais' e 'do que' na norma culta; o correto é 'prefere a prevenção automatizada à revisão exclusivamente manual'.",
+        "D": "Incorreta. No sentido de 'ver, presenciar', o verbo 'assistir' é transitivo indireto e exige a preposição 'a', tornando obrigatória a crase: 'assistiram ontem à palestra inaugural'.",
+        "E": "Incorreta. Verbo de movimento ('chegar') exige a preposição 'a' (não 'em') para indicar destino: 'chegou ao consenso necessário'."
+      },
+      "references": [
+        "Luft, C. P. Dicionário Prático de Regência Verbal.",
+        "Cegalla, D. P. Novíssima Gramática da Língua Portuguesa."
+      ]
+    },
+    "tags": [
+      "regencia-verbal",
+      "pld-ft",
+      "norma-padrao",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-g-pt-0012",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica, significação vocabular e reescrita de frases",
+    "difficulty": "dificil",
+    "context_text": "A autonomia operacional do banco central não representa um salvo-conduto para ignorar os efeitos sociais de suas decisões. Ao contrário, é precisamente a blindagem contra pressões de curto prazo que permite à instituição perseguir, até mesmo sob críticas severas, um mandato cujo benefício maior — a preservação do poder de compra — recai de maneira desproporcional sobre a população de menor renda.",
+    "statement": "Considerando os recursos semânticos e os pressupostos do texto, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O vocábulo 'salvo-conduto' está empregado em sentido denotativo, referindo-se a documento jurídico exigido para viagens oficiais de diretores."
+      },
+      {
+        "key": "B",
+        "text": "A expressão 'até mesmo sob críticas severas' pressupõe que decisões tecnicamente corretas do banco central nunca geram oposição pública."
+      },
+      {
+        "key": "C",
+        "text": "A palavra 'blindagem' sugere isolamento absoluto do banco central em relação a qualquer prestação de contas à sociedade."
+      },
+      {
+        "key": "D",
+        "text": "O adjetivo 'desproporcional', no contexto final, assume conotação positiva ao indicar que os mais vulneráveis são os mais beneficiados pela estabilidade de preços."
+      },
+      {
+        "key": "E",
+        "text": "O conector 'Ao contrário' estabelece equivalência semântica entre a autonomia operacional e a negligência quanto aos impactos sociais."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "No trecho 'um mandato cujo benefício maior — a preservação do poder de compra — recai de maneira desproporcional sobre a população de menor renda', 'desproporcional' significa que o ganho (benefício) é proporcionalmente maior para a população mais pobre — portanto, reveste-se de valor semântico positivo.",
+      "option_analysis": {
+        "A": "Incorreta. 'Salvo-conduto' é usado em sentido figurado (conotativo), significando permissão irrestrita ou justificativa indevida para ignorar efeitos sociais.",
+        "B": "Incorreta. A expressão 'até mesmo sob críticas severas' pressupõe exatamente o oposto: que decisões voltadas à estabilidade de preços podem enfrentar e enfrentam forte resistência pública.",
+        "C": "Incorreta. O texto contrapõe expressamente a proteção contra 'pressões de curto prazo' à ideia de 'salvo-conduto para ignorar os efeitos sociais', afastando a noção de isolamento absoluto.",
+        "D": "Correta. Como o referente do sujeito é 'um mandato cujo benefício maior', afirmar que ele 'recai de maneira desproporcional sobre a população de menor renda' atribui conotação positiva ao adjetivo (maior proteção relativa aos mais vulneráveis).",
+        "E": "Incorreta. 'Ao contrário' introduz oposição/retificação em relação à ideia negada no período anterior ('não representa um salvo-conduto...')."
+      },
+      "references": [
+        "Fiorin, J. L. Elementos de análise do discurso (pressupostos e sentido contextual).",
+        "FGV — Semântica contextual e valor avaliativo do léxico."
+      ]
+    },
+    "tags": [
+      "semantica",
+      "pressupostos",
+      "conotacao",
+      "autonomia-bcb",
+      "fgv"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "geral",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

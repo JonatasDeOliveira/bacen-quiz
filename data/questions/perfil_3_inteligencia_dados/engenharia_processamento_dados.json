@@ -113,5 +113,819 @@
       "observabilidade",
       "traces"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0001",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Pipelines ETL e ELT em plataformas analíticas modernas",
+    "difficulty": "medio",
+    "context_text": "Uma equipe de engenharia de dados do Banco Central do Brasil está projetando uma plataforma em nuvem baseada em Data Lakehouse para ingerir diariamente arquivos regulatórios semiestruturados (JSON e XML) enviados por instituições financeiras no contexto do Open Finance, além de bases cadastrais sujeitas à LGPD.",
+    "statement": "Considerando as características arquiteturais e os trade-offs entre os paradigmas ETL (Extract, Transform, Load) e ELT (Extract, Load, Transform), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O paradigma ELT exige um servidor dedicado de transformação entre a fonte e o destino para impor schema-on-write antes da gravação inicial, reduzindo o consumo de armazenamento bruto em relação ao ETL tradicional."
+      },
+      {
+        "key": "B",
+        "text": "No paradigma ETL, qualquer alteração futura nas regras de negócio dispensa o recarregamento a partir das fontes originais, pois o destino já preserva integralmente os payloads brutos anteriores às transformações."
+      },
+      {
+        "key": "C",
+        "text": "O paradigma ELT desacopla armazenamento e computação ao preservar os dados brutos no destino com schema-on-read para reprocessamentos futuros, mas o ETL continua indicado quando é obrigatório mascarar ou eliminar dados pessoais sensíveis antes da persistência no ambiente analítico."
+      },
+      {
+        "key": "D",
+        "text": "O paradigma ELT é incompatível com governança de dados e controle de acesso baseado em papéis (RBAC), razão pela qual normas de sigilo bancário vedam sua adoção em camadas de pouso de Data Lakehouses."
+      },
+      {
+        "key": "E",
+        "text": "Como as transformações do ELT ocorrem exclusivamente fora do motor analítico de destino, esse padrão reduz a elasticidade de processamento quando o volume de arquivos regulatórios cresce abruptamente."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No ELT, os dados são extraídos e carregados em estado bruto no destino (Data Lake/Lakehouse ou Data Warehouse em nuvem), aproveitando o poder computacional elástico do próprio destino para transformações posteriores sob abordagem schema-on-read, o que facilita auditoria e reprocessamento. Contudo, o ETL (ou etapa de pré-processamento) permanece necessário em cenários de conformidade estrita, como anonimização, mascaramento ou descarte de dados pessoais antes da entrada no repositório analítico.",
+      "option_analysis": {
+        "A": "Incorreta. Inverte os conceitos: impor schema-on-write via servidor intermediário de transformação antes do carregamento caracteriza o ETL, não o ELT.",
+        "B": "Incorreta. No ETL clássico, os dados brutos frequentemente são descartados após a transformação; se uma regra mudar e exigir campos não carregados, é preciso extrair novamente da fonte.",
+        "C": "Correta. Descreve com precisão o principal benefício arquitetural do ELT (retenção do dado bruto, schema-on-read e reprocessamento) e o caso clássico em que o ETL segue superior (minimização/mascaramento prévio de dados sensíveis conforme a LGPD).",
+        "D": "Incorreta. O ELT é plenamente compatível com RBAC, criptografia, mascaramento dinâmico e segregação de camadas com controles de acesso restritos na camada bruta.",
+        "E": "Incorreta. No ELT, as transformações são executadas justamente dentro do motor analítico/computacional de destino (ex.: Spark, SQL warehouse distribuído), ampliando a elasticidade."
+      },
+      "references": [
+        "Reis, J.; Housley, M. — Fundamentals of Data Engineering (O'Reilly, 2022)",
+        "Lei nº 13.709/2018 (LGPD) — Princípio da necessidade e segurança"
+      ]
+    },
+    "tags": [
+      "etl",
+      "elt",
+      "data-lakehouse",
+      "schema-on-read",
+      "lgpd"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0002",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Orquestração de workflows (DAGs), idempotência e backfill",
+    "difficulty": "medio",
+    "context_text": "Um pipeline diário orquestrado por DAG (Directed Acyclic Graph), em arquitetura similar ao Apache Airflow, consolida o volume financeiro de transações Pix por município e atualiza a tabela analítica `fato_pix_diario`. Durante uma auditoria técnica, verificou-se que a tarefa de carga utiliza `WHERE data_tx = CURRENT_DATE - 1` e executa `INSERT INTO` simples (modo append) sem limpeza prévia da partição.",
+    "statement": "Caso seja necessário realizar o backfill dos últimos 15 dias após a correção de um bug de classificação nas transações, qual alteração de desenho torna a tarefa idempotente e segura para reexecuções paralelas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aumentar o parâmetro `max_active_runs` do DAG sem alterar o código SQL da tarefa, delegando ao agendador a deduplicação automática das linhas já inseridas na tabela de destino."
+      },
+      {
+        "key": "B",
+        "text": "Substituir o `INSERT INTO` por `APPEND` em formato CSV sem particionamento e acrescentar um gatilho de execução em tempo real baseado em `datetime.now()` para distinguir cargas antigas das novas."
+      },
+      {
+        "key": "C",
+        "text": "Manter a cláusula `CURRENT_DATE - 1`, desabilitar tentativas automáticas (retries) no orquestrador e agendar o backfill para rodar sequencialmente fora do horário de pico."
+      },
+      {
+        "key": "D",
+        "text": "Parametrizar a extração pela data lógica do intervalo de execução fornecida pelo orquestrador e substituir de forma atômica a partição correspondente àquela data (por exemplo, via overwrite de partição)."
+      },
+      {
+        "key": "E",
+        "text": "Converter o DAG em um grafo cíclico para que a tarefa de carga verifique sua própria saída e dispare automaticamente uma nova execução sempre que detectar linhas duplicadas."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Uma tarefa de pipeline de dados é idempotente quando reexecutá-la para o mesmo intervalo lógico produz exatamente o mesmo estado no destino, sem duplicar ou corromper registros. Para suportar retries e backfills históricos, o código não deve depender do relógio de parede (`CURRENT_DATE`/`datetime.now()`), mas sim da data lógica parametrizada pelo orquestrador (ex.: `data_interval_start`/`ds`), combinada com escrita atômica por substituição de partição (`INSERT OVERWRITE` / `REPLACE WHERE`).",
+      "option_analysis": {
+        "A": "Incorreta. Orquestradores como o Airflow agendam tarefas e controlam concorrência, mas não deduplicam automaticamente linhas gravadas em tabelas analíticas externas.",
+        "B": "Incorreta. `APPEND` sem particionamento e uso de `datetime.now()` agravam a duplicação e tornam as execuções irreprodutíveis.",
+        "C": "Incorreta. Manter `CURRENT_DATE - 1` impede o backfill histórico (todas as 15 execuções processariam o dia anterior à data de execução real) e desabilitar retries não garante idempotência.",
+        "D": "Correta. Usar a data lógica do orquestrador elimina o não determinismo temporal, e a substituição atômica da partição impede duplicações tanto em retries quanto em backfills paralelos de datas distintas.",
+        "E": "Incorreta. Por definição, um DAG é um grafo direcionado acíclico (Directed Acyclic Graph); introduzir ciclos quebra o modelo de agendamento e não resolve a carga não idempotente."
+      },
+      "references": [
+        "Harenslak, B.; de Ruiter, J. — Data Pipelines with Apache Airflow (Manning, 2021)",
+        "Apache Airflow Documentation — Best Practices (Idempotency & Backfill)"
+      ]
+    },
+    "tags": [
+      "orquestracao",
+      "dag",
+      "airflow",
+      "idempotencia",
+      "backfill"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0003",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Apache Spark: lazy evaluation, transformações narrow vs. wide e shuffle",
+    "difficulty": "dificil",
+    "context_text": "Um Auditor do BCB analisa um job Apache Spark escrito em PySpark que processa registros de operações de crédito de todo o Sistema Financeiro Nacional:\n\n```python\ndf_raw = spark.read.parquet('s3://lake/silver/operacoes_credito/')\ndf_f = df_raw.filter(F.col('valor') > 10000).withColumn('ano', F.year('dt_ref'))\ndf_agg = df_f.groupBy('ispb', 'ano').agg(F.sum('valor').alias('total'))\ndf_agg.write.mode('overwrite').parquet('s3://lake/gold/credito_anual/')\n```",
+    "statement": "Com base no modelo de execução do Apache Spark (avaliação preguiçosa, plano físico, transformações *narrow* e *wide*, *shuffle* e limites de *stage*), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A operação `groupBy(...).agg(sum(...))` é uma transformação narrow, pois a soma é associativa e comutativa, dispensando qualquer troca de dados pela rede entre partições de executores distintos."
+      },
+      {
+        "key": "B",
+        "text": "Ao contrário de `reduceByKey`, `groupByKey` na API RDD realiza pré-agregação local (combiner) no lado do mapa antes do shuffle, reduzindo o volume de tráfego de rede em chaves de alta cardinalidade."
+      },
+      {
+        "key": "C",
+        "text": "Somente a action `write.parquet` dispara o DAG; `filter` e `withColumn` são narrow (mesmo stage), enquanto `groupBy(...).agg(...)` é wide, gera shuffle e inicia novo stage."
+      },
+      {
+        "key": "D",
+        "text": "A transformação `union` aplicada a dois DataFrames com mesmo esquema sempre provoca shuffle global e deduplicação automática de registros, criando obrigatoriamente um novo stage no DAG do Spark."
+      },
+      {
+        "key": "E",
+        "text": "As chamadas `filter` e `withColumn` são executadas imediatamente quando interpretadas em Python, gerando um limite de stage cada uma, enquanto `write.parquet` apenas atualiza o catálogo lógico sem disparar tarefas nos executores."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O Apache Spark utiliza lazy evaluation: transformações (`filter`, `withColumn`, `groupBy`) apenas constroem o plano lógico/DAG, e o processamento efetivo só começa quando uma action (`write`, `count`, `collect`) é chamada. Transformações narrow (`filter`, `withColumn`) operam partição a partição sem shuffle e permanecem no mesmo stage; já `groupBy().agg()` é uma transformação wide que exige shuffle (criando fronteira de stage), embora o Catalyst/Tungsten faça pré-agregação parcial local (HashAggregate) para funções associativas como `sum` antes de transferir os dados pela rede.",
+      "option_analysis": {
+        "A": "Incorreta. Mesmo para funções associativas e comutativas como `sum`, registros com o mesmo par `(ispb, ano)` podem estar em partições distintas; logo há shuffle (dependência wide), ainda que reduzido por pré-agregação parcial no mapa.",
+        "B": "Incorreta. Inverte os papéis: `reduceByKey` realiza pré-agregação local (map-side combine) antes do shuffle, enquanto `groupByKey` transfere todos os valores brutos pela rede para depois agrupar.",
+        "C": "Correta. Sintetiza exatamente lazy evaluation, ação disparadora (`write.parquet`), agrupamento de operações narrow no mesmo stage e fronteira de stage criada pela dependência wide do `groupBy().agg(sum())` com agregação parcial.",
+        "D": "Incorreta. No Spark, `union` (equivalente a `UNION ALL` em SQL) é uma operação narrow que apenas encadeia as partições dos dois DataFrames sem shuffle e sem deduplicação.",
+        "E": "Incorreta. `filter` e `withColumn` são transformações preguiçosas (não disparam execução imediata nem fronteira de stage), e `write.parquet` é justamente a action que dispara os jobs/stages nos executores."
+      },
+      "references": [
+        "Chambers, B.; Zaharia, M. — Spark: The Definitive Guide (O'Reilly, 2018)",
+        "Apache Spark Documentation — RDD Programming Guide & Spark SQL Execution"
+      ]
+    },
+    "tags": [
+      "apache-spark",
+      "lazy-evaluation",
+      "narrow-transformation",
+      "wide-transformation",
+      "shuffle"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0004",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Apache Spark: otimização de joins (Broadcast Hash Join vs. Sort-Merge Join)",
+    "difficulty": "dificil",
+    "context_text": "No ambiente Spark de supervisão do SFN, uma consulta executa a junção `fato_transacoes.join(dim_instituicoes, on='ispb', how='left')`, em que `fato_transacoes` possui 500 milhões de linhas (~80 GB comprimidos em Parquet) e `dim_instituicoes` possui 800 linhas (~2 MB).",
+    "statement": "Considerando as estratégias físicas de junção no Spark SQL, assinale a afirmativa correta sobre o uso de *Broadcast Hash Join* (BHJ) nesse cenário.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O Broadcast Hash Join não pode ser utilizado em `LEFT OUTER JOIN`, pois a replicação da tabela direita nos executores impede a preservação das linhas da tabela esquerda que não possuam correspondência."
+      },
+      {
+        "key": "B",
+        "text": "O broadcast de `dim_instituicoes` elimina o shuffle de `fato_transacoes`, mas exige monitorar estatísticas de tamanho e memória do driver e executores para evitar OutOfMemory."
+      },
+      {
+        "key": "C",
+        "text": "O parâmetro `spark.sql.autoBroadcastJoinThreshold` controla o tamanho máximo da tabela maior (probe side) que pode participar de um Broadcast Hash Join, sendo seu valor padrão de 10 GB no Apache Spark."
+      },
+      {
+        "key": "D",
+        "text": "Para maximizar o desempenho, o otimizador deve fazer broadcast de `fato_transacoes` para evitar a leitura de `dim_instituicoes`, mantendo a ordenação global das chaves no driver."
+      },
+      {
+        "key": "E",
+        "text": "O Broadcast Hash Join exige ordenação prévia e shuffle completo de ambos os DataFrames pela chave `ispb`, sendo mais lento do que o Sort-Merge Join quando uma das tabelas cabe em poucos megabytes."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "No Broadcast Hash Join (BHJ), a tabela menor (build side — aqui `dim_instituicoes`) é coletada pelo driver e enviada em cópia somente-leitura para todos os executores, onde é transformada em uma tabela hash em memória. Cada partição da tabela maior (`fato_transacoes`) realiza o lookup localmente sem necessidade de shuffle pela rede. Em `LEFT OUTER JOIN`, fazer broadcast da tabela da direita é perfeitamente válido porque cada linha da tabela esquerda (preservada) consulta uma cópia completa da direita. O principal risco operacional é OutOfMemory (no driver ou nos executores) se a tabela crescer além da estimativa ou de `autoBroadcastJoinThreshold` (padrão: 10 MB).",
+      "option_analysis": {
+        "A": "Incorreta. Em `LEFT OUTER JOIN`, o BHJ é válido e amplamente usado quando o broadcast ocorre no lado direito (não preservado); o que não é suportado é fazer broadcast do lado esquerdo preservado.",
+        "B": "Correta. Explica corretamente a eliminação do shuffle da tabela fato e o risco de OOM no driver/executores associado ao tamanho real versus estimado da tabela transmitida.",
+        "C": "Incorreta. `spark.sql.autoBroadcastJoinThreshold` limita o tamanho máximo da tabela pequena (build side) a ser transmitida, e seu valor padrão é 10 MB (não 10 GB).",
+        "D": "Incorreta. Fazer broadcast de 80 GB (`fato_transacoes`) para o driver e todos os executores causaria falha imediata de memória (OOM); além disso, BHJ não requer ordenação global.",
+        "E": "Incorreta. Shuffle e ordenação prévia de ambos os lados caracterizam o Sort-Merge Join, não o Broadcast Hash Join."
+      },
+      "references": [
+        "Apache Spark Documentation — SQL Performance Tuning (Broadcast Join)",
+        "Karau, H.; Warren, R. — High Performance Spark (O'Reilly)"
+      ]
+    },
+    "tags": [
+      "apache-spark",
+      "broadcast-join",
+      "sort-merge-join",
+      "shuffle",
+      "oom"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0005",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Apache Spark: particionamento, data skew, salting e coalesce vs. repartition",
+    "difficulty": "dificil",
+    "context_text": "Durante o fechamento mensal de dados do Pix, um job Spark realiza `groupBy('ispb_pagador')` e `join` com uma tabela auxiliar de tarifas. Apenas cinco grandes instituições financeiras concentram cerca de 75% de todas as transações. Na interface do Spark UI, observa-se que 195 tarefas terminam em menos de 10 segundos, enquanto 5 tarefas (*stragglers*) levam mais de 25 minutos, com intenso *spill* para disco e falhas ocasionais de memória.",
+    "statement": "Considerando técnicas de mitigação de *data skew* e semântica de particionamento no Apache Spark, a abordagem tecnicamente adequada para resolver esse gargalo é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduzir o número de partições com `repartition(5)` para alinhar a quantidade de partições às 5 instituições predominantes, evitando que os outros bancos gerem tarefas ociosas no cluster."
+      },
+      {
+        "key": "B",
+        "text": "Substituir o `groupBy` por uma chamada `coalesce(400)` antes da agregação, pois `coalesce` realiza shuffle completo e redistribui registros de uma mesma chave igualmente entre as 400 partições."
+      },
+      {
+        "key": "C",
+        "text": "Aplicar `cache()` diretamente sobre o DataFrame bruto após a leitura do Parquet, eliminando a concentração de chaves na etapa posterior de shuffle do `groupBy` e do `join`."
+      },
+      {
+        "key": "D",
+        "text": "Aumentar `spark.sql.shuffle.partitions` de 200 para 2.000 sem alterar a chave de particionamento, garantindo que as transações de um mesmo `ispb_pagador` sejam automaticamente divididas entre centenas de partições."
+      },
+      {
+        "key": "E",
+        "text": "Aplicar *salting* (adição de um sufixo aleatório limitado à chave enviesada) para realizar agregação em duas fases — ou replicar as chaves correspondentes do lado menor no join — ou habilitar a otimização de skew join do Adaptive Query Execution (AQE)."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O sintoma descrito (maioria das tarefas rápidas e poucas tarefas stragglers com spill para disco) é clássico de data skew: a função hash mapeia todas as linhas de uma mesma chave concentrada (`ispb_pagador`) para a mesma partição. As soluções efetivas são: (i) salting — adicionar um inteiro aleatório `0..k-1` à chave, fazendo agregação em duas etapas (parcial por `(chave, salt)` e final por `chave`) ou replicando as `k` variantes da chave no lado menor do join; ou (ii) AQE skew join optimization (Spark 3+), que divide dinamicamente partições grandes durante o shuffle.",
+      "option_analysis": {
+        "A": "Incorreta. Reduzir para 5 partições reduz o paralelismo do cluster inteiro e pode concentrar ainda mais dados por tarefa, agravando o spill e o risco de OOM.",
+        "B": "Incorreta. `coalesce(n)` por padrão não executa shuffle e é usado apenas para reduzir partições (não para aumentar de 200 para 400). Já `repartition(n)` executa shuffle, mas `repartition(400, 'ispb_pagador')` continuaria concentrando cada banco gigante em uma única partição.",
+        "C": "Incorreta. `cache()` evita releituras do storage, mas não redistribui chaves enviesadas durante o shuffle.",
+        "D": "Incorreta. Aumentar o número de partições de shuffle sem mudar a chave de hash apenas cria mais partições vazias ou pequenas; todas as linhas de um mesmo `ispb_pagador` continuam recebendo o mesmo hash e indo para a mesma partição.",
+        "E": "Correta. Tanto o salting (com agregação em duas fases ou replicação do lado menor no join) quanto o AQE skew join quebram fisicamente as partições dominantes em subtarefas balanceadas."
+      },
+      "references": [
+        "Apache Spark Documentation — Adaptive Query Execution (Optimizing Skew Join)",
+        "Chambers, B.; Zaharia, M. — Spark: The Definitive Guide (O'Reilly, 2018)"
+      ]
+    },
+    "tags": [
+      "apache-spark",
+      "data-skew",
+      "salting",
+      "aqe",
+      "particionamento"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0006",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Apache Kafka: partições, ordenação por chave e consumer groups",
+    "difficulty": "medio",
+    "context_text": "A infraestrutura de eventos do Sistema de Pagamentos Brasileiro (SPB) publica mensagens de liquidação em um tópico Apache Kafka configurado com **6 partições** e fator de replicação 3, utilizando o campo `ispb` como chave da mensagem (*message key*). Dois sistemas independentes assinam esse tópico: o serviço **Supervisão Prudencial** (`consumer group` `grp-prudencial`, com **8 instâncias consumidoras**) e o serviço **Monitoramento PLD/FT** (`consumer group` `grp-pld`, com **3 instâncias consumidoras**).",
+    "statement": "Assumindo distribuição normal das chaves e ausência de falhas nos brokers, assinale a afirmativa correta sobre paralelismo, consumo independente e ordenação no Apache Kafka.",
+    "options": [
+      {
+        "key": "A",
+        "text": "No `grp-prudencial`, 6 instâncias ficam ativas e 2 ociosas; ambos os grupos leem as 6 partições com offsets próprios, e a ordem é garantida apenas dentro de cada partição."
+      },
+      {
+        "key": "B",
+        "text": "Para aproveitar todas as 8 instâncias do grupo `grp-prudencial`, o Kafka divide automaticamente cada partição em subpartições lógicas atribuídas simultaneamente a dois consumidores do mesmo grupo."
+      },
+      {
+        "key": "C",
+        "text": "O Kafka garante ordenação cronológica global estrita entre todas as 6 partições do tópico, desde que cada produtor configure a chave `ispb` na publicação das mensagens."
+      },
+      {
+        "key": "D",
+        "text": "No grupo `grp-pld`, como há apenas 3 consumidores para 6 partições, 3 partições deixarão de ser lidas até que novas instâncias consumidoras sejam adicionadas ao grupo."
+      },
+      {
+        "key": "E",
+        "text": "Como o tópico possui 6 partições e há 11 consumidores somados entre os dois grupos, cada partição será atribuída exclusivamente a um único consumidor dentre os 11, dividindo o fluxo de mensagens entre `grp-prudencial` e `grp-pld`."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "No Apache Kafka, a unidade de paralelismo de consumo dentro de um mesmo consumer group é a partição: cada partição só pode ser atribuída a no máximo um consumidor do mesmo grupo por vez. Assim, com 6 partições, um grupo de 8 consumidores terá 6 ativos e 2 ociosos; um grupo de 3 consumidores terá 2 partições por consumidor. Grupos diferentes (`grp-prudencial` e `grp-pld`) são independentes (padrão publish-subscribe) e mantêm offsets próprios. Quanto à ordenação, ela é estritamente garantida apenas dentro de uma mesma partição (garantindo ordem por `ispb`, mas não ordem global entre partições).",
+      "option_analysis": {
+        "A": "Correta. Reflete fielmente as três regras fundamentais do Kafka: limite de 1 consumidor por partição em cada grupo, independência de leitura/offsets entre grupos distintos e garantia de ordem restrita ao escopo da partição.",
+        "B": "Incorreta. O Kafka não subdivide uma partição entre dois consumidores do mesmo grupo em paralelo.",
+        "C": "Incorreta. Não há garantia de ordenação global em um tópico com múltiplas partições; a chave `ispb` apenas direciona eventos de mesmo `ispb` à mesma partição.",
+        "D": "Incorreta. Quando há menos consumidores do que partições, cada consumidor assume múltiplas partições (em média 2 partições por consumidor no `grp-pld`), sem deixar nenhuma partição sem leitura.",
+        "E": "Incorreta. A exclusividade de atribuição de partição vale apenas dentro do mesmo consumer group; grupos distintos recebem todas as mensagens de forma independente."
+      },
+      "references": [
+        "Shapira, G. et al. — Kafka: The Definitive Guide, 2nd ed. (O'Reilly, 2021)",
+        "Apache Kafka Documentation — Design & Consumer Groups"
+      ]
+    },
+    "tags": [
+      "apache-kafka",
+      "particoes",
+      "consumer-groups",
+      "streaming",
+      "ordenacao"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0007",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Apache Kafka: gerenciamento de offsets e semântica de entrega",
+    "difficulty": "dificil",
+    "context_text": "Um microsserviço consumidor de um tópico Kafka lê eventos de alertas de PLD/FT, enriquece os dados e grava cada alerta em um banco relacional PostgreSQL externo. A equipe desativou o `enable.auto.commit` e programou o serviço para executar `commitSync()` do offset no Kafka somente **após** a confirmação de `COMMIT` da transação no PostgreSQL.",
+    "statement": "Considerando cenários de falha de rede ou encerramento abrupto do consumidor e as garantias de entrega (*delivery semantics*) do Kafka, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Essa implementação oferece semântica *at-least-once*: em caso de falha entre o `COMMIT` no PostgreSQL e o `commitSync()` no Kafka, o evento será reentregue após o restart, exigindo escrita idempotente no banco (como `UPSERT` com chave única) para evitar duplicação lógica."
+      },
+      {
+        "key": "B",
+        "text": "Se a equipe reativar o `enable.auto.commit` mantendo o intervalo padrão e sem aguardar o término da gravação no PostgreSQL, o consumidor passará a garantir semântica *exactly-once* mesmo em falhas abruptas."
+      },
+      {
+        "key": "C",
+        "text": "A configuração `isolation.level=read_committed` no consumidor garante que nenhuma mensagem seja reprocessada após falha de conexão com o banco relacional externo."
+      },
+      {
+        "key": "D",
+        "text": "Essa implementação assegura semântica *at-most-once*, pois, se o processo cair após gravar no PostgreSQL e antes de concluir o `commitSync()`, o evento será descartado na reinicialização do consumidor."
+      },
+      {
+        "key": "E",
+        "text": "Apenas habilitar `enable.idempotence=true` nos produtores Kafka é suficiente para garantir semântica *exactly-once* ponta a ponta entre o tópico Kafka e a tabela no PostgreSQL externo."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Quando o commit do offset ocorre após o processamento e a persistência externa, não há perda de mensagens em caso de falha antes do commit; porém, há uma janela de falha entre o COMMIT no PostgreSQL e o `commitSync()` no Kafka. Se o consumidor cair nessa janela, ele retornará do último offset confirmado e processará o evento novamente — caracterizando entrega at-least-once. Para obter efeito equivalente a exactly-once no destino externo, o sink precisa ser idempotente (ex.: `INSERT ... ON CONFLICT` / chave de idempotência) ou armazenar dados e offset na mesma transação do banco destino.",
+      "option_analysis": {
+        "A": "Correta. Identifica exatamente a janela de duplicação pós-escrita/pré-commit do offset (at-least-once) e o padrão clássico de mitigação (sink idempotente com chave única/`UPSERT`).",
+        "B": "Incorreta. Auto-commit periódico pode confirmar offsets antes de o processamento terminar (risco de perda / at-most-once) ou após gravar mas antes do próximo tick (risco de duplicação / at-least-once).",
+        "C": "Incorreta. `isolation.level=read_committed` evita ler mensagens de transações abortadas ou abertas produzidas no próprio Kafka, não impedindo reprocessamento por falha entre o consumidor e um banco externo.",
+        "D": "Incorreta. At-most-once ocorre quando o offset é confirmado antes do processamento ser persistido; nesse caso, o evento é reentregue (at-least-once), não descartado.",
+        "E": "Incorreta. `enable.idempotence=true` evita duplicatas causadas por retries do produtor na escrita no broker Kafka, mas não coordena transações com um PostgreSQL externo na ponta consumidora."
+      },
+      "references": [
+        "Shapira, G. et al. — Kafka: The Definitive Guide, 2nd ed. (O'Reilly, 2021)",
+        "Apache Kafka Documentation — Semantics (Message Delivery Semantics)"
+      ]
+    },
+    "tags": [
+      "apache-kafka",
+      "offsets",
+      "at-least-once",
+      "exactly-once",
+      "idempotencia"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0008",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Integração de dados e Change Data Capture (CDC) baseado em log",
+    "difficulty": "medio",
+    "context_text": "Uma área de dados precisa replicar continuamente alterações de um banco OLTP PostgreSQL que mantém o cadastro de instituições e autorizações de funcionamento para o Data Lakehouse analítico. O método legado realiza *polling* SQL a cada 15 minutos usando `SELECT * FROM instituicoes WHERE updated_at > :ultimo_ts`, mas a auditoria identificou perda de registros excluídos fisicamente (`DELETE`), omissão de estados intermediários entre coletas e sobrecarga periódica na base de produção.",
+    "statement": "A adoção de *log-based* CDC (Change Data Capture), como ocorre em conectores baseados no Write-Ahead Log (WAL) do PostgreSQL via Debezium, soluciona esses problemas porque:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Garante automaticamente a remoção retroativa de tabelas downstream no Data Lakehouse sem exigir nenhuma regra de reconciliação, deduplicação ou tratamento de eventos de *tombstone*."
+      },
+      {
+        "key": "B",
+        "text": "Dispensa a existência de chaves primárias ou identificadores de réplica no banco de origem e impede qualquer alteração futura de esquema (*schema evolution*) na origem."
+      },
+      {
+        "key": "C",
+        "text": "Dispara gatilhos (*triggers*) síncronos dentro de cada transação OLTP que bloqueiam o `COMMIT` até que a camada Gold do Data Lakehouse conclua o processamento."
+      },
+      {
+        "key": "D",
+        "text": "Substitui a coluna `updated_at` por varreduras completas da tabela (*full table scan*) executadas em paralelo a cada minuto diretamente sobre a réplica primária."
+      },
+      {
+        "key": "E",
+        "text": "Lê o log transacional (WAL) assincronamente, capturando `INSERT`, `UPDATE` e `DELETE` com baixa latência e mínima carga de consulta na produção."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O CDC baseado em log (log-based CDC) monitora de modo assíncrono o log de transações nativo do SGBD (WAL no PostgreSQL, binlog no MySQL, redo log no Oracle). Por consumir um fluxo sequencial já gravado pelo banco para durabilidade, ele captura fielmente cada INSERT, UPDATE (incluindo mudanças intermediárias) e DELETE (inclusive exclusões físicas com eventos tombstone), sem disparar queries pesadas repetitivas contra as tabelas OLTP nem bloquear transações.",
+      "option_analysis": {
+        "A": "Incorreta. No CDC (especialmente com Kafka/Debezium), exclusões geram eventos de DELETE e frequentemente registros tombstone (chave com valor nulo), exigindo lógica de apply/merge adequada nas camadas de destino.",
+        "B": "Incorreta. Em bancos como o PostgreSQL, `REPLICA IDENTITY` / chave primária é fundamental para identificar registros em `UPDATE`/`DELETE`, e ferramentas modernas de CDC possuem suporte a schema evolution.",
+        "C": "Incorreta. Essa descrição corresponde ao CDC baseado em triggers síncronos, que adiciona latência às transações OLTP e acoplamento indesejado à disponibilidade do destino analítico.",
+        "D": "Incorreta. Varreduras completas periódicas aumentam drasticamente a carga de I/O na produção e continuam não capturando exclusões físicas nem estados intermediários.",
+        "E": "Correta. Resume as vantagens essenciais do log-based CDC sobre query-based polling e trigger-based CDC."
+      },
+      "references": [
+        "Kleppmann, M. — Designing Data-Intensive Applications (O'Reilly, 2017)",
+        "Debezium Documentation — PostgreSQL Connector & Log-based CDC"
+      ]
+    },
+    "tags": [
+      "cdc",
+      "wal",
+      "debezium",
+      "integracao-dados",
+      "oltp"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0009",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Arquitetura Medalhão: camadas Bronze, Silver e Gold",
+    "difficulty": "facil",
+    "context_text": "No desenho de um Data Lakehouse corporativo para supervisão prudencial, adotou-se a **Arquitetura Medalhão** (camadas *Bronze*, *Silver* e *Gold*) sobre tabelas com suporte ACID e *time travel* (como Delta Lake ou Apache Iceberg).",
+    "statement": "Assinale a alternativa que associa corretamente as responsabilidades típicas de cada camada na Arquitetura Medalhão.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bronze: dados brutos e imutáveis fiéis à origem (com metadados de ingestão para auditoria e reprocessamento); Silver: dados limpos, deduplicados, tipados, validados e enriquecidos; Gold: conjuntos modelados e agregados orientados a casos de uso analíticos, BI e modelos de ML."
+      },
+      {
+        "key": "B",
+        "text": "Bronze: indicadores agregados prontos para painéis de diretoria; Silver: dados brutos imutáveis exatamente como recebidos das fontes; Gold: logs técnicos de execução do pipeline e arquivos corrompidos em quarentena."
+      },
+      {
+        "key": "C",
+        "text": "Bronze: dados deduplicados e conformados com regras de negócio; Silver: apenas esquemas dimensionais estrela pré-agregados; Gold: armazenamento temporário descartado automaticamente após 24 horas."
+      },
+      {
+        "key": "D",
+        "text": "Bronze: tabelas OLAP com métricas consolidadas por trimestre; Silver: dados brutos convertidos diretamente de arquivos binários sem histórico; Gold: registro bruto de alterações CDC preservado em texto puro."
+      },
+      {
+        "key": "E",
+        "text": "Bronze: dados anônimos para uso público exclusivo; Silver: cópia exata em JSON compactado sem tipagem nem validação; Gold: staging transitório de ingestão CDC antes da escrita no banco transacional de origem."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Na Arquitetura Medalhão, a qualidade e a curadoria evoluem progressivamente da Bronze até a Gold: a Bronze atua como repositório fiel e histórico dos dados brutos (append-only, auditável, com metadados como timestamp de ingestão e origem); a Silver realiza limpeza, deduplicação, tipagem, aplicação de regras de qualidade e integração/conformidade; e a Gold entrega tabelas refinadas, frequentemente modeladas em star schema ou agregadas, otimizadas para consumo por BI, relatórios regulatórios e ciência de dados.",
+      "option_analysis": {
+        "A": "Correta. Apresenta de forma precisa e alinhada à prática de mercado o papel de cada uma das três camadas.",
+        "B": "Incorreta. Inverte as camadas: indicadores agregados pertencem à Gold, dados brutos à Bronze, e quarentena de registros inválidos normalmente ocorre na transição Bronze→Silver.",
+        "C": "Incorreta. Deduplicação e regras de negócio pertencem à Silver; esquemas estrela agregados à Gold; e a Gold é camada persistente de consumo, não temporária.",
+        "D": "Incorreta. Inverte integralmente a progressão de curadoria entre Bronze, Silver e Gold.",
+        "E": "Incorreta. A Silver aplica tipagem e validação, não sendo repositório bruto JSON sem schema; e a Gold não é staging transitório de volta para o OLTP."
+      },
+      "references": [
+        "Armbrust, M. et al. — Lakehouse: A New Generation of Open Platforms (CIDR, 2021)",
+        "Databricks Documentation — Medallion Architecture"
+      ]
+    },
+    "tags": [
+      "arquitetura-medalhao",
+      "bronze-silver-gold",
+      "data-lakehouse",
+      "delta-lake",
+      "apache-iceberg"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0010",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Observabilidade de dados, SLA/SLO e linhagem (data lineage)",
+    "difficulty": "medio",
+    "context_text": "Um painel executivo de liquidez do sistema bancário exige atualização diária até as 08h00 (SLA acordado com a área de negócio). Em determinado dia, todas as DAGs do orquestrador terminaram com status `SUCCESS` às 07h10, mas o painel exibiu queda abrupta de 60% no saldo total devido a uma alteração não comunicada na unidade monetária enviada por uma fonte externa (valores passaram de reais para milhares de reais).",
+    "statement": "Sob a ótica de observabilidade de dados (*Data Observability*), SLA/SLO e linhagem de dados (*Data Lineage*), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trata-se de uma falha silenciosa de dados (*silent data failure*) na dimensão de distribuição; métricas de qualidade/distribuição identificam a anomalia estatística e a linhagem em nível de tabela e coluna permite rastrear rapidamente a fonte *upstream* e todos os ativos *downstream* impactados."
+      },
+      {
+        "key": "B",
+        "text": "O monitoramento de *freshness* (atualidade) teria detectado sozinho a troca de unidade monetária, pois essa dimensão avalia especificamente a média e os quantis das colunas numéricas."
+      },
+      {
+        "key": "C",
+        "text": "A linhagem de dados (*data lineage*) serve apenas para versionar o código-fonte Python em repositórios Git, não auxiliando na análise de impacto *downstream* quando uma tabela de origem sofre alteração."
+      },
+      {
+        "key": "D",
+        "text": "Como um SLA define o acordo formal com o consumidor, ele deve ser fixado em um valor mais rigoroso e estreito do que o objetivo técnico interno (SLO), garantindo margem para acionamento imediato de multas internas."
+      },
+      {
+        "key": "E",
+        "text": "O status `SUCCESS` da DAG comprova que o SLA de dados foi integralmente cumprido, pois observabilidade de dados limita-se ao monitoramento de uso de CPU, memória e códigos de saída dos jobs."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Falhas silenciosas de dados ocorrem quando a infraestrutura e as DAGs executam sem erros técnicos, mas entregam dados incorretos, atrasados ou incompletos. Os pilares clássicos da observabilidade de dados incluem freshness, volume, schema, distribution e lineage. Aqui, a mudança de unidade monetária gerou anomalia na distribuição (queda de 60% na soma/média), detectável por monitores de distribuição/regras de negócio. A linhagem (data lineage) conecta ativos upstream e downstream (idealmente em nível de coluna), acelerando a análise de causa raiz e de impacto.",
+      "option_analysis": {
+        "A": "Correta. Diagnostica adequadamente a falha silenciosa na dimensão de distribuição e o papel complementar da linhagem de dados em nível de tabela e coluna.",
+        "B": "Incorreta. *Freshness* monitora a atualidade/tempo desde a última atualização da tabela, e não a distribuição estatística dos valores numéricos.",
+        "C": "Incorreta. *Data lineage* mapeia o fluxo e as transformações de origem até destino (upstream/downstream), sendo essencial justamente para análise de impacto e causa raiz.",
+        "D": "Incorreta. Inverte a relação de engenharia de confiabilidade: o SLO interno deve ser mais rigoroso (ex.: entrega até 07h30) do que o SLA acordado externamente (ex.: até 08h00), criando margem de segurança antes da violação do SLA.",
+        "E": "Incorreta. Monitorar apenas CPU/memória/status de execução cobre saúde de infraestrutura, mas não detecta falhas semânticas ou de qualidade dos dados."
+      },
+      "references": [
+        "Moses, B.; Gavish, L.; Vorwerck, M. — Data Quality Fundamentals (O'Reilly, 2022)",
+        "Beyer, B. et al. — Site Reliability Engineering (Google, O'Reilly)"
+      ]
+    },
+    "tags": [
+      "observabilidade-dados",
+      "data-lineage",
+      "sla",
+      "slo",
+      "qualidade-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-eng-0011",
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Particionamento físico em Data Lakehouse, partition pruning e small files",
+    "difficulty": "dificil",
+    "context_text": "Uma tabela Parquet em um Data Lakehouse armazena 1 bilhão de registros anuais de transações (~50 GB comprimidos). Para acelerar consultas, um analista particionou fisicamente os arquivos pelo par de colunas `(data_hora_segundo, id_transacao)`, ambas de altíssima cardinalidade. Após a carga, consultas analíticas por mês ficaram dezenas de vezes mais lentas do que antes do particionamento.",
+    "statement": "Assinale a alternativa que explica corretamente a causa da degradação de desempenho e apresenta a solução arquitetural adequada.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Houve *small files problem* (milhões de arquivos minúsculos e overhead de metadados); deve-se particionar por baixa cardinalidade (`ano_mes`), compactar arquivos e usar clustering (Z-Order/Liquid Clustering) nas chaves seletivas."
+      },
+      {
+        "key": "B",
+        "text": "A degradação ocorreu porque o motor SQL deixou de usar *partition pruning* quando mais de uma coluna é incluída na tabela; a solução é manter `id_transacao` como única chave de particionamento físico."
+      },
+      {
+        "key": "C",
+        "text": "O particionamento físico no Parquet impede a compressão colunar dentro dos arquivos, exigindo que se abandone o formato Parquet em favor de CSV não compactado para viabilizar *partition pruning*."
+      },
+      {
+        "key": "D",
+        "text": "Em object storage (como S3), a latência depende exclusivamente da largura de banda total e independe da quantidade de arquivos; portanto, a lentidão indica apenas falta de replicação do catálogo de metadados."
+      },
+      {
+        "key": "E",
+        "text": "O *small files problem* deve ser corrigido reduzindo ainda mais o tamanho-alvo de cada arquivo Parquet para cerca de 64 KB, maximizando o número de tarefas paralelas lidas simultaneamente pelo motor distribuído."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Particionar fisicamente em Hive-style por colunas de altíssima cardinalidade (como timestamp ao segundo e ID único) cria explosão de diretórios e milhões de arquivos de poucos kilobytes — o clássico small files problem (over-partitioning). Em object storage, cada arquivo demanda chamadas de metadados e abertura HTTP separadas, anulando o ganho do partition pruning e sobrecarregando driver/catálogo. A boa prática é particionar por chaves de baixa cardinalidade alinhadas aos predicados mais comuns (mantendo arquivos na faixa ideal de ~128 MB a 1 GB) e usar compactação (`OPTIMIZE`) combinada com min/max statistics, Z-Order ou Liquid Clustering para acelerar buscas seletivas em colunas de alta cardinalidade.",
+      "option_analysis": {
+        "A": "Correta. Identifica exatamente o over-partitioning / small files problem e a estratégia recomendada em Lakehouses modernos (baixa cardinalidade para partição, compactação e clustering/estatísticas para alta cardinalidade).",
+        "B": "Incorreta. Motores SQL suportam partition pruning em múltiplas colunas; usar apenas `id_transacao` agravaria ainda mais a cardinalidade e o número de arquivos.",
+        "C": "Incorreta. A compressão colunar Parquet permanece ativa dentro de cada arquivo particionado; migrar para CSV pioraria drasticamente o desempenho e o custo de armazenamento.",
+        "D": "Incorreta. Em object storage, cada requisição GET/LIST tem latência fixa relevante; milhões de arquivos pequenos degradam severamente o throughput efetivo.",
+        "E": "Incorreta. Reduzir arquivos para 64 KB multiplica o small files problem; o tamanho-alvo típico para formatos colunares analíticos em cloud é da ordem de centenas de MB."
+      },
+      "references": [
+        "Apache Iceberg & Delta Lake Documentation — Partitioning, Compaction & Clustering",
+        "Reis, J.; Housley, M. — Fundamentals of Data Engineering (O'Reilly, 2022)"
+      ]
+    },
+    "tags": [
+      "particionamento",
+      "small-files-problem",
+      "partition-pruning",
+      "parquet",
+      "data-lakehouse"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

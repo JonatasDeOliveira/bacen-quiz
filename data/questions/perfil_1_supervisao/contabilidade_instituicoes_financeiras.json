@@ -630,5 +630,377 @@
       "lei-11795",
       "segregacao-patrimonial"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p1-cosif-0001",
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Instrumentos financeiros: classificação, mensuração e reclassificação (Res. CMN nº 4.966/2021)",
+    "difficulty": "medio",
+    "context_text": "No âmbito do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif), a Resolução CMN nº 4.966/2021 (vigente desde 1º de janeiro de 2025) reformulou os critérios de classificação e mensuração dos instrumentos financeiros, substituindo o regime anterior da Circular BCB nº 3.068/2001.",
+    "statement": "Um banco múltiplo adquiriu uma debênture de emissão privada cujos fluxos contratuais consistem exclusivamente em pagamentos de principal e juros sobre o principal em aberto (aprovando o teste de fluxos de caixa contratuais). O modelo de negócios definido pela tesouraria para a carteira na qual o título foi alocado tem por objetivo tanto manter o ativo para receber seus fluxos de caixa contratuais quanto vendê-lo, conforme oportunidades de gestão de liquidez. Posteriormente, em razão de mudança estrutural em seu modelo de negócios, o banco decide alterar a alocação dessa carteira. À luz da Resolução CMN nº 4.966/2021, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Classificar o título em Custo Amortizado; entretanto, faculta-se transferir o ativo para VJR em qualquer data-base de balancete, independentemente de alteração formal no modelo de negócios."
+      },
+      {
+        "key": "B",
+        "text": "Classificar o título em VJORA; todavia, tanto as variações não realizadas de valor justo quanto as perdas esperadas de crédito transitam exclusivamente no patrimônio líquido até a venda."
+      },
+      {
+        "key": "C",
+        "text": "Classificar o título em Valor Justo no Resultado (VJR); havendo mudança estratégica de gestão, admite-se também reclassificar os passivos financeiros vinculados à captação dessa carteira."
+      },
+      {
+        "key": "D",
+        "text": "Classificar o título em Custo Amortizado; havendo alteração no modelo de negócios, a reclassificação deve ser retrospectiva, com reapresentação obrigatória dos balanços comparativos anteriores."
+      },
+      {
+        "key": "E",
+        "text": "Classificar o título em VJORA; havendo alteração no modelo de negócios, a reclassificação ocorre de forma prospectiva no primeiro dia do período subsequente de apuração de resultado."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Nos termos da Resolução CMN nº 4.966/2021, um ativo financeiro de dívida que atende ao teste de fluxos de caixa contratuais (SPPI) e está inserido em modelo de negócios misto (manutenção para coleta de fluxos e venda) deve ser classificado na categoria Valor Justo em Outros Resultados Abrangentes (VJORA). Além disso, o art. 8º determina que a reclassificação de ativos financeiros só ocorre em caso de alteração dos modelos de negócios, de forma prospectiva, no primeiro dia do período subsequente de apuração de resultado contábil. Já o art. 10 veda expressamente a reclassificação de passivos financeiros.",
+      "option_analysis": {
+        "A": "Incorreta. Além de o modelo de negócios misto conduzir a VJORA (e não Custo Amortizado), a norma não faculta transferências discricionárias entre categorias sem efetiva alteração do modelo de negócios.",
+        "B": "Incorreta. Embora as variações não realizadas de valor justo em VJORA transitem em outros resultados abrangentes (PL), a provisão para perdas esperadas associadas ao risco de crédito e os juros pela taxa efetiva impactam diretamente o resultado do período.",
+        "C": "Incorreta. A classificação em VJR aplica-se quando o ativo não passa no teste SPPI, quando o modelo de negócios é voltado à negociação/realização pelo valor justo ou por designação irrevogável (opção de valor justo). Além disso, o art. 10 da Res. CMN nº 4.966/2021 veda a reclassificação de passivos financeiros.",
+        "D": "Incorreta. A categoria Custo Amortizado exige modelo de negócios voltado exclusivamente à manutenção do ativo para obtenção de fluxos de caixa contratuais (e não misto). Ademais, a reclassificação é prospectiva, e não retrospectiva.",
+        "E": "Correta. O modelo de negócios misto (coleta de fluxos contratuais e venda) combinado com aprovação no teste SPPI impõe a classificação em VJORA. Alterado o modelo de negócios, a reclassificação dá-se prospectivamente no primeiro dia do período subsequente de apuração de resultado contábil (art. 8º)."
+      },
+      "references": [
+        "Resolução CMN nº 4.966/2021, arts. 4º, 8º e 10 (classificação, reclassificação prospectiva de ativos financeiros e vedação à reclassificação de passivos).",
+        "Resolução BCB nº 352/2023 (critérios complementares aplicáveis a IPs, CTVMs, DTVMs, corretoras de câmbio e administradoras de consórcio)."
+      ]
+    },
+    "tags": [
+      "cosif",
+      "resolucao-cmn-4966",
+      "instrumentos-financeiros",
+      "vjora",
+      "reclassificacao-ativos"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-cosif-0002",
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Provisão para perdas esperadas associadas ao risco de crédito (Estágios 1, 2 e 3)",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira supervisionada pelo BCB mantém duas operações de crédito classificadas ao custo amortizado com uma mesma pessoa jurídica contraparte: (i) uma operação de capital de giro sem garantia real, que entrou em atraso de 95 dias no pagamento de principal; e (ii) uma operação distinta com a mesma empresa, ainda adimplente, cujas características contratuais não evidenciam risco de crédito significativamente inferior ao da primeira.",
+    "statement": "Considerando as disposições da Resolução CMN nº 4.966/2021 (alterada pela Resolução CMN nº 5.100/2023) sobre alocação em estágios, ativos com problema de recuperação de crédito e apropriação de receitas, assinale a opção correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "O arrasto de contraparte restringe-se a pessoas físicas, sendo facultativo para pessoas jurídicas quando houver histórico interno de adimplência nos últimos 12 meses."
+      },
+      {
+        "key": "B",
+        "text": "A operação em atraso vai ao 3º estágio com perda esperada para 12 meses, enquanto a adimplente migra ao 2º estágio com perda esperada para a vida toda."
+      },
+      {
+        "key": "C",
+        "text": "Apenas a operação em atraso vai ao 3º estágio; a adimplente segue no 1º estágio até superar 30 dias de atraso, migrando então para o 2º estágio."
+      },
+      {
+        "key": "D",
+        "text": "Ambas vão para o 3º estágio no balancete do mês, com provisão pela perda esperada na vida toda e receitas apropriadas apenas pelo efetivo recebimento."
+      },
+      {
+        "key": "E",
+        "text": "Ambas vão para o 3º estágio, mas as receitas de juros seguem reconhecidas por competência mediante aplicação da taxa efetiva sobre o saldo líquido."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Pela Resolução CMN nº 4.966/2021, o atraso superior a 90 dias no pagamento de principal ou encargos caracteriza o instrumento como ativo financeiro com problema de recuperação de crédito (ativo problemático), exigindo alocação no terceiro estágio (art. 3º e art. 37). O § 5º do art. 37 (redação da Res. CMN nº 5.100/2023) determina o chamado 'arrasto' ou contágio de contraparte: todos os instrumentos da mesma contraparte devem ser realocados para o terceiro estágio na data-base do balancete do mês (salvo a exceção excepcional do § 6º, afastada no enunciado). No terceiro estágio, a provisão reflete a perda esperada para toda a vida do instrumento e, diferentemente da IFRS 9 (que aplica taxa efetiva sobre o valor contábil líquido), o art. 17 da norma brasileira adota o 'stop accrual', determinando que as receitas somente podem ser apropriadas ao resultado quando do seu efetivo recebimento.",
+      "option_analysis": {
+        "A": "Incorreta. A regra de arrasto de contraparte do art. 37, § 5º aplica-se indistintamente a pessoas físicas e jurídicas, sendo a exceção do § 6º restrita a instrumentos com risco de crédito significativamente inferior em razão de sua natureza ou finalidade.",
+        "B": "Incorreta. A perda esperada para 12 meses aplica-se apenas ao 1º estágio; nos 2º e 3º estágios a provisão cobre toda a vida esperada do instrumento. Além disso, o arrasto leva a segunda operação diretamente ao 3º estágio.",
+        "C": "Incorreta. Ignora a regra de arrasto (contágio) de contraparte prevista no art. 37, § 5º, já que o enunciado afasta expressamente a hipótese excepcional de risco significativamente inferior do § 6º.",
+        "D": "Correta. Combina corretamente os três pilares da Res. CMN nº 4.966/2021: caracterização de ativo problemático (>90 dias), arrasto de contraparte ao 3º estágio no balancete do mês (art. 37, § 5º), provisão pela perda esperada lifetime e vedação ao reconhecimento de receitas por competência até o efetivo recebimento (art. 17).",
+        "E": "Incorreta. Trata-se de clássica pegadinha entre IFRS 9 e Res. CMN nº 4.966/2021: enquanto a IFRS 9 mantém o reconhecimento de juros sobre o valor contábil líquido para ativos no Estágio 3, o art. 17 da Res. CMN nº 4.966/2021 exige regime de caixa (efetivo recebimento)."
+      },
+      "references": [
+        "Resolução CMN nº 4.966/2021, arts. 3º, 17, 18 e 37 (§§ 5º e 6º, com redação dada pela Resolução CMN nº 5.100/2023)."
+      ]
+    },
+    "tags": [
+      "perda-esperada",
+      "estagios-credito",
+      "ativo-problematico",
+      "stop-accrual",
+      "arrasto-contraparte"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-cosif-0003",
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Contabilidade de hedge (hedge accounting) na Resolução CMN nº 4.966/2021",
+    "difficulty": "dificil",
+    "context_text": "Uma instituição financeira estuda os critérios de contabilidade de hedge (hedge accounting) disciplinados no Capítulo V da Resolução CMN nº 4.966/2021 para estruturar a proteção de um fluxo de caixa altamente provável em moeda estrangeira, utilizando um instrumento derivativo formalmente designado e documentado.",
+    "statement": "De acordo com os critérios previstos para a contabilidade de hedge na Resolução CMN nº 4.966/2021 (alinhados ao modelo da IFRS 9), assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "No hedge de valor justo, as variações do item protegido ficam apenas em contas de compensação, enquanto a variação do derivativo é ajustada diretamente no patrimônio líquido."
+      },
+      {
+        "key": "B",
+        "text": "A contabilidade de hedge é compulsória sempre que houver derivativo com finalidade econômica de proteção, mesmo sem documentação formal da relação ou teste de efetividade."
+      },
+      {
+        "key": "C",
+        "text": "No hedge de fluxo de caixa, a parcela efetiva do instrumento de hedge é reconhecida em outros resultados abrangentes, e a parcela inefetiva vai imediatamente ao resultado."
+      },
+      {
+        "key": "D",
+        "text": "As categorias previstas são hedge de valor justo, de risco de crédito e de investimento líquido no exterior, sendo vedado designar instrumentos não derivativos como hedge."
+      },
+      {
+        "key": "E",
+        "text": "No hedge de fluxo de caixa, tanto a parcela efetiva quanto a inefetiva dos ganhos ou perdas do instrumento de hedge ficam em outros resultados abrangentes até a liquidação."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Resolução CMN nº 4.966/2021 (Capítulo V) prevê três modalidades de hedge accounting: hedge de valor justo, hedge de fluxo de caixa e hedge de investimento líquido no exterior. No hedge de fluxo de caixa, a parcela efetiva da variação no valor justo do instrumento de hedge é registrada em outros resultados abrangentes (no patrimônio líquido) e reclassificada ao resultado nos períodos em que o fluxo de caixa protegido afetar o resultado; já a parcela inefetiva vai diretamente ao resultado do período. Nota de atualização normativa (2026): embora o restante da Resolução CMN nº 4.966/2021 tenha entrado em vigor em 1º/1/2025, a entrada em vigor obrigatória dos critérios de contabilidade de hedge do Capítulo V foi prorrogada pelo regulador (com ajustes do elenco Cosif pela IN BCB nº 799/2026 para 1º/1/2028). (Nota de vigência: o Capítulo V da Res. CMN nº 4.966/2021 teve vigência prorrogada para 1º/1/2028 pela Res. CMN nº 5.346/2026.)",
+      "option_analysis": {
+        "A": "Incorreta. No hedge de valor justo, tanto a variação do instrumento de hedge quanto a variação do valor justo do item protegido atribuível ao risco protegido são reconhecidas no resultado do período (salvo exceção de instrumentos patrimoniais designados a VJORA).",
+        "B": "Incorreta. A adoção da contabilidade de hedge é facultativa e exige cumprimento de critérios rigorosos de elegibilidade, documentação formal na designação e relação econômica/avaliação de efetividade.",
+        "C": "Correta. No hedge de fluxo de caixa, a parcela efetiva é reconhecida em outros resultados abrangentes (PL) — reduzindo a volatilidade artificial do lucro antes da ocorrência do item protegido — e a parcela inefetiva é reconhecida imediatamente no resultado.",
+        "D": "Incorreta. Não existe categoria autônoma chamada 'hedge de risco de crédito'; as três categorias são hedge de valor justo, hedge de fluxo de caixa e hedge de investimento líquido no exterior. Além disso, instrumentos não derivativos podem ser designados como instrumento de hedge em casos previstos na norma (como risco cambial).",
+        "E": "Incorreta. A parcela inefetiva do hedge de fluxo de caixa não pode ser diferida no patrimônio líquido: ela é reconhecida diretamente no resultado do período."
+      },
+      "references": [
+        "Resolução CMN nº 4.966/2021, Capítulo V (critérios de contabilidade de hedge).",
+        "Instrução Normativa BCB nº 799, de 23/12/2026 (adequação de rubricas Cosif de hedge accounting, com vigência prevista para 1º/1/2028).",
+        "Pronunciamento Técnico CPC 48 / IFRS 9 (referência conceitual internacional)."
+      ]
+    },
+    "tags": [
+      "hedge-accounting",
+      "fluxo-de-caixa",
+      "outros-resultados-abrangentes",
+      "derivativos",
+      "cosif"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-cosif-0004",
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Auditoria contábil e normas NBC TA 240 e NBC TA 705 no setor financeiro",
+    "difficulty": "medio",
+    "context_text": "Durante a auditoria independente das demonstrações financeiras anuais de um banco comercial de médio porte, a equipe de auditoria identificou indícios de manipulação deliberada em premissas manuais de estimação da provisão para perdas esperadas de crédito (override de controles pela diretoria). Em razão da recusa formal da administração em fornecer registros auxiliares e bases de dados essenciais para testar a carteira corporativa — que representa 62% dos ativos totais do banco —, o auditor concluiu que não foi possível obter evidência de auditoria apropriada e suficiente, e que os possíveis efeitos dessa limitação seriam materiais e generalizados.",
+    "statement": "À luz das normas NBC TA 240 (responsabilidade do auditor em relação a fraude) e NBC TA 705 (modificações na opinião do auditor independente), qual deve ser o posicionamento técnico do auditor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emitir opinião adversa, pois a recusa da administração em fornecer bases auxiliares equivale tecnicamente à comprovação material e generalizada de distorções em todo o balanço."
+      },
+      {
+        "key": "B",
+        "text": "Emitir opinião com ressalva, pois a limitação de escopo nunca justifica abstenção quando a instituição financeira mantém Comitê de Auditoria regularmente instalado e atuante."
+      },
+      {
+        "key": "C",
+        "text": "Suspender o relatório sem emitir opinião, pois a NBC TA 240 proíbe a emissão de opinião modificada sempre que houver indícios de fraude envolvendo a alta administração."
+      },
+      {
+        "key": "D",
+        "text": "Emitir abstenção de opinião, pois não obteve evidência apropriada e suficiente e os possíveis efeitos poderiam ser materiais e generalizados sobre as demonstrações financeiras."
+      },
+      {
+        "key": "E",
+        "text": "Emitir opinião não modificada com parágrafo de ênfase alertando sobre o risco de fraude, pois o auditor não assume responsabilidade por avaliar burla aos controles pela gestão."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "A NBC TA 705 estabelece que o auditor deve emitir **abstenção de opinião** quando não conseguir obter evidência de auditoria apropriada e suficiente para fundamentar sua opinião e concluir que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis, se houver, poderiam ser **materiais e generalizados**. Já a opinião adversa é reservada para quando o auditor **obteve** evidência apropriada e suficiente e concluiu que as distorções são materiais e generalizadas. Adicionalmente, a NBC TA 240 exige que o auditor considere o risco de burla aos controles pela administração (management override of controls) como risco significativo e avalie as obrigações de comunicação aos responsáveis pela governança e, no SFN (Resolução CMN nº 4.910/2021), ao Banco Central do Brasil em caso de deficiências graves ou descumprimentos relevantes.",
+      "option_analysis": {
+        "A": "Incorreta. Opinião adversa exige evidência apropriada e suficiente de que há distorções efetivamente materiais e generalizadas; quando falta evidência e o possível efeito é material e generalizado, emite-se abstenção de opinião.",
+        "B": "Incorreta. A opinião com ressalva aplica-se quando os efeitos (comprovados ou possíveis) são materiais, mas **não generalizados**. A existência de Comitê de Auditoria não substitui a evidência apropriada e suficiente nem afasta a abstenção.",
+        "C": "Incorreta. A NBC TA 240 não proíbe relatório modificado diante de suspeita de fraude; ao contrário, exige avaliação da implicação na opinião (inclusive modificação ou retirada do trabalho, quando legalmente possível).",
+        "D": "Correta. O enunciado descreve limitação de escopo severa (62% do ativo sem evidência suficiente) com efeitos possíveis materiais e generalizados — hipótese clássica de abstenção de opinião (NBC TA 705), cumulada com os deveres de avaliação e comunicação previstos na NBC TA 240 e na regulação do BCB.",
+        "E": "Incorreta. Parágrafo de ênfase não substitui opinião modificada (NBC TA 706), e a NBC TA 240 impõe expressamente ao auditor a responsabilidade de identificar e avaliar os riscos de distorção relevante devido a fraude."
+      },
+      "references": [
+        "NBC TA 240 (R1) — Responsabilidade do Auditor em Relação a Fraude, no Contexto da Auditoria de Demonstrações Contábeis.",
+        "NBC TA 705 — Modificações na Opinião do Auditor Independente.",
+        "Resolução CMN nº 4.910/2021 (auditoria independente em instituições financeiras)."
+      ]
+    },
+    "tags": [
+      "auditoria-independente",
+      "nbc-ta-240",
+      "nbc-ta-705",
+      "abstencao-opiniao",
+      "fraude-contabil"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p1-cosif-0005",
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Demonstrações financeiras bancárias, consolidação prudencial e transferência de ativos financeiros",
+    "difficulty": "medio",
+    "context_text": "Um conglomerado financeiro constituído por um banco múltiplo controlador, uma sociedade de crédito direto (SCD) e uma corretora de seguros elabora suas demonstrações financeiras individuais, consolidadas societárias e do conglomerado prudencial. Adicionalmente, o banco cedeu uma carteira de crédito consignado a um fundo de investimento, porém concedendo garantia integral de recompra em caso de inadimplência de qualquer parcela.",
+    "statement": "Considerando as normas do Cosif, a consolidação prudencial (Resolução CMN nº 4.950/2021) e as regras de baixa e transferência de ativos financeiros da Resolução CMN nº 4.966/2021, assinale a afirmativa correta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "No conjunto obrigatório de demonstrações financeiras anuais de bancos de grande porte, dispensa-se a apresentação da DMPL e da DFC, substituídas pela demonstração do PR prudencial."
+      },
+      {
+        "key": "B",
+        "text": "Como houve transferência jurídica da titularidade, o banco deve baixar a carteira de crédito do ativo, divulgando a garantia de recompra apenas em nota explicativa de contingências."
+      },
+      {
+        "key": "C",
+        "text": "Na consolidação, eliminam-se os saldos patrimoniais intragrupo, mas preservam-se as receitas e despesas financeiras mútuas para não distorcer a margem financeira bruta consolidada."
+      },
+      {
+        "key": "D",
+        "text": "A consolidação do conglomerado prudencial abrange todas as sociedades do grupo econômico, incluindo obrigatoriamente a corretora de seguros e participações industriais não financeiras."
+      },
+      {
+        "key": "E",
+        "text": "Como reteve substancialmente riscos e benefícios, o banco mantém a carteira de crédito no ativo e registra um passivo correspondente aos recursos recebidos na operação de cessão."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na cessão de crédito com coobrigação ou garantia integral de recompra, o cedente **retém substancialmente todos os riscos e benefícios** da propriedade do ativo financeiro. Segundo a Resolução CMN nº 4.966/2021 (art. 28 e seguintes), nessa hipótese não ocorre a baixa (desreconhecimento) do ativo financeiro: o banco mantém a carteira de crédito no ativo e registra uma obrigação (passivo financeiro) pelos recursos recebidos, em observância à essência econômica sobre a forma jurídica. Quanto à consolidação, o conglomerado prudencial abrange essencialmente instituições autorizadas pelo BCB e entidades assemelhadas previstas na regulamentação prudencial (excluindo, em regra, seguradoras e entidades não financeiras sem finalidade de suporte financeiro), e tanto saldos quanto receitas/despesas intercompanhia são eliminados na consolidação.",
+      "option_analysis": {
+        "A": "Incorreta. A Resolução CMN nº 4.818/2020 exige das instituições financeiras a elaboração e divulgação de conjunto completo de demonstrações anuais, incluindo Balanço Patrimonial, DRE, DRA, DMPL e DFC (além de notas explicativas).",
+        "B": "Incorreta. A mera transferência jurídica não autoriza a baixa quando o cedente retém substancialmente os riscos e benefícios; trata-se de operação com característica de captação garantida (financiamento colateralizado).",
+        "C": "Incorreta. Os procedimentos de consolidação exigem a eliminação integral tanto dos saldos patrimoniais quanto das receitas, despesas e lucros não realizados decorrentes de transações intragrupo.",
+        "D": "Incorreta. O perímetro do conglomerado prudencial não se confunde com o conglomerado societário amplo; entidades de seguros sujeitas à Susep e sociedades não financeiras em geral ficam fora da consolidação prudencial bancária.",
+        "E": "Correta. Havendo retenção substancial de riscos e benefícios (garantia integral de recompra), a essência econômica prevalece: o ativo permanece no balanço do cedente e o caixa recebido tem contrapartida em passivo financeiro."
+      },
+      "references": [
+        "Resolução CMN nº 4.966/2021, Seção III — Da Baixa e da Transferência de Ativos Financeiros.",
+        "Resolução CMN nº 4.818/2020 (critérios gerais para elaboração e divulgação de demonstrações financeiras).",
+        "Resolução CMN nº 4.950/2021 (demonstrações financeiras consolidadas e conglomerado prudencial)."
+      ]
+    },
+    "tags": [
+      "cessao-credito",
+      "riscos-e-beneficios",
+      "conglomerado-prudencial",
+      "demonstracoes-financeiras",
+      "cosif"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]

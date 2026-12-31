@@ -221,5 +221,1037 @@
       "deadlock",
       "olap"
     ]
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0001",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Modelagem relacional, normalização (3FN vs. BCNF) e preservação de dependências",
+    "difficulty": "dificil",
+    "context_text": "No sistema de alocação de equipes de supervisão prudencial do Banco Central do Brasil, foi modelada a relação `Alocacao(id_auditor, sigla_tema, id_equipe)` com valores atômicos e sujeita exclusivamente às seguintes dependências funcionais não triviais:\n\n- $DF_1$: `{id_auditor, sigla_tema} → id_equipe` (em um mesmo tema, cada auditor atua em uma única equipe);\n- $DF_2$: `id_equipe → sigla_tema` (cada equipe dedica-se exclusivamente a um único tema).",
+    "statement": "Considerando a teoria de normalização relacional, a forma normal mais elevada (até BCNF) em que `Alocacao` já se encontra e a propriedade da decomposição em `R1(id_equipe, sigla_tema)` e `R2(id_auditor, id_equipe)` são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "2FN apenas, pois existe dependência parcial em relação à chave candidata; a decomposição proposta é com perda de junção, embora preserve $DF_1$ e $DF_2$."
+      },
+      {
+        "key": "B",
+        "text": "BCNF, pois todos os atributos integram alguma chave candidata; a decomposição proposta é desnecessária e gera redundância adicional na junção."
+      },
+      {
+        "key": "C",
+        "text": "3FN, mas não BCNF, pois `id_equipe` determina `sigla_tema` sem ser superchave; a decomposição garante junção sem perda, porém não preserva diretamente $DF_1$."
+      },
+      {
+        "key": "D",
+        "text": "3FN, mas não BCNF, pois há dependência transitiva de atributo não primo; a decomposição garante junção sem perda e preserva simultaneamente $DF_1$ e $DF_2$."
+      },
+      {
+        "key": "E",
+        "text": "1FN apenas, pois não há chave primária simples na relação; a decomposição em `R1` e `R2` elimina dependências multivaloradas, garantindo a 4FN automaticamente."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "As chaves candidatas de `Alocacao` são `{id_auditor, sigla_tema}` e `{id_auditor, id_equipe}` (pois `id_equipe → sigla_tema` implica `{id_auditor, id_equipe} → {id_auditor, sigla_tema}`). Como todos os três atributos são primos (pertencem a pelo menos uma chave candidata), a relação satisfaz a 3FN (que admite dependências cujo lado direito é atributo primo). Porém, viola a BCNF porque em `id_equipe → sigla_tema` o determinante `id_equipe` não é superchave. Na decomposição `R1(id_equipe, sigla_tema)` e `R2(id_auditor, id_equipe)`, a interseção é `{id_equipe}`, que é chave de `R1`, garantindo junção sem perda (*lossless join*). Contudo, $DF_1$ (`{id_auditor, sigla_tema} → id_equipe`) cruza as duas relações e não é diretamente preservada em nenhuma delas isoladamente.",
+      "option_analysis": {
+        "A": "Incorreto. Não há dependência parcial de atributo não primo (todos são primos), logo a relação já está na 3FN. Além disso, `R1 ∩ R2 = {id_equipe}` é superchave de `R1`, tornando a junção sem perda, e $DF_1$ não é preservada.",
+        "B": "Incorreto. Embora todos os atributos sejam primos (suficiente para 3FN), a BCNF exige que todo determinante de dependência funcional não trivial seja superchave; `id_equipe` não é superchave de `Alocacao`.",
+        "C": "Correto. `Alocacao` está em 3FN (sem atributo não primo violando a regra), mas não em BCNF por causa de `id_equipe → sigla_tema`. A decomposição tem junção sem perda (`id_equipe` é chave de `R1`), porém perde a preservação direta de $DF_1$.",
+        "D": "Incorreto. Não existem atributos não primos em `Alocacao`, e a decomposição não preserva $DF_1$ diretamente (para verificar a unicidade de equipe por par auditor-tema seria necessário fazer junção).",
+        "E": "Incorreto. Uma chave candidata composta não impede 2FN, 3FN ou BCNF. O cenário não apresenta dependências multivaloradas (4FN)."
+      },
+      "references": [
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — 7ª ed., Cap. 14 e 15 (3FN, BCNF e Decomposição).",
+        "Silberschatz, A.; Korth, H. F.; Sudarshan, S. Sistema de Banco de Dados — Cap. 7 (Projeto de Banco de Dados Relacional)."
+      ]
+    },
+    "tags": [
+      "normalizacao",
+      "bcnf",
+      "3fn",
+      "dependencia-funcional",
+      "juncao-sem-perda"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0002",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Integridade referencial e restrições de chave (ON DELETE)",
+    "difficulty": "medio",
+    "context_text": "Um banco de dados relacional de monitoramento do SFN contém as tabelas abaixo:\n\n```sql\nCREATE TABLE instituicao (\n    cnpj CHAR(14) PRIMARY KEY,\n    nome VARCHAR(120) NOT NULL\n);\n\nCREATE TABLE participacao_operacao (\n    id_operacao BIGINT NOT NULL,\n    cnpj_if     CHAR(14) NOT NULL,\n    papel       VARCHAR(30) NOT NULL,\n    PRIMARY KEY (id_operacao, cnpj_if),\n    FOREIGN KEY (cnpj_if) REFERENCES instituicao(cnpj) ON DELETE <ACAO>\n);\n```",
+    "statement": "Assinale a alternativa correta acerca do comportamento das ações referenciais possíveis em `ON DELETE <ACAO>` quando uma aplicação tenta excluir uma linha de `instituicao` referenciada por registros em `participacao_operacao`.",
+    "options": [
+      {
+        "key": "A",
+        "text": "`SET NULL` é incompatível com o esquema apresentado, pois atribuir `NULL` a `cnpj_if` violaria tanto a restrição `NOT NULL` quanto a integridade de entidade da chave primária composta."
+      },
+      {
+        "key": "B",
+        "text": "`RESTRICT` e `CASCADE` produzem o mesmo efeito lógico em `participacao_operacao`, diferindo apenas no momento da validação (imediata ou postergada ao `COMMIT`)."
+      },
+      {
+        "key": "C",
+        "text": "`CASCADE` preserva os registros históricos de `participacao_operacao` e altera apenas o valor da coluna `papel` para indicar a extinção da instituição referenciada."
+      },
+      {
+        "key": "D",
+        "text": "`NO ACTION` permite a exclusão definitiva em `instituicao` mesmo quando existirem linhas filhas pendentes em `participacao_operacao` ao término da transação."
+      },
+      {
+        "key": "E",
+        "text": "`SET DEFAULT` funciona automaticamente mesmo sem valor padrão declarado em `cnpj_if`, criando uma instituição sintética em `instituicao` para manter a integridade referencial."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Em `participacao_operacao`, a coluna `cnpj_if` é `NOT NULL` e compõe a chave primária `(id_operacao, cnpj_if)`. Pela regra de integridade de entidade do modelo relacional, nenhum atributo pertencente à chave primária pode assumir valor nulo (`NULL`). Logo, configurar `ON DELETE SET NULL` gera falha ao tentar excluir uma instituição referenciada.",
+      "option_analysis": {
+        "A": "Correto. Como `cnpj_if` integra a chave primária composta e possui `NOT NULL`, `ON DELETE SET NULL` viola a integridade de entidade e a restrição de nulidade.",
+        "B": "Incorreto. `RESTRICT` impede a exclusão da linha pai enquanto houver filhas referenciando-a; `CASCADE` exclui automaticamente as linhas filhas. A diferença entre validação imediata e postergável ao `COMMIT` refere-se a `RESTRICT` vs. `NO ACTION` (deferrable) em SGBDs como PostgreSQL.",
+        "C": "Incorreto. `ON DELETE CASCADE` remove fisicamente as linhas dependentes em `participacao_operacao`, não preservando o histórico nem alterando `papel`.",
+        "D": "Incorreto. `NO ACTION` rejeita a exclusão caso ainda existam linhas filhas violando a FK no momento da checagem (no final da instrução ou da transação, se `DEFERRABLE`).",
+        "E": "Incorreto. `SET DEFAULT` exige um `DEFAULT` válido cuja chave também exista na tabela referenciada `instituicao`; ele nunca cria registros sintéticos automaticamente na tabela pai."
+      },
+      "references": [
+        "ISO/IEC 9075 (SQL Standard) — Referential Actions.",
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Cap. 5 (Restrições de Integridade e SQL)."
+      ]
+    },
+    "tags": [
+      "integridade-referencial",
+      "foreign-key",
+      "on-delete",
+      "integridade-entidade"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0003",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "SQL avançado: window functions (ROWS vs. RANGE)",
+    "difficulty": "dificil",
+    "context_text": "Considere a tabela `liquidacoes` (em milhões de reais) e a consulta SQL padrão abaixo:\n\n```sql\n-- Dados de liquidacoes (id, dt, valor):\n-- (1, '2026-10-01', 100)\n-- (2, '2026-10-02', 200)\n-- (3, '2026-10-02', 300)\n-- (4, '2026-10-03',  50)\n\nSELECT\n    id,\n    SUM(valor) OVER (\n        ORDER BY dt, id\n        ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n    ) AS soma_rows,\n    SUM(valor) OVER (ORDER BY dt) AS soma_padrao\nFROM liquidacoes\nORDER BY id;\n```",
+    "statement": "De acordo com a semântica padrão do SQL para *window functions*, os valores retornados para `soma_rows` e `soma_padrao` na linha em que `id = 2` são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "200 e 200."
+      },
+      {
+        "key": "B",
+        "text": "300 e 300."
+      },
+      {
+        "key": "C",
+        "text": "600 e 300."
+      },
+      {
+        "key": "D",
+        "text": "600 e 600."
+      },
+      {
+        "key": "E",
+        "text": "300 e 600."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No padrão SQL, quando uma cláusula `OVER` contém `ORDER BY` mas omite a especificação explícita do frame (`ROWS`/`RANGE`/`GROUPS`), o frame padrão é `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`. Com `ROWS`, o limite `CURRENT ROW` inclui apenas linhas físicas até a linha corrente (`id = 1` e `id = 2`, somando `100 + 200 = 300`). Já com `RANGE` (padrão em `soma_padrao` com `ORDER BY dt`), `CURRENT ROW` inclui todos os *peers* que empatam na chave de ordenação `dt` (`'2026-10-02'`), englobando `id = 1`, `id = 2` e `id = 3` (`100 + 200 + 300 = 600`).",
+      "option_analysis": {
+        "A": "Incorreto. Consideraria apenas o valor da própria linha `id = 2` (200), ignorando o acumulado desde `UNBOUNDED PRECEDING`.",
+        "B": "Incorreto. Ignora que o frame padrão com `ORDER BY` no SQL é `RANGE` (que inclui os empates em `dt = '2026-10-02'`), e não `ROWS`.",
+        "C": "Incorreto. Inverte os comportamentos de `ROWS` e `RANGE`.",
+        "D": "Incorreto. Em `soma_rows`, a cláusula `ROWS` com `ORDER BY dt, id` não inclui a linha física seguinte (`id = 3`).",
+        "E": "Correto. Para `id = 2`, `soma_rows` resulta em `100 + 200 = 300` e `soma_padrao` (frame `RANGE`) inclui o peer `id = 3`, totalizando `100 + 200 + 300 = 600`."
+      },
+      "references": [
+        "ISO/IEC 9075 (SQL Standard) — Window Functions and Framing.",
+        "PostgreSQL 16/17 Documentation — Window Functions (Default Frame).",
+        "SQLite Documentation — Window Functions."
+      ]
+    },
+    "tags": [
+      "sql",
+      "window-functions",
+      "rows-vs-range",
+      "sql-avancado"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0004",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "SQL avançado: CTE recursiva (WITH RECURSIVE) em hierarquias societárias",
+    "difficulty": "dificil",
+    "context_text": "Para apurar a participação efetiva (direta e indireta) de uma holding `H1` nas entidades de um conglomerado prudencial, um auditor executou a CTE recursiva abaixo sobre a tabela `controle`:\n\n```sql\n-- Dados de controle (controladora, controlada, pct):\n-- ('H1', 'B1', 0.80), ('H1', 'B2', 0.50),\n-- ('B1', 'F1', 0.50), ('B2', 'F1', 0.20),\n-- ('F1', 'S1', 0.60)\n\nWITH RECURSIVE cadeia(entidade, nivel, pct_efetivo) AS (\n    SELECT 'H1', 0, 1.0\n    UNION ALL\n    SELECT c.controlada, k.nivel + 1, k.pct_efetivo * c.pct\n    FROM cadeia k\n    JOIN controle c ON c.controladora = k.entidade\n)\nSELECT entidade, COUNT(*) AS caminhos,\n       ROUND(SUM(pct_efetivo), 4) AS pct_total,\n       MAX(nivel) AS prof_max\nFROM cadeia\nWHERE entidade <> 'H1'\nGROUP BY entidade\nORDER BY entidade;\n```",
+    "statement": "Com base na execução da consulta apresentada, a linha retornada para a entidade `'S1'` apresenta os valores `(caminhos, pct_total, prof_max)` iguais a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "`(1, 0.24, 3)`."
+      },
+      {
+        "key": "B",
+        "text": "`(2, 0.3, 3)`."
+      },
+      {
+        "key": "C",
+        "text": "`(2, 0.42, 3)`."
+      },
+      {
+        "key": "D",
+        "text": "`(1, 0.3, 2)`."
+      },
+      {
+        "key": "E",
+        "text": "`(2, 0.5, 2)`."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A CTE recursiva usa `UNION ALL`, portanto preserva todos os caminhos distintos da árvore/DAG a partir de `'H1'` (sem deduplicar `'F1'`). Rastreando a expansão por nível:\n- Nível 0: `('H1', 0, 1.0)`\n- Nível 1: `('B1', 1, 0.80)` e `('B2', 1, 0.50)`\n- Nível 2: `('F1', 2, 0.80 * 0.50 = 0.40)` e `('F1', 2, 0.50 * 0.20 = 0.10)`\n- Nível 3: `('S1', 3, 0.40 * 0.60 = 0.24)` e `('S1', 3, 0.10 * 0.60 = 0.06)`\nAgrupando por `'S1'`: `caminhos = 2`, `pct_total = 0.24 + 0.06 = 0.3`, `prof_max = 3`.",
+      "option_analysis": {
+        "A": "Incorreto. Contabiliza apenas o caminho `H1 → B1 → F1 → S1` (`0,24`), ignorando o segundo caminho `H1 → B2 → F1 → S1` (`0,06`).",
+        "B": "Correto. Como `UNION ALL` mantém ambos os caminhos até `F1`, `S1` é alcançada duas vezes no nível 3 (`0,24` e `0,06`), somando `0,3`.",
+        "C": "Incorreto. Erro aritmético na multiplicação composta dos percentuais (não corresponde a `0,24 + 0,06`).",
+        "D": "Incorreto. Soma o percentual corretamente, mas informa apenas 1 caminho e profundidade 2 (valores incorretos para `S1`, que está no nível 3).",
+        "E": "Incorreto. Esses são os valores retornados para a entidade `'F1'` (`caminhos = 2`, `pct_total = 0,5`, `prof_max = 2`), não para `'S1'`."
+      },
+      "references": [
+        "ISO/IEC 9075 (SQL Standard) — Recursive Common Table Expressions.",
+        "PostgreSQL Documentation — WITH Queries (Common Table Expressions)."
+      ]
+    },
+    "tags": [
+      "sql",
+      "cte-recursiva",
+      "with-recursive",
+      "hierarquia-societaria",
+      "union-all"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0005",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "SQL avançado: LEFT JOIN, posicionamento de filtros (ON vs. WHERE) e COUNT",
+    "difficulty": "medio",
+    "context_text": "Um analista deseja listar **todos** os bancos do segmento `'S1'` com a respectiva quantidade de ocorrências do tipo `'GRAVE'` no ano de `2026`, exibindo `0` para bancos sem ocorrências desse tipo em 2026. Considere as tabelas `bancos(cod, nome, segmento)` e `ocorrencias(id, cod_banco, tipo, ano)` com os dados:\n\n- `bancos`: `('B1','Alfa','S1')`, `('B2','Beta','S1')`, `('B3','Gama','S1')`, `('B4','Delta','S2')`;\n- `ocorrencias`: `(1,'B1','GRAVE',2026)`, `(2,'B1','LEVE',2026)`, `(3,'B1','GRAVE',2026)`, `(4,'B2','LEVE',2026)`, `(5,'B2','GRAVE',2025)`, `(6,'B4','GRAVE',2026)`.",
+    "statement": "Assinale a consulta SQL que retorna exatamente `[('B1', 2), ('B2', 0), ('B3', 0)]`.",
+    "options": [
+      {
+        "key": "A",
+        "text": "`SELECT b.cod, COUNT(*) FROM bancos b LEFT JOIN ocorrencias o ON o.cod_banco = b.cod WHERE b.segmento = 'S1' AND o.tipo = 'GRAVE' AND o.ano = 2026 GROUP BY b.cod ORDER BY b.cod;`"
+      },
+      {
+        "key": "B",
+        "text": "`SELECT b.cod, COUNT(*) FROM bancos b LEFT JOIN ocorrencias o ON o.cod_banco = b.cod AND o.tipo = 'GRAVE' AND o.ano = 2026 WHERE b.segmento = 'S1' GROUP BY b.cod ORDER BY b.cod;`"
+      },
+      {
+        "key": "C",
+        "text": "`SELECT b.cod, COUNT(o.id) FROM bancos b INNER JOIN ocorrencias o ON o.cod_banco = b.cod AND o.tipo = 'GRAVE' AND o.ano = 2026 WHERE b.segmento = 'S1' GROUP BY b.cod ORDER BY b.cod;`"
+      },
+      {
+        "key": "D",
+        "text": "`SELECT b.cod, COUNT(o.id) FROM bancos b LEFT JOIN ocorrencias o ON o.cod_banco = b.cod AND o.tipo = 'GRAVE' AND o.ano = 2026 WHERE b.segmento = 'S1' GROUP BY b.cod ORDER BY b.cod;`"
+      },
+      {
+        "key": "E",
+        "text": "`SELECT b.cod, COUNT(o.id) FROM bancos b LEFT JOIN ocorrencias o ON o.cod_banco = b.cod AND b.segmento = 'S1' WHERE o.tipo = 'GRAVE' AND o.ano = 2026 GROUP BY b.cod ORDER BY b.cod;`"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "Para preservar todos os bancos `'S1'` mesmo quando não há correspondência em `ocorrencias`, o filtro sobre a tabela preservada (`b.segmento = 'S1'`) deve ficar no `WHERE`, enquanto os filtros sobre a tabela do lado direito (`o.tipo = 'GRAVE' AND o.ano = 2026`) devem ficar na cláusula `ON` do `LEFT JOIN`. Além disso, deve-se usar `COUNT(o.id)` (que ignora `NULL`s, retornando `0` para `'B2'` e `'B3'`) em vez de `COUNT(*)` (que contaria a linha preservada com colunas `NULL` à direita como `1`).",
+      "option_analysis": {
+        "A": "Incorreto. Filtrar `o.tipo` e `o.ano` no `WHERE` descarta as linhas estendidas com `NULL` pelo `LEFT JOIN`, convertendo-o efetivamente em `INNER JOIN` e retornando apenas `[('B1', 2)]`.",
+        "B": "Incorreto. Os filtros estão bem posicionados, mas `COUNT(*)` conta a linha preenchida com `NULL` para bancos sem ocorrência, retornando `[('B1', 2), ('B2', 1), ('B3', 1)]`.",
+        "C": "Incorreto. O `INNER JOIN` elimina `'B2'` e `'B3'`, retornando apenas `[('B1', 2)]`.",
+        "D": "Correto. Posiciona os filtros da tabela direita no `ON`, o filtro da tabela esquerda no `WHERE` e utiliza `COUNT(o.id)`, produzindo `[('B1', 2), ('B2', 0), ('B3', 0)]`.",
+        "E": "Incorreto. Mantém os filtros de `o` no `WHERE` (eliminando `'B2'` e `'B3'`) e ainda move `b.segmento = 'S1'` para o `ON`, podendo até trazer `'B4'` caso houvesse ocorrência válida."
+      },
+      "references": [
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Cap. 7 (Junções Externas e Funções de Agregação).",
+        "PostgreSQL Documentation — Table Expressions (FROM / JOIN Clauses)."
+      ]
+    },
+    "tags": [
+      "sql",
+      "left-join",
+      "count",
+      "null-handling",
+      "filtros-on-where"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0006",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Índices em SGBDs relacionais: B-tree, GIN e BRIN",
+    "difficulty": "dificil",
+    "context_text": "Uma plataforma analítica do BCB baseada em PostgreSQL armazena 2 bilhões de registros de liquidações instantâneas em tabela *append-only*, com três requisitos de consulta distintos:\n\n1. `dt_criacao` (`TIMESTAMPTZ`): inserida em ordem quase estritamente cronológica, consultada por amplas janelas temporais, com restrição severa de espaço em disco para índices;\n2. `metadados` (`JSONB`): consultada por existência de chaves e contenção de pares chave-valor (`@>`);\n3. `valor` (`NUMERIC`): consultada por igualdade exata, intervalos arbitrários e ordenação (`ORDER BY`).",
+    "statement": "A associação **mais adequada** de tipos de índice para as colunas (1) `dt_criacao`, (2) `metadados` e (3) `valor` é, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "BRIN, GIN e B-tree."
+      },
+      {
+        "key": "B",
+        "text": "GIN, BRIN e B-tree."
+      },
+      {
+        "key": "C",
+        "text": "B-tree, Hash e GIN."
+      },
+      {
+        "key": "D",
+        "text": "BRIN, B-tree e Hash."
+      },
+      {
+        "key": "E",
+        "text": "Hash, GIN e BRIN."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "O índice **BRIN** (*Block Range Index*) armazena apenas resumos (como valores mínimo e máximo) para faixas contíguas de blocos físicos de páginas, ocupando uma fração minúscula do tamanho de um B-tree — excelente para tabelas bilionárias *append-only* fortemente correlacionadas fisicamente com `dt_criacao`. O índice **GIN** (*Generalized Inverted Index*) é especializado em valores compostos/multivalorados, como documentos `JSONB`, arrays e busca textual, suportando operadores de contenção (`@>`) e existência de chave (`?`). Por fim, o índice **B-tree** é o padrão para colunas escalares com buscas por igualdade, intervalos e ordenação (`ORDER BY`), como `valor`.",
+      "option_analysis": {
+        "A": "Correto. BRIN aproveita a correlação física temporal com baixíssimo custo de armazenamento; GIN acelera buscas dentro de `JSONB`; B-tree atende igualdade, faixa e ordenação em `valor`.",
+        "B": "Incorreto. Inverte BRIN e GIN: GIN não é o índice compacto ideal para intervalos cronológicos escalares, e BRIN não indexa chaves internas arbitrárias de `JSONB`.",
+        "C": "Incorreto. Índices Hash não suportam eficientemente operadores de contenção `JSONB`, e GIN não é a escolha apropriada para ordenação e faixas em colunas numéricas escalares.",
+        "D": "Incorreto. B-tree simples não suporta o operador de contenção `@>` sobre chaves arbitrárias de `JSONB`, e Hash não suporta consultas por intervalo nem `ORDER BY`.",
+        "E": "Incorreto. Hash não atende buscas por janelas temporais, e BRIN não é eficiente para `valor`, que não possui correlação física com a ordem de inserção na tabela."
+      },
+      "references": [
+        "PostgreSQL Documentation — Index Types (B-Tree, Hash, GIN, BRIN).",
+        "Kleppmann, M. Designing Data-Intensive Applications — Cap. 3 (Storage and Retrieval)."
+      ]
+    },
+    "tags": [
+      "indices",
+      "btree",
+      "gin",
+      "brin",
+      "postgresql",
+      "jsonb"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0007",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Planos de execução, SARGability e otimização de consultas SQL",
+    "difficulty": "medio",
+    "context_text": "Ao inspecionar o `EXPLAIN ANALYZE` de uma consulta em tabela de títulos públicos com 80 milhões de linhas e índice B-tree em `data_emissao`:\n\n```sql\nSELECT id, valor\nFROM titulos\nWHERE EXTRACT(YEAR FROM data_emissao) = 2026;\n```\n\nO auditor observou a ocorrência de `Seq Scan` (varredura sequencial) mesmo com o índice em `data_emissao` atualizado e apenas 2% dos registros pertencendo a 2026.",
+    "statement": "A causa técnica mais provável para o otimizador evitar o índice B-tree existente e a medida corretiva recomendada (mantendo o mesmo resultado lógico) são:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ausência de `ORDER BY data_emissao`; recomenda-se adicionar essa cláusula para forçar o otimizador a ativar um `Index Scan` em vez de `Seq Scan`."
+      },
+      {
+        "key": "B",
+        "text": "Incompatibilidade de índices B-tree com colunas do tipo `DATE`; recomenda-se substituir o índice existente por um índice do tipo `Hash` na coluna `data_emissao`."
+      },
+      {
+        "key": "C",
+        "text": "O predicado não é *SARGable* por aplicar função sobre a coluna indexada; recomenda-se reescrever o filtro como `data_emissao >= DATE '2026-01-01' AND data_emissao < DATE '2027-01-01'`."
+      },
+      {
+        "key": "D",
+        "text": "O otimizador exige que todas as colunas do `SELECT` estejam no `WHERE`; recomenda-se acrescentar `AND valor IS NOT NULL` para habilitar automaticamente `Index-Only Scan`."
+      },
+      {
+        "key": "E",
+        "text": "O filtro `EXTRACT(YEAR FROM data_emissao) = 2026` só funciona com índices `GIN`; recomenda-se reescrever o filtro como `TO_CHAR(data_emissao, 'YYYY') = '2026'`."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Envolver a coluna indexada em uma função (`EXTRACT(YEAR FROM data_emissao)`) torna o predicado não *SARGable* (*Search Argument-Able*): um índice B-tree comum em `data_emissao` não armazena previamente o resultado dessa função, impedindo a busca direta por faixa na árvore. Ao reescrever a condição como um intervalo semiaberto `data_emissao >= DATE '2026-01-01' AND data_emissao < DATE '2027-01-01'`, preserva-se a exatidão (inclusive para `TIMESTAMP` com frações de segundo no fim do dia 31/12) e permite-se ao otimizador usar `Index Scan` ou `Bitmap Index Scan`.",
+      "option_analysis": {
+        "A": "Incorreto. Adicionar `ORDER BY` sem tornar o predicado SARGable não resolve a incapacidade de buscar `EXTRACT(YEAR FROM ...)` no B-tree.",
+        "B": "Incorreto. B-tree é o índice ideal para colunas `DATE`/`TIMESTAMP`, e índices Hash não suportam intervalos nem expressões não indexadas.",
+        "C": "Correto. Remover a função da coluna indexada usando intervalo semiaberto torna o predicado SARGable e viabiliza o uso do índice B-tree para a baixa seletividade (2%).",
+        "D": "Incorreto. Não existe exigência de todas as colunas do `SELECT` estarem no `WHERE`; um `Index-Only Scan` depende de o índice cobrir as colunas lidas (ex.: via `INCLUDE`) e do *visibility map*.",
+        "E": "Incorreto. `TO_CHAR(data_emissao, 'YYYY') = '2026'` também aplica função sobre a coluna, mantendo o predicado não SARGable; tampouco é um caso para `GIN`."
+      },
+      "references": [
+        "PostgreSQL Documentation — Using EXPLAIN / Indexes and ORDER BY.",
+        "Winand, M. SQL Performance Explained — Cap. 2 (The Where Clause / SARGability)."
+      ]
+    },
+    "tags": [
+      "plano-execucao",
+      "explain-analyze",
+      "sargability",
+      "otimizacao-sql",
+      "btree"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0008",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Modelagem dimensional: tipos de medidas (aditivas, semiaditivas e não aditivas)",
+    "difficulty": "medio",
+    "context_text": "Um Data Warehouse de supervisão de crédito do Banco Central possui a tabela fato de *snapshot* periódico mensal `Fato_Posicao_Credito`, cujo grão é **um contrato de crédito por instituição por mês**. Ela contém três métricas numéricas: `valor_concedido_mes`, `saldo_devedor_final` e `taxa_juros_anual`.",
+    "statement": "Segundo a metodologia de modelagem dimensional de Kimball, a classificação correta das métricas `valor_concedido_mes`, `saldo_devedor_final` e `taxa_juros_anual` é, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semiaditiva, aditiva e não aditiva."
+      },
+      {
+        "key": "B",
+        "text": "Aditiva, aditiva e semiaditiva."
+      },
+      {
+        "key": "C",
+        "text": "Não aditiva, semiaditiva e aditiva."
+      },
+      {
+        "key": "D",
+        "text": "Aditiva, não aditiva e não aditiva."
+      },
+      {
+        "key": "E",
+        "text": "Aditiva, semiaditiva e não aditiva."
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na classificação de Kimball:\n- **Aditiva**: pode ser somada validamente ao longo de **todas** as dimensões, inclusive o tempo (ex.: `valor_concedido_mes` — fluxo no período);\n- **Semiaditiva**: pode ser somada em algumas dimensões (como cliente, agência ou instituição), mas **não** ao longo do tempo (ex.: `saldo_devedor_final` — variável de estoque; somar o saldo de janeiro com o de fevereiro duplica a dívida);\n- **Não aditiva**: não pode ser somada em **nenhuma** dimensão (ex.: `taxa_juros_anual`, percentuais e razões — exigem ponderação ou recálculo a partir de numerador e denominador).",
+      "option_analysis": {
+        "A": "Incorreto. Inverte `valor_concedido_mes` (fluxo, plenamente aditivo) com `saldo_devedor_final` (estoque, semiaditivo).",
+        "B": "Incorreto. `saldo_devedor_final` não deve ser somado ao longo do tempo, e `taxa_juros_anual` não é somável em nenhuma dimensão.",
+        "C": "Incorreto. `valor_concedido_mes` é aditiva e `taxa_juros_anual` é não aditiva.",
+        "D": "Incorreto. `saldo_devedor_final` pode ser somado entre instituições/contratos em uma mesma data-base, logo é semiaditiva (não totalmente não aditiva).",
+        "E": "Correto. Fluxo (`valor_concedido_mes`) é aditivo, estoque (`saldo_devedor_final`) é semiaditivo e taxa (`taxa_juros_anual`) é não aditiva."
+      },
+      "references": [
+        "Kimball, R.; Ross, M. The Data Warehouse Toolkit — 3ª ed., Cap. 2 e Cap. 4 (Periodic Snapshot Fact Tables)."
+      ]
+    },
+    "tags": [
+      "data-warehouse",
+      "kimball",
+      "tabela-fato",
+      "semiaditiva",
+      "modelagem-dimensional"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0009",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Modelagem dimensional: Slowly Changing Dimensions (SCD)",
+    "difficulty": "medio",
+    "context_text": "No Data Warehouse do BCB, a dimensão `Dim_Instituicao` armazena o segmento prudencial (`S1` a `S5`) de cada instituição financeira. Uma instituição pode migrar de segmento ao longo do tempo. Os requisitos de auditoria exigem: (i) preservar **todo** o histórico completo de enquadramentos anteriores; e (ii) associar automaticamente cada fato passado ao segmento vigente **na data exata** da ocorrência.",
+    "statement": "A técnica de *Slowly Changing Dimension* (SCD) mais indicada para atender diretamente a esses requisitos é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "SCD Tipo 1, sobrescrevendo o valor do segmento no registro existente e utilizando a chave natural (CNPJ) como chave primária da dimensão."
+      },
+      {
+        "key": "B",
+        "text": "SCD Tipo 2, inserindo uma nova linha na dimensão com nova chave substituta (*surrogate key*), datas de início e fim de vigência e indicador de registro atual."
+      },
+      {
+        "key": "C",
+        "text": "SCD Tipo 3, acrescentando uma única coluna `segmento_anterior` na mesma linha para registrar indefinidamente todas as transições históricas."
+      },
+      {
+        "key": "D",
+        "text": "SCD Tipo 0, mantendo o atributo estático e bloqueando qualquer atualização do segmento prudencial após a carga inicial da instituição."
+      },
+      {
+        "key": "E",
+        "text": "SCD Tipo 5, descartando a chave substituta na tabela fato e unindo fatos passados sempre ao segmento mais recente via `CNPJ`."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "A técnica **SCD Tipo 2** é o padrão clássico de Kimball para manter histórico completo e ilimitado de alterações em atributos dimensionais. Cada mudança gera uma **nova linha** em `Dim_Instituicao` com uma nova *surrogate key*, além de metadados temporais (`dt_inicio_vigencia`, `dt_fim_vigencia`, `flag_atual`). Assim, os fatos antigos permanecem apontando para a *surrogate key* vigente à época, enquanto novos fatos apontam para a nova linha.",
+      "option_analysis": {
+        "A": "Incorreto. SCD Tipo 1 sobrescreve o valor antigo, destruindo o histórico e violando ambos os requisitos de auditoria.",
+        "B": "Correto. SCD Tipo 2 preserva todo o histórico de versões e garante associação temporal exata dos fatos via *surrogate key*.",
+        "C": "Incorreto. SCD Tipo 3 guarda histórico limitado (geralmente apenas o valor anterior e o atual), não atendendo a um número arbitrário de mudanças históricas.",
+        "D": "Incorreto. SCD Tipo 0 mantém valores imutáveis (retenção do original), impedindo registrar novas mudanças de segmento.",
+        "E": "Incorreto. SCD Tipo 5 combina mini-dimensão (Tipo 4) com *outrigger* Tipo 1 apontando para o perfil atual, e não descarta *surrogate keys* para reatribuir fatos passados apenas ao valor atual."
+      },
+      "references": [
+        "Kimball, R.; Ross, M. The Data Warehouse Toolkit — 3ª ed., Cap. 5 (Slowly Changing Dimension Techniques)."
+      ]
+    },
+    "tags": [
+      "scd",
+      "scd-tipo-2",
+      "data-warehouse",
+      "surrogate-key",
+      "kimball"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0010",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Modelagem dimensional: Star Schema vs. Snowflake Schema",
+    "difficulty": "dificil",
+    "context_text": "Uma equipe de arquitetura de BI do BCB avalia converter um modelo *Star Schema* em *Snowflake Schema* para um Data Warehouse cuja tabela fato concentra 97% do volume total em disco, com foco principal em velocidade de consultas OLAP e simplicidade de consumo por ferramentas de autoatendimento.",
+    "statement": "Considerando os trade-offs entre *Star Schema* e *Snowflake Schema* nesse cenário, é correto afirmar que:",
+    "options": [
+      {
+        "key": "A",
+        "text": "O *Snowflake Schema* elimina a necessidade de chaves substitutas nas dimensões e sempre reduz o tempo de execução das consultas analíticas por minimizar junções."
+      },
+      {
+        "key": "B",
+        "text": "O *Star Schema* exige que todas as dimensões estejam na terceira forma normal (3FN), enquanto o *Snowflake Schema* desnormaliza intencionalmente as hierarquias dimensionais."
+      },
+      {
+        "key": "C",
+        "text": "Converter para *Snowflake Schema* reduzirá proporcionalmente em mais de 50% o armazenamento total do Data Warehouse, já que dimensões normalizadas comprimem também a tabela fato."
+      },
+      {
+        "key": "D",
+        "text": "Manter o *Star Schema* é em regra preferível nesse contexto, pois o ganho de espaço obtido ao normalizar dimensões (3% do volume) é marginal frente à maior quantidade de junções e complexidade das consultas no *Snowflake*."
+      },
+      {
+        "key": "E",
+        "text": "O *Star Schema* impede a criação de hierarquias analíticas (*drill-down* e *roll-up*) nas ferramentas OLAP, que só funcionam sobre dimensões normalizadas em *Snowflake*."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "No **Star Schema**, as tabelas dimensão são intencionalmente desnormalizadas (em geral até 2FN), reduzindo o número de junções necessárias entre fato e dimensões e simplificando o SQL/BI. No **Snowflake Schema**, as dimensões são normalizadas (3FN) em subtabelas hierárquicas, reduzindo redundância e facilitando manutenção pontual de atributos, porém exigindo mais `JOIN`s em leitura. Quando a tabela fato representa 97% do armazenamento total, normalizar dimensões (3%) gera economia irrelevante frente ao custo adicional de junções e complexidade.",
+      "option_analysis": {
+        "A": "Incorreto. O *Snowflake* **aumenta** o número de junções (por quebrar dimensões em várias tabelas) e continua utilizando chaves substitutas normalmente.",
+        "B": "Incorreto. Inverte completamente as definições: *Star Schema* desnormaliza dimensões; *Snowflake Schema* normaliza dimensões.",
+        "C": "Incorreto. Se todas as dimensões somadas representam apenas 3% do banco, normalizá-las jamais reduzirá o espaço total em mais de 50%.",
+        "D": "Correto. Nesse cenário, o benefício de desempenho e simplicidade do *Star Schema* supera com folga a economia marginal de disco proporcionada pelo *Snowflake*.",
+        "E": "Incorreto. Ferramentas OLAP realizam *drill-down* e *roll-up* perfeitamente sobre *Star Schema* usando os atributos hierárquicos desnormalizados dentro da própria dimensão."
+      },
+      "references": [
+        "Kimball, R.; Ross, M. The Data Warehouse Toolkit — 3ª ed., Cap. 1 e Cap. 2 (Star vs. Snowflaking).",
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Cap. 29 (Data Warehousing)."
+      ]
+    },
+    "tags": [
+      "star-schema",
+      "snowflake-schema",
+      "modelagem-dimensional",
+      "olap",
+      "data-warehouse"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0011",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Bancos de dados NoSQL: famílias e adequação a casos de uso",
+    "difficulty": "medio",
+    "context_text": "A diretoria de tecnologia e dados do BCB avalia soluções NoSQL especializadas para quatro cargas de trabalho distintas:\n\n- **Caso I**: identificar ciclos indiretos e caminhos curtos entre milhares de contas e empresas suspeitas de lavagem de dinheiro (PLD/FT);\n- **Caso II**: cache de altíssima velocidade para tokens de sessão e limites de *rate limiting*, acessados exclusivamente por identificador único;\n- **Caso III**: ingestão contínua e distribuída de telemetria de pagamentos de alta escrita, consultada por chave de partição e intervalo temporal (*clustering key*);\n- **Caso IV**: armazenamento de formulários regulatórios semiestruturados cujos campos variam conforme o tipo de instituição e versão da norma.",
+    "statement": "A sequência de famílias NoSQL mais aderente aos Casos I, II, III e IV é, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Grafo, Chave-Valor, Colunar (*wide-column*) e Documento."
+      },
+      {
+        "key": "B",
+        "text": "Colunar (*wide-column*), Documento, Grafo e Chave-Valor."
+      },
+      {
+        "key": "C",
+        "text": "Grafo, Colunar (*wide-column*), Chave-Valor e Documento."
+      },
+      {
+        "key": "D",
+        "text": "Documento, Chave-Valor, Grafo e Colunar (*wide-column*)."
+      },
+      {
+        "key": "E",
+        "text": "Chave-Valor, Grafo, Documento e Colunar (*wide-column*)."
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "summary": "Cada família NoSQL otimiza um padrão específico de modelagem e acesso:\n- **Grafo** (ex.: Neo4j): ideal para consultas de travessia *multi-hop*, detecção de ciclos e redes de relacionamento (PLD/FT);\n- **Chave-Valor** (ex.: Redis): ideal para *lookups* simples e cache de baixíssima latência por chave única;\n- **Colunar / *wide-column*** (ex.: Apache Cassandra, ScyllaDB): otimizado para alta taxa de escrita distribuída e leituras por chave de partição + ordenação por *clustering key*;\n- **Documento** (ex.: MongoDB): ideal para registros hierárquicos semiestruturados com esquema flexível (JSON/BSON).",
+      "option_analysis": {
+        "A": "Correto. Alinha exatamente cada caso de uso à força estrutural da respectiva família NoSQL.",
+        "B": "Incorreto. Inverte todas as quatro associações de caso de uso.",
+        "C": "Incorreto. Inverte Chave-Valor (cache simples) com Colunar (séries de alta escrita por partição e clustering key).",
+        "D": "Incorreto. Documento não é o modelo natural para caminhos/ciclos multi-hop, nem Grafo para séries temporais de alta taxa de escrita.",
+        "E": "Incorreto. Chave-Valor não é indicado para travessia de ciclos, nem Colunar para formulários semiestruturados de esquema heterogêneo."
+      },
+      "references": [
+        "Kleppmann, M. Designing Data-Intensive Applications — Cap. 2 (Data Models and Query Languages).",
+        "Sadalage, P. J.; Fowler, M. NoSQL Distilled — Cap. 8–11."
+      ]
+    },
+    "tags": [
+      "nosql",
+      "grafo",
+      "chave-valor",
+      "wide-column",
+      "documento"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0012",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Sistemas distribuídos: Teorema CAP e Teorema PACELC",
+    "difficulty": "dificil",
+    "context_text": "Um arquiteto de dados do BCB compara duas plataformas distribuídas replicadas entre Brasília e São Paulo para compor uma infraestrutura crítica do SFN:\n\n- **Plataforma X**: durante uma partição de rede entre regiões, rejeita escritas no lado isolado para preservar consistência linearizável; mesmo sem partição, replica síncronamente antes de confirmar leituras/escritas consistentes.\n- **Plataforma Y**: durante uma partição de rede, continua aceitando leituras e escritas localmente com consistência eventual; mesmo sem partição, responde a partir da réplica local para minimizar a latência.",
+    "statement": "À luz dos teoremas **CAP** e **PACELC**, as classificações das Plataformas X e Y são, respectivamente:",
+    "options": [
+      {
+        "key": "A",
+        "text": "X: `CA` (no CAP) e `PA/EC` (no PACELC); Y: `AP` (no CAP) e `PC/EL` (no PACELC)."
+      },
+      {
+        "key": "B",
+        "text": "X: `CP` (no CAP) e `PC/EL` (no PACELC); Y: `AP` (no CAP) e `PA/EC` (no PACELC)."
+      },
+      {
+        "key": "C",
+        "text": "X: `CP` (no CAP) e `PC/EC` (no PACELC); Y: `AP` (no CAP) e `PA/EL` (no PACELC)."
+      },
+      {
+        "key": "D",
+        "text": "X: `CA` (no CAP) e `PC/EC` (no PACELC); Y: `CP` (no CAP) e `PA/EL` (no PACELC)."
+      },
+      {
+        "key": "E",
+        "text": "X: `AP` (no CAP) e `PA/EC` (no PACELC); Y: `CP` (no CAP) e `PC/EL` (no PACELC)."
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Pelo **Teorema CAP**, em um sistema distribuído sujeito a partições de rede (`P`), é preciso optar entre **Consistência** linearizável (`C`) e **Disponibilidade** total (`A`). O **Teorema PACELC** (Daniel Abadi) estende o CAP: *if there is a Partition (`P`), trade off Availability (`A`) vs. Consistency (`C`); Else (`E`), when the system runs normally, trade off Latency (`L`) vs. Consistency (`C`)*. Assim:\n- **Plataforma X**: sacrifica disponibilidade sob partição (`CP` / `PC`) e prioriza consistência sobre latência em operação normal (`EC`) → **`CP` e `PC/EC`** (ex.: Google Spanner, CockroachDB).\n- **Plataforma Y**: prioriza disponibilidade sob partição (`AP` / `PA`) e prioriza baixa latência sobre consistência em operação normal (`EL`) → **`AP` e `PA/EL`** (ex.: Cassandra/DynamoDB em quórum fraco).",
+      "option_analysis": {
+        "A": "Incorreto. Sistemas distribuídos entre regiões estão sujeitos a partições, portanto não se classificam simplesmente como `CA` sacrificando tolerância a partição; além disso, X prioriza consistência em ambos os cenários (`PC/EC`), não `PA/EC`.",
+        "B": "Incorreto. Troca os termos `E` (normal): X não prioriza latência (`EL`), e Y não prioriza consistência (`EC`).",
+        "C": "Correto. X é `CP` e `PC/EC`; Y é `AP` e `PA/EL`, refletindo com precisão os trade-offs em partição e em operação normal.",
+        "D": "Incorreto. X tolera partição abrindo mão de disponibilidade (`CP`, não `CA`), e Y prioriza disponibilidade sob partição (`AP`, não `CP`).",
+        "E": "Incorreto. Inverte completamente as classificações de X e Y."
+      },
+      "references": [
+        "Abadi, D. J. (2012). Consistency Tradeoffs in Modern Distributed Database System Design: CAP is Only Part of the Story (IEEE Computer).",
+        "Kleppmann, M. Designing Data-Intensive Applications — Cap. 9 (Consistency and Consensus)."
+      ]
+    },
+    "tags": [
+      "teorema-cap",
+      "pacelc",
+      "sistemas-distribuidos",
+      "consistencia",
+      "nosql"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0013",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Data Lakehouse e formatos de tabela abertos (Delta Lake e Apache Iceberg)",
+    "difficulty": "dificil",
+    "context_text": "Um Data Lake do BCB armazena diretamente arquivos Parquet particionados por data em *object storage*, mas enfrenta três problemas graves: (i) leituras inconsistentes quando pipelines gravam simultaneamente novos lotes; (ii) dificuldade para executar exclusões/atualizações pontuais exigidas pela LGPD; e (iii) impossibilidade de reproduzir exatamente o estado de uma tabela como existia na data de fechamento de uma auditoria passada. A equipe propõe evoluir para uma arquitetura **Data Lakehouse** adotando um formato de tabela aberto como **Apache Iceberg** ou **Delta Lake**.",
+    "statement": "O mecanismo arquitetural central por meio do qual formatos como Iceberg e Delta Lake resolvem esses três problemas sobre o *object storage* é:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Substituir todos os arquivos Parquet por registros JSON linha a linha indexados em um banco em memória centralizado, eliminando o uso de armazenamento de objetos."
+      },
+      {
+        "key": "B",
+        "text": "Manter uma camada transacional de metadados (log de transações ou árvore de *snapshots*/*manifests*) sobre arquivos imutáveis abertos, habilitando transações ACID, operações DML e *time travel*."
+      },
+      {
+        "key": "C",
+        "text": "Desabilitar o isolamento entre leitores e escritores e exigir bloqueios exclusivos globais de tabela (*table-level locks*) via FTP antes de qualquer consulta analítica."
+      },
+      {
+        "key": "D",
+        "text": "Converter automaticamente os arquivos analíticos em tabelas relacionais em memória no motor Spark, descartando qualquer histórico de versões anteriores após cada gravação."
+      },
+      {
+        "key": "E",
+        "text": "Impedir qualquer evolução de esquema (*schema evolution*) ou de particionamento, exigindo recriar fisicamente toda a tabela a cada nova coluna adicionada ou alteração de grão temporal."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "summary": "Formatos de tabela abertos do paradigma **Data Lakehouse** (como **Delta Lake** e **Apache Iceberg**) adicionam uma **camada de metadados transacionais** sobre arquivos colunares imutáveis (geralmente Parquet/ORC/Avro) em *object storage* de baixo custo. O Delta Lake usa um *transaction log* (`_delta_log`) ordenado e o Apache Iceberg usa metadados hierárquicos (*catalog → metadata file → manifest list → manifest files*). Isso viabiliza transações **ACID** com isolamento de *snapshot* (evitando leituras sujas), operações `UPDATE`/`DELETE`/`MERGE` (essenciais para LGPD/CDC) e ***time travel*** (consulta reprodutível a versões históricas antes da limpeza de arquivos antigos via *vacuum*/expiração).",
+      "option_analysis": {
+        "A": "Incorreto. Um Data Lakehouse **mantém** o *object storage* e arquivos abertos eficientes como Parquet; substituí-los por JSON em memória destruiria o custo-benefício e a escalabilidade.",
+        "B": "Correto. A camada transacional de metadados (*transaction log* ou *snapshots*/*manifests*) sobre arquivos abertos é o alicerce do Lakehouse para ACID, DML e *time travel*.",
+        "C": "Incorreto. O Lakehouse usa controle de concorrência otimista e isolamento de *snapshot*, permitindo leitores simultâneos sem travamento global exclusivo via FTP.",
+        "D": "Incorreto. O armazenamento continua persistido no *object storage* com retenção configurável de *snapshots* históricos justamente para *time travel* e auditoria.",
+        "E": "Incorreto. Tanto Delta quanto Iceberg suportam *schema evolution* segura; o Iceberg destaca-se adicionalmente pela *partition evolution* sem necessidade de reescrever dados antigos."
+      },
+      "references": [
+        "Armbrust, M. et al. (2021). Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics (CIDR).",
+        "Apache Iceberg Specification & Delta Lake Protocol Documentation."
+      ]
+    },
+    "tags": [
+      "data-lakehouse",
+      "apache-iceberg",
+      "delta-lake",
+      "acid",
+      "time-travel"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
+  },
+  {
+    "id": "bcb-2026-ai-p3-bd-0014",
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Arquitetura Data Mesh e seus quatro princípios fundamentais",
+    "difficulty": "medio",
+    "context_text": "Uma organização reguladora enfrenta forte gargalo porque uma única equipe central de engenharia de dados precisa entender regras complexas de negócio de crédito, câmbio, Pix e estatísticas monetárias para manter todos os pipelines analíticos. Para escalar em escala organizacional sem perder segurança nem interoperabilidade, avalia-se adotar o paradigma sociotécnico **Data Mesh**.",
+    "statement": "Os quatro princípios fundamentais do **Data Mesh**, definidos por Zhamak Dehghani, e sua correta interpretação organizacional são contemplados na alternativa:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Centralização de todos os pipelines em uma equipe única; dados como tabelas brutas; infraestrutura operada manualmente por cada área; e ausência de governança global."
+      },
+      {
+        "key": "B",
+        "text": "Propriedade centralizada no time de TI; substituição obrigatória do *object storage* por bancos em grafo; autoatendimento apenas para leitura; e governança exclusivamente manual."
+      },
+      {
+        "key": "C",
+        "text": "Eliminação de contratos de dados; cópia integral de todos os sistemas OLTP em um único Data Warehouse monolítico; governança fechada por domínio sem interoperabilidade; e foco em código legado."
+      },
+      {
+        "key": "D",
+        "text": "Propriedade descentralizada orientada a domínios; dados como produto (*data as a product*); plataforma de dados de autoatendimento (*self-serve*); e governança computacional federada."
+      },
+      {
+        "key": "E",
+        "text": "Separação total sem padrões comuns de segurança ou catálogo; adoção obrigatória de um único fornecedor proprietário de nuvem; e transferência da responsabilidade de qualidade apenas para os consumidores finais."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "summary": "O **Data Mesh** é uma abordagem sociotécnica (não um produto tecnológico específico) baseada em quatro princípios interdependentes:\n1. **Propriedade descentralizada orientada a domínios** (*Domain-Oriented Decentralized Data Ownership*): quem conhece o negócio (ex.: Pix, Crédito, Câmbio) é responsável pelos seus dados analíticos;\n2. **Dados como produto** (*Data as a Product*): cada domínio trata seus dados como produto descobrível, endereçável, confiável, seguro e interoperável, com SLAs claros;\n3. **Plataforma de dados de autoatendimento** (*Self-Serve Data Infrastructure Platform*): infraestrutura comum abstrai complexidade operacional para que domínios publiquem produtos de dados;\n4. **Governança computacional federada** (*Federated Computational Governance*): padrões globais de segurança, LGPD e interoperabilidade são definidos por comitê federado e aplicados de forma automatizada.",
+      "option_analysis": {
+        "A": "Incorreto. O Data Mesh justamente combate a centralização em equipe única e exige governança federada automatizada, além de tratar dados como produtos curados.",
+        "B": "Incorreto. Não centraliza propriedade na TI nem impõe bancos em grafo; uma plataforma Lakehouse pode inclusive servir como base da plataforma de autoatendimento.",
+        "C": "Incorreto. Contratos de dados e interoperabilidade são essenciais ao princípio de dados como produto, e o paradigma se opõe ao monólito centralizado único.",
+        "D": "Correto. Lista exatamente os quatro princípios fundamentais definidos por Zhamak Dehghani.",
+        "E": "Incorreto. Rejeita padrões comuns, impõe *vendor lock-in* proprietário e transfere qualidade para o consumidor, violando frontalmente o conceito de *data as a product* e governança federada."
+      },
+      "references": [
+        "Dehghani, Z. (2022). Data Mesh: Delivering Data-Driven Value at Scale (O'Reilly)."
+      ]
+    },
+    "tags": [
+      "data-mesh",
+      "governanca-federada",
+      "data-as-a-product",
+      "arquitetura-dados"
+    ],
+    "source_type": "ai_generated",
+    "format": "multiple_choice",
+    "module": "especifico",
+    "exam_metadata": {
+      "year": 2026,
+      "board": "FGV (Estilo)",
+      "exam_name": "Inédita — Auditor BCB 2026",
+      "original_number": null,
+      "source_url": null,
+      "annulled": false
+    },
+    "images": [],
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "verification": {
+      "status": "verified",
+      "verified_by": "subagent_verifier_blind_v1",
+      "blind_solve_matched": true,
+      "verified_at": "2026-12-31T16:28:08Z",
+      "outdated_warning": null
+    }
   }
 ]
