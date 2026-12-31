@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "totals": {
+    "total": 0,
+    "past_exam": 0,
+    "ai_generated": 0
+  },
+  "general": {
+    "counts": {
+      "total": 0,
+      "past_exam": 0,
+      "ai_generated": 0
+    },
+    "subjects": [
+      {
+        "id": "lingua_portuguesa",
+        "name": "Língua Portuguesa",
+        "file": "geral/lingua_portuguesa.json",
+        "exam_questions": 10,
+        "mvp_ai_target": 12,
+        "counts": {
+          "total": 0,
+          "past_exam": 0,
+          "ai_generated": 0
+        }
+      },
+      {
+        "id": "lingua_inglesa",
+        "name": "Língua Inglesa",
+        "file": "geral/lingua_inglesa.json",
+        "exam_questions": 8,
+        "mvp_ai_target": 10,
+        "counts": {
+          "total": 0,
+          "past_exam": 0,
+          "ai_generated": 0
+        }
+      },
+      {
+        "id": "raciocinio_logico",
+        "name": "Raciocínio Lógico-Matemático",
+        "file": "geral/raciocinio_logico.json",
+        "exam_questions": 6,
+        "mvp_ai_target": 9,
+        "counts": {
+          "total": 0,
+          "past_exam": 0,
+          "ai_generated": 0
+        }
+      },
+      {
+        "id": "legislacao_etica",
+        "name": "Legislação e Ética",
+        "file": "geral/legislacao_etica.json",
+        "exam_questions": 6,
+        "mvp_ai_target": 9,
+        "counts": {
+          "total": 0,
+          "past_exam": 0,
+          "ai_generated": 0
+        }
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "perfil_1_supervisao",
+      "short_name": "Perfil 1 — Supervisão do SFN",
+      "name": "Supervisão do Sistema Financeiro Nacional",
+      "counts": {
+        "total": 0,
+        "past_exam": 0,
+        "ai_generated": 0
+      },
+      "subjects": [
+        {
+          "id": "contabilidade_instituicoes_financeiras",
+          "name": "Contabilidade de Instituições Financeiras",
+          "file": "perfil_1_supervisao/contabilidade_instituicoes_financeiras.json",
+          "exam_questions": 12,
+          "mvp_ai_target": 8,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "supervisao_sfn_spb",
+          "name": "Supervisão do SFN e do SPB",
+          "file": "perfil_1_supervisao/supervisao_sfn_spb.json",
+          "exam_questions": 12,
+          "mvp_ai_target": 8,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "direito_adm_com_emp_penal",
+          "name": "Direito Administrativo, Comercial, Empresarial e Penal",
+          "file": "perfil_1_supervisao/direito_adm_com_emp_penal.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "financas_p1",
+          "name": "Finanças",
+          "file": "perfil_1_supervisao/financas.json",
+          "exam_questions": 16,
+          "mvp_ai_target": 11,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "perfil_2_politica_economica",
+      "short_name": "Perfil 2 — Política Econômica",
+      "name": "Política Econômica",
+      "counts": {
+        "total": 0,
+        "past_exam": 0,
+        "ai_generated": 0
+      },
+      "subjects": [
+        {
+          "id": "macroeconomia",
+          "name": "Macroeconomia",
+          "file": "perfil_2_politica_economica/macroeconomia.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "microeconomia",
+          "name": "Microeconomia",
+          "file": "perfil_2_politica_economica/microeconomia.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "financas_p2",
+          "name": "Finanças",
+          "file": "perfil_2_politica_economica/financas.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "estatistica_econometria",
+          "name": "Estatística e Econometria",
+          "file": "perfil_2_politica_economica/estatistica_econometria.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "perfil_3_inteligencia_dados",
+      "short_name": "Perfil 3 — Inteligência de Dados",
+      "name": "Inteligência de Dados",
+      "counts": {
+        "total": 0,
+        "past_exam": 0,
+        "ai_generated": 0
+      },
+      "subjects": [
+        {
+          "id": "bancos_de_dados",
+          "name": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+          "file": "perfil_3_inteligencia_dados/bancos_de_dados.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "programacao_eng_software_dados",
+          "name": "Programação e Engenharia de Software aplicada a Dados",
+          "file": "perfil_3_inteligencia_dados/programacao_eng_software_dados.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "engenharia_processamento_dados",
+          "name": "Engenharia, Integração e Processamento de Dados",
+          "file": "perfil_3_inteligencia_dados/engenharia_processamento_dados.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "probabilidade_estatistica_inferencia",
+          "name": "Probabilidade, Estatística, Econometria e Inferência",
+          "file": "perfil_3_inteligencia_dados/probabilidade_estatistica_inferencia.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "bi_visualizacao_dados",
+          "name": "Análise, BI e Visualização de Dados",
+          "file": "perfil_3_inteligencia_dados/bi_visualizacao_dados.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "ml_ciencia_dados_ia",
+          "name": "Aprendizado de Máquina, Ciência de Dados e IA",
+          "file": "perfil_3_inteligencia_dados/ml_ciencia_dados_ia.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "governanca_privacidade_ia_responsavel",
+          "name": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+          "file": "perfil_3_inteligencia_dados/governanca_privacidade_ia_responsavel.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "inteligencia_decisao_setor_publico",
+          "name": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+          "file": "perfil_3_inteligencia_dados/inteligencia_decisao_setor_publico.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "perfil_4_seguranca_cibernetica",
+      "short_name": "Perfil 4 — Segurança Cibernética",
+      "name": "Segurança Cibernética",
+      "counts": {
+        "total": 0,
+        "past_exam": 0,
+        "ai_generated": 0
+      },
+      "subjects": [
+        {
+          "id": "gestao_ameacas_riscos",
+          "name": "Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos",
+          "file": "perfil_4_seguranca_cibernetica/gestao_ameacas_riscos.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "defesa_cibernetica_incidentes",
+          "name": "Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes",
+          "file": "perfil_4_seguranca_cibernetica/defesa_cibernetica_incidentes.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "seguranca_aplicacoes_ia",
+          "name": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_aplicacoes_ia.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "seguranca_nuvem_conteineres",
+          "name": "Segurança de Nuvem, Contêineres e Orquestração",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_nuvem_conteineres.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "seguranca_redes_identidades_so",
+          "name": "Segurança de Redes, Identidades e Sistemas Operacionais",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_redes_identidades_so.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 6,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "criptografia_chaves_pam",
+          "name": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+          "file": "perfil_4_seguranca_cibernetica/criptografia_chaves_pam.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 6,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "arquitetura_controles_seguranca",
+          "name": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+          "file": "perfil_4_seguranca_cibernetica/arquitetura_controles_seguranca.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        },
+        {
+          "id": "governanca_normas_privacidade",
+          "name": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+          "file": "perfil_4_seguranca_cibernetica/governanca_normas_privacidade.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "counts": {
+            "total": 0,
+            "past_exam": 0,
+            "ai_generated": 0
+          }
+        }
+      ]
+    }
+  ]
+}

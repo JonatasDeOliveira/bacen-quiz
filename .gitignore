@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Raw downloaded exam PDFs / cache (do not commit heavy binaries)
+pipeline/cache/
+pipeline/raw_pdfs/
+*.pdf
+
+# Node / Frontend
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+*.local
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

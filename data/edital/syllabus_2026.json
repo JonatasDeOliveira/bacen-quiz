@@ -1,0 +1,461 @@
+{
+  "exam": {
+    "name": "Concurso Público para Auditor do Banco Central do Brasil",
+    "edital": "Edital nº 01/2026, de 24 de dezembro de 2026",
+    "board": "FGV",
+    "exam_date": "2027-04-11",
+    "total_objective_questions": 90,
+    "general_questions": 30,
+    "specific_questions": 60,
+    "min_general_correct": 15,
+    "min_specific_correct": 30,
+    "format": "multiple_choice",
+    "alternatives": ["A", "B", "C", "D", "E"]
+  },
+  "general_module": {
+    "id": "geral",
+    "name": "Conhecimentos Gerais (Módulo I)",
+    "description": "Comum a todos os 4 perfis de Auditor do Banco Central do Brasil.",
+    "total_exam_questions": 30,
+    "mvp_ai_target": 40,
+    "subjects": [
+      {
+        "id": "lingua_portuguesa",
+        "name": "Língua Portuguesa",
+        "file": "geral/lingua_portuguesa.json",
+        "exam_questions": 10,
+        "mvp_ai_target": 12,
+        "topics": [
+          "Compreensão e interpretação de textos",
+          "Tipologia e gêneros textuais",
+          "Coesão e coerência textual",
+          "Semântica, significação vocabular e reescrita de frases",
+          "Sintaxe do período simples e composto",
+          "Concordância verbal e nominal",
+          "Regência verbal e nominal e emprego da crase",
+          "Pontuação e efeitos de sentido",
+          "Ortografia oficial e acentuação gráfica",
+          "Emprego das classes de palavras e tempos/modos verbais"
+        ]
+      },
+      {
+        "id": "lingua_inglesa",
+        "name": "Língua Inglesa",
+        "file": "geral/lingua_inglesa.json",
+        "exam_questions": 8,
+        "mvp_ai_target": 10,
+        "topics": [
+          "Compreensão e interpretação de textos econômicos, financeiros e institucionais",
+          "Vocabulário técnico de bancos centrais, política monetária e finanças",
+          "Estratégias de leitura: ideia principal, inferência e referência pronominal",
+          "Estruturas gramaticais e conectores discursivos em inglês",
+          "Falsos cognatos, expressões idiomáticas e phrasal verbs em contexto formal"
+        ]
+      },
+      {
+        "id": "raciocinio_logico",
+        "name": "Raciocínio Lógico-Matemático",
+        "file": "geral/raciocinio_logico.json",
+        "exam_questions": 6,
+        "mvp_ai_target": 9,
+        "topics": [
+          "Lógica proposicional: proposições, conectivos, tabelas-verdade e equivalências",
+          "Lógica de argumentação, diagramas lógicos e quantificadores",
+          "Análise combinatória e princípio fundamental da contagem",
+          "Probabilidade básica e condicional",
+          "Conjuntos, proporções, porcentagem e matemática financeira básica",
+          "Sequências lógicas, raciocínio analítico e resolução de problemas"
+        ]
+      },
+      {
+        "id": "legislacao_etica",
+        "name": "Legislação e Ética",
+        "file": "geral/legislacao_etica.json",
+        "exam_questions": 6,
+        "mvp_ai_target": 9,
+        "topics": [
+          "Lei nº 4.595/1964 (Sistema Financeiro Nacional e atribuições do CMN e BCB)",
+          "Lei Complementar nº 179/2021 (Autonomia do Banco Central do Brasil)",
+          "Código de Ética Profissional do Servidor Público (Decreto nº 1.171/1994) e Código de Conduta do BCB",
+          "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)",
+          "Lei nº 12.527/2011 (Lei de Acesso à Informação) e sigilo bancário (LC nº 105/2001)",
+          "Lei nº 13.709/2018 (LGPD) aplicada ao setor público",
+          "Improbidade Administrativa (Lei nº 8.429/1992 atualizada) e Lei Anticorrupção (Lei nº 12.846/2013)"
+        ]
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "perfil_1_supervisao",
+      "short_name": "Perfil 1 — Supervisão do SFN",
+      "name": "Supervisão do Sistema Financeiro Nacional",
+      "description": "Foco em contabilidade bancária, supervisão prudencial e SPB, direito aplicado e finanças corporativas/mercado.",
+      "vacancies": { "total": 37, "locations": { "Brasília/DF": 19, "São Paulo/SP": 18 } },
+      "total_exam_questions": 60,
+      "mvp_ai_target": 40,
+      "subjects": [
+        {
+          "id": "contabilidade_instituicoes_financeiras",
+          "name": "Contabilidade de Instituições Financeiras",
+          "file": "perfil_1_supervisao/contabilidade_instituicoes_financeiras.json",
+          "exam_questions": 12,
+          "mvp_ai_target": 8,
+          "topics": [
+            "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif)",
+            "Instrumentos financeiros: classificação, mensuração e hedge accounting (Res. CMN nº 4.966/2021)",
+            "Provisão para perdas esperadas associadas ao risco de crédito",
+            "Demonstrações financeiras de instituições financeiras e consolidação contábil",
+            "Operações de crédito, arrendamento mercantil, tesouraria e derivativos",
+            "Auditoria contábil e normas NBC TA aplicáveis ao setor financeiro"
+          ]
+        },
+        {
+          "id": "supervisao_sfn_spb",
+          "name": "Supervisão do SFN e do SPB",
+          "file": "perfil_1_supervisao/supervisao_sfn_spb.json",
+          "exam_questions": 12,
+          "mvp_ai_target": 8,
+          "topics": [
+            "Estrutura e regulação prudencial do SFN (Acordo de Basileia III, Índice de Basileia e liquidez)",
+            "Gerenciamento integrado de riscos e controles internos (Res. CMN nº 4.557 e 4.968)",
+            "Supervisão de conduta, PLD/FT (Lei nº 9.613/1998 e Circular BCB nº 3.978/2020)",
+            "Sistema de Pagamentos Brasileiro (SPB), arranjos de pagamento e Pix",
+            "Regimes especiais de resolução bancária (Intervenção, Liquidação Extrajudicial e RAET)",
+            "Open Finance e inovações regulatórias no sistema financeiro"
+          ]
+        },
+        {
+          "id": "direito_adm_com_emp_penal",
+          "name": "Direito Administrativo, Comercial, Empresarial e Penal",
+          "file": "perfil_1_supervisao/direito_adm_com_emp_penal.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "topics": [
+            "Direito Administrativo: atos, processo administrativo (Lei nº 9.784/1999) e poder de polícia",
+            "Processo administrativo sancionador na esfera do BCB (Lei nº 13.506/2017)",
+            "Licitações e contratos administrativos (Lei nº 14.133/2021) e responsabilidade civil do Estado",
+            "Direito Empresarial e Societário: sociedades anônimas (Lei nº 6.404/1976), títulos de crédito e contratos mercantis",
+            "Direito Penal Econômico: crimes contra o SFN (Lei nº 7.492/1986) e lavagem de dinheiro",
+            "Recuperação judicial, falência (Lei nº 11.101/2005) e regime jurídico das instituições financeiras"
+          ]
+        },
+        {
+          "id": "financas_p1",
+          "name": "Finanças",
+          "file": "perfil_1_supervisao/financas.json",
+          "exam_questions": 16,
+          "mvp_ai_target": 11,
+          "topics": [
+            "Matemática financeira avançada, taxa de juros e estrutura a termo (ETTJ)",
+            "Avaliação de ativos de renda fixa e renda variável (duration, convexidade, valuation)",
+            "Teoria de portfólio, CAPM e modelos multifatoriais",
+            "Mercados de derivativos: futuros, a termo, swaps e opções",
+            "Mensuração e gestão de riscos financeiros (VaR, Expected Shortfall, risco de crédito e liquidez)",
+            "Finanças corporativas: estrutura de capital, custo de capital (WACC) e análise de balanços"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfil_2_politica_economica",
+      "short_name": "Perfil 2 — Política Econômica",
+      "name": "Política Econômica",
+      "description": "Foco em macroeconomia, microeconomia, finanças e estatística/econometria aplicadas à política monetária e cambial.",
+      "vacancies": { "total": 10, "locations": { "Brasília/DF": 10 } },
+      "total_exam_questions": 60,
+      "mvp_ai_target": 40,
+      "subjects": [
+        {
+          "id": "macroeconomia",
+          "name": "Macroeconomia",
+          "file": "perfil_2_politica_economica/macroeconomia.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "topics": [
+            "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+            "Modelos IS-LM, IS-LM-BP (Mundell-Fleming) e oferta/demanda agregada (AS-AD)",
+            "Política monetária: regime de metas para inflação (Decreto nº 12.079/2024), regra de Taylor e canais de transmissão",
+            "Curva de Phillips, expectativas racionais e inconsistência dinâmica",
+            "Política fiscal, restrição orçamentária intertemporal e sustentabilidade da dívida pública",
+            "Crescimento econômico (Solow e modelos endógenos) e ciclos reais de negócios",
+            "Regimes cambiais, paridade de juros e economia internacional"
+          ]
+        },
+        {
+          "id": "microeconomia",
+          "name": "Microeconomia",
+          "file": "perfil_2_politica_economica/microeconomia.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "topics": [
+            "Teoria do consumidor: preferências, utilidade, demanda hicksiana/marshalliana e Slutsky",
+            "Teoria da firma: função de produção, custos, oferta e maximização de lucro",
+            "Estruturas de mercado: concorrência perfeita, monopólio, oligopólio (Cournot, Bertrand, Stackelberg)",
+            "Teoria dos jogos: equilíbrio de Nash, indução retroativa e jogos repetidos",
+            "Falhas de mercado: externalidades, bens públicos e assimetria de informação (seleção adversa e risco moral)",
+            "Equilíbrio geral e economia do bem-estar"
+          ]
+        },
+        {
+          "id": "financas_p2",
+          "name": "Finanças",
+          "file": "perfil_2_politica_economica/financas.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "topics": [
+            "Estrutura a termo da taxa de juros e precificação de títulos públicos",
+            "Modelos de precificação de ativos (CAPM, APT) e hipótese de mercados eficientes",
+            "Derivativos financeiros e arbitragem livre de risco",
+            "Gestão de riscos de mercado, crédito e liquidez em bancos centrais",
+            "Finanças internacionais e gestão de reservas internacionais"
+          ]
+        },
+        {
+          "id": "estatistica_econometria",
+          "name": "Estatística e Econometria",
+          "file": "perfil_2_politica_economica/estatistica_econometria.json",
+          "exam_questions": 20,
+          "mvp_ai_target": 13,
+          "topics": [
+            "Probabilidade, variáveis aleatórias, distribuições e teoremas limites",
+            "Inferência estatística: estimação pontual/intervalar, testes de hipóteses e máxima verossimilhança",
+            "Modelo de regressão linear clássico (MQO), propriedades e testes de especificação",
+            "Violação de hipóteses: heterocedasticidade, autocorrelação, multicolinearidade e endogeneidade",
+            "Variáveis instrumentais (MQ2E), dados em painel (efeitos fixos e aleatórios) e diferenças-em-diferenças",
+            "Séries temporais: estacionariedade, ARIMA, raízes unitárias, cointegração e modelos VAR/VEC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfil_3_inteligencia_dados",
+      "short_name": "Perfil 3 — Inteligência de Dados",
+      "name": "Inteligência de Dados",
+      "description": "Foco em engenharia e ciência de dados, bancos de dados, estatística/econometria, IA e governança no setor público.",
+      "vacancies": { "total": 38, "locations": { "Brasília/DF": 26, "São Paulo/SP": 7, "Rio de Janeiro/RJ": 5 } },
+      "total_exam_questions": 60,
+      "mvp_ai_target": 40,
+      "subjects": [
+        {
+          "id": "bancos_de_dados",
+          "name": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+          "file": "perfil_3_inteligencia_dados/bancos_de_dados.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "topics": [
+            "Modelagem relacional, normalização e integridade referencial",
+            "SQL avançado (window functions, CTEs, otimização de consultas e índices)",
+            "Modelagem dimensional (star schema, snowflake) e Data Warehouse",
+            "Bancos de dados NoSQL (documento, chave-valor, colunar, grafo) e teorema CAP",
+            "Arquiteturas modernas: Data Lake, Data Lakehouse e Data Mesh"
+          ]
+        },
+        {
+          "id": "programacao_eng_software_dados",
+          "name": "Programação e Engenharia de Software aplicada a Dados",
+          "file": "perfil_3_inteligencia_dados/programacao_eng_software_dados.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Python e R para análise e manipulação de dados (pandas, numpy, polars)",
+            "Estruturas de dados, algoritmos e complexidade computacional",
+            "Boas práticas de engenharia: versionamento (Git), testes automatizados e CI/CD para dados",
+            "APIs, serialização de dados (JSON, Parquet, Avro) e conteinerização"
+          ]
+        },
+        {
+          "id": "engenharia_processamento_dados",
+          "name": "Engenharia, Integração e Processamento de Dados",
+          "file": "perfil_3_inteligencia_dados/engenharia_processamento_dados.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "Pipelines ETL e ELT, orquestração de workflows e idempotência",
+            "Processamento distribuído em lote e streaming (Apache Spark, Kafka)",
+            "Integração de dados, CDC (Change Data Capture) e camadas Bronze/Silver/Gold",
+            "Observabilidade de dados, SLA, lineage e particionamento"
+          ]
+        },
+        {
+          "id": "probabilidade_estatistica_inferencia",
+          "name": "Probabilidade, Estatística, Econometria e Inferência",
+          "file": "perfil_3_inteligencia_dados/probabilidade_estatistica_inferencia.json",
+          "exam_questions": 10,
+          "mvp_ai_target": 7,
+          "topics": [
+            "Probabilidade, teorema de Bayes e distribuições estatísticas",
+            "Inferência estatística, testes A/B, p-valor, poder estatístico e intervalos de confiança",
+            "Regressão linear/logística, regularização (Ridge, Lasso) e inferência causal",
+            "Análise de séries temporais e previsão"
+          ]
+        },
+        {
+          "id": "bi_visualizacao_dados",
+          "name": "Análise, BI e Visualização de Dados",
+          "file": "perfil_3_inteligencia_dados/bi_visualizacao_dados.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Business Intelligence, OLAP (roll-up, drill-down, slice, dice) e indicadores (KPIs)",
+            "Princípios de visualização de dados, storytelling e acessibilidade de gráficos",
+            "Análise exploratória de dados (EDA) e detecção de outliers"
+          ]
+        },
+        {
+          "id": "ml_ciencia_dados_ia",
+          "name": "Aprendizado de Máquina, Ciência de Dados e IA",
+          "file": "perfil_3_inteligencia_dados/ml_ciencia_dados_ia.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "Aprendizado supervisionado e não supervisionado (árvores, ensemble, clustering, PCA)",
+            "Avaliação de modelos: matriz de confusão, ROC-AUC, F1, bias-variance e validação cruzada",
+            "Deep Learning, NLP, LLMs e RAG (Retrieval-Augmented Generation)",
+            "MLOps: drift de dados/conceito, registro e monitoramento de modelos em produção"
+          ]
+        },
+        {
+          "id": "governanca_privacidade_ia_responsavel",
+          "name": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+          "file": "perfil_3_inteligencia_dados/governanca_privacidade_ia_responsavel.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Governança de dados (DAMA-DMBOK), qualidade de dados e catálogos de metadados",
+            "LGPD (Lei nº 13.709/2018): bases legais, anonimização, pseudonimização e direitos do titular",
+            "Ética em IA, explicabilidade (XAI), viés algorítmico e justiça (fairness)",
+            "Segurança e controle de acesso em plataformas de dados"
+          ]
+        },
+        {
+          "id": "inteligencia_decisao_setor_publico",
+          "name": "Inteligência de Decisão, Setor Público e Contexto Institucional",
+          "file": "perfil_3_inteligencia_dados/inteligencia_decisao_setor_publico.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Tomada de decisão orientada a dados e avaliação de políticas públicas",
+            "Governo digital (Lei nº 14.129/2021), dados abertos e interoperabilidade",
+            "Contexto institucional do BCB: Open Finance, Pix, Drex e supervisão baseada em dados (SupTech)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfil_4_seguranca_cibernetica",
+      "short_name": "Perfil 4 — Segurança Cibernética",
+      "name": "Segurança Cibernética",
+      "description": "Foco em defesa cibernética, gestão de riscos, AppSec/IA, nuvem/contêineres, redes/IAM, criptografia e governança.",
+      "vacancies": { "total": 15, "locations": { "Brasília/DF": 15 } },
+      "total_exam_questions": 60,
+      "mvp_ai_target": 40,
+      "subjects": [
+        {
+          "id": "gestao_ameacas_riscos",
+          "name": "Gestão de Ameaças, Vulnerabilidades e Riscos Cibernéticos",
+          "file": "perfil_4_seguranca_cibernetica/gestao_ameacas_riscos.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "Metodologias de gestão de riscos (ISO/IEC 27005, NIST RMF, FAIR)",
+            "Gestão de vulnerabilidades: varredura, CVSS, priorização e gestão de patches",
+            "Modelagem de ameaças (STRIDE, DREAD, PASTA) e análise de superfície de ataque",
+            "Testes de intrusão (pentest), red team e purple team"
+          ]
+        },
+        {
+          "id": "defesa_cibernetica_incidentes",
+          "name": "Defesa Cibernética, Inteligência de Ameaças e Resposta a Incidentes",
+          "file": "perfil_4_seguranca_cibernetica/defesa_cibernetica_incidentes.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "SOC, SIEM, SOAR, EDR/XDR e correlação de eventos de segurança",
+            "Threat Intelligence, IoCs, TTPs, MITRE ATT&CK e Cyber Kill Chain",
+            "Ciclo de resposta a incidentes (NIST SP 800-61), contenção, erradicação e lições aprendidas",
+            "Forense digital básica, cadeia de custódia e mitigação de ransomware/DDoS"
+          ]
+        },
+        {
+          "id": "seguranca_aplicacoes_ia",
+          "name": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_aplicacoes_ia.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "OWASP Top 10 (Web e APIs): injeção, XSS, CSRF, SSRF, quebra de controle de acesso",
+            "DevSecOps: SAST, DAST, SCA, IAST, SBOM e segurança da cadeia de suprimentos de software",
+            "Segurança em sistemas de IA/LLMs (OWASP Top 10 for LLM: prompt injection, data poisoning)",
+            "Secure SDLC e codificação segura"
+          ]
+        },
+        {
+          "id": "seguranca_nuvem_conteineres",
+          "name": "Segurança de Nuvem, Contêineres e Orquestração",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_nuvem_conteineres.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 5,
+          "topics": [
+            "Modelo de responsabilidade compartilhada em nuvem (IaaS, PaaS, SaaS)",
+            "CSPM, CWPP, IAM em nuvem e segurança de infraestrutura como código (IaC)",
+            "Segurança de contêineres (Docker) e imagens (hardening, assinatura, scanning)",
+            "Segurança em Kubernetes: RBAC, Network Policies, Pod Security, secrets e service mesh"
+          ]
+        },
+        {
+          "id": "seguranca_redes_identidades_so",
+          "name": "Segurança de Redes, Identidades e Sistemas Operacionais",
+          "file": "perfil_4_seguranca_cibernetica/seguranca_redes_identidades_so.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 6,
+          "topics": [
+            "Arquitetura Zero Trust (NIST SP 800-207), microsegmentação e defesa em profundidade",
+            "Firewalls (NGFW), WAF, IDS/IPS, VPNs (IPsec, WireGuard), DNSSEC e segurança BGP/TLS",
+            "Gestão de identidades e acessos: OAuth 2.0, OpenID Connect, SAML, Kerberos, MFA e FIDO2",
+            "Hardening e segurança em sistemas operacionais Linux e Windows"
+          ]
+        },
+        {
+          "id": "criptografia_chaves_pam",
+          "name": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+          "file": "perfil_4_seguranca_cibernetica/criptografia_chaves_pam.json",
+          "exam_questions": 8,
+          "mvp_ai_target": 6,
+          "topics": [
+            "Criptografia simétrica (AES, ChaCha20) e assimétrica (RSA, ECC) e funções hash (SHA-2/3)",
+            "Assinatura digital, ICP-Brasil, certificados X.509 e PKI",
+            "Gestão do ciclo de vida de chaves, HSM, KMS e introdução à criptografia pós-quântica",
+            "Gestão de Acessos Privilegiados (PAM), cofre de senhas, princípio do menor privilégio e JIT"
+          ]
+        },
+        {
+          "id": "arquitetura_controles_seguranca",
+          "name": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+          "file": "perfil_4_seguranca_cibernetica/arquitetura_controles_seguranca.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Controles preventivos, detectivos, corretivos e compensatórios",
+            "Continuidade de negócios, recuperação de desastres (BCP/DRP), RTO, RPO e backups imutáveis",
+            "CIS Controls, NIST Cybersecurity Framework (CSF 2.0) e auditoria de controles técnicos",
+            "Arquitetura de segurança para ambientes críticos e financeiros"
+          ]
+        },
+        {
+          "id": "governanca_normas_privacidade",
+          "name": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+          "file": "perfil_4_seguranca_cibernetica/governanca_normas_privacidade.json",
+          "exam_questions": 6,
+          "mvp_ai_target": 4,
+          "topics": [
+            "Família ISO/IEC 27001, 27002, 27701 (SGSI e gestão de privacidade)",
+            "Regulação cibernética do BCB/CMN (Resolução CMN nº 4.893/2021 e Resolução BCB nº 85/2021)",
+            "LGPD aplicada à segurança da informação e notificação de incidentes",
+            "Modelos de maturidade, métricas/KRIs de segurança e governança corporativa de TI"
+          ]
+        }
+      ]
+    }
+  ]
+}
