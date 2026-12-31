@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "bcb-2024-ceb-cb1",
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "format": "true_false",
+      "cargo": "todos",
+      "exam_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "key_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_CB1_01.PDF",
+      "expected_start": 1,
+      "expected_end": 50
+    },
+    {
+      "id": "bcb-2024-ceb-c1",
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "format": "true_false",
+      "cargo": "economia_financas",
+      "exam_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "key_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_001_01.PDF",
+      "expected_start": 51,
+      "expected_end": 120
+    },
+    {
+      "id": "bcb-2024-ceb-c2",
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "format": "true_false",
+      "cargo": "ti",
+      "exam_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "key_pdf_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_002_01.PDF",
+      "expected_start": 51,
+      "expected_end": 120
+    }
+  ]
+}

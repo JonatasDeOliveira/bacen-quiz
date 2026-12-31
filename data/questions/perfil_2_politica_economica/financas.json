@@ -1,1 +1,467 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0079",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 79,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "Títulos públicos federais (Tesouro Direto) e marcação a mercado",
+    "difficulty": "facil",
+    "context_text": "Acerca dos títulos emitidos pelo Tesouro Nacional, julgue os itens seguintes.",
+    "statement": "O valor investido no título Tesouro Prefixado 2031 pode ser resgatado a qualquer data, com a garantia da taxa de juros contratada no dia da compra.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O Tesouro Prefixado (LTN) pode ser resgatado antecipadamente antes do vencimento porque o Tesouro Nacional assegura liquidez diária via recompra. Contudo, a taxa de juros prefixada contratada na compra só é garantida se o investidor mantiver o título até a data de vencimento. No resgate antecipado, o título é precificado pelo valor de mercado do dia (marcação a mercado): se as taxas de juros de mercado subirem acima da taxa contratada, o preço cai (podendo gerar perda); se caírem, o preço sobe (podendo gerar ganho).",
+      "option_analysis": {
+        "C": "Incorreta. Embora seja possível vender o Tesouro Prefixado 2031 antes do vencimento, não há garantia de recebimento da taxa contratada em caso de resgate antecipado.",
+        "E": "Correta. Em resgates antecipados aplica-se a marcação a mercado: o retorno efetivo pode ser maior ou menor que a taxa contratada na compra, dependendo da curva de juros no dia da venda."
+      },
+      "references": [
+        "Tesouro Nacional — Regras e características dos títulos do Tesouro Direto (Tesouro Prefixado / LTN).",
+        "Fabozzi, F. J. Fixed Income Analysis (relação inversa entre preço e taxa de juros)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "marcacao-a-mercado",
+      "renda-fixa",
+      "tesouro-prefixado",
+      "titulos-publicos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0080",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 80,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "Títulos públicos federais indexados à inflação (Tesouro IPCA+)",
+    "difficulty": "facil",
+    "context_text": "Acerca dos títulos emitidos pelo Tesouro Nacional, julgue os itens seguintes.",
+    "statement": "O rendimento dos títulos Tesouro IPCA corresponde a uma taxa prefixada de juros somada à variação do índice nacional de preços ao consumidor amplo (IPCA) no período.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O Tesouro IPCA+ (NTN-B ou NTN-B Principal) é um título híbrido cuja remuneração combina uma parcela pós-fixada, atrelada à variação do IPCA (índice oficial de inflação medido pelo IBGE), e uma taxa real prefixada definida no momento da compra. Na matemática financeira exata (equação de Fisher), a composição é multiplicativa: (1 + i) = (1 + r_real) × (1 + π_IPCA), mas em descrições conceituais e institucionais do Tesouro Direto costuma-se expressar que o rendimento corresponde à taxa prefixada somada à variação do IPCA (validando a assertiva como Certa segundo o gabarito definitivo).",
+      "option_analysis": {
+        "C": "Correta. O Tesouro IPCA+ entrega remuneração composta por juros reais prefixados acrescidos da variação do IPCA no período (garantindo proteção do poder de compra quando mantido até o vencimento).",
+        "E": "Incorreta. Ainda que a composição matemática rigorosa seja multiplicativa pela fórmula de Fisher (1 + r)(1 + π) − 1, a banca adotou a formulação usual do Tesouro Direto (taxa prefixada + IPCA) para classificar o item como Certo."
+      },
+      "references": [
+        "Tesouro Nacional — Características do Tesouro IPCA+ (NTN-B e NTN-B Principal).",
+        "Equação de Fisher: (1 + i) = (1 + r)(1 + π)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "inflacao",
+      "ntn-b",
+      "tesouro-ipca",
+      "titulos-publicos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0084",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 84,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "Hipótese de Mercados Eficientes (HME)",
+    "difficulty": "medio",
+    "context_text": "A respeito de fundos de investimento e eficiência dos mercados, julgue os itens subsecutivos.",
+    "statement": "Em geral, informações perfeitas e completas acerca de um mercado financeiro bastam para garantir a eficiência dele.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Informações perfeitas e completas são uma condição importante, mas não suficiente, para garantir a eficiência de um mercado financeiro. Segundo a Hipótese de Mercados Eficientes (Fama, 1970) e a teoria de finanças, a eficiência também requer outras condições, tais como: ausência ou baixos custos de transação, liquidez adequada, livre competição entre participantes, ausência de restrições à arbitragem (venda a descoberto, alavancagem etc.) e racionalidade dos agentes na incorporação correta das informações aos preços.",
+      "option_analysis": {
+        "C": "Incorreta. Mesmo com informações completas disponíveis, fricções de mercado (custos de transação, impostos, baixa liquidez, limites à arbitragem e vieses comportamentais) podem impedir que os preços reflitam integral e instantaneamente tais informações.",
+        "E": "Correta. Informações perfeitas e completas não bastam isoladamente para assegurar a eficiência informacional e alocativa de um mercado financeiro."
+      },
+      "references": [
+        "Fama, E. F. (1970). Efficient Capital Markets: A Review of Theory and Empirical Work. Journal of Finance.",
+        "Bodie, Z., Kane, A., Marcus, A. Investimentos (Hipótese de Mercados Eficientes)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "custos-de-transacao",
+      "eficiencia-de-mercado",
+      "fama",
+      "hme"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0088",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 88,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "CAPM versus Teoria de Apreçamento por Arbitragem (APT)",
+    "difficulty": "medio",
+    "context_text": "Com relação ao modelo de precificação de ativos de capital (CAPM) e à teoria de apreçamento por arbitragem (APT), julgue os itens a seguir.",
+    "statement": "A APT é um modelo que estabelece uma relação linear entre o risco sistemático de um ativo (ou portfólio) e seu retorno esperado, para entender como o mercado precifica o risco e determina o retorno esperado de um investimento, considerando-se que o risco não pode ser eliminado pela diversificação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva atribui à APT a definição clássica do CAPM (Capital Asset Pricing Model). O CAPM é o modelo de fator único que estabelece uma relação linear entre o risco sistemático de um ativo (medido pelo beta β_i em relação à carteira de mercado) e seu retorno esperado: E[R_i] = R_f + β_i·(E[R_m] − R_f). Já a APT (Arbitrage Pricing Theory, proposta por Stephen Ross em 1976) fundamenta-se na ausência de arbitragem e descreve o retorno esperado como função linear de múltiplos fatores sistemáticos de risco: E[R_i] = R_f + Σ_k β_{ik}·λ_k, sem exigir o conceito único de carteira de mercado eficiente de média-variância.",
+      "option_analysis": {
+        "C": "Incorreta. A descrição apresentada refere-se ao CAPM (relação linear com um único risco sistemático de mercado), e não à estrutura multifatorial baseada em ausência de arbitragem da APT.",
+        "E": "Correta. O enunciado troca o conceito de CAPM pelo de APT. Embora ambos usem linearidade em relação ao risco sistemático, a formulação singular ('o risco sistemático') típica de equilíbrio com carteira de mercado define o CAPM."
+      },
+      "references": [
+        "Ross, S. A. (1976). The Arbitrage Theory of Capital Asset Pricing. Journal of Economic Theory.",
+        "Sharpe, W. F. (1964). Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk.",
+        "Bodie, Z., Kane, A., Marcus, A. Investimentos (capítulos de CAPM e APT)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apt",
+      "capm",
+      "precificacao-de-ativos",
+      "risco-sistematico"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0089",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 89,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "Teoria de Apreçamento por Arbitragem (APT): vantagem multifatorial",
+    "difficulty": "facil",
+    "context_text": "Com relação ao modelo de precificação de ativos de capital (CAPM) e à teoria de apreçamento por arbitragem (APT), julgue os itens a seguir.",
+    "statement": "A APT é mais flexível que o CAPM, pois permite a inclusão de múltiplos fatores de risco, o que pode proporcionar uma avaliação mais precisa dos retornos esperados, especialmente em mercados complexos e multifacetados. A estrutura a termo das taxas de juros é um conceito que descreve a relação entre as taxas de juros (ou rendimentos) e os diferentes prazos até o vencimento dos títulos de dívida. Essa relação é tipicamente representada por uma curva de rendimentos, que mostra as taxas de juros para títulos de dívida de qualidade similar, mas com diferentes datas de vencimento. Ross, Westerfield e Jaffe. Administração financeira. 25.ª ed. São Paulo: Atlas, 2002 (com adaptações).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Uma das principais vantagens da APT sobre o CAPM tradicional é sua estrutura multifatorial e menor rigidez de hipóteses. Enquanto o CAPM explica o retorno esperado exclusivamente pela sensibilidade ao retorno da carteira de mercado (β único), a APT admite k fatores de risco sistemáticos (tais como surpresas na inflação, variações nas taxas de juros, crescimento do PIB, risco de crédito e câmbio), cada um com seu próprio prêmio de risco (λ_k) e sensibilidade (β_{ik}), oferecendo maior flexibilidade analítica em mercados complexos.",
+      "option_analysis": {
+        "C": "Correta. A APT é de fato mais flexível que o CAPM por permitir múltiplos fatores de risco e não depender de hipóteses tão restritivas quanto utilidade quadrática ou identificação da carteira de mercado teórica.",
+        "E": "Incorreta. A assertiva descreve corretamente a principal vantagem conceitual da APT frente ao CAPM de fator único."
+      },
+      "references": [
+        "Ross, S. A., Westerfield, R. W., Jaffe, J. Administração Financeira (CAPM e APT).",
+        "Bodie, Z., Kane, A., Marcus, A. Investimentos."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apt",
+      "capm",
+      "modelos-multifatoriais",
+      "precificacao-de-ativos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0090",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 90,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "Estrutura a Termo da Taxa de Juros (ETTJ): deslocamento paralelo",
+    "difficulty": "facil",
+    "context_text": "Considerando o assunto abordado no fragmento de texto precedente, julgue os itens que se seguem.",
+    "statement": "O deslocamento paralelo da curva de rendimentos ocorre quando todas as taxas de juros ao longo da curva mudam na mesma magnitude, mantendo-se a forma da curva.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na análise dos movimentos da curva de rendimentos (ETTJ), o deslocamento paralelo (parallel shift) ocorre quando todas as taxas de juros ao longo dos diferentes vencimentos variam na mesma direção e na mesma magnitude (Δy(t) = c para todo prazo t). Assim, o nível da curva sobe ou desce, mas sua inclinação e curvatura (sua forma geométrica) permanecem inalteradas. Trata-se do primeiro componente principal (nível) na decomposição clássica de Litterman e Scheinkman (nível, inclinação e curvatura).",
+      "option_analysis": {
+        "C": "Correta. Definição exata de deslocamento paralelo: variação uniforme em todos os vértices da curva, preservando o formato original.",
+        "E": "Incorreta. Alterações na forma da curva ocorrem em deslocamentos não paralelos, como inclinação (twist/steepening/flattening) ou curvatura (butterfly)."
+      },
+      "references": [
+        "Litterman, R., Scheinkman, J. (1991). Common Factors Affecting Bond Returns. Journal of Fixed Income.",
+        "Fabozzi, F. J. Fixed Income Analysis (movimentos da curva de rendimentos)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "curva-de-juros",
+      "deslocamento-paralelo",
+      "ettj",
+      "renda-fixa"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0091",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 91,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "ETTJ e teoria das expectativas das taxas de juros",
+    "difficulty": "facil",
+    "context_text": "Considerando o assunto abordado no fragmento de texto precedente, julgue os itens que se seguem.",
+    "statement": "A estrutura a termo das taxas de juros é determinada pelas expectativas futuras das taxas de juros de curto prazo: caso os investidores esperem que as taxas de juros aumentem, a respectiva curva de rendimentos será descendente; caso esperem que elas diminuam, a curva será ascendente.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva inverte a relação prevista pela Teoria das Expectativas puras para a Estrutura a Termo das Taxas de Juros (ETTJ). Segundo essa teoria, a taxa longa corresponde aproximadamente à média geométrica (ou aritmética) das taxas curtas atuais e esperadas para o futuro: (1 + y_n)^n = (1 + y_1)(1 + E[y_{1,t+1}])⋯(1 + E[y_{1,t+n−1}]). Portanto: se o mercado espera que as taxas de juros futuras AUMENTEM, as taxas longas superam as curtas e a curva é ASCENDENTE (inclinada positivamente); se espera que DIMINUAM, as taxas longas ficam abaixo das curtas e a curva é DESCENDENTE (invertida).",
+      "option_analysis": {
+        "C": "Incorreta. A expectativa de alta dos juros futuros gera curva ascendente (e não descendente), e a expectativa de queda gera curva descendente (e não ascendente).",
+        "E": "Correta. O item inverteu diretamente a inclinação da curva prevista pela teoria das expectativas."
+      },
+      "references": [
+        "Mishkin, F. S. Moedas, Bancos e Mercados Financeiros (Estrutura a Termo das Taxas de Juros).",
+        "Ross, S. A., Westerfield, R. W., Jaffe, J. Administração Financeira."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "curva-de-juros",
+      "ettj",
+      "juros",
+      "teoria-das-expectativas"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0092",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 92,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_1_supervisao"
+    ],
+    "subject": "Finanças",
+    "topic": "ETTJ e determinantes macroeconômicos",
+    "difficulty": "facil",
+    "context_text": "Considerando o assunto abordado no fragmento de texto precedente, julgue os itens que se seguem.",
+    "statement": "A estrutura a termo reflete as expectativas do mercado em relação às futuras taxas de juros e fornece indícios sobre a conjuntura econômica, sendo influenciada por fatores como políticas monetárias, expectativas de inflação e condições econômicas globais.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Estrutura a Termo das Taxas de Juros (ETTJ) é amplamente monitorada por bancos centrais e analistas como indicador antecedente da conjuntura econômica. Além de embutir prêmios de risco e liquidez, ela reflete as expectativas de mercado sobre a trajetória futura dos juros básicos e reage diretamente a decisões e sinalizações de política monetária, expectativas de inflação, risco fiscal e condições financeiras internacionais.",
+      "option_analysis": {
+        "C": "Correta. A curva de juros sintetiza expectativas de política monetária, inflação e choques globais, fornecendo sinais importantes sobre o ciclo econômico.",
+        "E": "Incorreta. Todos os fatores listados (política monetária, expectativas de inflação e condições econômicas globais) influenciam diretamente o nível e a inclinação da ETTJ."
+      },
+      "references": [
+        "Mishkin, F. S. Moedas, Bancos e Mercados Financeiros.",
+        "Banco Central do Brasil — Relatório de Política Monetária (acompanhamento da curva de juros)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "curva-de-juros",
+      "ettj",
+      "expectativas-de-inflacao",
+      "politica-monetaria"
+    ]
+  }
+]

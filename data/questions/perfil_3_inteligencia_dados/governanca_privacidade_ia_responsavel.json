@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0064",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 64,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Governança e Ética em IA — Transparência e Explicabilidade",
+    "difficulty": "facil",
+    "context_text": "Em relação à privacidade em governança e ética de inteligência artificial, julgue o item seguinte.",
+    "statement": "De acordo com os princípios de governança e ética relativos à inteligência artificial, a opacidade sobre os algoritmos é encorajada como prática padrão para garantir a eficácia dos sistemas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Os frameworks internacionais e nacionais de governança e ética em inteligência artificial (como os Princípios de IA da OCDE, a Recomendação da UNESCO e o art. 20 da LGPD) defendem a transparência, a explicabilidade (XAI), a responsabilização (accountability) e a auditabilidade dos sistemas. A opacidade algorítmica é vista como um risco a ser mitigado, nunca como prática padrão encorajada.",
+      "option_analysis": {
+        "C": "Incorreto, pois a ética em IA preconiza transparência e explicabilidade, rejeitando a opacidade como prática padrão.",
+        "E": "Correto. A assertiva inverte o princípio ético fundamental da transparência e da prestação de contas em sistemas de IA."
+      },
+      "references": [
+        "OCDE — Recommendation of the Council on Artificial Intelligence (Transparency and Explainability)",
+        "Brasil — Lei nº 13.709/2018 (LGPD), art. 20 (revisão e explicação de decisões automatizadas)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "etica-ia",
+      "explicabilidade",
+      "governanca-ia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0119",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 119,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Qualidade, Governança, Privacidade, Segurança, Ética e IA Responsável",
+    "topic": "Governança de Dados — DAMA-DMBOK (Planejamento)",
+    "difficulty": "medio",
+    "context_text": "No que concerne a governança de dados e ITIL v4, julgue os itens a seguir.",
+    "statement": "Entender as necessidades estratégicas de dados da empresa e desenvolver e manter uma estratégia de dados são exemplos de objetivos na atividade planejamento da gestão de dados de governança de dados.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "De acordo com o DAMA-DMBOK 2 (Capítulo de Governança de Dados), na atividade inicial de planejamento da governança e gestão de dados incluem-se objetivos como compreender as necessidades estratégicas de dados da organização e desenvolver e manter uma estratégia de dados alinhada aos objetivos corporativos. Essas ações direcionam políticas, papéis e prioridades das demais áreas de conhecimento.",
+      "option_analysis": {
+        "C": "Correto. Compreender necessidades estratégicas e manter uma estratégia de dados são objetivos clássicos do planejamento em governança de dados segundo o DAMA-DMBOK.",
+        "E": "Incorreto, pois o enunciado reproduz fielmente objetivos previstos na atividade de planejamento da governança de dados."
+      },
+      "references": [
+        "DAMA International. DAMA-DMBOK: Data Management Body of Knowledge (2nd ed.) — Cap. 3 (Data Governance)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "dama-dmbok",
+      "estrategia-dados",
+      "governanca-dados"
+    ]
+  }
+]

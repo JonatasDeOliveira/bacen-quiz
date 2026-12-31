@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "totals": {
-    "total": 0,
-    "past_exam": 0,
+    "total": 171,
+    "past_exam": 171,
     "ai_generated": 0
   },
   "general": {
     "counts": {
-      "total": 0,
-      "past_exam": 0,
+      "total": 30,
+      "past_exam": 30,
       "ai_generated": 0
     },
     "subjects": [
@@ -19,8 +19,8 @@
         "exam_questions": 10,
         "mvp_ai_target": 12,
         "counts": {
-          "total": 0,
-          "past_exam": 0,
+          "total": 25,
+          "past_exam": 25,
           "ai_generated": 0
         }
       },
@@ -43,8 +43,8 @@
         "exam_questions": 6,
         "mvp_ai_target": 9,
         "counts": {
-          "total": 0,
-          "past_exam": 0,
+          "total": 2,
+          "past_exam": 2,
           "ai_generated": 0
         }
       },
@@ -55,8 +55,8 @@
         "exam_questions": 6,
         "mvp_ai_target": 9,
         "counts": {
-          "total": 0,
-          "past_exam": 0,
+          "total": 3,
+          "past_exam": 3,
           "ai_generated": 0
         }
       }
@@ -68,8 +68,8 @@
       "short_name": "Perfil 1 — Supervisão do SFN",
       "name": "Supervisão do Sistema Financeiro Nacional",
       "counts": {
-        "total": 0,
-        "past_exam": 0,
+        "total": 23,
+        "past_exam": 23,
         "ai_generated": 0
       },
       "subjects": [
@@ -80,8 +80,8 @@
           "exam_questions": 12,
           "mvp_ai_target": 5,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 11,
+            "past_exam": 11,
             "ai_generated": 0
           }
         },
@@ -92,8 +92,8 @@
           "exam_questions": 12,
           "mvp_ai_target": 5,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 1,
+            "past_exam": 1,
             "ai_generated": 0
           }
         },
@@ -104,8 +104,8 @@
           "exam_questions": 20,
           "mvp_ai_target": 8,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 2,
+            "past_exam": 2,
             "ai_generated": 0
           }
         },
@@ -116,8 +116,8 @@
           "exam_questions": 16,
           "mvp_ai_target": 7,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 9,
+            "past_exam": 9,
             "ai_generated": 0
           }
         }
@@ -128,8 +128,8 @@
       "short_name": "Perfil 2 — Política Econômica",
       "name": "Política Econômica",
       "counts": {
-        "total": 0,
-        "past_exam": 0,
+        "total": 48,
+        "past_exam": 48,
         "ai_generated": 0
       },
       "subjects": [
@@ -140,8 +140,8 @@
           "exam_questions": 20,
           "mvp_ai_target": 8,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 20,
+            "past_exam": 20,
             "ai_generated": 0
           }
         },
@@ -152,8 +152,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 4,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 8,
+            "past_exam": 8,
             "ai_generated": 0
           }
         },
@@ -164,8 +164,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 5,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 8,
+            "past_exam": 8,
             "ai_generated": 0
           }
         },
@@ -176,8 +176,8 @@
           "exam_questions": 20,
           "mvp_ai_target": 8,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 12,
+            "past_exam": 12,
             "ai_generated": 0
           }
         }
@@ -188,8 +188,8 @@
       "short_name": "Perfil 3 — Inteligência de Dados",
       "name": "Inteligência de Dados",
       "counts": {
-        "total": 0,
-        "past_exam": 0,
+        "total": 37,
+        "past_exam": 37,
         "ai_generated": 0
       },
       "subjects": [
@@ -200,8 +200,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 14,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 4,
+            "past_exam": 4,
             "ai_generated": 0
           }
         },
@@ -212,8 +212,8 @@
           "exam_questions": 6,
           "mvp_ai_target": 9,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 15,
+            "past_exam": 15,
             "ai_generated": 0
           }
         },
@@ -224,8 +224,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 11,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 2,
+            "past_exam": 2,
             "ai_generated": 0
           }
         },
@@ -236,8 +236,8 @@
           "exam_questions": 10,
           "mvp_ai_target": 14,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 5,
+            "past_exam": 5,
             "ai_generated": 0
           }
         },
@@ -260,8 +260,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 12,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 9,
+            "past_exam": 9,
             "ai_generated": 0
           }
         },
@@ -272,8 +272,8 @@
           "exam_questions": 6,
           "mvp_ai_target": 9,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 2,
+            "past_exam": 2,
             "ai_generated": 0
           }
         },
@@ -296,8 +296,8 @@
       "short_name": "Perfil 4 — Segurança Cibernética",
       "name": "Segurança Cibernética",
       "counts": {
-        "total": 0,
-        "past_exam": 0,
+        "total": 33,
+        "past_exam": 33,
         "ai_generated": 0
       },
       "subjects": [
@@ -332,8 +332,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 3,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 6,
+            "past_exam": 6,
             "ai_generated": 0
           }
         },
@@ -344,8 +344,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 3,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 11,
+            "past_exam": 11,
             "ai_generated": 0
           }
         },
@@ -356,8 +356,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 4,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 10,
+            "past_exam": 10,
             "ai_generated": 0
           }
         },
@@ -368,8 +368,8 @@
           "exam_questions": 8,
           "mvp_ai_target": 3,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 1,
+            "past_exam": 1,
             "ai_generated": 0
           }
         },
@@ -380,8 +380,8 @@
           "exam_questions": 6,
           "mvp_ai_target": 3,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 4,
+            "past_exam": 4,
             "ai_generated": 0
           }
         },
@@ -392,8 +392,8 @@
           "exam_questions": 6,
           "mvp_ai_target": 3,
           "counts": {
-            "total": 0,
-            "past_exam": 0,
+            "total": 1,
+            "past_exam": 1,
             "ai_generated": 0
           }
         }

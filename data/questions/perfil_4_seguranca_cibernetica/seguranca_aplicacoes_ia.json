@@ -1,1 +1,348 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0067",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 67,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Segurança de Aplicações — Fuzzing (Fuzz Testing)",
+    "difficulty": "facil",
+    "context_text": "Em relação aos principais tipos de ataques a aplicações web e a sua prevenção, julgue os seguintes itens.",
+    "statement": "Fuzzing é um tipo de teste de prevenção de ataques que consiste na inserção de poucos dados não aleatórios em uma aplicação web com a expectativa de se obter um código de erro 500.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O fuzzing (ou fuzz testing) é uma técnica automatizada de teste dinâmico que submete a aplicação a grandes volumes de dados aleatórios, semi-aleatórios, malformados ou inesperados — e não a \"poucos dados não aleatórios\". Seu objetivo é detectar falhas de tratamento de entrada, travamentos, vazamentos de memória e vulnerabilidades exploráveis, não se limitando a provocar especificamente erro HTTP 500.",
+      "option_analysis": {
+        "C": "Incorreto, pois o fuzzing utiliza grande quantidade de entradas aleatórias ou malformadas para descobrir vulnerabilidades e comportamentos anômalos diversos.",
+        "E": "Correto. O item distorce a definição ao restringir o teste a poucos dados não aleatórios e ao foco exclusivo no código de erro 500."
+      },
+      "references": [
+        "OWASP — Fuzzing (OWASP Web Security Testing Guide)",
+        "NIST — Glossary: Fuzz Testing"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "appsec",
+      "fuzzing",
+      "testes-seguranca"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0068",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 68,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Segurança de Aplicações Web — Cross-Site Scripting (XSS)",
+    "difficulty": "facil",
+    "context_text": "Em relação aos principais tipos de ataques a aplicações web e a sua prevenção, julgue os seguintes itens.",
+    "statement": "XSS (Cross-site scripting) é um tipo de ataque por meio do qual o atacante explora erros nos códigos de entrada de dados, e a prevenção de ataques XSS requer sanitização das entradas de dados, de maneira a impedir a injeção de códigos maliciosos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O ataque XSS (Cross-Site Scripting) ocorre quando uma aplicação web incorpora dados não confiáveis sem tratamento adequado, permitindo a injeção e execução de scripts maliciosos no navegador das vítimas. Sua mitigação envolve validação e sanitização das entradas de dados, complementada na prática por codificação de saída sensível ao contexto (output encoding) e políticas de segurança de conteúdo (CSP).",
+      "option_analysis": {
+        "C": "Correto. O XSS explora falhas no tratamento de entradas e requer sanitização (aliada a encoding de saída e CSP) para impedir a injeção de código malicioso.",
+        "E": "Incorreto, pois o enunciado retrata corretamente o mecanismo básico do XSS e uma das medidas essenciais de prevenção."
+      },
+      "references": [
+        "OWASP Top 10 — A03:2021 Injection (inclui Cross-Site Scripting)",
+        "OWASP — Cross Site Scripting Prevention Cheat Sheet"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "owasp",
+      "sanitizacao",
+      "xss"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0076",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 76,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "DevSecOps e testes dinâmicos de segurança (DAST)",
+    "difficulty": "facil",
+    "context_text": "Acerca dos princípios e das práticas de DevOps e DevSecOps, integração e entrega contínuas, julgue os seguintes itens.",
+    "statement": "A realização de testes no DevSecOps apoia-se no uso de ferramentas de teste dinâmico de segurança de aplicativos (DAST) com base nas recomendações do OWASP.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Em pipelines DevSecOps, além de análises estáticas (SAST) e de composição de software (SCA), utilizam-se ferramentas de Teste Dinâmico de Segurança de Aplicativos (DAST) — como o OWASP ZAP — que avaliam a aplicação em execução (caixa-preta) procurando vulnerabilidades com base em guias e recomendações como o OWASP Top 10 e o OWASP Testing Guide.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). O DAST compõe o conjunto clássico de práticas de segurança automatizadas no DevSecOps, testando aplicações em execução segundo critérios e vetores de ataque catalogados pelo OWASP.",
+        "E": "Incorreto. Ferramentas DAST alinhadas ao OWASP são de fato um pilar dos testes de segurança em esteiras DevSecOps."
+      },
+      "references": [
+        "OWASP Web Security Testing Guide (WSTG) e OWASP Top 10",
+        "NIST SP 800-218 — Secure Software Development Framework (SSDF)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "appsec",
+      "cicd",
+      "dast",
+      "devsecops",
+      "owasp"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0077",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 77,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Diferença entre DevOps e DevSecOps",
+    "difficulty": "medio",
+    "context_text": "Acerca dos princípios e das práticas de DevOps e DevSecOps, integração e entrega contínuas, julgue os seguintes itens.",
+    "statement": "Integração, entrega e implementação contínuas e com segurança em todo o ciclo de vida do desenvolvimento de software são os princípios básicos do DevOps.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque descreve os princípios básicos do DevSecOps, e não do DevOps tradicional. O DevOps concentra-se em cultura, automação, integração contínua (CI), entrega contínua (CD) e implantação contínua para acelerar e estabilizar o fluxo entre desenvolvimento e operações. A incorporação explícita de segurança em todo o ciclo de vida de desenvolvimento (shift-left security) é exatamente o princípio definidor do DevSecOps.",
+      "option_analysis": {
+        "C": "Incorreto. Embora boas equipes DevOps se preocupem com qualidade e segurança, a banca distingue conceitualmente os dois termos: incluir 'e com segurança em todo o ciclo de vida' caracteriza especificamente o DevSecOps.",
+        "E": "Correto. Gabarito oficial (E). CI/CD com segurança integrada ponta a ponta em todo o SDLC é a definição clássica de DevSecOps, evolução do DevOps."
+      },
+      "references": [
+        "NIST SP 800-204D — Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines",
+        "Kim, Humble, Debois & Willis — The DevOps Handbook"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cicd",
+      "devops",
+      "devsecops",
+      "shift-left"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0078",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 78,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Desenvolvimento seguro: rate limiting, throttling e HTTP 429",
+    "difficulty": "medio",
+    "context_text": "No que se refere a técnicas de desenvolvimento seguro, julgue os itens que se seguem.",
+    "statement": "A redução de velocidade de resposta do servidor é uma forma de prevenção de ataques como o que causa o erro HTTP 429.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO no entendimento da banca. O código de status HTTP 429 ('Too Many Requests', RFC 6585) é retornado quando um cliente excede a taxa permitida de requisições (rate limiting). Estratégias de limitação de taxa e redução controlada da velocidade de resposta (throttling / tarpitting / backoff) atuam para conter abusos, força bruta e ataques de negação de serviço (DoS) que disparam cenários de HTTP 429.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Técnicas de throttling e limitação/desaceleração controlada de requisições e respostas mitigam ataques volumétricos e abusos de API relacionados ao excesso de chamadas (erro HTTP 429).",
+        "E": "Incorreto. Segundo o gabarito definitivo da Cebraspe, a redução da velocidade de resposta é validada como mecanismo de prevenção/mitigação contra o tipo de abuso associado ao erro HTTP 429."
+      },
+      "references": [
+        "RFC 6585 — Additional HTTP Status Codes (Seção 4: 429 Too Many Requests)",
+        "OWASP API Security Top 10 (API4:2023 Unrestricted Resource Consumption)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "appsec",
+      "dos",
+      "http-429",
+      "rate-limiting",
+      "throttling"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0079",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 79,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Aplicações, Desenvolvimento Seguro e IA",
+    "topic": "Vulnerabilidades web: XSS e XXE (OWASP)",
+    "difficulty": "facil",
+    "context_text": "No que se refere a técnicas de desenvolvimento seguro, julgue os itens que se seguem.",
+    "statement": "XSS (Cross-site scripting) e entidades externas de XML são exemplos de controles e boas práticas para o desenvolvimento seguro.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. Cross-Site Scripting (XSS) e XML External Entities (XXE) são exemplos clássicos de VULNERABILIDADES / ataques de segurança em aplicações web, e não de controles ou boas práticas de desenvolvimento seguro. As boas práticas consistem justamente em mitigá-los (ex.: sanitização/codificação de saída, CSP contra XSS e desabilitação de DTDs/entidades externas no parser XML contra XXE).",
+      "option_analysis": {
+        "C": "Incorreto. XSS e XXE representam riscos/fraquezas exploráveis por atacantes (catalogados pelo OWASP), nunca controles de proteção.",
+        "E": "Correto. Gabarito oficial (E). Trata-se de pegadinha direta trocando o conceito de 'vulnerabilidade' por 'controle e boa prática'."
+      },
+      "references": [
+        "OWASP Top 10 (A03:2021 Injection — inclui XSS; A05:2021 Security Misconfiguration — inclui XXE)",
+        "OWASP XML External Entity Prevention Cheat Sheet"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "appsec",
+      "owasp",
+      "vulnerabilidades",
+      "xss",
+      "xxe"
+    ]
+  }
+]

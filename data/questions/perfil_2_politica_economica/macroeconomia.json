@@ -1,1 +1,1152 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0051",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 51,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Modelos macroeconômicos: modelo keynesiano e salário mínimo",
+    "difficulty": "medio",
+    "context_text": "No que diz respeito aos principais modelos macroeconômicos, julgue os itens a seguir.",
+    "statement": "De acordo com o modelo keynesiano, o aumento do salário mínimo acarreta aumento da renda de equilíbrio.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No modelo keynesiano padrão (cruz keynesiana / IS-LM e AS-AD de curto prazo), a renda de equilíbrio é determinada pelo nível de demanda efetiva (gastos autônomos e multiplicador), e não pela elevação exógena do salário mínimo. Além disso, em uma estrutura com oferta agregada e preços flexíveis ou parcialmente ajustáveis (modelo keynesiano completo / IS-LM-AS), um aumento do salário mínimo eleva os custos marginais das firmas e pressiona o nível de preços para cima, o que reduz os saldos reais de moeda (M/P), desloca a curva LM (e a OA) para a esquerda, eleva os juros e pode contrair — e não aumentar — o produto e o emprego de equilíbrio. Mesmo no modelo keynesiano simples de preços rígidos, não há mecanismo automático que garanta aumento da renda de equilíbrio a partir da alta do salário mínimo, pois eventuais ganhos salariais dos empregados podem ser compensados por queda no emprego ou menores lucros.",
+      "option_analysis": {
+        "C": "Incorreto. O modelo keynesiano não estabelece que a elevação do salário mínimo aumente a renda de equilíbrio; ao contrário, como choque de custo sobre a oferta agregada (ou por gerar desemprego), pode reduzir o produto e a renda.",
+        "E": "Correto. O gabarito oficial é Errado porque, no arcabouço keynesiano, o aumento do salário mínimo eleva os custos de produção (choque de oferta adverso / pressão de preços), tendendo a contrair a oferta real de moeda (M/P) ou o emprego, sem assegurar expansão da renda de equilíbrio."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — capítulo sobre o modelo OA-DA e mercado de trabalho.",
+        "Mankiw, N. G. Macroeconomia — modelo keynesiano de curto prazo e salários rígidos.",
+        "Froyen, R. T. Macroeconomia: teorias e aplicações — modelo keynesiano completo."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "demanda-agregada",
+      "macroeconomia",
+      "modelo-keynesiano",
+      "salario-minimo"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0053",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 53,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Teoria quantitativa da moeda e dicotomia clássica em economia aberta",
+    "difficulty": "medio",
+    "context_text": "No que diz respeito aos principais modelos macroeconômicos, julgue os itens a seguir.",
+    "statement": "Em uma economia aberta com câmbio flutuante, se o produto de equilíbrio for determinado pelas condições do mercado de trabalho, haverá relação causal entre moeda e preços, como estabelece a teoria quantitativa da moeda.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Se o produto de equilíbrio é determinado exclusivamente pelo lado real (condições do mercado de trabalho e função de produção, caracterizando o equilíbrio clássico ou de longo prazo), então o nível de produto Y independe da oferta nominal de moeda (neutralidade da moeda / dicotomia clássica). Em uma economia aberta com câmbio flutuante, o banco central preserva autonomia para controlar a oferta monetária (M), pois não precisa intervir no mercado cambial para defender uma paridade fixa. Nessas condições, dada a estabilidade da velocidade de circulação da moeda (V) na equação quantitativa MV = PY, variações na oferta de moeda causam variações proporcionais no nível geral de preços (P), confirmando a relação causal prevista pela Teoria Quantitativa da Moeda (TQM).",
+      "option_analysis": {
+        "C": "Correto. Com câmbio flutuante (autonomia monetária) e produto determinado pelo mercado de trabalho (dicotomia clássica / Y fixo no nível natural), a oferta de moeda M determina o nível de preços P via MV = PY, conforme a TQM.",
+        "E": "Incorreto. Apenas sob câmbio fixo com livre mobilidade de capitais a moeda se tornaria endógena; com câmbio flutuante e produto exógeno ao setor monetário, vale a causalidade de M para P."
+      },
+      "references": [
+        "Mankiw, N. G. Macroeconomia — moeda, inflação e teoria quantitativa da moeda.",
+        "Dornbusch, R.; Fischer, S.; Startz, R. Macroeconomia — economia aberta e longo prazo clássico."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cambio-flutuante",
+      "dicotomia-classica",
+      "macroeconomia",
+      "teoria-quantitativa-da-moeda"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0055",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 55,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Modelo Mundell-Fleming: câmbio fixo e mobilidade perfeita de capitais",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "Se o câmbio é fixo e há plena mobilidade de capitais, então a política monetária é passiva.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Pelo modelo Mundell-Fleming (IS-LM-BP) e pela chamada 'Trindade Impossível' (Trilema da Política Econômica), um país não consegue manter simultaneamente: (i) taxa de câmbio fixa, (ii) livre mobilidade de capitais e (iii) política monetária autônoma. Sob câmbio fixo e plena mobilidade de capitais, a taxa de juros doméstica fica atrelada à taxa de juros internacional (i = i*). Qualquer tentativa do banco central de alterar a oferta monetária gera fluxos de capitais e pressões cambiais que o obrigam a intervir em sentido contrário para preservar a paridade cambial, tornando a política monetária endógena/passiva e ineficaz para alterar o produto.",
+      "option_analysis": {
+        "C": "Correto. Com câmbio fixo e plena mobilidade de capitais, a oferta monetária se ajusta passivamente às intervenções no mercado cambial para defender a taxa de câmbio e manter i = i*.",
+        "E": "Incorreto. A política monetária só é ativa (autônoma) sob câmbio flutuante ou com restrições à mobilidade de capitais; no caso descrito, ela é necessariamente passiva."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — regimes cambiais e política monetária em economia aberta.",
+        "Mankiw, N. G. Macroeconomia — modelo Mundell-Fleming (IS-LM-BP).",
+        "Krugman, P.; Obstfeld, M.; Melitz, M. Economia Internacional — trilema de política econômica."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cambio-fixo",
+      "macroeconomia",
+      "mundell-fleming",
+      "trindade-impossivel"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0056",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 56,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Operacionalização da política monetária: meta Selic e moeda endógena",
+    "difficulty": "medio",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "Quando o BCB define a taxa SELIC, choques no multiplicador monetário não afetam a economia.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No regime operacional de meta para a taxa básica de juros (Selic), o Banco Central do Brasil controla o preço das reservas bancárias (a taxa de juros de curtíssimo prazo), e não a quantidade exógena de base monetária ou de meios de pagamento. Assim, a oferta de moeda torna-se endógena: se ocorrer um choque no multiplicador monetário (por exemplo, alteração na preferência do público por papel-moeda ou na demanda dos bancos por reservas livres) que ameace desviar a taxa Selic de sua meta, o BCB automaticamente injeta ou enxuga liquidez via operações de mercado aberto (compromissadas) para manter a Selic no nível fixado. Por isso, dentro desse arcabouço operacional, choques no multiplicador monetário são neutralizados e não afetam a economia (análise análoga ao resultado de Poole, 1970, quando o instrumento é a taxa de juros e os choques são na curva LM).",
+      "option_analysis": {
+        "C": "Correto. Quando o BCB fixa a taxa Selic, choques na demanda por moeda ou no multiplicador monetário (choques LM) são automaticamente acomodados pela oferta endógena de liquidez, isolando o lado real e a taxa de juros da economia.",
+        "E": "Incorreto. Sob regime de meta de juros (e não de agregados monetários), variações no multiplicador não se traduzem em variações indesejadas da taxa de juros nem da demanda agregada, pois o BCB ajusta a base monetária para sustentar a meta Selic."
+      },
+      "references": [
+        "Poole, W. (1970). Optimal Choice of Monetary Policy Instruments in a Simple Stochastic Macro Model.",
+        "Carvalho, F. C. et al. Economia Monetária e Financeira — regimes operacionais de política monetária.",
+        "Blanchard, O. Macroeconomia — política monetária com meta para a taxa de juros."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "macroeconomia",
+      "multiplicador-monetario",
+      "politica-monetaria",
+      "selic"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0057",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 57,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Modelo Mundell-Fleming: política fiscal com câmbio flexível",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "Se o governo realiza uma política fiscal ativa, evidencia-se redução das exportações líquidas na mesma magnitude dos gastos do governo quando a autoridade monetária garante liberdade de capitais e câmbio flexível.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No modelo Mundell-Fleming padrão (pequena economia aberta, preços fixos, plena mobilidade de capitais e câmbio flexível), uma expansão fiscal (aumento de G) desloca a curva IS para a direita e pressiona a taxa de juros doméstica acima da internacional (i > i*). Isso atrai entrada massiva de capitais externos, provocando apreciação nominal e real da moeda doméstica. A apreciação cambial encarece as exportações e barateia as importações, reduzindo as exportações líquidas (NX) e deslocando a IS de volta à posição inicial, onde i = i*. No equilíbrio final, o produto permanece inalterado (política fiscal ineficaz) e a queda nas exportações líquidas compensa exatamente o aumento dos gastos do governo (ΔNX = −ΔG), fenômeno conhecido como efeito deslocamento (crowding-out) externo completo.",
+      "option_analysis": {
+        "C": "Correto. Em uma pequena economia aberta com câmbio flexível e perfeita mobilidade de capitais, o aumento de G aprecia o câmbio e provoca queda de mesma magnitude em NX, mantendo o produto Y inalterado.",
+        "E": "Incorreto. O resultado descrito é exatamente a conclusão clássica do modelo Mundell-Fleming para política fiscal ativa sob câmbio flexível e livre mobilidade de capitais."
+      },
+      "references": [
+        "Mankiw, N. G. Macroeconomia — modelo Mundell-Fleming sob taxas de câmbio flutuantes.",
+        "Dornbusch, R.; Fischer, S.; Startz, R. Macroeconomia — política fiscal e crowding-out das exportações líquidas."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cambio-flexivel",
+      "crowding-out",
+      "macroeconomia",
+      "mundell-fleming"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0058",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 58,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Estatísticas fiscais: operações compromissadas e DBGG",
+    "difficulty": "medio",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "As operações compromissadas realizadas pelo BCB entram no cálculo da dívida bruta do governo geral (DBGG).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Conforme a metodologia oficial do Banco Central do Brasil para apuração da Dívida Bruta do Governo Geral (DBGG), adotada desde 2008, as operações compromissadas realizadas pelo BCB no mercado aberto (para enxugar excesso de liquidez usando títulos públicos federais de sua carteira como lastro) integram o cálculo da DBGG. Elas compõem a parcela da dívida do governo geral junto ao setor privado juntamente com a dívida mobiliária emitida pelo Tesouro Nacional em poder do público (excluídos os títulos da carteira do BCB não vinculados a compromissadas, evitando dupla contagem). Trata-se de uma particularidade relevante do indicador brasileiro em comparação ao critério do FMI.",
+      "option_analysis": {
+        "C": "Correto. Na metodologia oficial do BCB, as operações compromissadas realizadas pela autoridade monetária para controle de liquidez entram no cômputo da DBGG (ao contrário dos títulos do Tesouro que permanecem livres na carteira do próprio BCB).",
+        "E": "Incorreto. Embora as operações compromissadas sejam passivos do BCB (e não diretamente do Tesouro), o critério metodológico do BCB as inclui na DBGG porque refletem dívida pública mantida junto ao público."
+      },
+      "references": [
+        "Banco Central do Brasil — Manual de Estatísticas Fiscais (Nota Metodológica da DBGG).",
+        "Giambiagi, F.; Além, A. C. Finanças Públicas — dívida líquida (DLSP) e dívida bruta (DBGG)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "dbgg",
+      "estatisticas-fiscais",
+      "macroeconomia",
+      "operacoes-compromissadas"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0059",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 59,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Instrumentos de política monetária e Lei de Responsabilidade Fiscal",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "O BCB emite títulos para a execução da política monetária.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000, art. 34) vedou expressamente ao Banco Central do Brasil emitir títulos da dívida pública a partir de dois anos após a publicação da lei (ou seja, desde maio de 2002). Para conduzir a política monetária e gerir a liquidez do sistema bancário, o BCB utiliza títulos públicos emitidos pelo Tesouro Nacional (em operações compromissadas de compra/venda com compromisso de revenda/recompra) e, mais recentemente, instrumentos como os depósitos voluntários remunerados instituídos pela Lei nº 14.185/2021.",
+      "option_analysis": {
+        "C": "Incorreto. Desde maio de 2002, por força do art. 34 da LRF (LC nº 101/2000), é proibido ao BCB emitir títulos próprios para a execução da política monetária.",
+        "E": "Correto. O gabarito oficial é Errado porque cabe exclusivamente ao Tesouro Nacional emitir títulos da dívida pública federal; o BCB os utiliza apenas como lastro em operações compromissadas (além de depósitos voluntários remunerados)."
+      },
+      "references": [
+        "Lei Complementar nº 101/2000 (LRF), art. 34.",
+        "Lei nº 14.185/2021 (depósitos voluntários remunerados no Banco Central do Brasil).",
+        "Constituição Federal de 1988, art. 164."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "lrf",
+      "macroeconomia",
+      "politica-monetaria",
+      "titulos-publicos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0060",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 60,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Curva de Phillips de curto e longo prazo e expectativas",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "A curva de Phillips, conceito econômico que estabelece uma relação inversa de curto prazo entre desemprego e inflação, mostra-se mais complexa a longo prazo, particularmente ao levar em conta as expectativas de inflação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Curva de Phillips original expressava uma relação inversa (trade-off) empírica de curto prazo entre inflação e taxa de desemprego. Contudo, conforme desenvolvido por Friedman (1968) e Phelps (1967) com a Curva de Phillips aceleracionista (aumentada pelas expectativas), no longo prazo as expectativas de inflação se ajustam plenamente à inflação efetiva (πᵉ = π). Como resultado, o trade-off desaparece e a curva de Phillips de longo prazo torna-se vertical na taxa natural de desemprego (NAIRU), mostrando que a relação torna-se mais complexa e dependente da formação de expectativas.",
+      "option_analysis": {
+        "C": "Correto. Descreve fielmente o contraste clássico entre o trade-off de curto prazo e a dinâmica de longo prazo quando se incorporam expectativas de inflação (Friedman-Phelps).",
+        "E": "Incorreto. Não há erro conceitual na assertiva: o papel das expectativas de inflação é justamente o fator central que altera e complexifica a relação da Curva de Phillips no longo prazo."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — A Curva de Phillips, a taxa natural de desemprego e a inflação.",
+        "Friedman, M. (1968). The Role of Monetary Policy. American Economic Review."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "curva-de-phillips",
+      "desemprego",
+      "expectativas-de-inflacao",
+      "macroeconomia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0061",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 61,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Paridade do Poder de Compra (PPC) e suas limitações",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "A teoria da paridade do poder de compra apresenta limitações decorrentes de fatores como barreiras comerciais e diferenças nos bens consumidos entre os países.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A teoria da Paridade do Poder de Compra (PPC/PPP), baseada na Lei do Preço Único, prevê que a taxa de câmbio nominal deveria igualar o poder de compra de cestas de bens entre dois países. Na prática, a PPC apresenta desvios persistentes e limitações bem documentadas em razão de fatores como: custos de transporte, barreiras tarifárias e não tarifárias ao comércio, existência de bens e serviços não comercializáveis (non-tradables — efeito Balassa-Samuelson), diferenciação de produtos, rigidez de preços e diferenças na composição das cestas de consumo entre os países.",
+      "option_analysis": {
+        "C": "Correto. Barreiras comerciais e diferenças nas cestas de consumo entre países são duas das principais limitações clássicas da teoria da PPC.",
+        "E": "Incorreto. A PPC só valeria estritamente em um mundo idealizado sem custos de transação, sem barreiras comerciais, apenas com bens comercializáveis e cestas de consumo idênticas."
+      },
+      "references": [
+        "Krugman, P.; Obstfeld, M.; Melitz, M. Economia Internacional — níveis de preços e taxa de câmbio no longo prazo.",
+        "Feenstra, R. C.; Taylor, A. M. Macroeconomia Internacional — Paridade do Poder de Compra."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "economia-internacional",
+      "macroeconomia",
+      "paridade-do-poder-de-compra",
+      "taxa-de-cambio"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0062",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 62,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Paridade Coberta de Taxas de Juros (CIP)",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "A paridade de taxas de juros na sua forma coberta (CIP) se mantém com bastante precisão devido à arbitragem no mercado financeiro.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Paridade Coberta de Taxas de Juros (Covered Interest Parity — CIP) estabelece a relação de não arbitragem entre a taxa de juros doméstica (i), a taxa de juros externa (i*), a taxa de câmbio à vista (S) e a taxa de câmbio a termo/futura (F): (1 + i) = (1 + i*) · (F/S). Como todas as taxas são travadas antecipadamente no mercado financeiro (eliminando o risco cambial), eventuais desvios são rapidamente explorados por operações de arbitragem livre de risco, razão pela qual a CIP se mantém empiricamente com grande precisão (diferentemente da paridade descoberta — UIP).",
+      "option_analysis": {
+        "C": "Correto. Em mercados financeiros líquidos e com livre mobilidade de capitais, a arbitragem com contratos a termo/futuros garante elevada aderência empírica à CIP.",
+        "E": "Incorreto. A assertiva refere-se corretamente à forma coberta (CIP), e não à descoberta (UIP); a ausência de risco cambial permite arbitragem direta e alta precisão da condição."
+      },
+      "references": [
+        "Krugman, P.; Obstfeld, M.; Melitz, M. Economia Internacional — paridade de taxas de juros coberta e descoberta.",
+        "Hull, J. C. Opções, Futuros e Outros Derivativos — precificação de contratos a termo de moeda."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "arbitragem",
+      "cip",
+      "macroeconomia",
+      "paridade-coberta-de-juros"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0063",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 63,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Elasticidades-preço e condição de Marshall-Lerner",
+    "difficulty": "facil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "Nos modelos de exportação e importação, a elasticidade-preço é irrelevante para determinar o efeito de mudanças na taxa de câmbio sobre a balança comercial.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A elasticidade-preço das exportações e importações é FUNDAMENTAL para determinar como variações na taxa de câmbio real afetam a balança comercial (exportações líquidas). Pela condição de Marshall-Lerner, partindo de uma balança comercial inicialmente equilibrada, uma depreciação real da moeda melhora a balança comercial se e somente se a soma das elasticidades-preço em módulo das exportações e importações for maior que 1 (|εX| + |εM| > 1). Caso contrário, o efeito-preço (encarecimento imediato das importações) supera o efeito-quantidade, podendo piorar o saldo comercial no curto prazo (fenômeno da Curva J).",
+      "option_analysis": {
+        "C": "Incorreto. As elasticidades-preço de exportações e importações são decisivas — e não irrelevantes — para o efeito da taxa de câmbio sobre a balança comercial (condição de Marshall-Lerner).",
+        "E": "Correto. O gabarito oficial é Errado porque o sinal e a magnitude da resposta das exportações líquidas a uma variação cambial dependem diretamente das elasticidades-preço do comércio exterior."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — depreciação, balança comercial e condição de Marshall-Lerner.",
+        "Krugman, P.; Obstfeld, M.; Melitz, M. Economia Internacional — elasticidades e Curva J."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "balanca-comercial",
+      "macroeconomia",
+      "marshall-lerner",
+      "taxa-de-cambio"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0065",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 65,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Teoria dos Ciclos Econômicos Reais (RBC): choques de produtividade",
+    "difficulty": "medio",
+    "context_text": "A respeito da teoria dos ciclos econômicos reais, que oferece uma explicação para as flutuações na atividade econômica, concentrando-se em choques reais como o principal motor desses ciclos, julgue os itens subsequentes.",
+    "statement": "Os choques de produtividade resultantes de variações na eficiência de uso dos recursos não incluem mudanças na qualidade da mão de obra.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na Teoria dos Ciclos Econômicos Reais (Real Business Cycles — RBC), os choques de produtividade representam variações na Produtividade Total dos Fatores (PTF, ou resíduo de Solow), ou seja, na eficiência com que capital e trabalho são combinados para gerar produto. Esses choques são amplos e abrangem inovações tecnológicas, mudanças regulatórias/institucionais, choques climáticos, reorganizações produtivas e TAMBÉM variações na qualidade da mão de obra (educação, qualificação, saúde e capital humano). Logo, afirmar que tais choques excluem mudanças na qualidade da mão de obra está errado.",
+      "option_analysis": {
+        "C": "Incorreto. A qualidade da mão de obra (capital humano) influencia diretamente a eficiência produtiva e é incluída entre os fatores capazes de gerar choques de produtividade (resíduo de Solow / PTF) na literatura de RBC.",
+        "E": "Correto. O gabarito oficial é Errado porque choques de produtividade na teoria RBC incorporam amplamente mudanças na eficiência de alocação e utilização dos recursos, inclusive alterações na qualidade da mão de obra."
+      },
+      "references": [
+        "Romer, D. Advanced Macroeconomics — Real-Business-Cycle Theory.",
+        "Mankiw, N. G. Macroeconomia — contabilidade do crescimento e teoria dos ciclos reais.",
+        "Kydland, F.; Prescott, E. (1982). Time to Build and Aggregate Fluctuations. Econometrica."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "ciclos-economicos-reais",
+      "macroeconomia",
+      "produtividade",
+      "rbc"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0066",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 66,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Teoria dos Ciclos Econômicos Reais (RBC): choque tecnológico positivo",
+    "difficulty": "facil",
+    "context_text": "A respeito da teoria dos ciclos econômicos reais, que oferece uma explicação para as flutuações na atividade econômica, concentrando-se em choques reais como o principal motor desses ciclos, julgue os itens subsequentes.",
+    "statement": "Um choque tecnológico positivo pode aumentar a produção e o emprego, resultando em expansão econômica.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No modelo dos Ciclos Econômicos Reais (RBC), um choque tecnológico positivo (aumento da produtividade total dos fatores A) desloca a função de produção para cima e eleva a produtividade marginal do trabalho. Com isso, aumenta a demanda por trabalho e o salário real de equilíbrio. Pela substituição intertemporal da oferta de trabalho (quando o efeito substituição supera o efeito renda), as famílias ofertam mais horas de trabalho hoje para aproveitar salários reais temporariamente mais altos. O resultado é expansão simultânea do produto, do investimento e do emprego.",
+      "option_analysis": {
+        "C": "Correto. Um choque tecnológico positivo é o mecanismo típico de expansão econômica na teoria RBC, elevando produtividade, salários reais, produção e emprego.",
+        "E": "Incorreto. Na teoria RBC, choques tecnológicos positivos aumentam tanto o produto quanto (pela substituição intertemporal) o emprego."
+      },
+      "references": [
+        "Romer, D. Advanced Macroeconomics — Real-Business-Cycle Theory.",
+        "Snowdon, B.; Vane, H. R. Modern Macroeconomics — The Real Business Cycle School."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "choque-tecnologico",
+      "ciclos-economicos-reais",
+      "macroeconomia",
+      "rbc"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0067",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 67,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Mercado de trabalho: modelo clássico versus novo-keynesiano",
+    "difficulty": "medio",
+    "context_text": "A respeito da teoria dos ciclos econômicos reais, que oferece uma explicação para as flutuações na atividade econômica, concentrando-se em choques reais como o principal motor desses ciclos, julgue os itens subsequentes.",
+    "statement": "Segundo o modelo novo-keynesiano, não há desemprego cíclico a longo prazo e qualquer desemprego existente ocorre devido a fatores como mudanças tecnológicas ou preferências de trabalho.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva descreve a visão CLÁSSICA (ou novo-clássica / RBC) de longo prazo com mercados perfeitamente competitivos e preços/salários flexíveis, e não os pressupostos distintivos do modelo novo-keynesiano. Na visão novo-keynesiana, existem rigidezes nominais e reais (salários de eficiência, contratos escalonados, insiders-outsiders, custos de menu) e concorrência imperfeita que geram desemprego involuntário e desemprego cíclico persistente (inclusive com possibilidade de histerese no longo prazo). Portanto, atribuir ao modelo novo-keynesiano a tese de que todo desemprego decorre apenas de mudanças tecnológicas ou preferências individuais de trabalho inverte as escolas de pensamento.",
+      "option_analysis": {
+        "C": "Incorreto. A ideia de que o desemprego decorre exclusivamente de fatores tecnológicos, friccionais ou preferências entre trabalho e lazer pertence à abordagem clássica/RBC, não à novo-keynesiana.",
+        "E": "Correto. O gabarito oficial é Errado porque o modelo novo-keynesiano destaca rigidezes de preços e salários e imperfeições de mercado como fontes de desemprego involuntário e cíclico."
+      },
+      "references": [
+        "Romer, D. Advanced Macroeconomics — New Keynesian Theories of Unemployment.",
+        "Snowdon, B.; Vane, H. R. Modern Macroeconomics — New Keynesian Economics."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "desemprego-ciclico",
+      "macroeconomia",
+      "mercado-de-trabalho",
+      "novo-keynesiano"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0068",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 68,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Comparação entre escola clássica e novo-keynesianismo",
+    "difficulty": "facil",
+    "context_text": "A respeito da teoria dos ciclos econômicos reais, que oferece uma explicação para as flutuações na atividade econômica, concentrando-se em choques reais como o principal motor desses ciclos, julgue os itens subsequentes.",
+    "statement": "A perspectiva clássica enfatiza a capacidade dos mercados de alcançar equilíbrio e eficiência por conta própria, enquanto o modelo novo-keynesiano reconhece a possibilidade de desequilíbrios persistentes devido a rigidezes e imperfeições no mercado, sugerindo um papel mais ativo da política econômica na estabilização da economia.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O enunciado sintetiza com precisão a distinção fundamental entre as duas escolas: a perspectiva clássica parte de mercados concorrenciais, preços e salários flexíveis e rápida autorregulação rumo ao equilíbrio eficiente; já o modelo novo-keynesiano incorpora microfundamentos com concorrência monopolística, assimetria de informação e rigidezes nominais e reais (como custos de menu e contratos escalonados), permitindo desequilíbrios persistentes e fundamentando um papel ativo das políticas monetária e fiscal na estabilização macroeconômica.",
+      "option_analysis": {
+        "C": "Correto. Retrata adequadamente a diferença central entre a autorregulação clássica e a necessidade de política de estabilização diante de rigidezes no arcabouço novo-keynesiano.",
+        "E": "Incorreto. A caracterização de ambas as escolas está conceitualmente exata e alinhada à literatura macroeconômica consolidada."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — evolução das escolas macroeconômicas.",
+        "Romer, D. Advanced Macroeconomics — New Keynesian Macroeconomics."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "escola-classica",
+      "macroeconomia",
+      "novo-keynesiano",
+      "rigidez-de-precos"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0041",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 41,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "medio",
+    "context_text": "Em determinada economia, o produto interno bruto (PIB) a preço de mercado foi mensurado no valor de $ 250, as rendas dos residentes e das firmas domésticas auferidas no exterior foram de $ 35, as rendas obtidas no país pelos não residentes e firmas estrangeiras foram de $ 60, a depreciação foi estimada em $ 30, os impostos indiretos totalizaram $ 80, enquanto as transferências indiretas (ou subsídios) foram de $ 20. Considerando a situação hipotética precedente e aspectos gerais a ela relacionados, julgue os itens a seguir.",
+    "statement": "A renda nacional mensurada para o país seria de $ 135.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. A Renda Nacional (RN) equivale ao Produto Nacional Líquido a custo de fatores (PNL_cf). Partindo do PIB a preços de mercado ($ 250): (1) PNB_pm = PIB_pm + rendas recebidas do exterior − rendas enviadas ao exterior = 250 + 35 − 60 = $ 225; (2) PNL_pm = PNB_pm − depreciação = 225 − 30 = $ 195; (3) RN = PNL_cf = PNL_pm − impostos indiretos + subsídios = 195 − 80 + 20 = $ 135.",
+      "option_analysis": {
+        "C": "Correto. O cálculo exato é: RN = 250 + 35 − 60 − 30 − 80 + 20 = $ 135.",
+        "E": "Incorreto. Qualquer valor divergente decorre de erro de sinal na renda líquida enviada ao exterior, na depreciação ou nos impostos indiretos líquidos de subsídios."
+      },
+      "references": [
+        "Blanchard, O. Macroeconomia — Contabilidade Nacional.",
+        "Mankiw, N. G. Macroeconomia — Mensuração da Renda Nacional."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "contabilidade-nacional",
+      "macroeconomia",
+      "pib",
+      "renda-nacional"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0042",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 42,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "facil",
+    "context_text": "Em determinada economia, o produto interno bruto (PIB) a preço de mercado foi mensurado no valor de $ 250, as rendas dos residentes e das firmas domésticas auferidas no exterior foram de $ 35, as rendas obtidas no país pelos não residentes e firmas estrangeiras foram de $ 60, a depreciação foi estimada em $ 30, os impostos indiretos totalizaram $ 80, enquanto as transferências indiretas (ou subsídios) foram de $ 20. Considerando a situação hipotética precedente e aspectos gerais a ela relacionados, julgue os itens a seguir.",
+    "statement": "O produto nacional bruto a preço de mercado seria, para a economia em questão, de $ 190.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. O Produto Nacional Bruto a preços de mercado (PNB_pm) é obtido somando ao PIB_pm a renda recebida do exterior pelos residentes/firmas domésticas ($ 35) e subtraindo a renda enviada ao exterior pelos não residentes/firmas estrangeiras ($ 60). Assim: PNB_pm = 250 + 35 − 60 = $ 225, e não $ 190. O valor $ 190 corresponderia ao erro de subtrair apenas a renda enviada (250 − 60 = 190) ignorando a renda recebida do exterior.",
+      "option_analysis": {
+        "C": "Incorreto. Desconsiderar os $ 35 de rendas recebidas do exterior leva erroneamente a $ 190.",
+        "E": "Correto. Como Renda Líquida Recebida do Exterior = 35 − 60 = -$ 25, tem-se PNB_pm = 250 − 25 = $ 225."
+      },
+      "references": [
+        "Mankiw, N. G. Macroeconomia — PIB vs. PNB.",
+        "Blanchard, O. Macroeconomia — Contas Nacionais."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "contabilidade-nacional",
+      "macroeconomia",
+      "pib",
+      "pnb"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0043",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 43,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "facil",
+    "context_text": "Em determinada economia, o produto interno bruto (PIB) a preço de mercado foi mensurado no valor de $ 250, as rendas dos residentes e das firmas domésticas auferidas no exterior foram de $ 35, as rendas obtidas no país pelos não residentes e firmas estrangeiras foram de $ 60, a depreciação foi estimada em $ 30, os impostos indiretos totalizaram $ 80, enquanto as transferências indiretas (ou subsídios) foram de $ 20. Considerando a situação hipotética precedente e aspectos gerais a ela relacionados, julgue os itens a seguir.",
+    "statement": "O PIB é uma medida de bem-estar, ou seja, o bem-estar de uma nação aumenta quanto maior for o PIB.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Embora o PIB seja um importante indicador do tamanho da atividade econômica e da renda agregada, ele não é uma medida completa nem direta de bem-estar social. O PIB desconsidera fatores essenciais para o bem-estar, tais como distribuição de renda (desigualdade), externalidades negativas (poluição, degradação ambiental), economia informal e trabalho doméstico não remunerado, qualidade da saúde e da educação, segurança e valor do tempo livre (lazer).",
+      "option_analysis": {
+        "C": "Incorreto. Um aumento no PIB não garante necessariamente maior bem-estar da população (por exemplo, gastos gerados por desastres ambientais ou concentração de renda podem elevar o PIB sem ampliar o bem-estar).",
+        "E": "Correto. O PIB mede produção/renda de mercado, não captando dimensões cruciais da qualidade de vida, equidade e sustentabilidade."
+      },
+      "references": [
+        "Mankiw, N. G. Introdução à Economia — O PIB é uma boa medida de bem-estar econômico?",
+        "Stiglitz, J.; Sen, A.; Fitoussi, J.-P. Report by the Commission on the Measurement of Economic Performance and Social Progress."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "bem-estar",
+      "cebraspe-bcb-2024",
+      "contabilidade-nacional",
+      "macroeconomia",
+      "pib"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0045",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 45,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "facil",
+    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = $1 | bens industriais = $3 | serviços = $10\n- 2022: alimentos = $2 | bens industriais = $6 | serviços = $20\n- 2023: alimentos = $3 | bens industriais = $6 | serviços = $25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
+    "statement": "No país A, a taxa de inflação entre 2022 e 2023 foi de 25%.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Conforme a tabela da prova oficial (p. 3), a cesta fixa contém 4 alimentos, 3 bens industriais e 5 serviços. Os preços são: em 2022, alimentos = $ 2, bens industriais = $ 6 e serviços = $ 20, resultando no custo total de 4(2) + 3(6) + 5(20) = 8 + 18 + 100 = $ 126. Em 2023, os preços são $ 3, $ 6 e $ 25, gerando custo total de 4(3) + 3(6) + 5(25) = 12 + 18 + 125 = $ 155. A taxa de inflação entre 2022 e 2023 foi (155 − 126) / 126 = 29 / 126 ≈ 23,02%, e não 25%.",
+      "option_analysis": {
+        "C": "Incorreto. 25% equivaleria ao aumento do preço dos serviços isoladamente (de 20 para 25), e não à variação da cesta ponderada inteira.",
+        "E": "Correto. O custo da cesta subiu de $ 126 para $ 155, correspondendo a uma inflação de aproximadamente 23,02%."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3 (tabela do País A).",
+        "Mankiw, N. G. Introdução à Economia — Mensuração do custo de vida (IPC)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "cesta-de-consumo",
+      "indice-de-precos",
+      "inflacao",
+      "macroeconomia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0046",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 46,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Macroeconomia",
+    "topic": "Contabilidade nacional, balanço de pagamentos e contas monetárias",
+    "difficulty": "facil",
+    "context_text": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são:\n- 2021: alimentos = $1 | bens industriais = $3 | serviços = $10\n- 2022: alimentos = $2 | bens industriais = $6 | serviços = $20\n- 2023: alimentos = $3 | bens industriais = $6 | serviços = $25\n\nCom base nas informações precedentes, julgue os seguintes itens.",
+    "statement": "O índice percentual de preços de 2021, usando-se 2022 como base, seria igual a 50.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. Conforme a tabela oficial do País A (prova CB1, p. 3), a cesta fixa é composta por 4 alimentos, 3 bens industriais e 5 serviços. Em 2021, os preços foram $ 1, $ 3 e $ 10, totalizando 4(1) + 3(3) + 5(10) = 4 + 9 + 50 = $ 63. Em 2022, os preços dobraram ($ 2, $ 6 e $ 20), totalizando 4(2) + 3(6) + 5(20) = $ 126. Usando 2022 como base (índice = 100), o índice percentual de preços de 2021 é (63 / 126) × 100 = 50. (Nota: o final do enunciado extraído contém o texto-base dos itens seguintes sobre oferta agrícola.)",
+      "option_analysis": {
+        "C": "Correto. Como o custo da cesta em 2021 ($ 63) é exatamente metade do custo em 2022 ($ 126), o índice percentual na base 2022 = 100 é igual a 50.",
+        "E": "Incorreto. O cálculo direto (Custo_2021 / Custo_2022) × 100 = (63 / 126) × 100 confirma o valor 50."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3 (tabela do País A).",
+        "Mankiw, N. G. Introdução à Economia — Cálculo de índice de preços."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "ano-base",
+      "cebraspe-bcb-2024",
+      "cesta-de-consumo",
+      "indice-de-precos",
+      "macroeconomia"
+    ]
+  }
+]

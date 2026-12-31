@@ -1,1 +1,118 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-cb1-0036",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 36,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Direito Administrativo: organização administrativa e bens públicos",
+    "difficulty": "medio",
+    "context_text": "Considerando os princípios básicos da administração pública, das autarquias e do regime disciplinar aplicável aos servidores públicos civis federais (Lei n.º 8.112/1990), julgue os itens que se seguem.",
+    "statement": "Os bens das autarquias são, invariavelmente, de natureza pública, bem como impenhoráveis e inalienáveis.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Como pessoas jurídicas de direito público interno (art. 41, IV, do Código Civil), as autarquias de fato possuem bens de natureza pública (art. 98 do CC), impenhoráveis (submetidos ao regime de precatórios, art. 100 da CF/1988) e imprescritíveis. Contudo, esses bens não são “invariavelmente inalienáveis”: no ordenamento brasileiro vigora a alienabilidade condicionada (ou inalienabilidade relativa). Os bens de uso comum e especial são inalienáveis apenas enquanto conservarem tal qualificação, podendo ser alienados após desafetação e cumprimento das exigências legais (arts. 100 e 101 do CC e art. 76 da Lei nº 14.133/2021), assim como os bens dominicais.",
+      "option_analysis": {
+        "C": "Incorreto. Embora os bens autárquicos sejam públicos e impenhoráveis, não há inalienabilidade absoluta; é possível aliená-los observados os requisitos legais (desafetação, interesse público, avaliação prévia, licitação e autorização legislativa para imóveis).",
+        "E": "Correto. O advérbio “invariavelmente” combinando-se a “inalienáveis” torna o item falso em razão da alienabilidade condicionada prevista nos arts. 100 e 101 do Código Civil."
+      },
+      "references": [
+        "Código Civil (Lei nº 10.406/2002), arts. 41, 98, 100 e 101.",
+        "Constituição Federal de 1988, art. 100.",
+        "Lei nº 14.133/2021, art. 76."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "autarquias",
+      "bens-publicos",
+      "cebraspe-bcb-2024",
+      "direito-administrativo",
+      "inalienabilidade"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0038",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 38,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Direito Administrativo, Comercial, Empresarial e Penal",
+    "topic": "Direito Administrativo: princípios básicos da administração pública",
+    "difficulty": "facil",
+    "context_text": "Considerando os princípios básicos da administração pública, das autarquias e do regime disciplinar aplicável aos servidores públicos civis federais (Lei n.º 8.112/1990), julgue os itens que se seguem.",
+    "statement": "Em razão do princípio da indisponibilidade do interesse público, os direitos geridos por administradores públicos são, em regra, inalienáveis e indisponíveis.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. O princípio da indisponibilidade do interesse público é uma das bases do regime jurídico-administrativo: o administrador público não é titular da coisa pública, mas mero gestor de interesses da coletividade. Em razão disso, os bens, direitos e interesses públicos são, em regra, inalienáveis e indisponíveis, somente podendo sofrer alienação, renúncia ou transação nos casos e condições expressamente autorizados em lei.",
+      "option_analysis": {
+        "C": "Correto. A expressão “em regra” ressalva adequadamente as hipóteses legais excepcionais de disposição/alienação, traduzindo com precisão o princípio da indisponibilidade.",
+        "E": "Incorreto. O princípio da indisponibilidade realmente impõe, como regra geral, a inalienabilidade e indisponibilidade dos direitos e interesses públicos geridos pelos agentes públicos."
+      },
+      "references": [
+        "Mello, C. A. B. Curso de Direito Administrativo — regime jurídico-administrativo.",
+        "Di Pietro, M. S. Z. Direito Administrativo — princípios da Administração Pública."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "direito-administrativo",
+      "indisponibilidade",
+      "principios"
+    ]
+  }
+]

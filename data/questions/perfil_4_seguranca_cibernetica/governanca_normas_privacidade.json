@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0120",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 120,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Governança, Normas e Maturidade em Privacidade e Segurança da Informação",
+    "topic": "ITIL 4 — Prática de Gerenciamento de Risco",
+    "difficulty": "medio",
+    "context_text": "No que concerne a governança de dados e ITIL v4, julgue os itens a seguir.",
+    "statement": "No ITIL v4, a prática gerenciamento de risco visa garantir que a organização entenda e lide com os riscos de forma eficaz, como, por exemplo, no gerenciamento do nível de serviço, em que se deve identificar e gerenciar os riscos que possam afetar os níveis de serviço, bem como relatar esses riscos aos clientes e a outras partes interessadas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No ITIL 4, a prática de gerenciamento geral denominada Gerenciamento de Risco (Risk Management) tem como propósito garantir que a organização compreenda e lide efetivamente com os riscos. Integrada ao Gerenciamento de Nível de Serviço (Service Level Management), ela identifica e trata riscos capazes de comprometer os níveis de serviço acordados (SLAs), assegurando sua comunicação às partes interessadas e clientes.",
+      "option_analysis": {
+        "C": "Correto. O item reflete com precisão o propósito da prática de Gerenciamento de Risco no ITIL 4 e sua interação com o Gerenciamento de Nível de Serviço.",
+        "E": "Incorreto, pois identificar, gerenciar e reportar riscos que afetem os níveis de serviço integra exatamente o escopo descrito pelo ITIL 4."
+      },
+      "references": [
+        "AXELOS. ITIL Foundation: ITIL 4 Edition — Prática de Gerenciamento de Risco e Gerenciamento de Nível de Serviço"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "gerenciamento-risco",
+      "itil-v4",
+      "sla"
+    ]
+  }
+]

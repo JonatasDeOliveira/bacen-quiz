@@ -1,1 +1,525 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0081",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 81,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Avaliação de ações: valor de mercado versus valor intrínseco",
+    "difficulty": "facil",
+    "context_text": "No que se refere ao mercado de ações, julgue os itens a seguir.",
+    "statement": "O valor de mercado de uma ação coincide com o seu valor intrínseco, por corresponder às expectativas de fluxos de ganhos futuros.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O valor de mercado de uma ação é o preço pelo qual ela é efetivamente negociada em bolsa, determinado a cada instante pela interação entre oferta e demanda. Já o valor intrínseco é uma estimativa teórica do valor justo baseada nos fundamentos da companhia (como o valor presente dos fluxos de caixa ou dividendos futuros esperados). Na prática, esses dois valores frequentemente divergem por fatores como assimetria de informação, vieses comportamentais, choques de liquidez e expectativas heterogêneas — é justamente essa divergência que fundamenta estratégias de análise fundamentalista.",
+      "option_analysis": {
+        "C": "Incorreta. Valor de mercado e valor intrínseco não coincidem necessariamente; a igualdade exata ocorreria apenas em um mercado perfeitamente eficiente, sem fricções ou desvios comportamentais.",
+        "E": "Correta. O valor intrínseco reflete os fundamentos e fluxos descontados estimados, enquanto o valor de mercado pode estar acima (sobreavaliado) ou abaixo (subavaliado) dele."
+      },
+      "references": [
+        "Damodaran, A. Avaliação de Investimentos (capítulos introdutórios de valuation).",
+        "Bodie, Z., Kane, A., Marcus, A. Investimentos (análise fundamentalista e valor intrínseco)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "acoes",
+      "valor-de-mercado",
+      "valor-intrinseco",
+      "valuation"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0082",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 82,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Mercado de ações: ações ordinárias (ON) e preferenciais (PN)",
+    "difficulty": "facil",
+    "context_text": "No que se refere ao mercado de ações, julgue os itens a seguir.",
+    "statement": "Enquanto ações ordinárias dão direito apenas a voto, as ações preferenciais dão direito à parte dos dividendos proporcional ao número de votos detidos pelo acionista.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva contém dois erros conceituais à luz da Lei das S.A. (Lei nº 6.404/1976): (1) as ações ordinárias (ON) não conferem 'apenas' direito a voto — elas também asseguram participação nos lucros e dividendos da companhia, além de outros direitos essenciais de acionista (como fiscalização e preferência na subscrição); (2) as ações preferenciais (PN) conferem prioridade na distribuição de dividendos (fixos, mínimos ou pelo menos 10% superiores aos das ON, conforme estatuto) ou no reembolso de capital, mas não têm relação proporcional ao 'número de votos detidos' — pelo contrário, normalmente possuem restrição ou supressão do direito a voto.",
+      "option_analysis": {
+        "C": "Incorreta. Ações ON também dão direito a dividendos, e ações PN distribuem dividendos com base nas preferências estatutárias e na quantidade de ações, nunca de forma proporcional ao número de votos.",
+        "E": "Correta. Tanto a restrição de ações ON 'apenas a voto' quanto a vinculação dos dividendos de PN ao número de votos contrariam a Lei nº 6.404/1976."
+      },
+      "references": [
+        "Lei nº 6.404/1976 (Lei das Sociedades por Ações), arts. 15 a 18 e art. 111.",
+        "Assaf Neto, A. Mercado Financeiro (classificação das ações ON e PN)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "acoes-ordinarias",
+      "acoes-preferenciais",
+      "dividendos",
+      "lei-das-sa"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0085",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 85,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Classificação de fundos de investimento (CVM): fundo cambial",
+    "difficulty": "facil",
+    "context_text": "A respeito de fundos de investimento e eficiência dos mercados, julgue os itens subsecutivos.",
+    "statement": "Um fundo com investimento de pelo menos uma parte de seu patrimônio em ativos atrelados à variação cambial é um fundo cambial, de acordo com a Comissão de Valores Mobiliários (CVM). Na avaliação de investimentos no mercado financeiro, é importante considerar como o investidor avalia o retorno e o risco envolvidos em cada investimento. Com relação à teoria de carteiras, julgue os itens subsequentes.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Pela regulamentação da CVM, não basta aplicar 'pelo menos uma parte' do patrimônio em ativos atrelados à variação cambial para que o fundo seja classificado como Fundo Cambial. A norma exige que o fundo tenha como principal fator de risco de sua carteira a variação de preços de moeda estrangeira ou a variação do cupom cambial, com aplicação mínima de 80% do patrimônio líquido em ativos relacionados diretamente, ou sintetizados via derivativos, a esse fator de risco.",
+      "option_analysis": {
+        "C": "Incorreta. A expressão 'pelo menos uma parte' desrespeita o piso regulatório mínimo de 80% exigido pela CVM para a classificação Cambial.",
+        "E": "Correta. Um fundo só se classifica como Cambial quando investe no mínimo 80% de sua carteira em ativos vinculados direta ou sinteticamente (via derivativos) à moeda estrangeira ou ao cupom cambial."
+      },
+      "references": [
+        "Instrução CVM nº 555/2014, art. 117 (vigente à época da elaboração da prova; revogada pela Res. CVM nº 175/2022).",
+        "Resolução CVM nº 175/2022, Anexo Normativo I (mantém o requisito mínimo de 80% para a classe Cambial dos FIFs)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "A antiga Instrução CVM nº 555/2014 foi revogada e substituída pela Resolução CVM nº 175/2022 (Anexo Normativo I — FIFs), mas a exigência mínima de 80% de exposição ao fator de risco cambial para fundos/classes cambiais foi mantida."
+    },
+    "tags": [
+      "cvm",
+      "fundo-cambial",
+      "fundos-de-investimento",
+      "regulacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0086",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 86,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Teoria da utilidade esperada e aversão ao risco",
+    "difficulty": "facil",
+    "context_text": "A respeito de fundos de investimento e eficiência dos mercados, julgue os itens subsecutivos.",
+    "statement": "Um agente cujas preferências por riqueza sejam dadas pela função utilidade u(w) = ln w, em que ln indica o logaritmo natural e w, o montante de riqueza possuído pelo agente, é avesso ao risco.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Dada a função utilidade u(w) = ln(w) para w > 0, temos: primeira derivada u'(w) = 1/w > 0 (utilidade marginal positiva, isto é, o agente prefere mais riqueza a menos) e segunda derivada u''(w) = −1/w² < 0 (utilidade marginal decrescente, logo u é estritamente côncava). Pela desigualdade de Jensen, para qualquer riqueza aleatória não degenerada W, E[u(W)] < u(E[W]), o que significa que o agente prefere receber o valor esperado com certeza a participar de uma loteria justa — definindo um indivíduo estritamente avesso ao risco. Adicionalmente, seu coeficiente de aversão absoluta ao risco de Arrow-Pratt é A(w) = −u''(w)/u'(w) = 1/w > 0 (decrescente) e o de aversão relativa é R(w) = w·A(w) = 1 (constante).",
+      "option_analysis": {
+        "C": "Correta. Como u'(w) = 1/w > 0 e u''(w) = −1/w² < 0 para todo w > 0, a função u(w) = ln(w) é estritamente côncava, caracterizando um agente avesso ao risco.",
+        "E": "Incorreta. A neutralidade ao risco exigiria u''(w) = 0 e a propensão ao risco exigiria u''(w) > 0, o que não ocorre para o logaritmo natural."
+      },
+      "references": [
+        "Mas-Colell, A., Whinston, M. D., Green, J. R. Microeconomic Theory (Seção 6.C — Aversão ao Risco).",
+        "Varian, H. R. Microeconomia: Uma Abordagem Moderna (Escolha sob Incerteza)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "aversao-ao-risco",
+      "funcao-utilidade",
+      "jensen",
+      "teoria-de-carteiras"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0087",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 87,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Teoria de carteiras: risco sistemático e diversificação",
+    "difficulty": "facil",
+    "context_text": "A respeito de fundos de investimento e eficiência dos mercados, julgue os itens subsecutivos.",
+    "statement": "Na análise de carteiras de investimentos, o risco sistemático é a parcela que não pode ser eliminada por meio da diversificação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na análise moderna de carteiras (Markowitz), o risco total de um ativo se decompõe em duas parcelas: (1) risco não sistemático (idiossincrático ou específico), associado a eventos próprios de cada empresa ou setor, que pode ser substancialmente reduzido ou eliminado por meio da diversificação; e (2) risco sistemático (ou de mercado), decorrente de fatores macroeconômicos comuns (taxas de juros, inflação, política monetária, câmbio, crises globais), que afeta todos os ativos simultaneamente e não pode ser eliminado pela diversificação.",
+      "option_analysis": {
+        "C": "Correta. O risco sistemático representa exatamente a parcela comum de mercado que permanece mesmo em carteiras amplamente diversificadas (e, por isso, é o risco remunerado no CAPM).",
+        "E": "Incorreta. A parcela eliminável pela diversificação é o risco não sistemático (idiossincrático), e não o sistemático."
+      },
+      "references": [
+        "Ross, S. A., Westerfield, R. W., Jaffe, J. Administração Financeira (Teoria de Carteiras e Risco).",
+        "Bodie, Z., Kane, A., Marcus, A. Investimentos."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "diversificacao",
+      "markowitz",
+      "risco-sistematico",
+      "teoria-de-carteiras"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0093",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 93,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Renda fixa: duration e convexidade",
+    "difficulty": "facil",
+    "context_text": "No que diz respeito à renda fixa, julgue os itens subsequentes.",
+    "statement": "Convexidade é uma medida expressa em anos que estima a sensibilidade do preço de um título às mudanças nas taxas de juros, ao passo que duration é uma medida que leva em conta como a duração de um título muda quando as taxas de juros se alteram.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O enunciado inverte exatamente os conceitos de duration e convexidade. A duration (de Macaulay, expressa em anos, representa o prazo médio ponderado dos fluxos de caixa; e a duration modificada, D_mod = D_Mac / (1 + y), mede a sensibilidade linear de primeira ordem do preço do título às variações na taxa de juros: ΔP/P ≈ −D_mod·Δy). Já a convexidade é a medida de segunda ordem (curvatura) da relação preço-taxa: ela captura justamente como a própria duration (inclinação) se altera quando as taxas de juros variam, permitindo refinar a aproximação por série de Taylor: ΔP/P ≈ −D_mod·Δy + ½·Convexidade·(Δy)².",
+      "option_analysis": {
+        "C": "Incorreta. A convexidade não é expressa em anos nem substitui a duration na definição de prazo médio ponderado / sensibilidade de primeira ordem.",
+        "E": "Correta. Houve inversão direta entre as definições de duration (1ª ordem / medida em anos na formulação de Macaulay) e convexidade (2ª ordem / variação da duration frente a mudanças nos juros)."
+      },
+      "references": [
+        "Fabozzi, F. J. Fixed Income Analysis (Duration and Convexity).",
+        "Hull, J. C. Gestão de Riscos e Instituições Financeiras."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "convexidade",
+      "duration",
+      "renda-fixa",
+      "risco-de-taxa-de-juros"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0094",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 94,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Apreçamento de títulos de renda fixa por fluxo de caixa descontado",
+    "difficulty": "facil",
+    "context_text": "No que diz respeito à renda fixa, julgue os itens subsequentes.",
+    "statement": "Para o apreçamento de um título, desconta-se de cada pagamento futuro o custo de oportunidade de capital, que é a taxa de juros que reflete o risco do título.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O princípio fundamental de precificação de qualquer título de renda fixa consiste em trazer cada fluxo de caixa futuro (cupons periódicos e amortização/principal) a valor presente, descontando-o pela taxa de juros apropriada ao prazo e ao risco do emissor/instrumento — isto é, o custo de oportunidade do capital: P = Σ_{t=1}^T FC_t / (1 + r_t)^t. Quanto maior o risco percebido do título (crédito, liquidez etc.), maior a taxa de desconto exigida e menor o preço presente.",
+      "option_analysis": {
+        "C": "Correta. O preço justo de um título corresponde exatamente ao valor presente de seus pagamentos futuros descontados ao custo de oportunidade ajustado ao risco.",
+        "E": "Incorreta. Descontar os fluxos futuros pela taxa compatível com o risco é a regra basilar de apreçamento em finanças."
+      },
+      "references": [
+        "Brealey, R. A., Myers, S. C., Allen, F. Princípios de Finanças Corporativas (Avaliação de Títulos).",
+        "Ross, S. A., Westerfield, R. W., Jaffe, J. Administração Financeira."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "custo-de-oportunidade",
+      "fluxo-de-caixa-descontado",
+      "precificacao",
+      "renda-fixa"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0095",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 95,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Gestão de riscos: Value at Risk (VaR) versus teste de estresse",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a riscos associados a fatores ambientais, sociais e de governança (ESG) e a valor em risco (VaR).",
+    "statement": "VaR é uma técnica usada para avaliar o impacto que eventos extremos ou mudanças significativas nas condições de mercado geram sobre o valor de um portfólio.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A definição apresentada no item descreve o teste de estresse (stress testing), e não o Valor em Risco (VaR). O VaR estima a perda máxima esperada de um portfólio sob CONDIÇÕES NORMAIS de mercado, dado um nível de confiança (por exemplo, 95% ou 99%) e um horizonte temporal específico (por exemplo, 1 ou 10 dias). Uma limitação clássica do VaR é justamente não captar adequadamente a magnitude das perdas provocadas por eventos extremos (caudas gordas além do quantil) — razão pela qual é complementado pelo Expected Shortfall (CVaR) e por testes de estresse.",
+      "option_analysis": {
+        "C": "Incorreta. A avaliação do impacto de eventos extremos ou rupturas significativas de mercado é realizada por testes de estresse (stress tests), não pelo VaR tradicional.",
+        "E": "Correta. O VaR aplica-se a condições normais de mercado e define um quantil de perda máxima para determinado horizonte e nível de confiança; eventos extremos são avaliados por stress testing."
+      },
+      "references": [
+        "Jorion, P. Value at Risk: A Nova Fonte de Referência para a Gestão do Risco Financeiro.",
+        "Hull, J. C. Gestão de Riscos e Instituições Financeiras (capítulos de VaR e Stress Testing).",
+        "Basileia III / Resolução BCB nº 264 e normas de gerenciamento de risco de mercado."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "gestao-de-riscos",
+      "risco-de-mercado",
+      "stress-testing",
+      "var"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0096",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 96,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Finanças",
+    "topic": "Riscos ASG/ESG e avaliação de desempenho organizacional",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a riscos associados a fatores ambientais, sociais e de governança (ESG) e a valor em risco (VaR).",
+    "statement": "A medição dos riscos que envolvem fatores de ordem ambiental, social e de governança pode ser útil para a avaliação do desempenho de organizações públicas e privadas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A mensuração de riscos ambientais, sociais e de governança (ESG/ASG) fornece indicadores relevantes sobre sustentabilidade operacional, resiliência climática, responsabilidade social, transparência e integridade decisória. Tais métricas auxiliam na avaliação de desempenho, alocação de capital e gestão de riscos tanto no setor privado (empresas e instituições financeiras) quanto no setor público (governos, bancos centrais, estatais e agências reguladoras).",
+      "option_analysis": {
+        "C": "Correta. Critérios ESG apoiam a avaliação de riscos e desempenho tanto em organizações privadas quanto em instituições públicas.",
+        "E": "Incorreta. A utilidade da medição de riscos ESG não se restringe ao setor privado; o próprio BCB incorpora riscos sociais, ambientais e climáticos em sua agenda de sustentabilidade e supervisão."
+      },
+      "references": [
+        "Banco Central do Brasil — Agenda BC# (dimensão Sustentabilidade) e Resolução CMN nº 4.943/2021.",
+        "OCDE — Princípios de Governança Corporativa e finanças sustentáveis."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "asg",
+      "esg",
+      "governanca",
+      "riscos-socioambientais"
+    ]
+  }
+]

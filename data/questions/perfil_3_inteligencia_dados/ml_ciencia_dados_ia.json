@@ -1,1 +1,504 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0051",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 51,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Processamento de Linguagem Natural — Bag of Words (BoW)",
+    "difficulty": "facil",
+    "context_text": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+    "statement": "BoW (bag of words) é uma técnica de processamento de linguagem natural que transforma um texto em um vetor, considerando a frequência e a ordem ou o contexto das palavras presentes.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A técnica Bag of Words (BoW) representa documentos como vetores baseados na ocorrência ou frequência dos termos de um vocabulário, tratando o texto literalmente como um \"saco\" de palavras. Por definição, ela desconsidera a ordem, a estrutura sintática e o contexto semântico entre as palavras. Para capturar ordem ou contexto, utilizam-se abordagens como n-gramas, embeddings contextuais ou arquiteturas Transformers.",
+      "option_analysis": {
+        "C": "Incorreto, pois o modelo BoW ignora a ordem e o contexto das palavras, registrando apenas sua presença ou frequência no documento.",
+        "E": "Correto. O erro da assertiva está em afirmar que o BoW considera a ordem ou o contexto das palavras presentes no texto."
+      },
+      "references": [
+        "Jurafsky, D.; Martin, J. H. Speech and Language Processing (3rd ed.) — Cap. sobre Representação de Texto",
+        "Documentação do scikit-learn — Text Feature Extraction (CountVectorizer)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "bag-of-words",
+      "nlp",
+      "vetorizacao-texto"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0052",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 52,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de Modelos — Validação Cruzada",
+    "difficulty": "facil",
+    "context_text": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+    "statement": "A validação cruzada é uma técnica utilizada para prover a generalização de um modelo treinado, aprimorando seu desempenho e identificando problemas potenciais, como overfitting e underfitting.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A validação cruzada (cross-validation) particiona o conjunto de dados em múltiplos subconjuntos de treino e validação para estimar, de forma mais robusta, a capacidade de generalização do modelo em dados não vistos. Ao comparar o desempenho médio entre treino e validação (e sua variância entre partições), a técnica auxilia no ajuste de hiperparâmetros e na identificação de problemas como overfitting (alta variância) e underfitting (alto viés).",
+      "option_analysis": {
+        "C": "Correto. A validação cruzada avalia e apoia o aprimoramento da generalização do modelo, ajudando a detectar overfitting e underfitting.",
+        "E": "Incorreto, pois o diagnóstico de capacidade de generalização, overfitting e underfitting é exatamente um dos principais propósitos da validação cruzada."
+      },
+      "references": [
+        "Hastie, T.; Tibshirani, R.; Friedman, J. The Elements of Statistical Learning — Cap. 7",
+        "Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "generalizacao",
+      "overfitting",
+      "validacao-cruzada"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0054",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 54,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Avaliação de Modelos — Validação Cruzada K-Fold",
+    "difficulty": "facil",
+    "context_text": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+    "statement": "Na validação cruzada K-fold em que k = 5, os dados são divididos em 5 partes, sendo um subconjunto de tamanho k − 1 para teste e o restante para validação, o que resulta em uma métrica de avaliação média para o modelo.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na validação cruzada K-fold com k = 5, os dados são divididos em 5 subconjuntos (folds) de tamanho aproximado igual, executando-se 5 iterações. Em cada iteração, k − 1 partes (4 folds, ou 80% dos dados) são utilizadas para treinamento e a 1 parte restante (1 fold, ou 20%) é reservada para validação/teste. O item inverte essa lógica ao afirmar que k − 1 partes servem para teste e o restante para validação.",
+      "option_analysis": {
+        "C": "Incorreto, pois no K-fold utiliza-se k − 1 partições para treinamento e apenas 1 partição para validação/teste em cada rodada.",
+        "E": "Correto. A assertiva troca os papéis dos subconjuntos, atribuindo erradamente k − 1 partes ao teste em vez de ao treinamento."
+      },
+      "references": [
+        "James, G. et al. An Introduction to Statistical Learning (ISLR) — Cap. 5 (Resampling Methods)",
+        "Documentação do scikit-learn — KFold Cross-Validation"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "avaliacao-modelos",
+      "k-fold",
+      "validacao-cruzada"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0057",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 57,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado Não Supervisionado — Agrupamento (Clustering)",
+    "difficulty": "facil",
+    "context_text": "A respeito dos tipos de aprendizado de máquina, julgue os itens a seguir.",
+    "statement": "O agrupamento é um método de aprendizado não supervisionado que busca a similaridade entre os dados e, uma vez identificada tal similaridade, organiza os itens em clusters específicos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O agrupamento (clustering) é uma técnica clássica de aprendizado de máquina não supervisionado, pois opera sobre dados sem rótulos prévios. Seu objetivo é medir a similaridade (ou distância) entre as observações para reuni-las em grupos (clusters) homogêneos internamente e heterogêneos entre si, como nos algoritmos K-means, DBSCAN e agrupamento hierárquico.",
+      "option_analysis": {
+        "C": "Correto. A definição descreve fielmente o agrupamento como método não supervisionado que organiza dados semelhantes em clusters.",
+        "E": "Incorreto, pois o item apresenta corretamente o paradigma e a finalidade central dos algoritmos de clustering."
+      },
+      "references": [
+        "Tan, P.-N.; Steinbach, M.; Kumar, V. Introduction to Data Mining — Cluster Analysis",
+        "Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "agrupamento",
+      "aprendizado-nao-supervisionado",
+      "clustering"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0058",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 58,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "Aprendizado por Transferência — Indutivo vs. Transdutivo",
+    "difficulty": "dificil",
+    "context_text": "A respeito dos tipos de aprendizado de máquina, julgue os itens a seguir.",
+    "statement": "O aprendizado por transferência transdutiva ocorre quando os domínios de origem e alvo são os mesmos, mas as tarefas que o modelo deve concluir são diferentes.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Segundo a taxonomia clássica de Pan e Yang (2010), no aprendizado por transferência transdutivo (transductive transfer learning), a tarefa de origem e a tarefa alvo são iguais, mas os domínios de origem e alvo são diferentes (porém relacionados), como ocorre em adaptação de domínio. Quando os domínios são iguais e as tarefas são diferentes, trata-se de aprendizado por transferência indutivo (inductive transfer learning).",
+      "option_analysis": {
+        "C": "Incorreto, pois domínios iguais com tarefas diferentes caracterizam a transferência indutiva, e não a transdutiva.",
+        "E": "Correto. Na transferência transdutiva, as tarefas permanecem as mesmas e os domínios diferem entre origem e alvo."
+      },
+      "references": [
+        "Pan, S. J.; Yang, Q. A Survey on Transfer Learning. IEEE Transactions on Knowledge and Data Engineering, 2010"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "aprendizado-indutivo",
+      "aprendizado-transdutivo",
+      "transfer-learning"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0059",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 59,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "LLMs e IA Generativa — Hiperparâmetro Temperature",
+    "difficulty": "facil",
+    "context_text": "Em relação aos grandes modelos de linguagem (LLM) e à inteligência artificial generativa, julgue os itens subsequentes.",
+    "statement": "O parâmetro temperature em LLM regula a amplitude da diversidade e criatividade nas previsões produzidas pelo modelo.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Em grandes modelos de linguagem (LLMs), o parâmetro temperature reescala os logits antes da aplicação da função softmax na amostragem do próximo token. Valores baixos (próximos de 0) tornam a distribuição mais concentrada, gerando respostas determinísticas e conservadoras; valores mais altos suavizam a distribuição de probabilidades, ampliando a diversidade, aleatoriedade e criatividade das saídas.",
+      "option_analysis": {
+        "C": "Correto. A temperatura controla diretamente o grau de aleatoriedade/diversidade na geração de tokens por LLMs.",
+        "E": "Incorreto, pois regular a amplitude de diversidade e criatividade das previsões é exatamente a função do parâmetro temperature."
+      },
+      "references": [
+        "Jurafsky, D.; Martin, J. H. Speech and Language Processing (3rd ed.) — Large Language Models",
+        "Documentação técnica de APIs de LLM (sampling parameters: temperature, top_p)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "ia-generativa",
+      "llm",
+      "temperature"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0060",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 60,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "LLMs e Agentes — Assistente vs. Thread",
+    "difficulty": "medio",
+    "context_text": "Em relação aos grandes modelos de linguagem (LLM) e à inteligência artificial generativa, julgue os itens subsequentes.",
+    "statement": "Uma thread representa uma entidade que pode ser configurada para responder às mensagens de um usuário a partir de vários parâmetros, como modelo, instruções e ferramentas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Em arquiteturas de assistentes baseados em LLM (como o padrão popularizado pela API de Assistentes), a entidade configurável com modelo, instruções de sistema e ferramentas (tools) é o Assistant (assistente/agente), não a thread. Uma thread representa apenas a sessão ou o histórico de conversa contendo a sequência de mensagens trocadas entre o usuário e o assistente.",
+      "option_analysis": {
+        "C": "Incorreto, pois a entidade configurada com modelo, instruções e ferramentas é o assistente, e não a thread.",
+        "E": "Correto. Uma thread armazena o contexto e o fluxo de mensagens de uma conversa, não sendo o objeto de configuração do modelo e ferramentas."
+      },
+      "references": [
+        "OpenAI Platform Documentation — Assistants API Concepts (Assistants vs. Threads)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "assistentes-ia",
+      "llm",
+      "thread"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0062",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 62,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "MLOps — Automação do Ciclo de Vida de Modelos",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsecutivos, relativos a versionamento e automação do ciclo de produção de modelos de aprendizado de máquina em operações de aprendizado de máquina (MLOps).",
+    "statement": "A automação do ciclo de produção de modelos de aprendizado de máquina percorre diversas etapas, desde a ingestão de dados até a implantação, e inclui atividades como pré-processamento, treinamento de modelos e validação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Em MLOps, a automação do ciclo de produção (pipelines de CI/CD/CT) integra de ponta a ponta todas as fases necessárias para levar modelos de aprendizado de máquina à produção de forma confiável e repetível. Isso abrange desde a ingestão e validação de dados, passando por pré-processamento, engenharia de atributos, treinamento, avaliação/validação do modelo, até sua implantação (deploy) e monitoramento contínuo.",
+      "option_analysis": {
+        "C": "Correto. A assertiva descreve adequadamente as principais etapas automatizadas em um pipeline MLOps de ponta a ponta.",
+        "E": "Incorreto, pois a automação em MLOps engloba exatamente ingestão, pré-processamento, treinamento, validação e implantação."
+      },
+      "references": [
+        "Google Cloud Architecture Center — MLOps: Continuous delivery and automation pipelines in machine learning",
+        "Kreuzberger, D.; Kühl, N.; Hirschl, S. Machine Learning Operations (MLOps): Overview, Definition, and Architecture (2023)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "automacao",
+      "mlops",
+      "pipeline-ml"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0063",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 63,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Aprendizado de Máquina, Ciência de Dados e IA",
+    "topic": "MLOps — Controle de Versão e Reprodutibilidade",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsecutivos, relativos a versionamento e automação do ciclo de produção de modelos de aprendizado de máquina em operações de aprendizado de máquina (MLOps).",
+    "statement": "Em MLOps, o controle de versão abrange o monitoramento das mudanças nos ativos de aprendizado de máquina, visando assegurar a reprodutibilidade e a auditabilidade dos treinamentos desses modelos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Em MLOps, o controle de versão vai além do código-fonte e abrange dados, esquemas, hiperparâmetros, scripts de pré-processamento, ambientes e artefatos de modelos treinados. Rastrear alterações em todos esses ativos viabiliza a reprodutibilidade de experimentos, o rollback seguro e a auditabilidade completa de quais dados e configurações geraram cada modelo em produção.",
+      "option_analysis": {
+        "C": "Correto. O versionamento abrangente dos ativos de ML garante rastreabilidade, reprodutibilidade e auditabilidade dos treinamentos.",
+        "E": "Incorreto, pois assegurar reprodutibilidade e auditabilidade é justamente um dos objetivos centrais do controle de versão em MLOps."
+      },
+      "references": [
+        "Google Cloud Architecture Center — MLOps: Continuous delivery and automation pipelines in machine learning",
+        "Sculley, D. et al. Hidden Technical Debt in Machine Learning Systems (NeurIPS, 2015)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "mlops",
+      "reprodutibilidade",
+      "versionamento"
+    ]
+  }
+]

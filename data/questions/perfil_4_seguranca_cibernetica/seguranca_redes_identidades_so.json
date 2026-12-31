@@ -1,1 +1,566 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0065",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 65,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Gestão de Identidades (IAM) — SAML 2.0 vs. OAuth 2.0",
+    "difficulty": "medio",
+    "context_text": "A respeito do SAML 2.0, julgue os itens a seguir.",
+    "statement": "O SAML é considerado o principal padrão de autenticação, sendo o OAuth2 a sua correspondente implementação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "SAML 2.0 (Security Assertion Markup Language) e OAuth 2.0 são padrões distintos e independentes, não sendo o OAuth 2.0 uma implementação do SAML. Enquanto o SAML 2.0 é um protocolo baseado em XML voltado sobretudo à autenticação federada e Single Sign-On (SSO), o OAuth 2.0 (RFC 6749) é um framework de autorização delegada; a camada de autenticação construída sobre o OAuth 2.0 é o OpenID Connect (OIDC).",
+      "option_analysis": {
+        "C": "Incorreto, pois OAuth 2.0 é um framework de autorização e não implementa o padrão SAML 2.0.",
+        "E": "Correto. Trata-se de especificações distintas: SAML 2.0 foca em autenticação federada, enquanto OAuth 2.0 trata de autorização delegada (com OIDC para autenticação)."
+      },
+      "references": [
+        "OASIS — SAML Version 2.0 Core Specification",
+        "IETF — RFC 6749 (The OAuth 2.0 Authorization Framework)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "iam",
+      "oauth2",
+      "saml"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0066",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 66,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Gestão de Identidades (IAM) — Atores no SAML 2.0 e SSO",
+    "difficulty": "facil",
+    "context_text": "A respeito do SAML 2.0, julgue os itens a seguir.",
+    "statement": "O sujeito, o provedor de identidade e o provedor de serviços são as partes envolvidas em um processo do tipo autenticação, considerando-se o SAML e o início de sessão única (SSO).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na arquitetura de início de sessão única (SSO) baseada em SAML 2.0, três entidades principais interagem no fluxo de autenticação federada: o sujeito/principal (usuário que deseja acessar um recurso), o provedor de identidade (IdP, responsável por autenticar o usuário e emitir asserções SAML assinadas) e o provedor de serviços (SP, aplicação que confia nas asserções do IdP para conceder acesso).",
+      "option_analysis": {
+        "C": "Correto. Sujeito (principal), IdP e SP compõem exatamente o triângulo clássico de papéis do SAML 2.0 em cenários de SSO.",
+        "E": "Incorreto, pois as três partes citadas correspondem fielmente às entidades centrais do modelo SAML 2.0."
+      },
+      "references": [
+        "OASIS — Security Assertion Markup Language (SAML) V2.0 Technical Overview"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "federacao-identidade",
+      "saml",
+      "sso"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0069",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 69,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Autenticação Multifator — MFA Adaptativa",
+    "difficulty": "facil",
+    "context_text": "A respeito de múltiplos fatores de autenticação (MFA), julgue os próximos itens.",
+    "statement": "MFA adaptativa é uma variação de MFA em que se pode considerar o número de tentativas de login ou até a localização geográfica do usuário.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A MFA adaptativa (ou baseada em risco) ajusta dinamicamente o nível de exigência de autenticação conforme o contexto e o risco estimado da sessão. Sinais como número de tentativas falhas de login, localização geográfica incomum, endereço IP, horário de acesso e perfil do dispositivo podem acionar desafios adicionais ou bloquear o acesso automaticamente.",
+      "option_analysis": {
+        "C": "Correto. A MFA adaptativa avalia fatores contextuais de risco, incluindo tentativas de login e geolocalização, para modular a autenticação.",
+        "E": "Incorreto, pois os critérios citados são exemplos típicos utilizados em mecanismos de autenticação adaptativa baseada em risco."
+      },
+      "references": [
+        "NIST SP 800-63B — Digital Identity Guidelines: Authentication and Lifecycle Management",
+        "Gartner / CISA — Guidance on Risk-Based and Adaptive Multi-Factor Authentication"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "iam",
+      "mfa",
+      "mfa-adaptativa"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0070",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 70,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Autenticação Multifator — Definição e Categorias de Fatores",
+    "difficulty": "facil",
+    "context_text": "A respeito de múltiplos fatores de autenticação (MFA), julgue os próximos itens.",
+    "statement": "MFA é um processo que requer uma etapa de variação criptográfica da senha do usuário por diferenciação de chave pública.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A autenticação multifator (MFA) exige a apresentação de dois ou mais fatores independentes de categorias distintas: algo que o usuário sabe (conhecimento, como senha ou PIN), algo que o usuário possui (posse, como token ou chave FIDO2) e/ou algo que o usuário é (inerência, como biometria). Ela não se define por uma \"variação criptográfica da senha por diferenciação de chave pública\".",
+      "option_analysis": {
+        "C": "Incorreto, pois a MFA se baseia na combinação de diferentes categorias de fatores de autenticação, e não nessa suposta variação criptográfica da senha.",
+        "E": "Correto. A descrição apresentada no item é tecnicamente falsa e não corresponde ao conceito de MFA."
+      },
+      "references": [
+        "NIST SP 800-63B — Digital Identity Guidelines: Authentication and Lifecycle Management"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "autenticacao",
+      "fatores-autenticacao",
+      "mfa"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0103",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 103,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Protocolos da camada de aplicação: HTTP vs SMTP/IMAP/POP3",
+    "difficulty": "facil",
+    "context_text": "Em relação a protocolos de aplicação, julgue os itens seguintes.",
+    "statement": "O protocolo HTTP funciona na camada de aplicação do protocolo TCP/IP, sendo capaz de fornecer acesso a páginas web e de também enviar e receber emails, estabelecendo comunicação com servidores de email.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. Embora o HTTP realmente atue na camada de aplicação da pilha TCP/IP para transferência de documentos hipermídia e acesso a páginas web, ele não é o protocolo responsável pela troca de mensagens entre servidores de e-mail nem pelo envio/recebimento nativo de e-mails. Essas funções pertencem a protocolos específicos de correio eletrônico: SMTP (envio/transferência entre servidores), IMAP e POP3 (acesso/recebimento na caixa postal).",
+      "option_analysis": {
+        "C": "Incorreto. Apesar de clientes de webmail utilizarem HTTP no navegador para exibir a interface, o protocolo de aplicação responsável pela comunicação com servidores de e-mail para envio e recebimento é SMTP/IMAP/POP3, não HTTP.",
+        "E": "Correto. Gabarito oficial (E). A assertiva atribui incorretamente ao HTTP funções nativas de protocolos de correio eletrônico (SMTP, IMAP e POP3)."
+      },
+      "references": [
+        "Kurose & Ross — Redes de Computadores e a Internet (Camada de Aplicação)",
+        "RFC 9110 (HTTP Semantics) e RFC 5321 (SMTP)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "http",
+      "imap",
+      "pop3",
+      "redes",
+      "smtp",
+      "tcp-ip"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0104",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 104,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Serviços de diretório e autenticação: LDAP e Active Directory",
+    "difficulty": "facil",
+    "context_text": "Em relação a protocolos de aplicação, julgue os itens seguintes.",
+    "statement": "O LDAP é comumente utilizado em serviços de diretório como o Microsoft Active Directory, sendo capaz de autenticar usuários em aplicativos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. O LDAP (Lightweight Directory Access Protocol, RFC 4510) é um protocolo padrão da camada de aplicação amplamente empregado para consultar e manter serviços de diretório distribuídos, como o Microsoft Active Directory e o OpenLDAP. Aplicações frequentemente utilizam operações de bind/pesquisa LDAP para autenticar usuários e consultar atributos/grupos de autorização.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). O uso do LDAP com o Active Directory para consulta de diretório e autenticação de usuários em sistemas corporativos é um padrão consolidado.",
+        "E": "Incorreto. A assertiva reflete com exatidão o papel do LDAP no Active Directory e em cenários corporativos de autenticação."
+      },
+      "references": [
+        "RFC 4510 — Lightweight Directory Access Protocol (LDAP)",
+        "Documentação Microsoft — Active Directory Domain Services e LDAP"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "active-directory",
+      "autenticacao",
+      "iam",
+      "ldap"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0109",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 109,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Redes Definidas por Software (SDN)",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+    "statement": "As principais desvantagens na implementação de uma rede SDN são alto custo de manutenção, baixa flexibilidade e escalabilidade, e alto grau de dificuldade de gerenciamento.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. Redes Definidas por Software (SDN — Software-Defined Networking) desacoplam o plano de controle do plano de dados e centralizam a inteligência da rede em controladores programáveis. Justamente por isso, **flexibilidade, escalabilidade, facilidade de gerenciamento centralizado e redução de custos operacionais** são as principais VANTAGENS da SDN — e não desvantagens.",
+      "option_analysis": {
+        "C": "Incorreto. A assertiva inverte completamente os benefícios clássicos atribuídos à arquitetura SDN (chamar vantagens de desvantagens).",
+        "E": "Correto. Gabarito oficial (E). A SDN visa exatamente superar rigidez, alto custo de manutenção e complexidade de configuração equipamento a equipamento típicos de redes tradicionais."
+      },
+      "references": [
+        "Open Networking Foundation (ONF) — Software-Defined Networking Architecture",
+        "Kurose & Ross — Redes de Computadores e a Internet (SDN)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "arquitetura-redes",
+      "redes",
+      "sdn"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0110",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 110,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Administração Windows Server: Windows Admin Center",
+    "difficulty": "medio",
+    "context_text": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+    "statement": "O Windows Admin Center é um conjunto de ferramentas com interface baseada em um navegador web, usadas, entre outras finalidades, para a configuração de recursos de administração quando da implementação de clusters hiperconvergentes.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. O Windows Admin Center (WAC) é uma solução de gerenciamento da Microsoft implantada localmente com interface baseada em navegador web, reunindo ferramentas para administração de Windows Server, máquinas virtuais, clusters de failover e implantação/gerenciamento de clusters hiperconvergentes (HCI, como Azure Local / Storage Spaces Direct).",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Interface web baseada em navegador e suporte à configuração/gestão de clusters hiperconvergentes são características oficiais do Windows Admin Center.",
+        "E": "Incorreto. O Windows Admin Center atua exatamente como console web unificado de gestão para servidores Windows e infraestrutura hiperconvergente."
+      },
+      "references": [
+        "Documentação Oficial Microsoft Learn — Windows Admin Center Overview"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "hiperconvergencia",
+      "infraestrutura",
+      "windows-admin-center",
+      "windows-server"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0111",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 111,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Conceitos de redes: LAN e WAN",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+    "statement": "Uma rede LAN é formada por computadores interligados por cabos ou ondas de rádio, em que todos pertencem a um mesmo local físico, e uma rede WAN é formada pela interligação de pequenas ou grandes redes LAN.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Uma LAN (Local Area Network) interconecta dispositivos em uma área geográfica limitada (como um escritório, sala ou prédio), utilizando meios guiados (cabos) ou não guiados (ondas de rádio/Wi-Fi). Já uma WAN (Wide Area Network) abrange grandes áreas geográficas (cidades, países ou continentes) e é formada pela interligação de redes menores, como múltiplas LANs.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A assertiva traz a definição introdutória clássica e correta de LAN e WAN quanto à abrangência física e interconexão.",
+        "E": "Incorreto. Não há erro conceitual na distinção básica apresentada entre LAN (local, cabeada ou sem fio) e WAN (interligação de LANs em larga escala)."
+      },
+      "references": [
+        "Tanenbaum & Wetherall — Redes de Computadores (Classificação por Escala)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "infraestrutura",
+      "lan",
+      "redes",
+      "wan"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0112",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 112,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Redes, Identidades e Sistemas Operacionais",
+    "topic": "Administração Linux: gerenciador de pacotes dpkg vs apt",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+    "statement": "No Linux, ao se executar o comando dpkg, todas as dependências do pacote solicitado são instaladas, sem a necessidade de confirmação do administrador.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. No ecossistema Debian/Ubuntu, o comando `dpkg` (ferramenta de baixo nível) instala, remove e gerencia arquivos `.deb` locais, mas **NÃO resolve nem baixa/instala automaticamente as dependências** faltantes do pacote — se alguma dependência estiver ausente, a configuração falha com erro. Quem resolve, baixa e instala dependências automaticamente (normalmente pedindo confirmação ao administrador, salvo flag `-y`) é o gerenciador de alto nível `apt` / `apt-get`.",
+      "option_analysis": {
+        "C": "Incorreto. O `dpkg` apenas verifica dependências e aborta/deixa o pacote não configurado caso faltem bibliotecas ou pacotes exigidos; ele não instala dependências sozinho.",
+        "E": "Correto. Gabarito oficial (E). Para resolver e instalar dependências automaticamente é necessário utilizar `apt` (ou `apt-get install -f` / `apt install ./pacote.deb`), e não apenas `dpkg`."
+      },
+      "references": [
+        "Debian Handbook — Package Management Tools (dpkg vs APT)",
+        "Manual Linux: `man dpkg` e `man apt`"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apt",
+      "debian",
+      "dpkg",
+      "gerenciamento-pacotes",
+      "linux"
+    ]
+  }
+]

@@ -1,1 +1,637 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0082",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 82,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Orquestração Kubernetes: relação entre Pod e Node",
+    "difficulty": "facil",
+    "context_text": "Tendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+    "statement": "Na orquestração de serviços em cluster kubernetes, um pod sempre será executado em um nó, ainda que seja em uma máquina física.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Na arquitetura do Kubernetes, o pod é a menor unidade implantável e sempre é executado em um nó (node) do cluster. Esse nó, por sua vez, pode ser uma máquina virtual ou uma máquina física (bare-metal) gerenciada pelo control plane.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Conforme a documentação oficial do Kubernetes, um pod roda sempre dentro de um node, independentemente de o node ser uma VM ou um servidor físico.",
+        "E": "Incorreto. Não existe pod executado fora de um node no Kubernetes, e nodes podem ser tanto máquinas físicas quanto virtuais."
+      },
+      "references": [
+        "Documentação Oficial do Kubernetes — Nodes e Pods (kubernetes.io/docs/concepts/)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "conteineres",
+      "kubernetes",
+      "node",
+      "pod"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0083",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 83,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Arquitetura Kubernetes: papel do kubelet e dos pods",
+    "difficulty": "medio",
+    "context_text": "Tendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+    "statement": "No caso hipotético em tela, a área de TIC deve dimensionar a quantidade de pods de acordo com a demanda esperada, uma vez que os pods nesse modo são o ponto focal para avaliação de performance. Isso se deve ao fato de que, ao se utilizar o Kubernetes no modo serverless, cada pod gerencia os kubelets e os contêineres que estiverem contidos nos nós do cluster.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO por inversão grave da arquitetura do Kubernetes e contradição com o modelo serverless. Um pod NÃO gerencia kubelets nem os contêineres dos nós do cluster. É o inverso: o kubelet é um agente que roda em cada nó (worker node) e garante que os contêineres descritos nos PodSpecs estejam em execução e saudáveis naquele nó. Além disso, no modelo serverless, o provedor abstrai o dimensionamento manual da infraestrutura.",
+      "option_analysis": {
+        "C": "Incorreto. Pods nunca gerenciam kubelets; o kubelet é o componente de nó responsável por gerenciar o ciclo de vida dos pods e contêineres alocados naquele nó.",
+        "E": "Correto. Gabarito oficial (E). A hierarquia de controle foi invertida (nó/kubelet gerencia pods/contêineres, e não o contrário), além de distorcer a gestão automática de capacidade típica de ambientes serverless."
+      },
+      "references": [
+        "Documentação Oficial do Kubernetes — Cluster Architecture e kubelet (kubernetes.io)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "kubelet",
+      "kubernetes",
+      "pod",
+      "serverless"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0084",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 84,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Computação em nuvem: modelo serverless",
+    "difficulty": "facil",
+    "context_text": "Tendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+    "statement": "Na situação em apreço, se a equipe de TIC estiver usando o modelo serverless, não haverá necessidade de o BCB gerenciar servidores, uma vez que, nesse caso, cabe ao provedor de nuvem gerenciar a infraestrutura da nuvem e escalar as aplicações, dimensionando e gerenciando automaticamente a infraestrutura necessária para executar o código.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. No modelo de computação serverless (sem servidor), os servidores continuam existindo fisicamente, mas a equipe cliente não precisa provisioná-los, aplicar patches de SO ou gerenciá-los diretamente. O provedor de nuvem assume o gerenciamento da infraestrutura subjacente e realiza o escalonamento automático conforme a demanda para executar o código da aplicação.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A definição descreve com precisão a proposta de valor do serverless: abstração de servidores e escalonamento elástico gerenciados pelo provedor de nuvem.",
+        "E": "Incorreto. No paradigma serverless, a responsabilidade operacional sobre servidores e autoescalonamento da infraestrutura é transferida ao provedor de nuvem."
+      },
+      "references": [
+        "CNCF Serverless Whitepaper",
+        "Roberts, Mike — Serverless Architectures (martinfowler.com)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cloud-computing",
+      "escalabilidade",
+      "responsabilidade-compartilhada",
+      "serverless"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0085",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 85,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Arquitetura serverless: Backend as a Service (BaaS)",
+    "difficulty": "facil",
+    "context_text": "Tendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+    "statement": "No cenário em questão, sendo utilizado o modelo serverless, os desenvolvedores têm acesso, no BaaS (backend as a service), a serviços e aplicações de terceiros, tais como serviços de autenticação, banco de dados e criptografia, que podem ser acionados por meio de APIs.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. A arquitetura serverless abrange classicamente dois componentes: FaaS (Function as a Service) e BaaS (Backend as a Service). No BaaS, o desenvolvedor consome serviços de backend gerenciados por terceiros — como autenticação, bancos de dados gerenciados, armazenamento e criptografia — integrando-os diretamente via APIs sem precisar construir ou manter a infraestrutura desses componentes.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A descrição corresponde exatamente ao conceito de BaaS (ex.: Firebase, Auth0, AWS Cognito, bancos gerenciados acessados por API).",
+        "E": "Incorreto. Os serviços citados (autenticação, banco de dados e criptografia via API) são exemplos típicos de BaaS no ecossistema serverless."
+      },
+      "references": [
+        "Roberts, Mike — Serverless Architectures (martinfowler.com)",
+        "Documentação AWS / Google Cloud / Azure sobre Serverless e BaaS"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apis",
+      "baas",
+      "cloud-computing",
+      "serverless"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0086",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 86,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Arquitetura serverless: Function as a Service (FaaS)",
+    "difficulty": "facil",
+    "context_text": "Tendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+    "statement": "No modelo FaaS (function as a service), os recursos de computação necessários para executar a lógica do aplicativo em resposta às solicitações são executados de forma orientada a eventos em contêineres stateless, totalmente gerenciados pelo provedor de serviços de nuvem.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. No FaaS (Function as a Service — ex.: AWS Lambda, Azure Functions, Cloud Functions), a lógica de negócio é empacotada em funções disparadas de forma orientada a eventos (event-driven). O provedor de nuvem provisiona e executa essas funções em contêineres/ambientes efêmeros e stateless (sem estado persistente interno), escalando automaticamente conforme o volume de solicitações.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Orientação a eventos, execução em contêineres stateless e gerenciamento integral pelo provedor são as características essenciais do modelo FaaS.",
+        "E": "Incorreto. A definição apresentada no enunciado é tecnicamente fiel ao paradigma FaaS."
+      },
+      "references": [
+        "CNCF Serverless Whitepaper",
+        "Roberts, Mike — Serverless Architectures (martinfowler.com)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cloud-computing",
+      "event-driven",
+      "faas",
+      "serverless",
+      "stateless"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0096",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 96,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Kubernetes YAML: Service vs Deployment",
+    "difficulty": "facil",
+    "context_text": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+    "statement": "Ao se executar o arquivo YAML descrito a seguir, será criado um deployment com uma imagem do NGINX. apiVersion: v1 kind: Service metadata: name: my-nginx-svc labels: app: nginx spec: type: LoadBalancer ports: - port: 80 selector: app: nginx",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. O manifesto YAML define um objeto `Service` (do tipo `LoadBalancer`), e NÃO um `Deployment`, além de não especificar nenhuma imagem de contêiner NGINX.\nAnálise linha a linha do manifesto:\n- `apiVersion: v1` — grupo core da API do Kubernetes (um `Deployment` usa `apps/v1`).\n- `kind: Service` — cria uma abstração de rede para expor pods, não gerencia réplicas nem cria pods.\n- `metadata: name: my-nginx-svc / labels: app: nginx` — nome e rótulo do Service.\n- `spec: type: LoadBalancer` — solicita exposição externa via balanceador de carga.\n- `ports: - port: 80` — expõe a porta TCP 80.\n- `selector: app: nginx` — direciona o tráfego para pods já existentes com a label `app: nginx`.\nNão há `spec.template` nem campo `image: nginx` para criar um deployment ou contêiner.",
+      "option_analysis": {
+        "C": "Incorreto. Um arquivo `kind: Service` apenas expõe e roteia tráfego para pods selecionados por labels; para criar um deployment com a imagem do NGINX seria necessário um manifesto `apiVersion: apps/v1` e `kind: Deployment` contendo `spec.template.spec.containers[].image`.",
+        "E": "Correto. Gabarito oficial (E). O YAML cria unicamente o Service `my-nginx-svc` do tipo LoadBalancer na porta 80."
+      },
+      "references": [
+        "Documentação Oficial do Kubernetes — Service e Deployment (kubernetes.io/docs/concepts/services-networking/service/)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "deployment",
+      "kubernetes",
+      "loadbalancer",
+      "service",
+      "yaml"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0097",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 97,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Infraestrutura como Código (IaC)",
+    "difficulty": "facil",
+    "context_text": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+    "statement": "No modelo de infraestrutura como código, é possível a implantação de uma infraestrutura com definição de sub-redes, balanceadores de carga e máquinas virtuais com a utilização de código, sem a necessidade de configurações manuais.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Infraestrutura como Código (IaC — ex.: Terraform, AWS CloudFormation, OpenTofu, Ansible) permite definir, provisionar e gerenciar recursos de TI (sub-redes, balanceadores de carga, máquinas virtuais, regras de firewall) por meio de arquivos de código declarativos ou imperativos versionáveis, eliminando configurações manuais sujeitas a erro e garantindo reprodutibilidade.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A assertiva apresenta exatamente o propósito central da IaC: automatizar a implantação de redes, balanceadores e VMs a partir de código.",
+        "E": "Incorreto. A definição está correta e alinha-se ao conceito padrão de IaC em nuvem e ambientes on-premises."
+      },
+      "references": [
+        "Morris, Kief — Infrastructure as Code (O'Reilly)",
+        "Documentação Oficial HashiCorp Terraform"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "automacao",
+      "cloud-computing",
+      "devops",
+      "iac",
+      "terraform"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0098",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 98,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Componentes do Kubernetes: kube-scheduler vs HPA",
+    "difficulty": "medio",
+    "context_text": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+    "statement": "O kube-scheduler é o escalonador do Kubernetes e sua função consiste em controlar o aumento e a diminuição da quantidade de pods de acordo com as configurações de consumo.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque confunde 'escalonamento' (scheduling — alocação em nós) com 'autoescalonamento' (autoscaling — aumento/diminuição de réplicas). O `kube-scheduler` observa pods recém-criados ainda sem nó atribuído e decide em qual worker node eles serão executados (considerando recursos, afinidade, taints/tolerations etc.). Quem controla o aumento ou a diminuição do número de réplicas de pods conforme consumo de CPU/memória/métricas é o HPA (Horizontal Pod Autoscaler), com apoio do `kube-controller-manager`.",
+      "option_analysis": {
+        "C": "Incorreto. Apesar de o termo em português 'escalonador' gerar essa confusão clássica em provas, o `kube-scheduler` não escala horizontalmente a quantidade de pods; ele apenas aloca pods pendentes nos nós adequados.",
+        "E": "Correto. Gabarito oficial (E). A função descrita (escalar o número de pods conforme consumo) pertence ao Horizontal Pod Autoscaler (HPA), e não ao `kube-scheduler`."
+      },
+      "references": [
+        "Documentação Oficial do Kubernetes — kube-scheduler e Horizontal Pod Autoscaling"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "autoscaling",
+      "hpa",
+      "kube-scheduler",
+      "kubernetes"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0099",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 99,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Kubernetes e Container Runtime Interface (CRI): containerd e CRI-O",
+    "difficulty": "facil",
+    "context_text": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+    "statement": "O Kubernetes pode operar sem usar o Docker e suporta a execução com CRI-O e Containerd.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. O Kubernetes utiliza a CRI (Container Runtime Interface) para comunicar-se com diferentes motores de execução de contêineres (container runtimes), não dependendo do Docker Engine (o dockershim foi oficialmente removido a partir do Kubernetes v1.24). Entre os runtimes amplamente suportados estão `containerd` e `CRI-O`.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). O Kubernetes funciona perfeitamente sem o Docker utilizando runtimes compatíveis com a CRI, como containerd e CRI-O.",
+        "E": "Incorreto. Desde a remoção do dockershim (v1.24), runtimes como containerd e CRI-O tornaram-se o padrão de mercado para clusters Kubernetes."
+      },
+      "references": [
+        "Documentação Oficial do Kubernetes — Container Runtimes (kubernetes.io)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "containerd",
+      "cri",
+      "cri-o",
+      "docker",
+      "kubernetes"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0105",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 105,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Virtualização em IaaS: migração viva (live migration)",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+    "statement": "Com a virtualização de máquinas em nuvens IaaS, pode-se fazer a migração de máquinas virtuais enquanto elas ainda são operacionais, utilizando-se técnicas como a migração de memória com pré-cópia, conhecida como migração viva (live migration).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Em ambientes virtualizados e nuvens IaaS, a migração viva (live migration — ex.: VMware vMotion, KVM/QEMU live migration) move uma máquina virtual em execução de um host físico para outro com tempo de indisponibilidade imperceptível. A técnica clássica de pré-cópia (pre-copy) copia iterativamente as páginas de memória enquanto a VM continua rodando, rastreando páginas modificadas (dirty pages), até que reste um conjunto mínimo transferido em uma pausa brevíssima.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A migração viva com algoritmo de pré-cópia de memória é uma técnica clássica da literatura de virtualização e computação em nuvem IaaS.",
+        "E": "Incorreto. Tanto o conceito de live migration quanto o uso da técnica pre-copy memory migration estão tecnicamente corretos."
+      },
+      "references": [
+        "Clark et al. — Live Migration of Virtual Machines (NSDI 2005)",
+        "Red Hat / VMware — Virtualization Live Migration Documentation"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cloud-computing",
+      "iaas",
+      "live-migration",
+      "virtualizacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0106",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 106,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Segurança de Nuvem, Contêineres e Orquestração",
+    "topic": "Modelos de serviço em nuvem: IaaS vs PaaS",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+    "statement": "A categoria de serviço em nuvem IaaS oferta uma plataforma robusta, flexível, que permite a execução e o desenvolvimento de serviços de aplicação (middleware), gestão de processos de negócio e serviço de banco de dados.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. A descrição apresentada refere-se ao modelo **PaaS** (Platform as a Service), e não ao **IaaS** (Infrastructure as a Service). Enquanto o IaaS entrega recursos básicos de infraestrutura virtualizada (computação/VMs, armazenamento e redes), o PaaS fornece uma plataforma gerenciada voltada a desenvolvimento e execução de aplicações, incluindo middleware, serviços de banco de dados e ferramentas de gestão de processos de negócio.",
+      "option_analysis": {
+        "C": "Incorreto. Serviços gerenciados de plataforma como middleware, BPM e banco de dados são características típicas do modelo PaaS, acima da camada IaaS.",
+        "E": "Correto. Gabarito oficial (E). A assertiva trocou o conceito de PaaS por IaaS."
+      },
+      "references": [
+        "NIST SP 800-145 — The NIST Definition of Cloud Computing"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cloud-computing",
+      "iaas",
+      "nist",
+      "paas"
+    ]
+  }
+]

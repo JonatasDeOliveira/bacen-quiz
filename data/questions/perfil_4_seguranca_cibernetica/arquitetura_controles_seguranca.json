@@ -1,1 +1,230 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0071",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 71,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Frameworks de Cibersegurança — Funções do NIST CSF 2.0",
+    "difficulty": "facil",
+    "context_text": "Acerca do NIST CSF 2.0, julgue o item a seguir.",
+    "statement": "O núcleo da estrutura do NIST CSF 2.0 está organizado em torno de três funções principais: identificar, proteger e detectar.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O núcleo (Core) do NIST Cybersecurity Framework (CSF) 2.0, publicado em fevereiro de 2024, é organizado em seis funções principais — e não apenas três. Além de Identificar (Identify), Proteger (Protect) e Detectar (Detect), o framework inclui Responder (Respond), Recuperar (Recover) e a nova função transversal Governar (Govern), adicionada na versão 2.0.",
+      "option_analysis": {
+        "C": "Incorreto, pois o NIST CSF 2.0 possui seis funções centrais, e não apenas as três mencionadas.",
+        "E": "Correto. Faltam no enunciado as funções Governar (Govern), Responder (Respond) e Recuperar (Recover)."
+      },
+      "references": [
+        "NIST — The NIST Cybersecurity Framework (CSF) 2.0 (CSWP 29, February 2024)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "governanca-cibernetica",
+      "nist-csf",
+      "nist-csf-2"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0073",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 73,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Alta disponibilidade e balanceamento de carga (active-standby)",
+    "difficulty": "facil",
+    "context_text": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+    "statement": "Com o balanceamento de carga no modo espera ativa, uma instância do controlador de entrega de aplicações é colocada online quando houver falha no nó principal.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. No balanceamento de carga (ou controlador de entrega de aplicações — ADC) em modo espera ativa (active-standby / active-passive), há um nó principal ativo processando as requisições e uma instância em espera (standby) pronta para assumir (ficar online/ativa) automaticamente caso ocorra falha no nó principal, garantindo continuidade do serviço.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A topologia active-standby mantém uma instância secundária do balanceador/ADC em prontidão para failover imediato quando o nó primário falha, evitando ponto único de falha (SPOF).",
+        "E": "Incorreto. A descrição corresponde exatamente ao conceito de espera ativa (active-standby ou failover passivo) em controladores de entrega de aplicações (ADCs)."
+      },
+      "references": [
+        "F5 Networks / NGINX — High Availability Active-Standby ADC Concepts",
+        "Tanenbaum & Van Steen — Distributed Systems: Principles and Paradigms"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "active-standby",
+      "adc",
+      "alta-disponibilidade",
+      "balanceamento-de-carga"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0107",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 107,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Tolerância a falhas e alta disponibilidade (HA)",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+    "statement": "Em TI, a alta disponibilidade de um serviço caracteriza-se por ele estar continuamente disponível para o cliente, havendo pouco downtime e recuperação rápida.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Em TI, alta disponibilidade (High Availability — HA) designa a propriedade de um sistema ou serviço permanecer continuamente acessível e operacional durante elevados percentuais de tempo (ex.: 99,9% ou 99,999%), minimizando períodos de inatividade (downtime) e contando com mecanismos de recuperação rápida diante de falhas.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Disponibilidade contínua, baixo downtime e rápida recuperação resumem corretamente o conceito de alta disponibilidade.",
+        "E": "Incorreto. A definição é clássica e exata na área de infraestrutura e continuidade de serviços."
+      },
+      "references": [
+        "NIST SP 800-34 — Contingency Planning Guide for Federal Information Systems",
+        "ISO/IEC 27001 / ISO 22301 — Continuidade de Negócios"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "alta-disponibilidade",
+      "continuidade-negocios",
+      "downtime",
+      "sla"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0108",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 108,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Arquitetura, Planejamento e Avaliação de Controles de Segurança",
+    "topic": "Continuidade de operação: failover vs failback",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+    "statement": "A capacidade de alternar para um servidor, sistema ou rede redundante ou em standby, mediante a falha ou o desligamento de um ativo existente, é chamada de failback.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque troca os conceitos de **failover** e **failback**. A capacidade de alternar automaticamente (ou de modo controlado) para um servidor, sistema ou rede redundante/standby quando o ambiente ativo falha chama-se **FAILOVER**. Já o **FAILBACK** é o processo posterior de retornar a operação do ambiente secundário de volta para o ambiente primário original depois que este foi reparado e validado.",
+      "option_analysis": {
+        "C": "Incorreto. O texto descreve exatamente o failover (saída do primário com falha para o standby), e não o failback.",
+        "E": "Correto. Gabarito oficial (E). Failover = migração para o standby após falha; failback = retorno ao ativo original após recuperação."
+      },
+      "references": [
+        "NIST SP 800-34 — Contingency Planning Guide for Federal Information Systems",
+        "Microsoft Azure / AWS Disaster Recovery Glossary (Failover vs Failback)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "continuidade-negocios",
+      "failback",
+      "failover",
+      "recuperacao-desastres"
+    ]
+  }
+]

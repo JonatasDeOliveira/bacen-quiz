@@ -1,1 +1,117 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0100",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 100,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Monitoramento e observabilidade: Grafana",
+    "difficulty": "facil",
+    "context_text": "Acerca de monitoramento e observabilidade de sistemas de TI, julgue os itens subsequentes.",
+    "statement": "O Grafana é capaz de fazer queries em diferentes tipos de data source, transformar os dados obtidos e gerar a visualização em forma de dashboard.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. O Grafana é uma plataforma de observabilidade e visualização de dados de código aberto que se conecta a múltiplos data sources heterogêneos (Prometheus, Loki, Elasticsearch, PostgreSQL, InfluxDB, CloudWatch etc.), executa consultas (queries), permite aplicar transformações nos resultados e exibe tudo em dashboards interativos (além de suportar alertas).",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Consultar diversas fontes de dados, transformar os dados retornados e renderizar painéis gráficos resume a função principal do Grafana.",
+        "E": "Incorreto. O suporte nativo a múltiplos data sources e transformações é um dos principais diferenciais do Grafana."
+      },
+      "references": [
+        "Documentação Oficial do Grafana — Data Sources, Queries and Transformations"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "dashboards",
+      "grafana",
+      "monitoramento",
+      "observabilidade"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0102",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 102,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Engenharia, Integração e Processamento de Dados",
+    "topic": "Observabilidade de aplicações: APM, traces e taxa de erros",
+    "difficulty": "facil",
+    "context_text": "Acerca de monitoramento e observabilidade de sistemas de TI, julgue os itens subsequentes.",
+    "statement": "Uma ferramenta de APM é capaz de capturar traces de uma aplicação e registrar a taxa de erros de requisições com retorno HTTP 500.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Ferramentas de APM (Application Performance Monitoring — ex.: Dynatrace, Datadog, New Relic, Elastic APM, stacks baseadas em OpenTelemetry) monitoram desempenho e saúde de aplicações em tempo real, capturando traces distribuídos das transações e registrando métricas-chave como latência, throughput e taxa de erros (incluindo respostas HTTP 5xx, como HTTP 500 Internal Server Error).",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Capturar traces e contabilizar erros HTTP 500 faz parte do núcleo de funcionalidades de qualquer solução de APM.",
+        "E": "Incorreto. Tanto o rastreamento distribuído (traces) quanto a taxa de erros (como os chamados Golden Signals / RED metrics) são recursos típicos de APM."
+      },
+      "references": [
+        "Beyer et al. — Site Reliability Engineering (Google, O'Reilly)",
+        "OpenTelemetry Documentation — Traces and Metrics"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apm",
+      "http-500",
+      "observabilidade",
+      "traces"
+    ]
+  }
+]

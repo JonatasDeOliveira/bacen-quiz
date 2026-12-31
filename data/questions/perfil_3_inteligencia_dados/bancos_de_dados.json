@@ -1,1 +1,225 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0113",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 113,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Bancos de Dados NoSQL — Sharding e Escalabilidade Horizontal",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a bancos de dados.",
+    "statement": "Um dos objetivos do sharding de arquivos em bancos de dados NoSQL é melhorar o balanceamento de carga entre os nós da aplicação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O sharding consiste no particionamento horizontal dos dados distribuídos entre múltiplos nós (shards) de um cluster de banco de dados, sendo amplamente adotado em sistemas NoSQL (como MongoDB e Cassandra). Ao dividir o volume de dados e distribuir consultas e escritas entre diferentes servidores, o sharding melhora o balanceamento de carga, a vazão e a escalabilidade horizontal da aplicação.",
+      "option_analysis": {
+        "C": "Correto. Distribuir dados e requisições entre vários nós para balancear a carga e escalar horizontalmente é um objetivo central do sharding.",
+        "E": "Incorreto, pois o balanceamento de carga entre nós é de fato um dos principais benefícios e propósitos do sharding em bancos NoSQL."
+      },
+      "references": [
+        "Kleppmann, M. Designing Data-Intensive Applications — Cap. 6 (Partitioning)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "balanceamento-carga",
+      "nosql",
+      "sharding"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0114",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 114,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "SQL — Uso de Múltiplas Subqueries em SELECT",
+    "difficulty": "facil",
+    "context_text": "Julgue os próximos itens, relativos a bancos de dados.",
+    "statement": "Quando utilizado o comando SELECT, podem-se incluir várias subqueries internas na mesma instrução.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No padrão SQL, uma única instrução SELECT suporta a inclusão de diversas subqueries (subconsultas) internas, tanto de forma paralela quanto aninhada. Elas podem aparecer na lista de projeção (subqueries escalares), na cláusula FROM (tabelas derivadas) e nas cláusulas WHERE ou HAVING (com operadores como IN, EXISTS ou comparações), sempre respeitando os limites específicos do SGBD.",
+      "option_analysis": {
+        "C": "Correto. A sintaxe SQL permite combinar múltiplas subconsultas dentro de um mesmo comando SELECT.",
+        "E": "Incorreto, pois não há restrição geral que impeça o uso de várias subqueries em uma única instrução SELECT."
+      },
+      "references": [
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Cap. sobre SQL Avançado",
+        "ISO/IEC 9075 (SQL Standard)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "select",
+      "sql",
+      "subqueries"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0115",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 115,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Modelagem Relacional — Normalização (1FN, 3FN e 4FN)",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a bancos de dados.",
+    "statement": "Considera-se que uma tabela está na terceira forma normal (3FN) quando não existem dependências multivaloradas, ou seja, campos que se repetem em relação à chave primária.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Uma tabela está na terceira forma normal (3FN) quando já se encontra na 2FN e não possui dependências funcionais transitivas de atributos não chave em relação à chave primária. Campos repetitivos/atributos multivalorados violam a primeira forma normal (1FN, que exige atomicidade), enquanto a eliminação de dependências multivaloradas não triviais caracteriza a quarta forma normal (4FN).",
+      "option_analysis": {
+        "C": "Incorreto, pois a 3FN trata da eliminação de dependências transitivas, não de grupos repetitivos (1FN) nem de dependências multivaloradas (4FN).",
+        "E": "Correto. O enunciado confunde os critérios da 3FN com os da 1FN (atributos repetitivos/não atômicos) e da 4FN (dependências multivaloradas)."
+      },
+      "references": [
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Normalização de Bancos de Dados Relacionais",
+        "Silberschatz, A.; Korth, H. F.; Sudarshan, S. Sistema de Banco de Dados"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "3fn",
+      "dependencia-multivalorada",
+      "normalizacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0116",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 116,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Fundamentos, Arquitetura, Modelagem e Bancos de Dados",
+    "topic": "Data Warehouse (OLAP) vs. Sistemas Transacionais (OLTP)",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a bancos de dados.",
+    "statement": "Em um data warehouse, a ocorrência de deadlocks causados por grande fluxo de dados é um fator crítico para o desempenho.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Um Data Warehouse (DW) é projetado para cargas analíticas (OLAP), predominantemente de leitura sobre grandes volumes históricos, com atualizações controladas em janelas de ETL/ELT. Deadlocks causados por intensa concorrência de leitura e escrita em transações curtas são um problema crítico típico de sistemas transacionais (OLTP), e não de um DW, cujos gargalos costumam envolver varreduras, junções, agregações e tempo de carga.",
+      "option_analysis": {
+        "C": "Incorreto, pois a alta contenção transacional geradora de deadlocks é característica de ambientes OLTP, não sendo fator crítico típico de um DW.",
+        "E": "Correto. Em ambientes OLAP/Data Warehouse, o acesso analítico majoritariamente de leitura minimiza significativamente o risco de deadlocks."
+      },
+      "references": [
+        "Kimball, R.; Ross, M. The Data Warehouse Toolkit",
+        "Elmasri, R.; Navathe, S. B. Sistemas de Banco de Dados — Data Warehousing e OLAP"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "data-warehouse",
+      "deadlock",
+      "olap"
+    ]
+  }
+]

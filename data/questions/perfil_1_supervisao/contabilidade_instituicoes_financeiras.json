@@ -1,1 +1,634 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0109",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 109,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Operações de crédito no Cosif: empréstimos versus financiamentos",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens a seguir, relativos aos princípios gerais da contabilidade das instituições reguladas pelo BCB, instrumentos financeiros e a operações de crédito.",
+    "statement": "Os empréstimos são operações de crédito realizadas sem destinação específica ou vínculo à comprovação da aplicação dos recursos, ao passo que os financiamentos são realizados com destinação específica, vinculados à comprovação da aplicação dos recursos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif), a distinção clássica entre empréstimos e financiamentos baseia-se na vinculação e comprovação da destinação dos recursos: (i) empréstimos são operações de crédito realizadas sem destinação específica nem vínculo à comprovação da aplicação dos recursos (ex.: crédito pessoal, cheque especial, capital de giro livre); (ii) financiamentos são realizados com destinação específica e vinculados à comprovação da aplicação dos recursos (ex.: financiamento imobiliário, de veículos ou de projetos de investimento).",
+      "option_analysis": {
+        "C": "Correto. Reproduz exatamente o conceito tradicional do Cosif para diferenciar empréstimos (livre destinação) de financiamentos (destinação específica e vinculada à comprovação).",
+        "E": "Incorreto. A definição não está invertida: empréstimos têm livre destinação, enquanto financiamentos exigem destinação específica e comprovação."
+      },
+      "references": [
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — Título de Operações de Crédito (Resolução BCB nº 2/2020 e atualizações).",
+        "Resolução CMN nº 4.966/2021 e Resolução BCB nº 352/2023 (classificação, mensuração e perdas esperadas em operações de crédito)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "A distinção conceitual entre empréstimos e financiamentos permanece válida no Cosif. Contudo, a partir de 1º/1/2025, os critérios contábeis de classificação, mensuração (custo amortizado com taxa efetiva de juros) e constituição de provisão para perdas esperadas (estágios 1, 2 e 3) dessas operações passaram a ser regidos pela Resolução CMN nº 4.966/2021 (em substituição à Resolução CMN nº 2.682/1999)."
+    },
+    "tags": [
+      "cosif",
+      "emprestimos",
+      "financiamentos",
+      "operacoes-de-credito"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0110",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 110,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Competência normativa contábil no SFN e recepção dos CPCs",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens a seguir, relativos aos princípios gerais da contabilidade das instituições reguladas pelo BCB, instrumentos financeiros e a operações de crédito.",
+    "statement": "Os pronunciamentos técnicos do Comitê de Pronunciamentos Contábeis valem para as instituições do sistema financeiro nacional assim que sua vigência for aprovada pelo Conselho Federal de Contabilidade, independentemente de ato do Conselho Monetário Nacional ou do BCB.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Nos termos da Lei nº 4.595/1964 (art. 4º, XII), da Lei nº 6.404/1976 (art. 177, § 5º) e do art. 61 da Lei nº 11.941/2009, compete privativamente ao Conselho Monetário Nacional (CMN) — e ao Banco Central do Brasil (BCB) para as instituições sob sua regulação específica — expedir normas gerais de contabilidade e estatística a serem observadas pelas instituições do SFN. Portanto, os pronunciamentos técnicos do CPC aprovados pelo CFC NÃO entram em vigor automaticamente para as instituições financeiras: dependem de expressa recepção/aprovação por ato normativo do CMN ou do BCB (como ocorre, por exemplo, com a Resolução CMN nº 4.924/2021).",
+      "option_analysis": {
+        "C": "Incorreto. A aprovação de um CPC pelo CFC não torna sua aplicação automática às instituições autorizadas a funcionar pelo BCB.",
+        "E": "Correto. O gabarito oficial é Errado porque a adoção de pronunciamentos do CPC pelas instituições do SFN depende sempre de ato específico do CMN ou do BCB recepcionando a norma."
+      },
+      "references": [
+        "Lei nº 4.595/1964, art. 4º, inciso XII.",
+        "Resolução CMN nº 4.858/2020 (institui o Cosif) e Resolução CMN nº 4.924/2021 (princípios gerais e recepção de pronunciamentos contábeis).",
+        "Lei nº 11.941/2009, art. 61 (prevalência das normas do CMN/BCB)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cmn",
+      "cosif",
+      "cpc",
+      "normas-contabeis"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0111",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 111,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Participações societárias: bonificação de ações e custo médio unitário",
+    "difficulty": "medio",
+    "context_text": "Julgue os itens a seguir, relativos aos princípios gerais da contabilidade das instituições reguladas pelo BCB, instrumentos financeiros e a operações de crédito.",
+    "statement": "As ações e cotas recebidas em bonificação, sem custo para a instituição, não alteram o valor de custo das aplicações no capital de outra sociedade, e a quantidade das novas ações ou cotas é desconsiderada para a determinação do custo médio unitário.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No tratamento contábil das ações ou cotas recebidas em bonificação sem custo para a instituição investidora (capitalização de reservas de lucros ou de capital pela investida), não há alteração no valor TOTAL de custo do investimento (pois não houve desembolso nem ingresso de riqueza nova para a investidora — apenas desdobramento patrimonial). Contudo, a segunda parte da assertiva está ERRADA: a quantidade das novas ações ou cotas recebidas É CONSIDERADA para o recálculo (redução/diluição) do custo médio unitário (custo total inalterado dividido pela nova quantidade maior de ações/cotas).",
+      "option_analysis": {
+        "C": "Incorreto. Embora o custo total do investimento não se altere na bonificação sem custo, a quantidade de novas ações ou cotas não é desconsiderada: ela aumenta o denominador e reduz o custo médio unitário.",
+        "E": "Correto. O gabarito oficial é Errado porque as novas ações ou cotas recebidas gratuitamente entram no cálculo para determinação do novo custo médio unitário."
+      },
+      "references": [
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — investimentos e participações societárias.",
+        "Resolução CMN nº 4.817/2020 (critérios contábeis para investimentos em coligadas, controladas e controladas em conjunto).",
+        "Lei nº 6.404/1976, art. 169 (bonificação de ações)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "bonificacao",
+      "cosif",
+      "custo-medio",
+      "participacoes-societarias"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0112",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 112,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Classificação de títulos e valores mobiliários (Circular nº 3.068/2001 vs. Res. CMN nº 4.966/2021)",
+    "difficulty": "medio",
+    "context_text": "Julgue os itens a seguir, relativos aos princípios gerais da contabilidade das instituições reguladas pelo BCB, instrumentos financeiros e a operações de crédito.",
+    "statement": "Os instrumentos financeiros que não se enquadrem nas categorias de títulos para negociação ou de títulos mantidos até o vencimento devem ser registrados na categoria títulos disponíveis para venda.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "À época da aplicação da prova do BCB (2024), vigorava a Circular BCB nº 3.068/2001, que classificava os títulos e valores mobiliários (TVM) em três categorias: (I) títulos para negociação, (II) títulos disponíveis para venda e (III) títulos mantidos até o vencimento. Nos termos daquela norma (art. 1º, § 2º), a categoria 'títulos disponíveis para venda' era a categoria residual para os papéis que não se enquadrassem nas demais — razão pela qual o gabarito oficial definitivo da Cebraspe é CERTO (C). ATENÇÃO: desde 1º de janeiro de 2025, com a entrada em vigor da Resolução CMN nº 4.966/2021, essa classificação foi revogada e substituída pelas categorias de Custo Amortizado, VJORA e VJR (sendo VJR a nova categoria residual).",
+      "option_analysis": {
+        "C": "Correto (segundo a norma vigente em 2024). Pela Circular BCB nº 3.068/2001 (vigente na data do concurso BCB 2024), títulos que não fossem 'para negociação' nem 'mantidos até o vencimento' eram residualmente classificados como 'disponíveis para venda'.",
+        "E": "Incorreto perante o gabarito oficial definitivo de 2024. Embora a Circular BCB nº 3.068/2001 tenha sido posteriormente revogada em 2025 pela Resolução CMN nº 4.966/2021, na época da prova a assertiva estava rigorosamente correta."
+      },
+      "references": [
+        "Circular BCB nº 3.068/2001, art. 1º (revogada em 1º/1/2025 — norma vigente na prova de 2024).",
+        "Resolução CMN nº 4.966, de 25/11/2021 (vigente desde 1º/1/2025 — revogou a Circular nº 3.068/2001)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "NORMA REVOGADA/ATUALIZADA: A Resolução CMN nº 4.966/2021 (vigente a partir de 1º/1/2025, em convergência ao IFRS 9) revogou a Circular BCB nº 3.068/2001 e extinguiu as categorias 'títulos para negociação', 'disponíveis para venda' e 'mantidos até o vencimento'. Atualmente, os ativos financeiros são classificados em: (i) Custo Amortizado, (ii) Valor Justo em Outros Resultados Abrangentes (VJORA) e (iii) Valor Justo no Resultado (VJR) — sendo VJR a categoria residual."
+    },
+    "tags": [
+      "circular-3068",
+      "cosif",
+      "desatualizada",
+      "resolucao-4966",
+      "tvm"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0113",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 113,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Patrimônio líquido: segregação das reservas de lucros",
+    "difficulty": "facil",
+    "context_text": "Em relação a ativos não financeiros mantidos para venda pelas instituições financeiras, ativo intangível, provisões, contingências e patrimônio, julgue os itens seguintes.",
+    "statement": "No patrimônio líquido das instituições financeiras, as reservas legal, estatutárias, para contingências, de incentivos fiscais e de lucros a realizar são segregações das reservas de lucros.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Tanto pela Lei das Sociedades por Ações (Lei nº 6.404/1976, art. 182, § 4º e arts. 193 a 197) quanto pela estrutura do patrimônio líquido no Cosif, as reservas de lucros compreendem as contas constituídas pela apropriação de lucros da companhia e incluem expressamente: reserva legal, reservas estatutárias, reservas para contingências, reserva de incentivos fiscais e reserva de lucros a realizar (além da retenção de lucros / orçamento de capital e da reserva especial para dividendo obrigatório não distribuído).",
+      "option_analysis": {
+        "C": "Correto. Todas as cinco reservas listadas no enunciado são efetivamente subcontas/segregações das reservas de lucros no patrimônio líquido.",
+        "E": "Incorreto. Nenhuma das reservas citadas pertence ao grupo de reservas de capital ou de ajustes de avaliação patrimonial; todas são reservas de lucros."
+      },
+      "references": [
+        "Lei nº 6.404/1976, art. 182, § 4º, e arts. 193 a 197.",
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — Patrimônio Líquido."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cosif",
+      "lei-6404",
+      "patrimonio-liquido",
+      "reservas-de-lucros"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0114",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 114,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Ativos não financeiros mantidos para venda (BNDU)",
+    "difficulty": "dificil",
+    "context_text": "Em relação a ativos não financeiros mantidos para venda pelas instituições financeiras, ativo intangível, provisões, contingências e patrimônio, julgue os itens seguintes.",
+    "statement": "Os ativos não financeiros que, mantidos para venda, tenham sido recebidos pela instituição em liquidação de instrumentos financeiros de difícil ou duvidosa solução não destinados ao próprio uso devem ser avaliados pelo menor valor entre o valor presente líquido e o valor de mercado.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "De acordo com a Resolução CMN nº 4.747/2019 (em vigor desde 1º/1/2021, em convergência ao CPC 31), os ativos não financeiros mantidos para venda recebidos em liquidação de instrumentos financeiros de difícil ou duvidosa solução (BNDU) devem ser inicialmente mensurados pelo MENOR valor entre: (I) o valor contábil BRUTO do respectivo instrumento financeiro (e NÃO 'valor presente líquido'); e (II) o valor JUSTO do ativo avaliado segundo critérios específicos, LÍQUIDO de despesas de vendas (e NÃO simplesmente 'valor de mercado'). Ambos os parâmetros do enunciado contêm imprecisão técnica.",
+      "option_analysis": {
+        "C": "Incorreto. A norma não usa 'valor presente líquido' nem 'valor de mercado' bruto como parâmetros de comparação na avaliação inicial do BNDU.",
+        "E": "Correto. O gabarito oficial é Errado porque o critério legal da Resolução CMN nº 4.747/2019 é o menor valor entre o valor contábil bruto do instrumento financeiro e o valor justo do ativo líquido das despesas de vendas."
+      },
+      "references": [
+        "Resolução CMN nº 4.747, de 29/8/2019 (ativos não financeiros mantidos para venda — BNDU).",
+        "Pronunciamento Técnico CPC 31 (Ativo Não Circulante Mantido para Venda e Operação Descontinuada)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "A Resolução CMN nº 4.747/2019 continua vigente, mas deve ser lida em conjunto com a Resolução CMN nº 4.966/2021 (vigente desde 1º/1/2025), que consolidou o conceito de 'valor contábil bruto' de instrumentos financeiros (custo amortizado antes da provisão para perdas esperadas). O gabarito permanece Errado porque o critério segue sendo o menor entre o valor contábil bruto e o valor justo líquido das despesas de venda."
+    },
+    "tags": [
+      "ativos-mantidos-para-venda",
+      "bndu",
+      "cosif",
+      "resolucao-4747"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0115",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 115,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Provisões e passivos contingentes (CPC 25 / Res. CMN nº 3.823/2009)",
+    "difficulty": "facil",
+    "context_text": "Em relação a ativos não financeiros mantidos para venda pelas instituições financeiras, ativo intangível, provisões, contingências e patrimônio, julgue os itens seguintes.",
+    "statement": "Um passivo contingente é uma espécie de provisão de prazo ou de valor incertos.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Nos termos do Pronunciamento Técnico CPC 25 (recepcionado para o SFN pela Resolução CMN nº 3.823/2009), quem é definido como 'um passivo de prazo ou de valor incertos' é a PROVISÃO — e não o passivo contingente! A provisão é uma obrigação presente, provável e mensurável com confiabilidade, reconhecida no balanço patrimonial. Já o passivo contingente NÃO é uma espécie de provisão e NÃO é reconhecido contabilmente: trata-se de (a) obrigação possível cuja existência depende de eventos futuros incertos, ou (b) obrigação presente não reconhecida porque a saída de recursos não é provável ou não pode ser mensurada com confiabilidade suficiente (sendo apenas divulgado em nota explicativa, salvo se remoto).",
+      "option_analysis": {
+        "C": "Incorreto. Inverte os conceitos do CPC 25: provisão não é gênero do qual o passivo contingente é espécie; trata-se de categorias distintas quanto ao reconhecimento contábil.",
+        "E": "Correto. O gabarito oficial é Errado porque 'passivo de prazo ou de valor incertos' é a definição literal de provisão, enquanto o passivo contingente não é reconhecido como provisão no balanço."
+      },
+      "references": [
+        "Resolução CMN nº 3.823/2009 (recepciona o CPC 25 no âmbito do SFN).",
+        "Pronunciamento Técnico CPC 25 (Provisões, Passivos Contingentes e Ativos Contingentes), item 10."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cosif",
+      "cpc-25",
+      "passivo-contingente",
+      "provisoes"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0116",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 116,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Ativos intangíveis recebidos em doação no Cosif",
+    "difficulty": "dificil",
+    "context_text": "Em relação a ativos não financeiros mantidos para venda pelas instituições financeiras, ativo intangível, provisões, contingências e patrimônio, julgue os itens seguintes.",
+    "statement": "Os ativos intangíveis recebidos em doação, atendidos os requisitos legais e regulamentares, devem ser registrados pelo seu valor de mercado, com possibilidade de registro no ativo circulante.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Segundo as diretrizes contábeis do Cosif aplicáveis aos ativos intangíveis recebidos em doação (observados os requisitos legais e regulamentares), o reconhecimento deve ser efetuado pelo seu valor de mercado (valor justo na data do recebimento). Além disso, conforme a finalidade econômica e o prazo esperado de realização (ex.: direitos incorpóreos negociáveis ou destinados à venda/utilização no curto prazo), é admitida a classificação no ativo circulante, e não obrigatoriamente apenas no ativo não circulante intangível.",
+      "option_analysis": {
+        "C": "Correto. O gabarito oficial confirma a possibilidade de mensuração a valor de mercado na doação e de registro no ativo circulante quando atendidos os requisitos legais e regulamentares.",
+        "E": "Incorreto. A regra não veda a avaliação a valor de mercado nem restringe absolutamente o registro inicial ao grupo do ativo não circulante em todas as hipóteses regulamentares."
+      },
+      "references": [
+        "Resolução CMN nº 4.534/2016 (critérios contábeis para ativos intangíveis — recepção parcial do CPC 04).",
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — Ativo Intangível."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "ativo-circulante",
+      "ativo-intangivel",
+      "cosif",
+      "doacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0117",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 117,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Auditoria e governança: atribuições do Comitê de Auditoria",
+    "difficulty": "facil",
+    "context_text": "No que se refere a demonstrações financeiras de divulgação, consórcios, empresas em liquidação extrajudicial e auditoria, julgue os seguintes itens.",
+    "statement": "Entre as atribuições do órgão estatutário denominado “comitê de auditoria” de instituições financeiras, consta a de avaliar o cumprimento, pela administração, das recomendações feitas pelos auditores, assim como a de estabelecer e divulgar procedimentos para gerir informações acerca do descumprimento de dispositivos legais e regulamentares.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A Resolução CMN nº 4.910/2021 (que consolidou as regras sobre prestação de serviços de auditoria independente e constituição do Comitê de Auditoria nas instituições autorizadas a funcionar pelo BCB) estabelece entre as atribuições estatutárias do Comitê de Auditoria: (i) avaliar o cumprimento, pela administração da instituição, das recomendações feitas pelos auditores independentes ou internos; e (ii) estabelecer e divulgar procedimentos para recepção e tratamento de informações acerca do descumprimento de dispositivos legais e normativos aplicáveis à instituição (inclusive canal confidencial e proteção contra retaliação).",
+      "option_analysis": {
+        "C": "Correto. Ambas as competências citadas constam expressamente no rol de atribuições do Comitê de Auditoria previsto na Resolução CMN nº 4.910/2021.",
+        "E": "Incorreto. Não se trata de competência exclusiva da diretoria ou do conselho fiscal; são atribuições típicas e obrigatórias do Comitê de Auditoria estatutário."
+      },
+      "references": [
+        "Resolução CMN nº 4.910, de 27/5/2021 (alterada pela Resolução CMN nº 5.067/2023).",
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — Auditoria e Comitê de Auditoria."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "comite-de-auditoria",
+      "cosif",
+      "governanca",
+      "resolucao-4910"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0118",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 118,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Contabilidade em liquidação extrajudicial: baixa de bens intangíveis",
+    "difficulty": "medio",
+    "context_text": "No que se refere a demonstrações financeiras de divulgação, consórcios, empresas em liquidação extrajudicial e auditoria, julgue os seguintes itens.",
+    "statement": "Após a decretação do regime de liquidação extrajudicial, os valores registrados no ativo relativos a bens intangíveis devem ser reavaliados, considerado o potencial de recuperação financeira, e mantidos no ativo até que sejam realizados ou baixados de acordo com a amortização usual.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Com a decretação do regime especial de liquidação extrajudicial, quebra-se o pressuposto contábil da continuidade operacional (going concern), e a contabilidade passa a refletir o valor de liquidação/realização dos ativos. Conforme as normas contábeis do CMN/BCB aplicáveis às instituições em liquidação extrajudicial (Resolução CMN nº 4.516/2016 e Resolução BCB nº 13/2020), os valores registrados no ativo relativos a bens intangíveis devem ser imediatamente BAIXADOS contra conta de resultado/ajustes (pois não há continuidade para justificar amortização futura), salvo quando efetivamente passíveis de alienação individualizada — e NÃO mantidos no ativo para baixa pela amortização usual.",
+      "option_analysis": {
+        "C": "Incorreto. A manutenção dos ativos intangíveis sob regime de amortização usual pressupõe continuidade operacional, que cessa com a liquidação extrajudicial.",
+        "E": "Correto. O gabarito oficial é Errado porque, decretada a liquidação extrajudicial, os bens intangíveis não são mantidos para amortização usual; devem ser baixados de acordo com os critérios específicos de liquidação."
+      },
+      "references": [
+        "Resolução CMN nº 4.516/2016 (critérios contábeis para instituições em liquidação extrajudicial).",
+        "Resolução BCB nº 13/2020 (procedimentos contábeis em intervenção e liquidação extrajudicial).",
+        "Lei nº 6.024/1974 (regimes de intervenção e liquidação extrajudicial)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "ativo-intangivel",
+      "cosif",
+      "liquidacao-extrajudicial",
+      "resolucao-4516"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0120",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 120,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao"
+    ],
+    "subject": "Contabilidade de Instituições Financeiras",
+    "topic": "Administradoras de consórcio: grupos encerrados e segregação patrimonial",
+    "difficulty": "medio",
+    "context_text": "No que se refere a demonstrações financeiras de divulgação, consórcios, empresas em liquidação extrajudicial e auditoria, julgue os seguintes itens.",
+    "statement": "Para os grupos de consórcios encerrados, as administradoras de consórcio devem baixar os valores dos recursos acumulados desde a data da constituição do grupo até a data de seu encerramento, reconhecendo-os como ativos no balanço patrimonial da administradora.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Pela Lei nº 11.795/2008 (Lei dos Consórcios, art. 3º, § 5º e art. 5º, § 7º), o interesse e o patrimônio do grupo de consórcio são autônomos e NÃO se confundem com o patrimônio da administradora. Quando um grupo é encerrado, os recursos acumulados não procurados pelos consorciados continuam segregados e sujeitos às regras de comunicação, cobrança de taxa de permanência (quando aplicável) e devolução (art. 32 da Lei nº 11.795/2008), devendo ser registrados em contas específicas de controle/compensação e não simplesmente baixados e reconhecidos como ativos próprios no balanço patrimonial da administradora.",
+      "option_analysis": {
+        "C": "Incorreto. Os recursos dos grupos encerrados pertencem aos consorciados (patrimônio segregado), e não à administradora; portanto, não devem ser apropriados como ativos próprios da administradora no encerramento do grupo.",
+        "E": "Correto. O gabarito oficial é Errado porque a segregação patrimonial dos grupos de consórcios proíbe a confusão entre os recursos do grupo encerrado (não procurados) e o ativo próprio da administradora."
+      },
+      "references": [
+        "Lei nº 11.795/2008 (Sistema de Consórcios), arts. 3º, 5º e 32.",
+        "Resolução BCB nº 285/2023 (regras de constituição e funcionamento de grupos de consórcio).",
+        "Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) — Consórcios."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "consorcios",
+      "cosif",
+      "lei-11795",
+      "segregacao-patrimonial"
+    ]
+  }
+]

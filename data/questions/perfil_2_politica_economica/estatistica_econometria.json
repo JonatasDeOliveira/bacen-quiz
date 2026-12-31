@@ -1,1 +1,699 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0097",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 97,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Lei fraca dos grandes números e consistência da variância amostral",
+    "difficulty": "medio",
+    "context_text": "Considerando que o desvio padrão amostral de uma amostra aleatória simples retirada de uma população normal seja denotado por $S_n$, julgue os próximos itens.",
+    "statement": "Caso a população seja normal padrão, então, pela lei fraca dos grandes números, $S_n^2$ converge em probabilidade para 1 à medida que $n \\to +\\infty$.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Se X₁, …, Xₙ formam uma amostra aleatória simples de uma população normal padrão N(0, 1), temos μ = 0 e σ² = 1. A variância amostral Sₙ² = [1/(n−1)]·Σ(Xᵢ − X̄)² satisfaz (n−1)Sₙ² ~ χ²_{n−1}, que tem a mesma distribuição da soma de n−1 variáveis independentes Z₁², …, Z_{n−1}² com Zⱼ ~ N(0, 1) e E[Zⱼ²] = 1 (também podendo ser escrita como Sₙ² = [n/(n−1)]·([1/n]ΣXᵢ² − X̄²)). Pela Lei Fraca dos Grandes Números (LFGN), como E[Xᵢ²] = 1 e E[Xᵢ] = 0 são finitos, temos [1/n]ΣXᵢ² →ᵖ 1 e X̄ →ᵖ 0; logo, pelo teorema do mapeamento contínuo/Slutsky (e já que n/(n−1) → 1), Sₙ² converge em probabilidade para σ² = 1 quando n → +∞. (A conclusão vale igualmente se Sₙ² usar denominador n.)",
+      "option_analysis": {
+        "C": "Correta. Pela LFGN (combinada à continuidade/Slutsky), Sₙ² é um estimador consistente de σ², convergindo em probabilidade para 1 na população N(0, 1) à medida que n → +∞.",
+        "E": "Incorreta. A variância amostral de uma população normal padrão efetivamente converge em probabilidade para a variância populacional σ² = 1."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (Lei dos Grandes Números e propriedades de Sₙ²).",
+        "Bussab, W. O., Morettin, P. A. Estatística Básica."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "consistencia",
+      "lei-fraca-dos-grandes-numeros",
+      "normal",
+      "variancia-amostral"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0098",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 98,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Viés do desvio padrão amostral e desigualdade de Jensen",
+    "difficulty": "medio",
+    "context_text": "Considerando que o desvio padrão amostral de uma amostra aleatória simples retirada de uma população normal seja denotado por $S_n$, julgue os próximos itens.",
+    "statement": "Se $n = 100$, então a esperança matemática do estimador $S_{100}$ é igual ao desvio padrão populacional.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Embora a variância amostral corrigida Sₙ² seja um estimador não viesado de σ² (E[Sₙ²] = σ²), o mesmo não ocorre com sua raiz quadrada Sₙ em relação ao desvio padrão populacional σ. Como a função g(t) = √t é estritamente côncava para t > 0 e Sₙ² é uma variável aleatória não degenerada, pela desigualdade de Jensen temos estritamente E[Sₙ] = E[√Sₙ²] < √E[Sₙ²] = σ. Sob normalidade, sabe-se exatamente que E[Sₙ] = c₄(n)·σ, onde c₄(n) = √[2/(n−1)]·Γ(n/2)/Γ((n−1)/2) < 1; para n = 100, c₄(100) ≈ 0,9975 < 1. Portanto, E[S₁₀₀] ≠ σ (S₁₀₀ subestima sistematicamente σ em amostras finitas, sendo apenas assintoticamente não viesado).",
+      "option_analysis": {
+        "C": "Incorreta. A não enviesabilidade não se preserva sob transformações não lineares: E[S₁₀₀] < σ (e não igual a σ).",
+        "E": "Correta. Pela desigualdade de Jensen (concavidade estrita da raiz quadrada), E[S₁₀₀] ≈ 0,9975·σ < σ; logo, o desvio padrão amostral é um estimador viesado do desvio padrão populacional."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (viesabilidade de estimadores e desigualdade de Jensen).",
+        "Bolfarine, H., Sandoval, M. C. Introdução à Inferência Estatística."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "desigualdade-de-jensen",
+      "desvio-padrao-amostral",
+      "estimacao",
+      "vies"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0099",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 99,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Estimação por máxima verossimilhança (EMV) na distribuição de Poisson",
+    "difficulty": "medio",
+    "context_text": "Supondo que os valores 3, 0, 0, 1, 4 constituam uma realização de uma amostra aleatória simples de tamanho $n$ igual a 5 retirada de uma população com função de probabilidade $P(X = x) = \\frac{e^{-\\delta}\\delta^{x}}{x!}$, na qual $\\delta > 0$ denota o parâmetro a ser estimado e $x \\in \\{0, 1, 2, \\dots\\}$, julgue os seguintes itens.",
+    "statement": "A estimativa de máxima verossimilhança da variância populacional é igual ou superior a 2.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A função de probabilidade P(X = x) = e^(−δ)·δ^x / x! (x ∈ {0, 1, 2, …}, δ > 0) define uma distribuição de Poisson(δ), para a qual E[X] = δ e Var(X) = δ. A função de log-verossimilhança para uma amostra i.i.d. de tamanho n é ℓ(δ) = −nδ + (Σxᵢ)·ln(δ) − Σln(xᵢ!). Derivando e igualando a zero: ℓ'(δ) = −n + (Σxᵢ)/δ = 0 ⇒ δ̂_EMV = x̄. Para a amostra {3, 0, 0, 1, 4} (n = 5, Σxᵢ = 8), obtemos δ̂_EMV = 8/5 = 1,6. Pela propriedade da invariância do EMV, a estimativa de máxima verossimilhança da variância populacional Var(X) = δ é também δ̂_EMV = 1,6 — valor INFERIOR a 2 (e não igual ou superior a 2). (Armadilha clássica: usar a variância amostral não paramétrica [1/n]Σ(xᵢ−x̄)² = 2,64 ou [1/(n−1)]Σ(xᵢ−x̄)² = 3,30.)",
+      "option_analysis": {
+        "C": "Incorreta. Os valores 2,64 (divisor n) e 3,30 (divisor n−1) não são o EMV paramétrico da variância da Poisson(δ); como Var(X) = δ, o EMV é δ̂ = 1,6 < 2.",
+        "E": "Correta. Na distribuição de Poisson(δ), a variância populacional é igual ao próprio parâmetro δ, cuja estimativa de máxima verossimilhança vale δ̂ = (3+0+0+1+4)/5 = 1,6, que é estritamente menor que 2."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (EMV e propriedade da invariância).",
+        "Bolfarine, H., Sandoval, M. C. Introdução à Inferência Estatística."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "invariancia",
+      "maxima-verossimilhanca",
+      "poisson",
+      "variancia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0100",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 100,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Variância do estimador de máxima verossimilhança na Poisson",
+    "difficulty": "medio",
+    "context_text": "Supondo que os valores 3, 0, 0, 1, 4 constituam uma realização de uma amostra aleatória simples de tamanho $n$ igual a 5 retirada de uma população com função de probabilidade $P(X = x) = \\frac{e^{-\\delta}\\delta^{x}}{x!}$, na qual $\\delta > 0$ denota o parâmetro a ser estimado e $x \\in \\{0, 1, 2, \\dots\\}$, julgue os seguintes itens.",
+    "statement": "A estimativa da variância do estimador de máxima verossimilhança do parâmetro $\\delta$ é igual a 0,32.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O estimador de máxima verossimilhança de δ na distribuição Poisson(δ) é a média amostral δ̂_EMV = X̄ = (1/n)·ΣXᵢ. Como X₁, …, Xₙ são i.i.d. com Var(Xᵢ) = δ, a variância exata do estimador é Var(δ̂_EMV) = Var(X̄) = Var(X)/n = δ/n (que também coincide com o inverso da informação de Fisher total Iₙ(δ)⁻¹ = δ/n, atingindo o limite inferior de Cramér-Rao). Substituindo δ pela sua estimativa de máxima verossimilhança δ̂ = 8/5 = 1,6 e n = 5, obtemos a variância estimada: Var̂(δ̂_EMV) = 1,6 / 5 = 0,32.",
+      "option_analysis": {
+        "C": "Correta. Var(δ̂_EMV) = δ/n; substituindo δ̂ = 1,6 e n = 5, resulta exatamente em 1,6 / 5 = 0,32.",
+        "E": "Incorreta. O cálculo δ̂/n = 1,6/5 = 0,32 está exato tanto pela variância da média amostral quanto pela informação de Fisher observada/esperada."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (Informação de Fisher e limite de Cramér-Rao).",
+        "Bolfarine, H., Sandoval, M. C. Introdução à Inferência Estatística."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "informacao-de-fisher",
+      "maxima-verossimilhanca",
+      "poisson",
+      "variancia-do-estimador"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0101",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 101,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Estimação pelo método dos momentos na distribuição de Poisson",
+    "difficulty": "facil",
+    "context_text": "Supondo que os valores 3, 0, 0, 1, 4 constituam uma realização de uma amostra aleatória simples de tamanho $n$ igual a 5 retirada de uma população com função de probabilidade $P(X = x) = \\frac{e^{-\\delta}\\delta^{x}}{x!}$, na qual $\\delta > 0$ denota o parâmetro a ser estimado e $x \\in \\{0, 1, 2, \\dots\\}$, julgue os seguintes itens.",
+    "statement": "A estimativa de $\\delta$ pelo método dos momentos é igual a 1,6.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No método dos momentos, igualamos os momentos populacionais aos respectivos momentos amostrais. Como há apenas um parâmetro desconhecido δ na distribuição Poisson(δ) e seu primeiro momento populacional é E[X] = δ, igualamos E[X] ao primeiro momento amostral m₁ = x̄: δ̂_MM = x̄ = (3 + 0 + 0 + 1 + 4) / 5 = 8/5 = 1,6. Neste modelo, o estimador pelo método dos momentos coincide com o EMV.",
+      "option_analysis": {
+        "C": "Correta. Igualando E[X] = δ à média amostral x̄ = 8/5, encontra-se exatamente δ̂_MM = 1,6.",
+        "E": "Incorreta. O cálculo aritmético da média amostral (3 + 0 + 0 + 1 + 4)/5 = 1,6 corresponde à estimativa de δ pelo método dos momentos."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (Método dos Momentos).",
+        "Mood, A. M., Graybill, F. A., Boes, D. C. Introduction to the Theory of Statistics."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "estimacao-pontual",
+      "inferencia",
+      "metodo-dos-momentos",
+      "poisson"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0102",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 102,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Propriedade da invariância do EMV para funções de parâmetros",
+    "difficulty": "medio",
+    "context_text": "Supondo que os valores 3, 0, 0, 1, 4 constituam uma realização de uma amostra aleatória simples de tamanho $n$ igual a 5 retirada de uma população com função de probabilidade $P(X = x) = \\frac{e^{-\\delta}\\delta^{x}}{x!}$, na qual $\\delta > 0$ denota o parâmetro a ser estimado e $x \\in \\{0, 1, 2, \\dots\\}$, julgue os seguintes itens.",
+    "statement": "A estimativa de máxima verossimilhança da probabilidade $P(X = 0)$ é igual à frequência relativa de zeros na amostra, ou seja, 2/5.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Para uma variável Poisson(δ), temos P(X = 0) = e^(−δ)·δ⁰ / 0! = e^(−δ). Pela propriedade da invariância do estimador de máxima verossimilhança, se δ̂_EMV é o EMV de δ, então o EMV de qualquer função g(δ) é g(δ̂_EMV). Logo, o EMV de P(X = 0) é e^(−δ̂_EMV) = e^(−1,6) ≈ 0,2019 (cerca de 20,2%). O valor 2/5 = 0,4 (40%) é apenas a frequência relativa empírica de zeros na amostra (estimador não paramétrico), não correspondendo ao EMV sob o modelo Poisson especificado.",
+      "option_analysis": {
+        "C": "Incorreta. A frequência relativa 2/5 = 0,40 não utiliza a estrutura paramétrica da Poisson; pelo EMV paramétrico obtém-se e^(−1,6) ≈ 0,2019.",
+        "E": "Correta. Pela invariância do EMV, P̂(X = 0) = e^(−1,6) ≈ 0,2019 ≠ 2/5."
+      },
+      "references": [
+        "Casella, G., Berger, R. L. Statistical Inference (Teorema da Invariância do EMV).",
+        "Bolfarine, H., Sandoval, M. C. Introdução à Inferência Estatística."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "invariancia",
+      "maxima-verossimilhanca",
+      "poisson",
+      "probabilidade"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0103",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 103,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Séries temporais: conceito de estacionariedade",
+    "difficulty": "facil",
+    "context_text": "No que se refere a vetores autorregressivos, julgue os itens que se seguem.",
+    "statement": "Uma série temporal é considerada estacionária se suas médias e variâncias permanecerem constantes ao longo do tempo e se ela não exibir tendências ou sazonalidade.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Uma série temporal fracamente (ou covariância-) estacionária possui média constante ao longo do tempo, variância constante e finita ao longo do tempo, e autocovariância dependente apenas da defasagem h (distância entre períodos), e não do instante t. Em termos conceituais e aplicados (como em manuais introdutórios e na prática de modelagem), uma série estacionária não apresenta tendências determinísticas ou estocásticas nem padrões sazonais (pois estes violariam a constância da média/autocovariância).",
+      "option_analysis": {
+        "C": "Correta. A constância de média e variância e a ausência de tendência e sazonalidade descrevem adequadamente o conceito de estacionariedade exigido na questão (embora formalmente também se exija que a autocovariância dependa apenas da defasagem h).",
+        "E": "Incorreta. A banca adotou a caracterização clássica e conceitual de estacionariedade em séries temporais, julgando a assertiva como Certa."
+      },
+      "references": [
+        "Enders, W. Applied Econometric Time Series.",
+        "Hamilton, J. D. Time Series Analysis.",
+        "Morettin, P. A., Toloi, C. M. C. Análise de Séries Temporais."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "econometria",
+      "estacionariedade",
+      "series-temporais",
+      "var"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0104",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 104,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Modelos VAR e estacionariedade das séries",
+    "difficulty": "medio",
+    "context_text": "No que se refere a vetores autorregressivos, julgue os itens que se seguem.",
+    "statement": "Para a utilização efetiva de um modelo de vetor autorregressivo em previsões, não é necessário que as séries temporais incluídas sejam estacionárias.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Na teoria clássica de modelos de Vetores Autorregressivos (VAR), exige-se que as séries temporais sejam estacionárias (ou que eventuais raízes unitárias sejam tratadas por diferenciação ou, havendo cointegração, por um modelo de Correção de Erros Vetorial — VEC). A inclusão de séries não estacionárias em nível sem o tratamento adequado compromete a validade assintótica usual da inferência, pode gerar regressões espúrias e distorce funções impulso-resposta, decomposição da variância e previsões.",
+      "option_analysis": {
+        "C": "Incorreta. Na abordagem padrão de VAR, a estacionariedade das séries é um requisito fundamental (quando não estacionárias e não cointegradas, diferenciam-se as séries; se cointegradas, adota-se VEC).",
+        "E": "Correta. Para a especificação e uso adequados de um modelo VAR padrão, exige-se estacionariedade das variáveis (estabilidade do sistema, com todas as raízes do polinômio característico fora do círculo unitário)."
+      },
+      "references": [
+        "Enders, W. Applied Econometric Time Series (capítulo de VAR e VEC).",
+        "Lütkepohl, H. New Introduction to Multiple Time Series Analysis.",
+        "Gujarati, D. N., Porter, D. C. Econometria Básica."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "econometria",
+      "estacionariedade",
+      "series-temporais",
+      "var"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0105",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 105,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Estrutura de um modelo de Vetor Autorregressivo VAR(p)",
+    "difficulty": "facil",
+    "context_text": "No que se refere a vetores autorregressivos, julgue os itens que se seguem.",
+    "statement": "Em um modelo de vetor autorregressivo de ordem p, cada variável do sistema é modelada como uma função linear das defasagens de todas as variáveis incluídas no modelo, incluindo as próprias defasagens passadas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Um modelo de Vetor Autorregressivo de ordem p, denotado VAR(p), é um sistema de equações em que um vetor k×1 de variáveis endógenas Yₜ é expresso como função linear de um intercepto (constante), de suas próprias p defasagens e das p defasagens de todas as demais variáveis do sistema, além de um vetor de termos de erro (ruído branco): Yₜ = c + A₁Y_{t−1} + A₂Y_{t−2} + … + AₚY_{t−p} + εₜ.",
+      "option_analysis": {
+        "C": "Correta. A definição descreve fielmente a forma reduzida de um VAR(p): cada variável depende linearmente de suas próprias defasagens passadas e das defasagens de todas as demais variáveis do sistema.",
+        "E": "Incorreta. Não há erro na formulação; todas as variáveis no VAR(p) entram de forma simétrica como função linear das p defasagens do conjunto completo de variáveis."
+      },
+      "references": [
+        "Sims, C. A. (1980). Macroeconomics and Reality. Econometrica.",
+        "Enders, W. Applied Econometric Time Series.",
+        "Stock, J. H., Watson, M. W. Econometria."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "defasagens",
+      "econometria",
+      "series-temporais",
+      "var"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0106",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 106,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Dados em painel: modelo de efeitos aleatórios (RE)",
+    "difficulty": "facil",
+    "context_text": "Acerca de econometria de dados em painel, julgue os seguintes itens.",
+    "statement": "Em modelos de efeito aleatório, presume-se que as diferenças individuais não observadas não são correlacionadas com as variáveis explicativas ao longo do tempo, sendo tratadas como componentes aleatórios.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No modelo linear de dados em painel yᵢₜ = xᵢₜ'β + cᵢ + uᵢₜ, o efeito não observado constante no tempo cᵢ capta a heterogeneidade individual. A hipótese crucial do modelo de Efeitos Aleatórios (Random Effects — RE) é a ausência de correlação entre o efeito individual não observado e as variáveis explicativas em todos os períodos: Cov(xᵢₜ, cᵢ) = 0 para todo t (ou E[cᵢ | Xᵢ] = 0). Sob essa hipótese, cᵢ integra o erro composto vᵢₜ = cᵢ + uᵢₜ e é estimado de forma consistente e eficiente por Mínimos Quadrados Generalizados Factíveis (MQGF).",
+      "option_analysis": {
+        "C": "Correta. Nos efeitos aleatórios, assume-se exogeneidade estrita em relação ao efeito individual (Cov(xᵢₜ, cᵢ) = 0), tratando as diferenças individuais não observadas como parte do componente aleatório.",
+        "E": "Incorreta. Se cᵢ fosse correlacionado com xᵢₜ, o estimador de efeitos aleatórios seria inconsistente, exigindo o modelo de efeitos fixos (verificado pelo teste de Hausman)."
+      },
+      "references": [
+        "Wooldridge, J. M. Introdução à Econometria: Uma Abordagem Moderna (cap. 14 — Efeitos Aleatórios).",
+        "Wooldridge, J. M. Econometric Analysis of Cross Section and Panel Data."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "dados-em-painel",
+      "econometria",
+      "efeitos-aleatorios",
+      "endogeneidade"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0107",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 107,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Dados em painel: modelo de efeitos fixos (FE)",
+    "difficulty": "facil",
+    "context_text": "Acerca de econometria de dados em painel, julgue os seguintes itens.",
+    "statement": "Em modelos de dados em painel com efeito fixo, presume-se que as características individuais não observáveis que são constantes no tempo estão correlacionadas com as variáveis explicativas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No modelo de dados em painel com Efeitos Fixos (Fixed Effects — FE), admite-se que a heterogeneidade individual não observável e constante no tempo (cᵢ) pode estar arbitrariamente correlacionada com as variáveis explicativas (Cov(xᵢₜ, cᵢ) ≠ 0). Para evitar viés de variável omitida, cᵢ é eliminado via transformação within (subtração da média temporal de cada indivíduo), primeira diferença ou inclusão de variáveis dummy individuais (LSDV). Na comparação clássica de manuais (incluindo Wooldridge e Gujarati), essa permissão/presunção de correlação é exatamente o traço distintivo do modelo de efeitos fixos frente aos efeitos aleatórios.",
+      "option_analysis": {
+        "C": "Correta. O modelo de efeitos fixos é justamente especificado quando se presume (ou admite) correlação entre as características não observadas invariantes no tempo (cᵢ) e os regressores (xᵢₜ).",
+        "E": "Incorreta. Presumir ausência de correlação é a hipótese do modelo de efeitos aleatórios, e não do modelo de efeitos fixos."
+      },
+      "references": [
+        "Wooldridge, J. M. Introdução à Econometria: Uma Abordagem Moderna (cap. 14 — Efeitos Fixos).",
+        "Gujarati, D. N., Porter, D. C. Econometria Básica (Modelos de Regressão com Dados em Painel)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "dados-em-painel",
+      "econometria",
+      "efeitos-fixos",
+      "hausman"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0108",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 108,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Estatística e Econometria",
+    "topic": "Processos estocásticos: propriedade de Markov",
+    "difficulty": "facil",
+    "context_text": "Julgue o seguinte item, relativo a processos estocásticos.",
+    "statement": "Em uma cadeia de Markov, a probabilidade de transição de um estado para outro é influenciada pela sequência completa de eventos anteriores.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A característica definidora de uma cadeia de Markov (de primeira ordem) é a propriedade de falta de memória (propriedade de Markov): dado o estado presente, o estado futuro é condicionalmente independente de toda a trajetória passada. Formalmente: P(X_{t+1} = j | Xₜ = i, X_{t−1} = i_{t−1}, …, X₀ = i₀) = P(X_{t+1} = j | Xₜ = i). Portanto, a probabilidade de transição depende apenas do estado atual, e não da sequência completa de eventos anteriores.",
+      "option_analysis": {
+        "C": "Incorreta. Se a transição dependesse de toda a história anterior, o processo não satisfaria a propriedade markoviana de falta de memória.",
+        "E": "Correta. Em uma cadeia de Markov, a transição para o próximo estado depende exclusivamente do estado presente, ignorando a sequência completa de estados passados."
+      },
+      "references": [
+        "Ross, S. M. Introduction to Probability Models (Cadeias de Markov).",
+        "James, B. R. Probabilidade: Um Curso em Nível Intermediário."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cadeia-de-markov",
+      "falta-de-memoria",
+      "probabilidade",
+      "processos-estocasticos"
+    ]
+  }
+]

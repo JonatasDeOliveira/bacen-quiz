@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-cb1-0037",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 37,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "geral",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)",
+    "difficulty": "facil",
+    "context_text": "Considerando os princípios básicos da administração pública, das autarquias e do regime disciplinar aplicável aos servidores públicos civis federais (Lei n.º 8.112/1990), julgue os itens que se seguem.",
+    "statement": "A fim de evitar que servidor público submetido a processo administrativo disciplinar (PAD) interfira no curso do referido processo, a lei autoriza o seu afastamento do exercício do cargo até a conclusão do PAD.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. O afastamento preventivo do servidor submetido a PAD tem prazo máximo definido em lei, não durando indefinidamente “até a conclusão do PAD”. Conforme o art. 147 da Lei nº 8.112/1990, a autoridade instauradora pode determinar o afastamento pelo prazo de até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo (máximo total de 120 dias), findo o qual cessarão os seus efeitos, ainda que não concluído o processo.",
+      "option_analysis": {
+        "C": "Incorreto. A lei não autoriza o afastamento por prazo indeterminado até o encerramento do PAD; há limite legal de 60 + 60 dias (120 dias no total).",
+        "E": "Correto. Nos termos do art. 147 da Lei nº 8.112/1990, findo o prazo (e eventual prorrogação), cessam os efeitos do afastamento ainda que o PAD não tenha sido concluído."
+      },
+      "references": [
+        "Lei nº 8.112/1990, art. 147 e parágrafo único."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "afastamento-preventivo",
+      "cebraspe-bcb-2024",
+      "direito-administrativo",
+      "lei-8112",
+      "pad"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0039",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 39,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "geral",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Legislação e Ética",
+    "topic": "Lei nº 13.709/2018 (LGPD) aplicada ao setor público",
+    "difficulty": "facil",
+    "context_text": "Com base no disposto no Código de Ética Profissional do servidor público civil do Poder Executivo federal e na Lei Geral de Proteção de Dados Pessoais (LGPD), julgue os itens a seguir.",
+    "statement": "Nos termos da LGPD, dados pessoais sensíveis, como os relativos à saúde e à vida sexual do titular, podem ser tratados para fins sanitários.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. O art. 5º, II, da Lei nº 13.709/2018 (LGPD) classifica expressamente como dado pessoal sensível o dado “referente à saúde ou à vida sexual”. Ademais, o art. 11, II, “f”, autoriza o tratamento de dados pessoais sensíveis — inclusive sem fornecimento de consentimento do titular — quando indispensável para a “tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária”, além do art. 11, II, “b”, para políticas públicas previstas em leis e regulamentos.",
+      "option_analysis": {
+        "C": "Correto. A LGPD permite o tratamento de dados sensíveis de saúde e vida sexual para fins sanitários, especialmente na tutela da saúde por profissionais, serviços ou autoridades sanitárias (art. 11, II, “f”).",
+        "E": "Incorreto. A proteção reforçada dos dados pessoais sensíveis não proíbe seu tratamento; a própria LGPD traz bases legais específicas para finalidades sanitárias e de tutela da saúde."
+      },
+      "references": [
+        "Lei nº 13.709/2018 (LGPD), art. 5º, II, e art. 11, II, 'b' e 'f'."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "dados-sensiveis",
+      "legislacao",
+      "lgpd",
+      "saude"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0040",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 40,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "geral",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Legislação e Ética",
+    "topic": "Código de Ética Profissional do Servidor Público (Decreto nº 1.171/1994)",
+    "difficulty": "facil",
+    "context_text": "Com base no disposto no Código de Ética Profissional do servidor público civil do Poder Executivo federal e na Lei Geral de Proteção de Dados Pessoais (LGPD), julgue os itens a seguir.",
+    "statement": "O ato de servidor público federal permitir que usuários aguardem atendimento por tempo excessivo é caracterizado pelo referido código de ética não só como infração ética, mas também como ação causadora de dano moral.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. O Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal), Seção I, inciso X, dispõe literalmente: “Deixar o servidor público qualquer pessoa à espera de solução que compete ao setor em que exerça suas funções, permitindo a formação de longas filas, ou qualquer outra espécie de atraso na prestação do serviço, não caracteriza apenas atitude contra a ética ou ato de desumanidade, mas principalmente grave dano moral aos usuários dos serviços públicos.”",
+      "option_analysis": {
+        "C": "Correto. Corresponde fielmente à literalidade do inciso X da Seção I do Anexo do Decreto nº 1.171/1994, que qualifica o atraso excessivo como infração ética e grave dano moral.",
+        "E": "Incorreto. O Código de Ética não trata a demora excessiva como mera falha administrativa; qualifica-a expressamente como atitude contra a ética, ato de desumanidade e grave dano moral."
+      },
+      "references": [
+        "Decreto nº 1.171/1994, Anexo, Seção I (Das Regras Deontológicas), inciso X."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "dano-moral",
+      "decreto-1171",
+      "etica",
+      "servico-publico"
+    ]
+  }
+]

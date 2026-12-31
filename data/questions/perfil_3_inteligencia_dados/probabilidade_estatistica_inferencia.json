@@ -1,1 +1,296 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-cb1-0028",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 28,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Probabilidade, variáveis aleatórias e distribuições estatísticas",
+    "difficulty": "facil",
+    "context_text": "Quadro de distribuição de probabilidade de $X$:\n- $x = -2$: $P(X = x) = 5c$\n- $x = -1$: $P(X = x) = c$\n- $x = 0$: $P(X = x) = 2c$\n- $x = +1$: $P(X = x) = 3c$\n- $x = +2$: $P(X = x) = 4c$\n\nConsiderando que $X$ representa uma variável aleatória com suporte $x \\in \\{-2, -1, 0, +1, +2\\}$, cuja função de distribuição de probabilidade é dada no quadro acima, na qual $c$ é uma constante real positiva, julgue os próximos itens.",
+    "statement": "$X$ segue uma distribuição contínua, pois $c$ é uma constante real positiva.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Conforme o caderno oficial da prova (item 28, p. 2), X representa uma variável aleatória com suporte finito e enumerável x ∈ {-2, -1, 0, +1, +2} e probabilidades P(X = x) dadas por {5c, c, 2c, 3c, 4c}, somando 15c = 1 (logo c = 1/15). Por assumir apenas um conjunto finito/contável de valores pontuais, X segue uma distribuição discreta — e não contínua — independentemente de c ser uma constante real positiva.",
+      "option_analysis": {
+        "C": "Incorreto. O fato de c ser uma constante real positiva não torna a variável contínua; o que define se uma distribuição é discreta ou contínua é a natureza do seu suporte (enumerável vs. intervalo real).",
+        "E": "Correto. Com suporte {-2, -1, 0, +1, +2} e função de probabilidade pontual P(X = x), X é uma variável aleatória discreta."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 2 (tabela de P(X = x)).",
+        "Bussab, W. O.; Morettin, P. A. Estatística Básica — Variáveis Aleatórias Discretas."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "distribuicao-discreta",
+      "estatistica",
+      "variavel-aleatoria"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0030",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 30,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Probabilidade, variáveis aleatórias e distribuições estatísticas",
+    "difficulty": "medio",
+    "context_text": "Quadro de distribuição de probabilidade de $X$:\n- $x = -2$: $P(X = x) = 5c$\n- $x = -1$: $P(X = x) = c$\n- $x = 0$: $P(X = x) = 2c$\n- $x = +1$: $P(X = x) = 3c$\n- $x = +2$: $P(X = x) = 4c$\n\nConsiderando que $X$ representa uma variável aleatória com suporte $x \\in \\{-2, -1, 0, +1, +2\\}$, cuja função de distribuição de probabilidade é dada no quadro acima, na qual $c$ é uma constante real positiva, julgue os próximos itens.",
+    "statement": "A mediana de $X$ é igual ou superior a 1.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Na distribuição discreta do item (prova oficial, p. 2), a soma das probabilidades é 5c + c + 2c + 3c + 4c = 15c = 1, logo c = 1/15. As probabilidades acumuladas são: P(X ≤ -2) = 5/15 (33,3%), P(X ≤ -1) = 6/15 (40,0%), P(X ≤ 0) = 8/15 (53,3%), P(X ≤ +1) = 11/15 (73,3%) e P(X ≤ +2) = 15/15 (100%). Como P(X ≤ 0) = 8/15 ≥ 0,5 e P(X ≥ 0) = 9/15 = 0,6 ≥ 0,5, a mediana de X é igual a 0, portanto estritamente inferior a 1. (Nota: o final do enunciado extraído contém o texto-base dos itens 31 a 35, referente a duas variáveis contínuas independentes V e W.)",
+      "option_analysis": {
+        "C": "Incorreto. A probabilidade acumulada atinge e ultrapassa 50% já em X = 0 (8/15 ≈ 53,3%), não em 1 ou acima.",
+        "E": "Correto. A mediana de X é 0, logo não é igual nem superior a 1."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 2.",
+        "Bussab, W. O.; Morettin, P. A. Estatística Básica — Mediana de variáveis aleatórias discretas."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "distribuicao-acumulada",
+      "estatistica",
+      "mediana",
+      "variavel-aleatoria-discreta"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0031",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 31,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Estatística descritiva: medidas de dispersão",
+    "difficulty": "facil",
+    "context_text": "Supondo que $V$ e $W$ sejam duas variáveis contínuas e mutuamente independentes, tais que $P(V > 0) = 0,3$ e $P(W > 0) = 0,7$, julgue os próximos itens.",
+    "statement": "Considerando-se que as médias de $V$ e $W$ sejam iguais a 1 e que o coeficiente de variação de $V$ seja igual ao dobro do coeficiente de variação de $W$, é correto concluir que a variância de $V$ deve ser igual ao dobro da variância de $W$.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Conforme a prova oficial (p. 3), trata-se das variáveis contínuas independentes V e W. O coeficiente de variação é CV = σ / μ. Como μ_V = μ_W = 1, temos CV_V = σ_V e CV_W = σ_W. Se CV_V = 2 · CV_W, então σ_V = 2 · σ_W. Elevando ambos os lados ao quadrado para obter a variância (Var = σ²), encontra-se Var(V) = (2σ_W)² = 4 · σ_W² = 4 · Var(W). Logo, a variância de V é o quádruplo (4 vezes), e não o dobro, da variância de W.",
+      "option_analysis": {
+        "C": "Incorreto. O dobro aplica-se ao desvio padrão (σ_V = 2σ_W); ao elevar ao quadrado para obter a variância, o fator dobra novamente e vira 2² = 4.",
+        "E": "Correto. Com médias iguais a 1 e CV_V = 2 · CV_W, tem-se Var(V) = 4 · Var(W)."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3.",
+        "Bussab, W. O.; Morettin, P. A. Estatística Básica — Variância, desvio padrão e coeficiente de variação."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "coeficiente-de-variacao",
+      "desvio-padrao",
+      "estatistica",
+      "variancia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0032",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 32,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Probabilidade, variáveis aleatórias e distribuições estatísticas",
+    "difficulty": "facil",
+    "context_text": "Supondo que $V$ e $W$ sejam duas variáveis contínuas e mutuamente independentes, tais que $P(V > 0) = 0,3$ e $P(W > 0) = 0,7$, julgue os próximos itens.",
+    "statement": "O primeiro quartil da variável $V$ é inferior a zero.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V é uma variável aleatória contínua tal que P(V > 0) = 0,3. Pelo complementar, P(V ≤ 0) = 1 - P(V > 0) = 0,7. O primeiro quartil Q₁ é o valor tal que F_V(Q₁) = P(V ≤ Q₁) = 0,25. Como a função de distribuição acumulada F_V é não decrescente e F_V(Q₁) = 0,25 < 0,70 = F_V(0), conclui-se obrigatoriamente que Q₁ < 0.",
+      "option_analysis": {
+        "C": "Correto. Como 70% da probabilidade de V está concentrada em valores menores ou iguais a zero, o ponto que acumula os primeiros 25% (Q₁) situa-se necessariamente abaixo de zero.",
+        "E": "Incorreto. Se Q₁ fosse ≥ 0, teríamos P(V ≤ 0) ≤ 0,25, contradizendo o dado de que P(V ≤ 0) = 0,70."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3.",
+        "Ross, S. Probabilidade: Um Curso Moderno com Aplicações — Quantis."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "distribuicao-acumulada",
+      "estatistica",
+      "quartil",
+      "variavel-continua"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0035",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 35,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Probabilidade, Estatística, Econometria e Inferência",
+    "topic": "Probabilidade, variáveis aleatórias e distribuições estatísticas",
+    "difficulty": "facil",
+    "context_text": "Supondo que $V$ e $W$ sejam duas variáveis contínuas e mutuamente independentes, tais que $P(V > 0) = 0,3$ e $P(W > 0) = 0,7$, julgue os próximos itens.",
+    "statement": "Se o desvio padrão de $V$ for igual a 3 e se o desvio padrão de $W$ for igual a 4, então o desvio padrão da diferença $V - W$ será igual a 5.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V e W são variáveis independentes, logo Cov(V, W) = 0. Para a diferença V − W, vale a propriedade Var(V − W) = Var(V) + (-1)² · Var(W) − 2 · Cov(V, W) = Var(V) + Var(W). Mesmo na subtração, as variâncias se somam! Com σ_V = 3 e σ_W = 4, temos Var(V − W) = 3² + 4² = 9 + 16 = 25. Extraindo a raiz quadrada, o desvio padrão de V − W é √25 = 5.",
+      "option_analysis": {
+        "C": "Correto. Var(V − W) = 3² + 4² = 25, resultando em desvio padrão igual a √25 = 5 (triângulo pitagórico 3-4-5).",
+        "E": "Incorreto. Erro clássico seria subtrair variâncias ou desvios padrão; como (-1)² = +1 e Cov(V, W) = 0, as variâncias devem ser somadas."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3.",
+        "Bussab, W. O.; Morettin, P. A. Estatística Básica — Propriedades da variância."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "desvio-padrao",
+      "estatistica",
+      "independencia",
+      "variancia"
+    ]
+  }
+]

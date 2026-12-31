@@ -1,1 +1,458 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0069",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 69,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Teoria do consumidor: preferências quase-lineares e efeito renda",
+    "difficulty": "medio",
+    "context_text": "Considerando um consumidor com preferências quase-lineares em relação aos bens X e Y, consumidos em $x$ unidades e $y$ unidades, respectivamente, sendo a função utilidade dada por $u(x, y) = x + \\ln y$, em que $\\ln$ indica o logaritmo natural, julgue o item seguinte.",
+    "statement": "Mantidos fixos os preços, um aumento na renda do consumidor implica o consumo adicional do bem X.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na prova original, a função utilidade apresentada é quase-linear na forma u(x, y) = x + ln y. Maximizando a utilidade sujeita à restrição orçamentária pₓ·x + pᵧ·y = m, a condição de tangência (solução interior) iguala a taxa marginal de substituição à razão de preços: TMS = UMᵧ/UMₓ = (1/y)/1 = pᵧ/pₓ, de onde se obtém a demanda ótima pelo bem Y: y* = pₓ/pᵧ. Observe que y* independe da renda m (efeito renda nulo para o bem Y a partir do nível interior). Substituindo na restrição orçamentária, x* = (m/pₓ) − 1. Assim, mantidos fixos os preços, todo aumento de renda m acima do limiar da solução interior é inteiramente convertido em consumo adicional do bem X (∂x*/∂m = 1/pₓ > 0 e ∂y*/∂m = 0).",
+      "option_analysis": {
+        "C": "Correto. Em preferências quase-lineares do tipo u(x, y) = x + ln y, para solução interior, a quantidade demandada de Y é constante (pₓ/pᵧ) e todo acréscimo de renda aumenta apenas o consumo de X.",
+        "E": "Incorreto. A demanda marshalliana por X é crescente na renda (x* = m/pₓ − 1), enquanto o bem Y absorve efeito renda zero após atingida a solução interior."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Preferências quase-lineares e escolha do consumidor.",
+        "Mas-Colell, A.; Whinston, M.; Green, J. Microeconomic Theory — Quasilinear Utility."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "efeito-renda",
+      "microeconomia",
+      "preferencias-quase-lineares",
+      "teoria-do-consumidor"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0070",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 70,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Teoria da firma: função custo de longo prazo (Cobb-Douglas)",
+    "difficulty": "medio",
+    "context_text": "Na microeconomia clássica, a teoria da firma envolve duas análises simultâneas: a firma deve escolher a quantidade a ser ofertada para maximizar o seu lucro ao mesmo tempo em que deve buscar a estrutura de custos mais eficiente para produzir essa quantidade, ou seja, que resulte no menor custo possível. A partir dessas informações, supondo que a função de produção de uma firma seja dada por $y = \\sqrt{KL}$, em que $K$ representa o montante de capital investido e $L$, a quantidade de mão de obra contratada, e, ainda, que a firma seja tomadora de preços no mercado de fatores, julgue o item a seguir.",
+    "statement": "A função custo de longo prazo dessa firma é uma função quadrática da quantidade produzida y.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "Atenção ao texto-base original da prova do BCB 2024 (houve deslocamento de parágrafo na extração automática do PDF): o enunciado do item 70 supõe uma firma tomadora de preços nos fatores com função de produção Cobb-Douglas y = √(K·L) = K^(1/2)·L^(1/2). Essa tecnologia exibe retornos CONSTANTES de escala (1/2 + 1/2 = 1). Minimizando o custo C = wL + rK sujeito a √(KL) = y, pela condição TMST = w/r obtém-se K/L = w/r ⇒ L* = y√(r/w) e K* = y√(w/r). Substituindo na função custo, resulta em C(w, r, y) = 2√(wr)·y — isto é, uma função LINEAR da quantidade produzida y, e não quadrática.",
+      "option_analysis": {
+        "C": "Incorreto. Para haver função custo quadrática (C = a·y²), a função de produção precisaria exibir retornos decrescentes de escala (soma dos expoentes igual a 1/2, por exemplo K^(1/4)·L^(1/4)).",
+        "E": "Correto. O gabarito oficial é Errado porque a função de produção original y = √(KL) possui retornos constantes de escala, gerando função custo de longo prazo linear em y: C(w, r, y) = 2√(wr)·y."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Minimização de custos e retornos de escala.",
+        "Nicholson, W.; Snyder, C. Teoria Microeconômica — Funções de custo de longo prazo."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "funcao-custo",
+      "microeconomia",
+      "retornos-constantes-de-escala",
+      "teoria-da-firma"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0073",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 73,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Falhas de mercado: assimetria de informação, sinalização e reputação",
+    "difficulty": "facil",
+    "context_text": "Considerando que, para a contratação de novos funcionários, uma empresa contrate uma prestadora de serviços para realizar a seleção dos candidatos, julgue os itens a seguir, a respeito de falhas de mercado.",
+    "statement": "Um sistema de sinalização ou reputação pode ser adotado pela empresa, desde que seu custo não seja maior que o ganho de contratar um agente de qualidade boa em relação a um agente de qualidade ruim.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Em contextos de assimetria de informação pré-contratual (seleção adversa), mecanismos de sinalização (como certificações, testes de seleção ou diplomas, no modelo de Spence) e reputação ajudam a distinguir agentes de boa e má qualidade. Sob a ótica da racionalidade econômica e análise custo-benefício, a adoção de um sistema de sinalização/reputação é economicamente viável desde que seu custo não supere o benefício marginal líquido esperado — isto é, o ganho de contratar um agente de boa qualidade em comparação a um agente de qualidade ruim.",
+      "option_analysis": {
+        "C": "Correto. Reflete a condição básica de viabilidade econômica (análise custo-benefício) para adoção de mecanismos de mitigação de seleção adversa.",
+        "E": "Incorreto. Se o custo for inferior ou igual ao ganho obtido na discriminação de qualidade, o mecanismo de sinalização/reputação cria valor líquido positivo e pode ser adotado."
+      },
+      "references": [
+        "Pindyck, R. S.; Rubinfeld, D. L. Microeconomia — Mercados com informação assimétrica (sinalização e reputação).",
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Informação assimétrica."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "assimetria-de-informacao",
+      "falhas-de-mercado",
+      "microeconomia",
+      "sinalizacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0074",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 74,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Teoria da Agência: relação principal-agente",
+    "difficulty": "facil",
+    "context_text": "Considerando que, para a contratação de novos funcionários, uma empresa contrate uma prestadora de serviços para realizar a seleção dos candidatos, julgue os itens a seguir, a respeito de falhas de mercado.",
+    "statement": "A empresa desempenha o papel de principal e a prestadora de serviços, o de agente, sendo a assimetria de informação uma característica usual nessa relação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Na teoria econômica da informação, uma relação principal-agente ocorre quando uma parte (o principal) contrata outra (o agente) para executar uma tarefa ou tomar decisões em seu nome. No caso apresentado, a empresa contratante atua como principal e a prestadora de serviços de recrutamento atua como agente. A assimetria de informação é característica típica dessa relação, pois o agente detém mais informações sobre o esforço despendido e a condução da triagem dos candidatos do que o principal (risco moral / ação oculta).",
+      "option_analysis": {
+        "C": "Correto. Identifica corretamente os papéis de principal (empresa contratante) e agente (prestadora de serviços) e a presença usual de assimetria informacional.",
+        "E": "Incorreto. Os papéis não estão invertidos: quem delega a tarefa é o principal (empresa) e quem executa o serviço mediante contrato é o agente (consultoria de seleção)."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — O problema principal-agente.",
+        "Pindyck, R. S.; Rubinfeld, D. L. Microeconomia — Informação assimétrica e problema de agência."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "assimetria-de-informacao",
+      "microeconomia",
+      "principal-agente",
+      "teoria-da-agencia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0075",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 75,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Equilíbrio geral: Lei de Walras",
+    "difficulty": "medio",
+    "context_text": "Considerando a situação de um mercado de dois bens e dois agentes em que cada um destes tenha a dotação inicial desses bens, e assumindo que as preferências sejam racionais, convexas, contínuas e monotônicas, julgue os itens que se seguem, com base na teoria do equilíbrio geral.",
+    "statement": "Segundo a lei de Walras, havendo troca na situação descrita, a soma das demandas excedentes dos dois bens deve ser igual a zero.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A Lei de Walras afirma que, se as preferências são localmente não saciadas (aqui monotônicas), a soma do VALOR MONETÁRIO (ponderado pelos preços) das demandas excedentes de todos os bens é identicamente igual a zero para qualquer vetor de preços positivos: p₁·z₁(p₁, p₂) + p₂·z₂(p₁, p₂) = 0. O erro do item está em omitir os preços e afirmar que a soma simples das quantidades físicas das demandas excedentes (z₁ + z₂) seria zero — o que não faz sentido econômico (nem dimensional, pois soma bens distintos) e só ocorre em geral quando ambos os mercados estão em equilíbrio (z₁ = z₂ = 0) ou no caso particular p₁ = p₂.",
+      "option_analysis": {
+        "C": "Incorreto. Não se somam demandas excedentes físicas de bens diferentes sem ponderá-las pelos respectivos preços; a identidade de Walras refere-se ao valor agregado das demandas excedentes.",
+        "E": "Correto. O gabarito oficial é Errado porque a Lei de Walras estabelece Σ pᵢ·zᵢ(p) = 0 (soma ponderada pelos preços), e não Σ zᵢ(p) = 0."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Trocas e Lei de Walras.",
+        "Mas-Colell, A.; Whinston, M.; Green, J. Microeconomic Theory — General Equilibrium."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "demanda-excedente",
+      "equilibrio-geral",
+      "lei-de-walras",
+      "microeconomia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0076",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 76,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Equilíbrio geral: Primeiro Teorema do Bem-Estar Econômico",
+    "difficulty": "medio",
+    "context_text": "Considerando a situação de um mercado de dois bens e dois agentes em que cada um destes tenha a dotação inicial desses bens, e assumindo que as preferências sejam racionais, convexas, contínuas e monotônicas, julgue os itens que se seguem, com base na teoria do equilíbrio geral.",
+    "statement": "O primeiro teorema do bem-estar econômico garante que qualquer dotação inicial possibilita uma troca de bens que implica uma melhoria de Pareto.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O Primeiro Teorema Fundamental do Bem-Estar Econômico garante que, sob hipóteses como preferências localmente não saciadas e mercados competitivos completos, toda alocação de equilíbrio walrasiano é eficiente de Pareto. Ele NÃO garante, entretanto, que QUALQUER dotação inicial permita uma troca com melhoria de Pareto: se a dotação inicial já estiver sobre a curva de contrato (ou seja, já for um ótimo de Pareto), não existe troca voluntária capaz de melhorar a situação de um agente sem piorar a do outro.",
+      "option_analysis": {
+        "C": "Incorreto. Uma melhoria de Pareto a partir da dotação inicial só é possível quando a dotação inicial NÃO é eficiente de Pareto.",
+        "E": "Correto. O gabarito oficial é Errado porque, se a dotação inicial já for Pareto-eficiente (estiver na curva de contrato), nenhuma troca pode produzir melhoria de Pareto; além disso, o 1º Teorema afirma que equilíbrios competitivos são Pareto-eficientes."
+      },
+      "references": [
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Primeiro Teorema da Economia do Bem-Estar.",
+        "Jehle, G. A.; Reny, P. J. Advanced Microeconomic Theory — General Equilibrium and Welfare."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "bem-estar",
+      "eficiencia-de-pareto",
+      "equilibrio-geral",
+      "microeconomia"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0077",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 77,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Economia comportamental: valor esperado e neutralidade ao risco",
+    "difficulty": "medio",
+    "context_text": "Com base na situação apresentada, julgue os itens seguintes, relativos à economia comportamental.",
+    "statement": "Um agente perfeitamente racional e neutro ao risco escolheria as opções A e D.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "No experimento clássico de Kahneman e Tversky (1979) descrito no texto-base original da prova do BCB 2024, as quatro loterias são:\n• Opção A: 33% de $2.500, 66% de $2.400, 1% de $0 → E(A) = 0,33×2.500 + 0,66×2.400 = $2.409.\n• Opção B: 100% de $2.400 → E(B) = $2.400.\n• Opção C: 33% de $2.500, 67% de $0 → E(C) = 0,33×2.500 = $825.\n• Opção D: 34% de $2.400, 66% de $0 → E(D) = 0,34×2.400 = $816.\nUm agente perfeitamente racional e neutro ao risco maximiza o valor esperado e, portanto, escolhe A no primeiro experimento ($2.409 > $2.400) e C no segundo experimento ($825 > $816) — e NÃO A e D.",
+      "option_analysis": {
+        "C": "Incorreto. Embora E(A) > E(B), no segundo experimento E(C) = $825 supera E(D) = $816; logo, o agente neutro ao risco não escolheria D.",
+        "E": "Correto. O gabarito oficial é Errado porque o agente racional e neutro ao risco maximizaria o valor esperado escolhendo o par (A, C), e não (A, D)."
+      },
+      "references": [
+        "Kahneman, D.; Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2).",
+        "Varian, H. R. Microeconomia: uma abordagem moderna — Incerteza e Economia Comportamental."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "economia-comportamental",
+      "microeconomia",
+      "neutro-ao-risco",
+      "valor-esperado"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c1-0078",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 78,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Microeconomia",
+    "topic": "Economia comportamental: efeito da certeza (certainty effect)",
+    "difficulty": "facil",
+    "context_text": "Com base na situação apresentada, julgue os itens seguintes, relativos à economia comportamental.",
+    "statement": "A inadequação do conjunto das respostas ao que se espera de agentes racionais é conhecida como efeito da certeza (certainty effect).",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "No experimento de Kahneman e Tversky (1979) citado na prova original (variante do Paradoxo de Allais), a maioria dos participantes escolheu simultaneamente B (ganhar $2.400 com certeza) no primeiro teste e C (33% de chance de $2.500) no segundo teste. Pela Teoria da Utilidade Esperada, preferir B a A implica 0,34·u(2400) > 0,33·u(2500), o que obrigaria o agente racional a preferir D a C (violação do axioma da independência). Kahneman e Tversky denominaram esse padrão — a sobreponderação de resultados considerados certos em relação a resultados apenas prováveis — de efeito da certeza (certainty effect).",
+      "option_analysis": {
+        "C": "Correto. A combinação modal observada (B e C) viola a utilidade esperada exatamente devido ao efeito da certeza (certainty effect), conceito cunhado por Kahneman e Tversky (1979).",
+        "E": "Incorreto. O fenômeno descrito no experimento clássico da Teoria do Prospecto é literalmente o efeito da certeza."
+      },
+      "references": [
+        "Kahneman, D.; Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2).",
+        "Kahneman, D. Rápido e Devagar: duas formas de pensar — Efeito da certeza."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "economia-comportamental",
+      "efeito-da-certeza",
+      "microeconomia",
+      "teoria-do-prospecto"
+    ]
+  }
+]

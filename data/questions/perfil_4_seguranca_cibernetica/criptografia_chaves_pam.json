@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0093",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 93,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_4_seguranca_cibernetica",
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Criptografia, Proteção de Chaves e Gestão de Acessos Privilegiados",
+    "topic": "DLT (Distributed Ledger Technology) e blockchain",
+    "difficulty": "medio",
+    "context_text": "Julgue o item seguinte, acerca de DLT (distributed ledger technology).",
+    "statement": "Uma DLT é uma tecnologia de criptografia de chave assimétrica em que as chaves pública e privada ficam separadas, sendo utilizada para proteger livros-razão em blockchain, em que os dados são armazenados em blocos interligados em uma cadeia.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque reduz e define equivocadamente uma DLT como sendo 'uma tecnologia de criptografia de chave assimétrica'. Na realidade, DLT (Distributed Ledger Technology) é uma tecnologia/arquitetura de banco de dados e registro distribuído compartilhado e sincronizado entre múltiplos nós sem autoridade central única. A criptografia assimétrica (junto com hashes e mecanismos de consenso) é um dos blocos construtivos UTILIZADOS por DLTs (como blockchain), mas não é o que a DLT é.",
+      "option_analysis": {
+        "C": "Incorreto. A assertiva confunde o conceito de DLT (arquitetura de registro distribuído) com um de seus mecanismos auxiliares de segurança (criptografia assimétrica/chaves pública e privada). Além disso, nem toda DLT estrutura dados em blocos encadeados (ex.: DAGs).",
+        "E": "Correto. Gabarito oficial (E). DLT não é um algoritmo ou tecnologia de criptografia assimétrica, mas sim um sistema de livro-razão distribuído que faz uso de criptografia para garantir integridade, autenticidade e não repúdio das transações."
+      },
+      "references": [
+        "NISTIR 8202 — Blockchain Technology Overview",
+        "Banco Central do Brasil — Relatórios e documentação técnica sobre DLT / Drex"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "blockchain",
+      "criptografia-assimetrica",
+      "dlt",
+      "livro-razao"
+    ]
+  }
+]

@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c1-0054",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Economia e Finanças)",
+      "original_number": 54,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica"
+    ],
+    "subject": "Supervisão do SFN e do SPB",
+    "topic": "Regulação prudencial (Basileia III): requerimento de capital para risco operacional",
+    "difficulty": "dificil",
+    "context_text": "Considerando a operacionalização da política monetária executada pelo Banco Central do Brasil (BCB) e as principais medidas macroprudenciais, julgue os itens subsequentes.",
+    "statement": "A exigência de capital dos bancos para fazer frente ao risco operacional é majoritariamente calculada com base nas perdas incorridas pelas instituições.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A exigência mínima de capital para fazer frente ao risco operacional (parcela RWAopad) NÃO é majoritariamente calculada com base nas perdas efetivamente incorridas pelas instituições. No regime vigente à época da prova (Circular BCB nº 3.640/2013), o cálculo utilizava o Indicador de Exposição (IE), baseado principalmente nas receitas brutas de intermediação financeira e prestação de serviços (abordagens Básica, Padronizada Alternativa e Padronizada Alternativa Simplificada). Mesmo com a reforma de Basileia III implementada pela Resolução BCB nº 356/2023 (vigente a partir de 1º/1/2025), a base principal do requerimento continua sendo o Componente de Indicador de Negócios (BIC), enquanto o histórico de perdas operacionais internas entra apenas por meio de um fator de ajuste — o Multiplicador de Perdas Internas (ILM).",
+      "option_analysis": {
+        "C": "Incorreto. Tanto na regra anterior (Circular BCB nº 3.640/2013) quanto na nova abordagem padronizada de Basileia III (Resolução BCB nº 356/2023), o requerimento de capital para risco operacional tem como base principal indicadores de receita/volume de negócios, e não as perdas incorridas.",
+        "E": "Correto. O gabarito oficial é Errado porque o capital regulatório para risco operacional é determinado majoritariamente pelo porte/volume de receitas de negócios da instituição (Indicador de Exposição na regra antiga; BIC na nova regra), e não majoritariamente por perdas incorridas."
+      },
+      "references": [
+        "Resolução BCB nº 356, de 28/11/2023 (abordagem padronizada para RWAopad, vigente desde 1º/1/2025).",
+        "Circular BCB nº 3.640, de 4/3/2013 (revogada em 1º/1/2025 — norma vigente na data da prova de 2024).",
+        "Resolução CMN nº 4.958/2021 (requerimentos mínimos de Patrimônio de Referência)."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "A Circular BCB nº 3.640/2013 foi revogada a partir de 1º/1/2025 pela Resolução BCB nº 356/2023 (implementação faseada até 2028), que introduziu o Componente de Indicador de Negócios (BIC) e o Multiplicador de Perdas Internas (ILM). O gabarito continua Errado porque a base principal segue sendo o volume de negócios (BIC), e não majoritariamente as perdas incorridas."
+    },
+    "tags": [
+      "basileia-iii",
+      "regulacao-prudencial",
+      "risco-operacional",
+      "rwaopad"
+    ]
+  }
+]

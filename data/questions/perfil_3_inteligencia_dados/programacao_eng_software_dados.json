@@ -1,1 +1,860 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-c2-0072",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 72,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "APIs e protocolos de comunicação web: WebSocket",
+    "difficulty": "medio",
+    "context_text": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+    "statement": "No WebSocket, utiliza-se um fluxo de bytes no lugar de um fluxo de mensagens para fornecer comunicações completas em uma conexão TCP.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque inverte a abstração do protocolo WebSocket. Embora o WebSocket opere sobre uma conexão TCP — que, na camada de transporte, oferece um fluxo contínuo de bytes (byte stream) —, o próprio protocolo WebSocket (RFC 6455) define uma camada de enquadramento (framing) que fornece comunicação full-duplex orientada a mensagens (message stream), e não um fluxo bruto de bytes.",
+      "option_analysis": {
+        "C": "Incorreto. O WebSocket não substitui mensagens por fluxo de bytes; ao contrário, ele encapsula os dados em quadros (frames) sobre o fluxo de bytes do TCP para entregar mensagens discretas (texto UTF-8 ou binário) em ambos os sentidos.",
+        "E": "Correto. Gabarito oficial (E). Na arquitetura WebSocket, o TCP fornece o fluxo de bytes subjacente, e o WebSocket adiciona framing para expor um fluxo bidirecional (full-duplex) de mensagens à aplicação."
+      },
+      "references": [
+        "RFC 6455 — The WebSocket Protocol (IETF, Seções 1.2 e 5)",
+        "MDN Web Docs — The WebSocket API / Protocol"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "arquitetura-web",
+      "protocolos",
+      "tcp",
+      "websocket"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0074",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 74,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Protocolos web: HTTP/1.x vs HTTP/2",
+    "difficulty": "facil",
+    "context_text": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+    "statement": "No HTTP/2, são utilizadas conexões persistentes para o atendimento a diversas solicitações em sequência, ao passo que, no HTTP/1, as conexões atendem a várias solicitações simultâneas.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque inverte as características do HTTP/1 e do HTTP/2. No HTTP/1.1, uma conexão TCP persistente atende requisições de forma sequencial (sofrendo com head-of-line blocking na camada de aplicação; o pipelining é limitado e raramente usado). Já o HTTP/2 (RFC 9113) utiliza multiplexação em uma única conexão TCP persistente, permitindo enviar e receber várias solicitações e respostas simultaneamente (intercaladas em streams e frames binários).",
+      "option_analysis": {
+        "C": "Incorreto. A assertiva troca os protocolos: é o HTTP/2 que viabiliza múltiplas requisições simultâneas (multiplexadas) na mesma conexão, enquanto o HTTP/1.x atende às solicitações sequencialmente por conexão.",
+        "E": "Correto. Gabarito oficial (E). O principal ganho de desempenho do HTTP/2 sobre o HTTP/1.1 é justamente a multiplexação binária de streams simultâneos sobre uma única conexão TCP."
+      },
+      "references": [
+        "RFC 9113 — HTTP/2 (IETF)",
+        "RFC 9112 — HTTP/1.1 (IETF)",
+        "Grigorik, Ilya — High Performance Browser Networking"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "arquitetura-web",
+      "http1",
+      "http2",
+      "multiplexacao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0075",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 75,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Comunicação entre microsserviços: gRPC e HTTP/2",
+    "difficulty": "facil",
+    "context_text": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+    "statement": "No gRPC, o protocolo de transporte utilizado é o HTTP/2.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. O gRPC, framework moderno de chamada de procedimento remoto (RPC) desenvolvido pelo Google e projeto CNCF, adota o HTTP/2 como protocolo de transporte padrão (geralmente combinado com Protocol Buffers para serialização binária). O uso de HTTP/2 permite multiplexação, cabeçalhos compactados (HPACK) e streaming bidirecional nativo.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A especificação do gRPC define HTTP/2 como seu transporte padrão, aproveitando streams bidirecionais e baixa latência na comunicação entre microsserviços.",
+        "E": "Incorreto. É característica fundamental e amplamente cobrada do gRPC operar sobre HTTP/2."
+      },
+      "references": [
+        "Documentação Oficial gRPC — Core Concepts, Architecture and Lifecycle (grpc.io)",
+        "RFC 9113 — HTTP/2 (IETF)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apis",
+      "grpc",
+      "http2",
+      "microsservicos",
+      "protobuf"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0080",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 80,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Testes de software: Behavior-Driven Development (BDD)",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsequentes, acerca de testes de software.",
+    "statement": "No BDD, os nomes dos métodos de testes não são códigos, mas frases com significado real, a exemplo das histórias de usuários.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. No Desenvolvimento Orientado a Comportamento (BDD — Behavior-Driven Development), os testes e especificações são escritos em linguagem natural ubíqua e estruturada (como Gherkin: Dado/Quando/Então — Given/When/Then), com descrições e nomes que expressam comportamentos e regras de negócio compreensíveis por stakeholders, alinhados às histórias de usuário.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Uma das premissas centrais do BDD (popularizada por Dan North) é substituir nomes técnicos/crípticos de métodos de teste por sentenças que descrevem o comportamento esperado do sistema do ponto de vista do negócio.",
+        "E": "Incorreto. A assertiva reflete fielmente a prática do BDD de aproximar especificação, histórias de usuários e testes executáveis por meio de frases com significado real."
+      },
+      "references": [
+        "Dan North — Introducing BDD (2006)",
+        "Smart, John Ferguson — BDD in Action (Manning)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "bdd",
+      "engenharia-software",
+      "gherkin",
+      "testes-automatizados"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0081",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 81,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Testes de software: Test-Driven Development (TDD)",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens subsequentes, acerca de testes de software.",
+    "statement": "O TDD (test driven development) é um tipo de teste unitário em que a especificação de teste é escrita logo após o código para validar o comportamento desejado. A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. No TDD (Test-Driven Development), o teste unitário é escrito ANTES do código de produção, e não logo após. O ciclo clássico é Red-Green-Refactor: (1) escrever um teste que falha (Red), (2) escrever o código mínimo para o teste passar (Green) e (3) refatorar mantendo os testes passando (Refactor). (Observação: o parágrafo final sobre a TIC do BCB e Kubernetes serverless no texto extraído é o contexto-base dos itens 82 a 86.)",
+      "option_analysis": {
+        "C": "Incorreto. Escrever os testes somente após implementar o código caracteriza a abordagem tradicional (test-after), contrária ao TDD (test-first).",
+        "E": "Correto. Gabarito oficial (E). A essência do TDD é guiar o design e o desenvolvimento escrevendo a especificação de teste antes da implementação da funcionalidade."
+      },
+      "references": [
+        "Beck, Kent — Test Driven Development: By Example (Addison-Wesley)",
+        "Fowler, Martin — TestDrivenDevelopment"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "engenharia-software",
+      "red-green-refactor",
+      "tdd",
+      "testes-unitarios"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0087",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 87,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Python: programação síncrona vs assíncrona",
+    "difficulty": "facil",
+    "context_text": "No que se refere a programação assíncrona, UX design e UI design, julgue os itens a seguir.",
+    "statement": "Considerando-se que o trecho de código a seguir tenha sido desenvolvido em Python e que seja executado em um ambiente multithreading, é correto afirmar que este é um exemplo de programação assíncrona, uma vez que as três funções não dependem umas das outras para serem executadas, ainda que não possam ser executadas simultaneamente. def a(): print(“Banco”) def b(): print(“Central”) def c(): print(“do Brasil”) a() b() c()",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. O código apresentado em Python é estritamente SÍNCRONO e sequencial, não sendo um exemplo de programação assíncrona.\nAnálise linha a linha:\n1. `def a(): print(\"Banco\")` — define função síncrona comum (não usa `async def`).\n2. `def b(): print(\"Central\")` — define função síncrona comum.\n3. `def c(): print(\"do Brasil\")` — define função síncrona comum.\n4. `a()`, `b()`, `c()` — invoca cada função em sequência bloqueante na mesma thread: `b()` só inicia após `a()` terminar, e `c()` só inicia após `b()` terminar.\nO simples fato de as funções não compartilharem estado ou não dependerem dos resultados umas das outras não torna o código assíncrono; para isso seria necessário usar um modelo explícito como `async`/`await` com `asyncio` (loop de eventos), callbacks ou threads/executors (`threading`, `concurrent.futures`).",
+      "option_analysis": {
+        "C": "Incorreto. Independência lógica entre funções não caracteriza assincronia. Mesmo executando em um sistema operacional com suporte a multithreading, o programa não cria threads nem corrotinas (`async def`/`await`), rodando tudo sequencialmente.",
+        "E": "Correto. Gabarito oficial (E). As chamadas `a()`, `b()` e `c()` executam em ordem fixa e bloqueante na thread principal; não há programação assíncrona nesse trecho."
+      },
+      "references": [
+        "Documentação Oficial do Python — asyncio (Asynchronous I/O)",
+        "Ramalho, Luciano — Fluent Python (2ª ed., Capítulos de Concorrência)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "concorrencia",
+      "multithreading",
+      "programacao-assincrona",
+      "python"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0088",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 88,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Design de interfaces e experiência: UI Design vs UX Design",
+    "difficulty": "facil",
+    "context_text": "No que se refere a programação assíncrona, UX design e UI design, julgue os itens a seguir.",
+    "statement": "Considere que a área de TIC do BCB precise desenvolver uma solução voltada a um aplicativo que o BCB vem desenvolvendo e que, nesse projeto, haja as seguintes demandas: a) projetar a interatividade, a aparência e a sensação da tela do aplicativo; b) desenvolver a interação do usuário com o serviço, assegurando que ela ocorra da forma mais estável possível. Nessa situação hipotética, as demandas “a” e “b” são afetas, respectivamente, às práticas de UI design e UX design.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. UI (User Interface) design trata da camada visual e interativa da interface — aparência, layout, tipografia, cores e 'look and feel' (demanda 'a'). Já UX (User Experience) design abrange a experiência global e a interação do usuário com o serviço, buscando fluidez, usabilidade, estabilidade e satisfação ao longo de toda a jornada (demanda 'b'). (Observação: o parágrafo final sobre requisitos de uma API HTTP/stateless no texto extraído é o contexto-base dos itens 89 e 90.)",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A associação está exata: demanda 'a' (aparência, sensação e interatividade da tela) = UI design; demanda 'b' (interação global e estabilidade da experiência com o serviço) = UX design.",
+        "E": "Incorreto. A distinção entre UI (foco na interface visual/interativa) e UX (foco na experiência completa do usuário) foi apresentada corretamente e na ordem exata."
+      },
+      "references": [
+        "Norman, Don — The Design of Everyday Things",
+        "Nielsen Norman Group — UI vs UX Definitions"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "engenharia-software",
+      "ui-design",
+      "usabilidade",
+      "ux-design"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0089",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 89,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Arquitetura de APIs: GraphQL vs RESTful e bancos SQL",
+    "difficulty": "facil",
+    "context_text": "Considerando a situação hipotética anterior, julgue os itens que se seguem, relativos a RESTful e GraphQL.",
+    "statement": "Na situação em apreço, caso seja necessário que a API consulte dados em uma base de dados relacional compatível com a linguagem SQL, poder-se-á utilizar a GraphQL para obter dados nos servidores em questão, uma vez que a GraphQL executa comandos SQL em arquiteturas RESTful diretamente no(s) sistema(s) de gerenciamento de banco de dados (SGBD) atrelado(s) à solução.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. GraphQL é uma linguagem de consulta e manipulação de dados para APIs (e um runtime para executá-las no servidor), alternativa ao estilo REST — e NÃO uma tecnologia que 'executa comandos SQL em arquiteturas RESTful diretamente no SGBD'. Para consultar um banco relacional, uma API GraphQL utiliza funções resolvedoras (resolvers) na camada de aplicação que acessam o SGBD (via SQL, ORM ou serviços), mantendo o cliente totalmente desacoplado do banco.",
+      "option_analysis": {
+        "C": "Incorreto. GraphQL não envia SQL diretamente ao SGBD nem roda 'dentro de arquiteturas RESTful' com essa finalidade; ela expõe um esquema tipado e um endpoint único cujos resolvers buscam dados em fontes variadas (SQL, NoSQL, microsserviços etc.).",
+        "E": "Correto. Gabarito oficial (E). A assertiva confunde a função de uma camada de API GraphQL (desacoplada do SGBD via resolvers) com execução direta de SQL sobre REST."
+      },
+      "references": [
+        "GraphQL Specification (spec.graphql.org)",
+        "Porcello, Eve & Banks, Alex — Learning GraphQL (O'Reilly)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apis",
+      "graphql",
+      "rest",
+      "sql"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0090",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 90,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Arquitetura de APIs: princípio stateless em RESTful",
+    "difficulty": "facil",
+    "context_text": "Considerando a situação hipotética anterior, julgue os itens que se seguem, relativos a RESTful e GraphQL.",
+    "statement": "Caso seja utilizada a arquitetura RESTful, a citada API, além de atender aos requisitos descritos, será stateless, ou seja, o servidor completará cada solicitação do cliente independentemente de todas as solicitações anteriores, e todas as solicitações serão separadas e desconectadas entre si.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Uma das restrições arquiteturais fundamentais do REST (definidas por Roy Fielding) é a comunicação sem estado (stateless): o servidor não mantém contexto de sessão do cliente entre requisições. Cada solicitação deve conter todas as informações necessárias para ser compreendida e processada de forma independente, separada e isolada das solicitações anteriores.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). A assertiva descreve precisamente a restrição stateless da arquitetura REST, que também favorece escalabilidade horizontal e atende aos requisitos de isolamento e ordem arbitrária do enunciado.",
+        "E": "Incorreto. A independência entre requisições no servidor (stateless) é exatamente uma das propriedades definidoras de APIs RESTful."
+      },
+      "references": [
+        "Fielding, Roy T. — Architectural Styles and the Design of Network-based Software Architectures (Tese de Doutorado, 2000)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "apis",
+      "http",
+      "rest",
+      "restful",
+      "stateless"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0091",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 91,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Padrões de projeto GoF: Abstract Factory, Facade e Builder",
+    "difficulty": "medio",
+    "context_text": "Julgue os itens subsequentes, relativos a padrões GoF.",
+    "statement": "Os padrões abstract factory e facade são, respectivamente, de criação e estrutural, uma vez que o abstract factory fornece uma interface para criação de famílias de objetos relacionados, ao passo que o facade separa a construção de um objeto complexo da sua representação.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. Embora esteja correto afirmar que Abstract Factory é um padrão de criação (que fornece uma interface para criar famílias de objetos relacionados) e que Facade é um padrão estrutural, a definição atribuída ao Facade está trocada: 'separar a construção de um objeto complexo da sua representação' é a intenção do padrão criacional BUILDER. O padrão Facade, por sua vez, fornece uma interface unificada e simplificada para um conjunto de interfaces de um subsistema.",
+      "option_analysis": {
+        "C": "Incorreto. A segunda parte da assertiva descreve o padrão Builder (criacional), não o padrão Facade (estrutural).",
+        "E": "Correto. Gabarito oficial (E). Apesar de acertar as categorias e o Abstract Factory, o item erro ao atribuir ao Facade a definição clássica do Builder."
+      },
+      "references": [
+        "Gamma, Helm, Johnson & Vlissides — Design Patterns: Elements of Reusable Object-Oriented Software (GoF)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "abstract-factory",
+      "builder",
+      "design-patterns",
+      "facade",
+      "gof"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0092",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 92,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Padrões de projeto GoF: Composite, Decorator e Memento",
+    "difficulty": "medio",
+    "context_text": "Julgue os itens subsequentes, relativos a padrões GoF.",
+    "statement": "O padrão composite atribui responsabilidades adicionais a um objeto dinamicamente e o memento, sem violar o encapsulamento, captura e externaliza um estado interno de um objeto, de modo que este possa, posteriormente, ser restaurado para aquele estado.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO. A definição de Memento está correta (capturar e externalizar o estado interno de um objeto sem violar o encapsulamento, permitindo restauração futura). Contudo, a definição atribuída ao Composite está incorreta: 'atribuir responsabilidades adicionais a um objeto dinamicamente' é a intenção do padrão estrutural DECORATOR. Já o padrão Composite compõe objetos em estruturas de árvore para representar hierarquias parte-todo, permitindo tratar objetos individuais e composições de maneira uniforme.",
+      "option_analysis": {
+        "C": "Incorreto. O texto atribui ao Composite a definição do padrão Decorator (adição dinâmica de responsabilidades como alternativa flexível à herança).",
+        "E": "Correto. Gabarito oficial (E). Embora o conceito de Memento esteja exato, a definição de Composite foi trocada pela do Decorator."
+      },
+      "references": [
+        "Gamma, Helm, Johnson & Vlissides — Design Patterns: Elements of Reusable Object-Oriented Software (GoF)"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "composite",
+      "decorator",
+      "design-patterns",
+      "gof",
+      "memento"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0094",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 94,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Programação Java: recursão e rastreamento de código",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens a seguir, relativos a Python e Java.",
+    "statement": "Considere o seguinte código desenvolvido em Java. public class Main { public static void main(String[] args) { int resultado = fun(3); System.out.println(resultado); } public static int fun(int y) { if (y > 1) { return y + fun(y - 1); } else { return 0; } } } Ao ser executado, esse código apresentará o seguinte resultado. 6",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "O item está ERRADO porque a saída do programa Java é 5, e não 6.\nRastreamento passo a passo da chamada `fun(3)`:\n- `fun(3)`: como `3 > 1`, retorna `3 + fun(2)`\n- `fun(2)`: como `2 > 1`, retorna `2 + fun(1)`\n- `fun(1)`: como `1 > 1` é FALSO, entra no `else` e retorna `0`\nSubstituindo de volta na pilha de recursão:\n`fun(2) = 2 + 0 = 2`\n`fun(3) = 3 + 2 = 5`\nPortanto, `System.out.println(resultado)` imprime `5`. (Só imprimiria `6` se a condição fosse `y > 0` ou se o caso base retornasse `1`.)",
+      "option_analysis": {
+        "C": "Incorreto. O valor 6 seria obtido somando 3 + 2 + 1, mas o caso base é acionado quando `y == 1` (pois `1 > 1` é falso) e retorna `0`, resultando em 3 + 2 + 0 = 5.",
+        "E": "Correto. Gabarito oficial (E). A execução recursiva produz resultado igual a 5, divergindo do valor 6 afirmado pelo item."
+      },
+      "references": [
+        "The Java Language Specification — Recursion and Method Invocation",
+        "Deitel & Deitel — Java: Como Programar"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "algoritmos",
+      "estruturas-de-dados",
+      "java",
+      "recursao"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0095",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 95,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Python: função len() em strings, listas e dicionários",
+    "difficulty": "facil",
+    "context_text": "Julgue os itens a seguir, relativos a Python e Java.",
+    "statement": "Considere o seguinte código desenvolvido em Python. print(len(“Banco”)) print(len([“Banco”, “Central”, “do Brasil”])) print(len({“Presidente”: “Roberto Campos Neto”, “Email”: “presidencia@bcb.gov.br”})) Ao ser executado, esse código apresentará o seguinte resultado. 5 3 2",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "O item está CERTO. Em Python, a função embutida `len()` retorna a quantidade de elementos de uma coleção/sequência:\n1. `len(\"Banco\")` -> `5` (a string possui 5 caracteres: B, a, n, c, o).\n2. `len([\"Banco\", \"Central\", \"do Brasil\"])` -> `3` (a lista possui 3 itens string).\n3. `len({\"Presidente\": \"Roberto Campos Neto\", \"Email\": \"presidencia@bcb.gov.br\"})` -> `2` (o dicionário possui 2 pares chave-valor / 2 chaves).\nLogo, os valores exibidos são `5`, `3` e `2`.",
+      "option_analysis": {
+        "C": "Correto. Gabarito oficial (C). Cada `print(len(...))` retorna, respectivamente, o número de caracteres (5), o número de elementos da lista (3) e o número de chaves do dicionário (2).",
+        "E": "Incorreto. Um erro comum seria contar os 4 campos (chaves + valores) do dicionário, mas em Python `len(dict)` retorna exclusivamente a quantidade de chaves (2)."
+      },
+      "references": [
+        "Documentação Oficial do Python — Built-in Functions: len()"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": "O dicionário do código cita Roberto Campos Neto como Presidente do BCB (ocupante do cargo à época da prova em 2024; o mandato encerrou-se em dezembro de 2024). Essa desatualização institucional não altera a lógica nem a saída do código Python (2 chaves)."
+    },
+    "tags": [
+      "dicionario",
+      "estruturas-de-dados",
+      "len",
+      "lista",
+      "python"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0117",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 117,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Scrum — Responsabilidades na Sprint Planning",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a Kanban e Scrum.",
+    "statement": "Na sprint planning, o product owner é o responsável, para cada item do product backlog, por planejar e definir a forma como será executado o trabalho necessário para criar um incremento que atenda à definição de pronto no Scrum.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "De acordo com o Guia do Scrum (2020), na Sprint Planning o planejamento de como o trabalho escolhido será executado para criar um Incremento que atenda à Definição de Pronto (Tópico Três da reunião) é responsabilidade dos Developers (Desenvolvedores), e não do Product Owner. Ao Product Owner cabe propor o valor e esclarecer os itens do Product Backlog e a Meta da Sprint.",
+      "option_analysis": {
+        "C": "Incorreto, pois quem planeja como executar o trabalho para cada item do backlog durante a Sprint Planning são os Developers.",
+        "E": "Correto. A assertiva atribui indevidamente ao Product Owner uma responsabilidade técnica e de planejamento que pertence aos Developers no Scrum."
+      },
+      "references": [
+        "Schwaber, K.; Sutherland, J. Guia do Scrum (Scrum Guide 2020) — Sprint Planning"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "product-owner",
+      "scrum",
+      "sprint-planning"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-c2-0118",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Tecnologia da Informação)",
+      "original_number": 118,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "especifico",
+    "profiles": [
+      "perfil_3_inteligencia_dados"
+    ],
+    "subject": "Programação e Engenharia de Software aplicada a Dados",
+    "topic": "Métodos Ágeis — Uso de Kanban com Scrum",
+    "difficulty": "medio",
+    "context_text": "Julgue os próximos itens, relativos a Kanban e Scrum.",
+    "statement": "O Kanban é uma ferramenta que prevê o progresso de uma sprint no Scrum.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "Conforme o gabarito oficial definitivo da Cebraspe, o item está correto porque práticas e quadros Kanban são amplamente empregados em conjunto com o Scrum (como no Guia de Kanban para Equipes Scrum) para visualizar o fluxo de trabalho, controlar limites de trabalho em progresso (WIP) e acompanhar/prever o andamento e o progresso dos itens ao longo de uma sprint por meio de métricas de fluxo (como throughput e cycle time).",
+      "option_analysis": {
+        "C": "Correto. Na abordagem adotada pela banca, o Kanban atua como ferramenta visual e de métricas de fluxo que auxilia no acompanhamento e na previsão do progresso de uma sprint no Scrum.",
+        "E": "Incorreto conforme o gabarito definitivo; embora Kanban seja um método próprio, sua integração com Scrum para monitorar e prever o fluxo da sprint justifica a avaliação como Certo."
+      },
+      "references": [
+        "Scrum.org — Kanban Guide for Scrum Teams",
+        "Anderson, D. J. Kanban: Successful Evolutionary Change for Your Technology Business"
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "fluxo-agil",
+      "kanban",
+      "scrum"
+    ]
+  }
+]

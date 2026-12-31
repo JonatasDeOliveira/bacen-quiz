@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "bcb-2024-ceb-cb1-0033",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 33,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "geral",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade básica e condicional",
+    "difficulty": "facil",
+    "context_text": "Supondo que $V$ e $W$ sejam duas variáveis contínuas e mutuamente independentes, tais que $P(V > 0) = 0,3$ e $P(W > 0) = 0,7$, julgue os próximos itens.",
+    "statement": "A probabilidade de ocorrência simultânea dos eventos $V < 0$ e $W < 0$ é igual a 0,21.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "summary": "A assertiva está correta. Conforme a prova oficial (p. 3), V e W são variáveis contínuas e mutuamente independentes com P(V > 0) = 0,3 e P(W > 0) = 0,7. Em variáveis contínuas, probabilidades pontuais são nulas (P(V = 0) = P(W = 0) = 0), logo P(V < 0) = 1 - 0,3 = 0,7 e P(W < 0) = 1 - 0,7 = 0,3. Pela independência mútua, a probabilidade conjunta é o produto das marginais: P(V < 0 e W < 0) = P(V < 0) · P(W < 0) = 0,7 × 0,3 = 0,21.",
+      "option_analysis": {
+        "C": "Correto. Aplicando o complementar e a regra do produto para eventos independentes: 0,7 × 0,3 = 0,21.",
+        "E": "Incorreto. O valor exato da interseção de dois eventos independentes de probabilidades 0,7 e 0,3 é 0,21."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3.",
+        "Ross, S. Probabilidade: Um Curso Moderno com Aplicações — Eventos independentes."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "independencia",
+      "probabilidade",
+      "raciocinio-logico"
+    ]
+  },
+  {
+    "id": "bcb-2024-ceb-cb1-0034",
+    "source_type": "past_exam",
+    "exam_metadata": {
+      "year": 2024,
+      "board": "Cebraspe",
+      "exam_name": "BCB 2024 — Analista (Conhecimentos Básicos)",
+      "original_number": 34,
+      "source_url": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+      "annulled": false
+    },
+    "format": "true_false",
+    "module": "geral",
+    "profiles": [
+      "perfil_1_supervisao",
+      "perfil_2_politica_economica",
+      "perfil_3_inteligencia_dados",
+      "perfil_4_seguranca_cibernetica"
+    ],
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade básica e condicional",
+    "difficulty": "facil",
+    "context_text": "Supondo que $V$ e $W$ sejam duas variáveis contínuas e mutuamente independentes, tais que $P(V > 0) = 0,3$ e $P(W > 0) = 0,7$, julgue os próximos itens.",
+    "statement": "Em relação aos eventos $V \\ge 0$ e $W \\ge 0$, é correto afirmar que a probabilidade condicional $P(V \\ge 0 \\mid W \\ge 0)$ deve ser superior a 0,3.",
+    "options": [
+      {
+        "key": "C",
+        "text": "Certo"
+      },
+      {
+        "key": "E",
+        "text": "Errado"
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "summary": "A assertiva está errada. Conforme a prova oficial (p. 3), V e W são variáveis contínuas mutuamente independentes com P(V > 0) = 0,3 e P(W > 0) = 0,7. Por serem contínuas, P(V ≥ 0) = P(V > 0) = 0,3 e P(W ≥ 0) = P(W > 0) = 0,7 > 0. Pela definição de independência, a ocorrência de W ≥ 0 não altera a probabilidade de V ≥ 0: P(V ≥ 0 | W ≥ 0) = P(V ≥ 0) = 0,3. Portanto, a probabilidade condicional é exatamente igual a 0,3, e não superior a 0,3.",
+      "option_analysis": {
+        "C": "Incorreto. Eventos independentes satisfazem P(A | B) = P(A); logo o resultado é 0,3, nunca estritamente maior que 0,3.",
+        "E": "Correto. Pela independência entre V e W, P(V ≥ 0 | W ≥ 0) = P(V ≥ 0) = 0,3."
+      },
+      "references": [
+        "Cebraspe BCB 2024 — Prova CB1, p. 3.",
+        "Ross, S. Probabilidade: Um Curso Moderno com Aplicações — Probabilidade condicional e independência."
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "verified_by": "agent_explainer_bcb24",
+      "blind_solve_matched": null,
+      "verified_at": "2026-12-31T15:43:44Z",
+      "outdated_warning": null
+    },
+    "tags": [
+      "cebraspe-bcb-2024",
+      "independencia",
+      "probabilidade-condicional",
+      "raciocinio-logico"
+    ]
+  }
+]
